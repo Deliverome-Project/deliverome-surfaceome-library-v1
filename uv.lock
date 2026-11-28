@@ -876,7 +876,6 @@ dependencies = [
     { name = "openpyxl" },
     { name = "pandas" },
     { name = "pillow" },
-    { name = "primer3-py" },
     { name = "pyarrow" },
     { name = "pydantic" },
     { name = "pydeseq2" },
@@ -950,7 +949,6 @@ requires-dist = [
     { name = "openpyxl", specifier = ">=3.1" },
     { name = "pandas", specifier = ">=2.2" },
     { name = "pillow", specifier = ">=13.0.0" },
-    { name = "primer3-py", specifier = ">=2.3.1" },
     { name = "pyarrow", specifier = ">=16.0" },
     { name = "pydantic", specifier = ">=2.13" },
     { name = "pydeseq2", specifier = ">=0.5.4" },
@@ -3070,30 +3068,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/3a/c3/6965c2690ddce885ec75121572d065a5b94c5a5d8d3e657927ecda9fd715/pre_commit-4.7.0.tar.gz", hash = "sha256:1f3deee12b914c8fa184bd2b5953391c2e4f36763e403d4a23dc9983fa7c6e86", size = 198120, upload-time = "2026-10-12T20:45:40.32Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/eb/83/ce0a196e4f7b20b11ce3aa1fc72fb973f64b7628d51c1b8aebad37fb7f81/pre_commit-4.7.0-py2.py3-none-any.whl", hash = "sha256:2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877", size = 226261, upload-time = "2026-10-12T20:45:38.858Z" },
-]
-
-[[package]]
-name = "primer3-py"
-version = "2.4.0"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/55/9b/781a3cb7f3a0b96ef710e380812f1972e5a2bb99bcee072f3ba3881ffc56/primer3_py-2.4.0.tar.gz", hash = "sha256:5df4440dbe73ae1b51d4f12a8a7208a8e5e215e95ac081209ee6330e24c465c6", size = 719239, upload-time = "2026-10-21T23:22:09.732Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/45/3b50f781478de4fb723a72aaa7edcccff58e4f335bb11a3141087249ce9d/primer3_py-2.4.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:a26594850bc9e0f067538f136368b264c5de4cd7f7a9ecda9d9e34a9d82e0e2f", size = 1392557, upload-time = "2026-10-21T23:21:38.553Z" },
-    { url = "https://files.pythonhosted.org/packages/04/b2/9882273caf6013bda7c39db2e744ac07a91291dfe14c7b44f691f729c7ee/primer3_py-2.4.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:0e95f0aa01266d6d51dcdf05ce96e27ce231576728b0c35ef239d283beb6c011", size = 1371857, upload-time = "2026-10-21T23:21:39.874Z" },
-    { url = "https://files.pythonhosted.org/packages/1b/ac/8a2dbbdd8ea5e52949a2eb57616ad254a2e49492a25b4ec68d93c2c0e6fd/primer3_py-2.4.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fbe2940fd9da9fe6dee3b57c17d27f2e3f1921d26d3b6d3926da69e211d65958", size = 3165135, upload-time = "2026-10-21T23:21:41.3Z" },
-    { url = "https://files.pythonhosted.org/packages/4b/67/93b1b80b18d00ef8dccde6a8c9aad7e72b354e737ea9d7460f5952a15d47/primer3_py-2.4.0-cp314-cp314-win_amd64.whl", hash = "sha256:6d377cb3aed363beda4a8bf29f95017147e513059bfba11dfca58a469f42780a", size = 1653999, upload-time = "2026-10-21T23:21:42.739Z" },
-    { url = "https://files.pythonhosted.org/packages/c2/27/c997b2821fe52de9ad451f25fc5ce6c00a19b72396943b13b0eeb7fa187f/primer3_py-2.4.0-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:fc8ede134eb9501facc5cd6f370d52d1a2cbe0517150ba587db55eba7fdce871", size = 1404296, upload-time = "2026-10-21T23:21:44.086Z" },
-    { url = "https://files.pythonhosted.org/packages/71/b9/e7d4d8c022f08d13fc4ae1d6a5993af1c88a57364f212e3ecba845527775/primer3_py-2.4.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:f07852a80245b640c3a83866c2c8456117e9362f57015872bd1e58a6f3ba29df", size = 1386161, upload-time = "2026-10-21T23:21:47.238Z" },
-    { url = "https://files.pythonhosted.org/packages/a9/c5/753b12ce3768051cb2596e8bc1e3efc50daef6fd47283db886e43826a66a/primer3_py-2.4.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b76c0a9276a23eda21560e30398322d9fb2a01894fe9ebbdbeb999358b2adfb9", size = 3203823, upload-time = "2026-10-21T23:21:48.716Z" },
-    { url = "https://files.pythonhosted.org/packages/06/01/9896e5577ae190a84a2b45d0dc83d6b262188821572f5979dd8e682b1762/primer3_py-2.4.0-cp314-cp314t-win_amd64.whl", hash = "sha256:90e4567a24d0170201831fbe65a7e3e46f8ccae70e7bb87b34fd4e0937beba3f", size = 1677476, upload-time = "2026-10-21T23:21:50.07Z" },
-    { url = "https://files.pythonhosted.org/packages/f9/78/57aa1047848ab7ab40f0aba41c2180c67bbe716925cb4a75a41ec116315d/primer3_py-2.4.0-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:7fd5c4ff7ee639e654f3d74b5346dc4521983d8a3c24dd7660c0f73d6b43d0dc", size = 1392264, upload-time = "2026-10-21T23:21:51.356Z" },
-    { url = "https://files.pythonhosted.org/packages/d4/5c/f1731afb13617ac55718b88cf3dfa8400f0c09a8ba4958e86ed9d9c7e862/primer3_py-2.4.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:efcba94ce20138d71a5d387e1799536e518e006b8bad248ae3867d9f1d2782c2", size = 1371313, upload-time = "2026-10-21T23:21:52.668Z" },
-    { url = "https://files.pythonhosted.org/packages/eb/14/d49f0874bbe9dac3e0d6a7aba2d76aa7840f46932b49238db12b8e377551/primer3_py-2.4.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9e37b36c628bcf950e2b14a2fa61236332cd282b1886bfb46be5d131bb5b99b3", size = 3172687, upload-time = "2026-10-21T23:21:54.714Z" },
-    { url = "https://files.pythonhosted.org/packages/37/3e/113d2ecc547316dc4a30c1f50d8f6d2fdbc2c37bf35dcc53f305b62b2efa/primer3_py-2.4.0-cp315-cp315-win_amd64.whl", hash = "sha256:8b3426738f4ca98aa65905eb05715db10e6a0a4ad4df18932a3ecf0565ac274f", size = 1653893, upload-time = "2026-10-21T23:21:56.39Z" },
-    { url = "https://files.pythonhosted.org/packages/84/a1/41fa61226cef8560ee330c8cbb88b4964b22847b5c9cbdce838910aed035/primer3_py-2.4.0-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:9eb534b7ee59ebcc3399283e774f2597bbe16385569c145b7988199b7d6b43ee", size = 1403318, upload-time = "2026-10-21T23:21:57.952Z" },
-    { url = "https://files.pythonhosted.org/packages/ac/64/ccb09f8add6bb1828eddc8095471a788b1f78cd3622c69701be6de1cd368/primer3_py-2.4.0-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:4368a2a13d3575fe27084934eccf794e339dc86266bcdd5929b49d06d2f69797", size = 1385368, upload-time = "2026-10-21T23:21:59.329Z" },
-    { url = "https://files.pythonhosted.org/packages/60/3b/7c99e2002bc931005ff40ed6829caab6bde8407c0cc0656079f4d2629160/primer3_py-2.4.0-cp315-cp315t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d26ff1b02f1d49bd0a5fbb8554fcf9a0723452634b786723cb6f9026fd495ff6", size = 3202278, upload-time = "2026-10-21T23:22:00.927Z" },
-    { url = "https://files.pythonhosted.org/packages/15/61/29a533c8c438c4ce2f7729264b1049bd8fe8964efdcb1428bf6767f246c7/primer3_py-2.4.0-cp315-cp315t-win_amd64.whl", hash = "sha256:6903790b56d6e5c6d659c63f21a2e0ef42aafd5106ee61a68c4dde063c6b69ea", size = 1676105, upload-time = "2026-10-21T23:22:02.546Z" },
 ]
 
 [[package]]

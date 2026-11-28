@@ -1,7 +1,7 @@
 [project]
 name = "deliverome-analysis"
 version = "0.1.0"
-description = "Scientist-driven exploratory + reviewed analyses for the Deliverome project."
+description = "Deliverome Surfaceome Library v1 (L1): reproducible construct design, tag-site selection, and offline review pipeline."
 readme = "README.md"
 requires-python = ">=3.14"
 authors = [{ name = "Deliverome Project" }]
@@ -58,14 +58,6 @@ dependencies = [
     # assembly). Prefer COMPARATIVE use — an absolute MFE fold of a long RNA is
     # not trustworthy; benchmark against natural variants or shuffled controls.
     "viennarna>=2.7",
-    # Primer thermodynamics: hairpin, homodimer and heterodimer via primer3's
-    # own ntthal engine, which does a full thermodynamic alignment (gapped,
-    # with proper salt/Mg corrections) rather than the ungapped estimate in
-    # deliverome_analysis.primers. Used for the dimer numbers; Tm still comes
-    # from our NEB-equivalent model, because primer3 uses a different salt
-    # convention and we want to match the calculator the lab actually quotes.
-    # GPL-2.0-or-later: fine for internal analysis, check before distributing.
-    "primer3-py>=2.3.1",
     "archs4py>=1.0.4",
     "s3fs>=2026.7.0",
     "requests>=2.34.2",

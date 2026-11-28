@@ -88,9 +88,20 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
-import primer3
-
 from deliverome_analysis.cloning.seqtools import gc_content, reverse_complement
+
+
+def _primer3() -> Any:
+    """Import ``primer3`` lazily so public exports without GPL ``primer3-py`` remain importable."""
+    try:
+        import primer3
+    except ImportError as exc:
+        raise ImportError(
+            "primer3-py is not installed. Install optional primer3-py (GPL-2.0-or-later) "
+            "to run primer thermodynamics (hairpin/dimer/primer3_tm)."
+        ) from exc
+    return primer3
+
 
 # --------------------------------------------------------------------------- #
 # NEB parameters, read off https://tmcalculator.neb.com/data/tmcalculatordata.json
@@ -309,20 +320,20 @@ def _structure(result: Any, want_ascii: bool = False) -> Structure:
 def hairpin(seq: str, **kwargs: Any) -> Structure:
     """Most stable hairpin, via primer3's thermodynamic alignment."""
     opts: dict[str, Any] = PRIMER3_CONDITIONS | kwargs
-    return _structure(primer3.calc_hairpin(_clean(seq), output_structure=True, **opts), True)
+    return _structure(_primer3().calc_hairpin(_clean(seq), output_structure=True, **opts), True)
 
 
 def self_dimer(seq: str, **kwargs: Any) -> Structure:
     """Most stable homodimer."""
     opts: dict[str, Any] = PRIMER3_CONDITIONS | kwargs
-    return _structure(primer3.calc_homodimer(_clean(seq), output_structure=True, **opts), True)
+    return _structure(_primer3().calc_homodimer(_clean(seq), output_structure=True, **opts), True)
 
 
 def cross_dimer(a: str, b: str, **kwargs: Any) -> Structure:
     """Most stable heterodimer between two primers."""
     opts: dict[str, Any] = PRIMER3_CONDITIONS | kwargs
     return _structure(
-        primer3.calc_heterodimer(_clean(a), _clean(b), output_structure=True, **opts), True
+        _primer3().calc_heterodimer(_clean(a), _clean(b), output_structure=True, **opts), True
     )
 
 
@@ -334,7 +345,7 @@ def end_stability(a: str, b: str, **kwargs: Any) -> Structure:
     duplex only sequesters primer.
     """
     opts: dict[str, Any] = PRIMER3_CONDITIONS | kwargs
-    return _structure(primer3.calc_end_stability(_clean(a), _clean(b), **opts))
+    return _structure(_primer3().calc_end_stability(_clean(a), _clean(b), **opts))
 
 
 def primer3_tm(seq: str, **kwargs: Any) -> float:
@@ -346,7 +357,7 @@ def primer3_tm(seq: str, **kwargs: Any) -> float:
     to notice if the two ever diverge badly.
     """
     opts: dict[str, Any] = {k: v for k, v in (PRIMER3_CONDITIONS | kwargs).items()}
-    tm: float = primer3.calc_tm(_clean(seq), **opts)  # primer3 is untyped for mypy
+    tm: float = _primer3().calc_tm(_clean(seq), **opts)  # primer3 is untyped for mypy
     return tm
 
 

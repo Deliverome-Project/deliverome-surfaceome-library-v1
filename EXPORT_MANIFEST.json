@@ -1,6 +1,6 @@
 {
  "source_repository": "Deliverome-Project/deliverome-analysis",
- "source_commit": "9a13c7201d56dc55bcdc07bc0865d81d5b8d3d01",
+ "source_commit": "fe9a46d87b211049dc94623dba9a31b7a676b69a",
  "source_ref": "HEAD",
  "files": {
   ".dockerignore": "b0ef20cc0ea717b6500dfefd4291a944d8f65a63047753c57eacafd71ecc000b",
@@ -661,7 +661,7 @@
   "library/l1/orf-design/reviewer-package/bundle.py": "313b679910f38648effebe15b14796a693a5817f25b13df764d49f95331d9556",
   "library/l1/orf-design/reviewer-package/bundle_manifest.tsv": "e3e0314023d7cadeaecbcb92fc607be8881a0e61f1839e2f83a2472fd0971668",
   "library/l1/orf-design/reviewer-package/data_locations.tsv": "816375b3a2121d2946d0ee729ccec886cbbd0b6a14aa67a70af667f785e18356",
-  "library/l1/orf-design/reviewer-package/export_review_repo.py": "b5031ab3601ce1b17f5a79fbbfef998b8646327ae6c4b4fc70c0073448719e0c",
+  "library/l1/orf-design/reviewer-package/export_review_repo.py": "82511638702f0cfb9ad16d76341b2f87b6ef9a0aa82f94d4718e6ae69b6faab6",
   "library/l1/orf-design/reviewer-package/export_twist_draft.py": "a0975b1f0761f023b31910be7c92f2de9fdc9e25db1d633d0c8e738353f5ebd6",
   "library/l1/orf-design/reviewer-package/figures/l1_candidate_sets.png": "17166cab5e8031a402f9b27f5cc4e5c821f0089ef863f7ec9d5742931cec652c",
   "library/l1/orf-design/reviewer-package/figures/l1_orf_construct.png": "a068c600e9557c766bb68ccbac3f5f27fb95108dbf149263da92fddca6249479",
@@ -951,7 +951,7 @@
   "library/l1/orf-design/tests/test_brief_prose_numbers.py": "6d97eac648776acdfa4543a1f33a09ebcf140443282d2d22bd4ff66b2917e3db",
   "library/l1/orf-design/tests/test_code_map.py": "065b45ffe1eb3a8cc67ada6dcf41e4fc060050f51e8dcfe1d8184c1dedd37dd3",
   "library/l1/orf-design/tests/test_domestication_barcode_audit.py": "fb7d83622e968b9e4caf53f2f3ee1a4bb5fb2cd3253470b839b15c01614fa0d2",
-  "library/l1/orf-design/tests/test_export_review_repo.py": "5e06dfe70dad724dadbc7de39c305ca2d4b27faa4636b06fae7bebe67458a43a",
+  "library/l1/orf-design/tests/test_export_review_repo.py": "0e770b5030884227ad19a5ada9602938fdc168aa29ff83e51bdd38fdb39b800b",
   "library/l1/orf-design/tests/test_external_inputs.py": "ebb29c711591390e4619758fb010afda846c87059066c1606b5892aa2dfac8ee",
   "library/l1/orf-design/tests/test_fail_closed_validators.py": "ae8388e9636119c569ee2f742ed653b03fdf8d97dbeaafa6bd63d77db425f3e0",
   "library/l1/orf-design/tests/test_function_length.py": "cb05679f71ab3bb8279155a947ca037ba280548f9d9db44b8d6e230f56b12f0c",
@@ -1398,14 +1398,14 @@
   "library/l1/vector-design/synthesis_cost_analysis.py": "defe8add1c87e973a9da23b596352aece1ce393d5ee43dacaa951ac108455535",
   "library/l1/vector-design/synthesis_cost_by_scenario.tsv": "99bf9bf36a8f469aa20fa6ea376405e6f4420dc9d01d7d0a034cae88104f123e",
   "library/l1/vector-design/umi_width.tsv": "56d9490620a6d8592a9fab32229568bf8fe10e06c41b2db71805893d493cea4d",
-  "pyproject.toml": "0f00aced2e33ee18ad3aca2c6f137cd8c5396930b00cd8260d9d21156dc83865",
+  "pyproject.toml": "5adaf079e073521e348cabdef4d50898dcd8d9c8a1e354bdacc166ee729999d4",
   "src/deliverome_analysis/__init__.py": "8adf2b8695d6d18e3a9dd6614c0ae163fcf85ae18f8fbda40e44322e88d4b5fd",
   "src/deliverome_analysis/cloning/__init__.py": "548386eb43d9bc9fbd9baeeadda2c41cbbfe4a6178ec09237beeed2b552d8021",
   "src/deliverome_analysis/cloning/constructs.py": "f97b525adc5cc04a9e88794ac36fcbe19954f77d4ad1cdc8d757e113738b8c68",
   "src/deliverome_analysis/cloning/genscript.py": "f78755c1df05c4bcb4f1b5d7c8167dd46bd172239dc5445c8f6cf1bbbac309bf",
   "src/deliverome_analysis/cloning/library_design.py": "0cd924792005fdbdc420840382bf4b7247c5b615eaa5388cf4fcbcd044267b66",
   "src/deliverome_analysis/cloning/plasmid_qc.py": "c98926b78083b75a4828ae04cb6a50e1cd9f228e0c14bc94b3d34842b6235f0f",
-  "src/deliverome_analysis/cloning/primers.py": "5a5b9bda58fd7069f9afdbc6fa4b27b9fe759f413e63f63023dc66d86fe106ca",
+  "src/deliverome_analysis/cloning/primers.py": "c2aadd9d4351677a1b5afda3a53ca67ef8255c76196e357df53dfeb231ab483e",
   "src/deliverome_analysis/cloning/rbp_motifs.py": "5974c91dfadf34decbaacadd5001883ce40df947e839401d76f69b805ce41b12",
   "src/deliverome_analysis/cloning/seqtools.py": "b87ddb86890f8a852406cb064eb4065dedadab10f57f9abd5e64ef1064b2745f",
   "src/deliverome_analysis/cloning/tag_placement.py": "ed43dffe8f1e9ba24fe9a5bd92bcd2524533e5cffc065aab80311cfd601549a1",
@@ -1423,6 +1423,6 @@
   "tests/test_l1_core_modules.py": "f8bb47c27c415ed63b6e6de2c15851d9d1bedecefc886f1d6b4ec114e723d145",
   "tests/test_provenance_snapshots.py": "ba49c5f4684f25552b1e855dba64b4a38c38db6787042ae9d92dcd896b0f459b",
   "tests/test_s3_offline_mirror.py": "1d89afc73b58ea8332af10416388b1f38f8459da7c100ed6fe8030f59ba667b4",
-  "uv.lock": "efe96927e61633614aa0edb756592f5eca749a3f6a0ff9719fc176c40d7a7b85"
+  "uv.lock": "bd76641e5a4bd09a89e230f658ed9af6e63e4b9ba0980cb6d32c830fd7ab1e71"
  }
 }

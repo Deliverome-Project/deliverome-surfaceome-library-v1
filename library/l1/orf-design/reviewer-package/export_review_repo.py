@@ -34,6 +34,7 @@ import ast
 import hashlib
 import io
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -494,9 +495,27 @@ _DEAD_MYPY_OVERRIDES: tuple[str, ...] = (
 )
 
 
+_REVIEW_REPO_DESCRIPTION = (
+    "Deliverome Surfaceome Library v1 (L1): reproducible construct design, "
+    "tag-site selection, and offline review pipeline."
+)
+
+_PRIMER3_DEP_RE = re.compile(
+    r"(?:    # [^\n]*primer3[^\n]*\n|    # [^\n]*GPL[^\n]*\n|    # [^\n]*ntthal[^\n]*\n|"
+    r"    # [^\n]*deliverome_analysis\.primers[^\n]*\n|    # [^\n]*NEB-equivalent[^\n]*\n|"
+    r"    # [^\n]*convention and we want[^\n]*\n|    # [^\n]*with proper salt[^\n]*\n)*"
+    r'    "primer3-py[^"]*",\n'
+)
+
+
 def _rewrite_pyproject_clean_paths(text: str) -> str:
-    """Update ruff excludes, pytest testpaths, and mypy overrides in ``pyproject.toml``
-    for clean ``library/l1/*`` exports without invalidating ``uv.lock``."""
+    """Update description, strip GPL ``primer3-py``, and adjust ruff/pytest/mypy config
+    in ``pyproject.toml`` for public ``library/l1/*`` exports."""
+    text = text.replace(
+        'description = "Scientist-driven exploratory + reviewed analyses for the Deliverome project."',
+        f'description = "{_REVIEW_REPO_DESCRIPTION}"',
+    )
+    text = _PRIMER3_DEP_RE.sub("", text)
     excludes = [
         '"scratch"',
         '"analysis/*/data"',
@@ -514,6 +533,19 @@ def _rewrite_pyproject_clean_paths(text: str) -> str:
     for block in _DEAD_MYPY_OVERRIDES:
         text = text.replace(block, "")
     return text
+
+
+def _rewrite_uv_lock_strip_primer3(text: str) -> str:
+    """Remove leaf GPL dependency ``primer3-py`` from ``uv.lock`` to stay in lockstep with
+    the exported ``pyproject.toml`` without needing network resolution."""
+    text = re.sub(r'    \{ name = "primer3-py"(?:, specifier = "[^"]*")? \},\n', "", text)
+    text = re.sub(
+        r'\[\[package\]\]\nname = "primer3-py"\n.*?(?=\n\[\[package\]\]|\Z)',
+        "",
+        text,
+        flags=re.DOTALL,
+    )
+    return text.replace("\n\n\n[[package]]", "\n\n[[package]]")
 
 
 def _ruff_format_bytes(path: str, data: bytes) -> bytes:
@@ -540,6 +572,9 @@ def apply_clean_paths(files: dict[str, bytes]) -> dict[str, bytes]:
         if dest == "pyproject.toml":
             text = data.decode("utf-8", errors="surrogateescape")
             data = _rewrite_pyproject_clean_paths(text).encode("utf-8", errors="surrogateescape")
+        elif dest == "uv.lock":
+            text = data.decode("utf-8", errors="surrogateescape")
+            data = _rewrite_uv_lock_strip_primer3(text).encode("utf-8", errors="surrogateescape")
         elif dest.endswith(_REWRITE_SUFFIXES):
             orig_text = data.decode("utf-8", errors="surrogateescape")
             text = orig_text

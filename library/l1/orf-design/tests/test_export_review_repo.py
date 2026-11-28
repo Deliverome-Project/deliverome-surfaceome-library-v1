@@ -129,6 +129,26 @@ def test_exported_clean_paths_repo_runs_offline_tests(tmp_path: Path):
     assert "ghcr.io/astral-sh/uv:" in dockerfile
     assert "--no-group flow" in dockerfile
 
+    # Public export strips GPL primer3-py from pyproject.toml + uv.lock and uses library-v1 metadata.
+    pyproject_text = (repo / "pyproject.toml").read_text()
+    uv_lock_text = (repo / "uv.lock").read_text()
+    assert "primer3-py" not in pyproject_text
+    assert "GPL-2.0" not in pyproject_text
+    assert "Deliverome Surfaceome Library v1" in pyproject_text
+    assert "Scientist-driven exploratory" not in pyproject_text
+    assert "primer3-py" not in uv_lock_text
+
+    lock_check = subprocess.run(
+        ["uv", "lock", "--check", "--offline"],
+        cwd=repo,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert lock_check.returncode == 0, (
+        f"exported uv.lock invalid:\n{lock_check.stdout}\n{lock_check.stderr}"
+    )
+
     # Run exported offline tests inside the exported tree with no git history,
     # no warm cache, and an unreachable S3 endpoint.
     fake_home = tmp_path / "empty-home"
