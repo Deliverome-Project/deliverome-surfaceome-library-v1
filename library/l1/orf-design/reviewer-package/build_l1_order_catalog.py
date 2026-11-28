@@ -58,7 +58,16 @@ COLUMNS = [
     "synthesis_category",
     "codons_recoded",
     "refold_verdict",
+    "refold_risk_tier",
     "refold_mean_plddt",
+    "refold_clash_pairs_2p5A",
+    "refold_clash_cassette_res_2p5A",
+    "refold_cassette_contact_res",
+    "refold_epitope_confident_contact_res",
+    "refold_min_epitope_rsa",
+    "refold_lddt_confident",
+    "refold_lddt_site",
+    "refold_native_ref_kind",
     "shed_risk",
     "decided_by",
     "reason",
@@ -140,6 +149,7 @@ def build_tsv_text() -> str:
     fasta = _read_fasta_by_arm(fasta_path)
 
     plan = _read_tsv(RP / "l1_order_plan.tsv")
+    cov_by_insert = {r["insert_id"]: r for r in _read_tsv(RP / "l1_order_refold_covariates.tsv")}
     synth = {r["arm_id"]: r for r in _read_tsv(S4E9 / "synthesis_compliance.tsv")}
     manifest = {r["design_id"]: r for r in _read_tsv(S4E9 / "candidate_manifest_tranches.tsv")}
     tag_paths = {r["candidate_id"]: r for r in _read_tsv(S4E9 / "l1_tag_paths.tsv")}
@@ -188,6 +198,7 @@ def build_tsv_text() -> str:
         )
 
         placement, site = _placement_and_site(rung, rrow)
+        cov = cov_by_insert.get(prow["insert_id"], {})
         refold_verdict = (
             rrow.get("refold_verdict") or rrow.get("order_verdict") or rf.get("verdict") or ""
         )
@@ -216,7 +227,18 @@ def build_tsv_text() -> str:
                 "synthesis_category": srow.get("after_category", ""),
                 "codons_recoded": srow.get("codons_recoded", ""),
                 "refold_verdict": refold_verdict,
+                "refold_risk_tier": cov.get("refold_risk_tier", ""),
                 "refold_mean_plddt": rf.get("mean_plddt", ""),
+                "refold_clash_pairs_2p5A": cov.get("clash_pairs_2p5A", ""),
+                "refold_clash_cassette_res_2p5A": cov.get("clash_cassette_res_2p5A", ""),
+                "refold_cassette_contact_res": cov.get("cassette_contact_res", ""),
+                "refold_epitope_confident_contact_res": cov.get(
+                    "epitope_confident_contact_res", ""
+                ),
+                "refold_min_epitope_rsa": cov.get("min_epitope_rsa", ""),
+                "refold_lddt_confident": cov.get("lddt_confident", ""),
+                "refold_lddt_site": cov.get("lddt_site", ""),
+                "refold_native_ref_kind": cov.get("native_ref_kind", ""),
                 "shed_risk": trow.get("shed_risk", ""),
                 "decided_by": rrow.get("decided_by") or srow.get("decided_by", ""),
                 "reason": rrow.get("reason", ""),

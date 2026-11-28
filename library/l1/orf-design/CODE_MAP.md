@@ -225,6 +225,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`reviewer-package/brief_numbers.py`](reviewer-package/brief_numbers.py) | called | Every number in the L1 design brief, measured from the library's tables, plus its figures. | `brief_numbers.json` |
 | [`reviewer-package/build_l1_order_catalog.py`](reviewer-package/build_l1_order_catalog.py) | documented | Build a single flat reviewer construct catalog for the L1 order of record. | — |
 | [`reviewer-package/bundle.py`](reviewer-package/bundle.py) | called | Build the frozen input bundle that ``run_review.py`` replays. Lab-side: needs S3 credentials. | — |
+| [`reviewer-package/compute_l1_order_refold_covariates.py`](reviewer-package/compute_l1_order_refold_covariates.py) | documented | Compute pre-registered continuous ColabFold refold & steric-clash covariates for all 3,352 L1 constructs. | — |
 | [`reviewer-package/export_review_repo.py`](reviewer-package/export_review_repo.py) | called | Export the L1 review repository from a commit of this one. | — |
 | [`reviewer-package/export_twist_draft.py`](reviewer-package/export_twist_draft.py) | one-off | Write the L1 draft library as full p0039 plasmids, in plate order, for a vendor quote. | — |
 | [`reviewer-package/fold_order_check.py`](reviewer-package/fold_order_check.py) | called | Independent check that every L1 fold is the protein in the order of record. | `fold_order_check.tsv`, `fold_order_check_summary.json` |
@@ -323,4 +324,4 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`write_panels_of_record.py`](write_panels_of_record.py) | called | Write the L1 panel tables of record from the panels as applied on 2026-11-22. | — |
 | [`write_structure_baseline.py`](write_structure_baseline.py) | documented | Regenerate the structure-coverage baseline the repo tests assert against. | `structure_coverage_baseline.json` |
 
-Totals: called 183, documented 32, one-off 28, stage 30, test 6
+Totals: called 183, documented 33, one-off 28, stage 30, test 6

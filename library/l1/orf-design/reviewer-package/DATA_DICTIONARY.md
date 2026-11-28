@@ -34,8 +34,17 @@ Unpack with `gunzip -k l1_order_catalog.tsv.gz` (or open directly in Python with
 | `vector_bp` | integer | Total assembled lentiviral plasmid length in base pairs inside destination vector `p0039` (`EFS–insert–IRES2–PuroR–WPRE`). |
 | `synthesis_category` | enum | Vendor-calibrated synthesis complexity tier after synonymous recoding (`Low`, `Medium`, `High`; `0` constructs are `Not Accepted`). |
 | `codons_recoded` | integer | Number of synonymous codons edited in `synthesis_compliance.py` to clear GC, repeat, or Tn5-ME synthesis thresholds (protein, cassette, and readout block unchanged). |
-| `refold_verdict` | string | ColabFold (`alphafold2_ptm`) tag-refold check verdict (`PASS` or flagged/dispositioned; all 3,352 constructs refolded). |
+| `refold_verdict` | string | Legacy ColabFold (`alphafold2_ptm`) binary tag-refold check verdict (`pass` or flagged/dispositioned; all 3,352 constructs refolded). |
+| `refold_risk_tier` | enum | Pre-registered 3-tier mechanistic risk classification from [`compute_l1_order_refold_covariates.py`](compute_l1_order_refold_covariates.py): `clean`, `afdb_drift_only` (legacy fail only on AFDB lDDT with `< 5` steric clashes, `< 20` cassette contacts, and zero mechanistic flags), or `clash_or_burial_risk` (`refold_clash_pairs_2p5A >= 5`, `refold_cassette_contact_res >= 20`, epitope RSA `< 0.25`, `>= 5` confident epitope contacts, confident cassette helix, or lost TM1 helix). |
 | `refold_mean_plddt` | float | Mean per-residue pLDDT of the ColabFold-predicted tagged protein structure. |
+| `refold_clash_pairs_2p5A` | integer | Pre-registered covariate: heavy-atom `< 2.5 Å` cassette–native steric clash residue pairs (excluding covalent junction ±1; benchmark AUROC `0.71` vs. known failures / `0.82` vs. buried cores; `14.6×` failure enrichment at `>= 8`). |
+| `refold_clash_cassette_res_2p5A` | integer | Number of distinct 51-aa cassette residues involved in `< 2.5 Å` heavy-atom steric clashes with native protein residues. |
+| `refold_cassette_contact_res` | integer | Pre-registered covariate: distinct cassette residues within `4.5 Å` heavy-atom contact of native residues `> 4` aa from the insertion junction (benchmark AUROC `0.75` vs. known failures / `0.87` vs. buried cores). |
+| `refold_epitope_confident_contact_res` | integer | Distinct SpyTag003 or ALFA epitope residues confidently packed (`PAE < 10 Å`, `pLDDT >= 50`) onto the native domain (`>= 5` triggers a mechanistic flag). |
+| `refold_min_epitope_rsa` | float | Minimum relative solvent-accessible surface area (`min(spytag003_rsa, alfa_rsa)`) across the two epitopes (`< 0.25` triggers a burial flag). |
+| `refold_lddt_confident` | float | Global Cα lDDT over confident (`pLDDT >= 70`) native residues compared against the untagged reference structure. |
+| `refold_lddt_site` | float | Local Cα lDDT over confident native residues within `±15 aa` of the insertion site (blank if no confident native residues lie within ±15 aa). |
+| `refold_native_ref_kind` | enum | Reference structure used for lDDT comparison: `afdb`, `own_untagged` (matched ColabFold), or `s3_colabfold`. |
 | `shed_risk` | string | Extracellular proteolytic shedding annotation from UniProt/literature curation (`none` or risk label). |
 | `decided_by` | string | Provenance label naming the rule, session, or human decision maker for this construct's placement. |
 | `reason` | string | Human-readable rationale for the construct's placement, leader swap, or disposition. |
