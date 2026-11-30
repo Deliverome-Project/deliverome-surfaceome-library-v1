@@ -619,7 +619,7 @@ def main(argv: list[str] | None = None) -> int:
     nterm_site = {r["candidate_id"]: int(r["native_after_residue"]) + 1 for r in _tsv(NTERM)}
     arms: dict[str, list[dict]] = collections.defaultdict(list)
     for r in _tsv(INTERNAL):
-        if r.get("arm_role", "").startswith("loop") and r["cassette_after_residue"]:
+        if r.get("arm_role", "") != "snorkel" and r["cassette_after_residue"]:
             arms[r["candidate_id"]].append(r)
     overrides = {r["design_id"]: r for r in _tsv(LANE_OVERRIDES)}
 

@@ -1,7 +1,7 @@
 {
   "cterm_members": 219,
-  "snorkel_members": 141,
-  "built": 358,
+  "snorkel_members": 142,
+  "built": 359,
   "held": [
     {
       "candidate_id": "l1-p3274",
@@ -24,7 +24,7 @@
     "l1-p1070": "KLRF1: cassette after stalk residue 84"
   },
   "by_set": {
-    "library_reference": 296,
+    "library_reference": 297,
     "isoform": 24,
     "ortholog": 38
   },

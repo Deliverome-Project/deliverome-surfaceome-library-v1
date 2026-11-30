@@ -28,7 +28,7 @@ abstract: >-
   surface-protein ORF library (L1 in code). The library covers 2,399
   genes and 2,740 active cell-surface protein CDSs (2,395 human
   reference proteins, 149 human isoforms, and 196 mouse and cynomolgus
-  orthologs; 2,730 built CDSs and 3,352 ordered constructs across 35
+  orthologs; 2,731 built CDSs and 3,357 ordered constructs across 35
   plates), each carrying a 51-aa extracellular SpyTag003 and ALFA
   dual-epitope tag cassette and a 20-nt barcode compatible with FACS,
   optical pooled screening, and 10x Genomics Feature Barcoding.
@@ -42,8 +42,8 @@ keywords:
   - protein tagging
   - bioinformatics
 license: MIT
-version: 1.0.0-review
-date-released: '2026-11-26'
+version: 1.0.2-review
+date-released: '2026-11-30'
 references:
   - type: article
     title: The accessible human surfaceome

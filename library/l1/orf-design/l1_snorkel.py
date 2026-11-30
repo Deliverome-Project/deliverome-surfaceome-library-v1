@@ -138,7 +138,12 @@ ARM_DECISIONS = (
 # ANO4 cytoplasmic, 4 SLC44A1 membrane-core, LYPD6 GPI-omega, 3 close-pair twins; 8 swaps to
 # passing sites: ATRN @1038, CDH3 @645, CDH5 @586, MDGA2 @151, BST2 @149, PRND @97, TRPV3 @615,
 # XPR1 @503) -> 1,226 built internal arms (1,081 loop + 145 snorkel).
-ARM_DECISIONS_SHA256 = "f0ba31c84d4d0a41adfb49a28544168080fc50cee075b9bb1d2ea1c3b332def6"
+# 2026-11-30 pre-freeze-f: 7 classical MHC-I/MR1 CDSs moved from N after SP to alpha3-stalk
+# (0 clashes), PANX1 rescued via own_ref (+@241, +@62, +snorkel), 2 zero-GPU clash swaps
+# (SLCO4C1 @219, SLC6A1 @524), SLCO6A1 failing a2 @299 dropped, and 4 cherry-picked backup arms
+# (CD9 @174, SLC2A1 @56, SLC15A1 @106 replacing rank-3 EC5 @392, ABCB1 @741); 32 internal/snorkel
+# arms cleared from AFDB-drift fail -> pass via own_ref.
+ARM_DECISIONS_SHA256 = "db4e9cca55fbf72c49177833a771784289467a6fb8623e2190445e342de06871"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:

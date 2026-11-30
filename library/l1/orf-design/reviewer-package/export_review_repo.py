@@ -174,22 +174,22 @@ _S1E3 = "library/l1/surface-filters"
 #: ``historical/git-snapshots/<commit>/<path>`` with ``SHA256SUMS.json`` so exported
 #: repos and Zenodo archives replay offline with zero ``.git`` history.
 PINNED_GIT_SNAPSHOTS: tuple[tuple[str, str], ...] = (
-    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-11-25-pre-freeze-d)
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_nterm.fasta"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_nterm.tsv"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_multipass.fasta"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_multipass.tsv"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_type3.fasta"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_type3.tsv"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_internal.fasta"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_internal.tsv"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_cterm.fasta"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/constructs_l1_cterm.tsv"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/candidate_manifest_tranches.tsv"),
-    ("4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2", f"{_S4E9}/l1_cassette_encodings.tsv"),
-    ("599ba2483347d9c80f4e3dc8f801c337f727dfd7", f"{_S4E9}/synthesis_recodes.tsv"),
+    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-11-30-pre-freeze-f)
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_nterm.fasta"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_nterm.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_multipass.fasta"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_multipass.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_type3.fasta"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_type3.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_internal.fasta"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_internal.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_cterm.fasta"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/candidate_manifest_tranches.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("88c509250e90f1faea9f81d2bd7043bcabe0eaa6", f"{_S4E9}/synthesis_recodes.tsv"),
     # reviewer-package/fold_order_check.py
-    ("4422a9c4", f"{_S4E9}/tag_refold_structures.tsv"),
+    ("88c50925", f"{_S4E9}/tag_refold_structures.tsv"),
     # Prior cut snapshots retained for historical comparison & exporter smoke tests
     ("8432c0104c8fdaa57e78173d18fc5bb7064d91bd", f"{_S4E9}/constructs_l1_cterm.tsv"),
     ("8432c010", f"{_S4E9}/tag_refold_structures.tsv"),
@@ -322,33 +322,30 @@ def _imported_modules(source: bytes, in_package: bool, *, pkg_rel_path: str = ""
             for a in node.names:
                 if a.name.startswith("deliverome_analysis."):
                     sub = a.name.removeprefix("deliverome_analysis.").split(".")
-                    found.add(".".join(sub[:2]))
+                    found.add(".".join(sub))
         elif isinstance(node, ast.ImportFrom):
             if node.level == 0 and node.module == "deliverome_analysis":
                 found |= {a.name for a in node.names if a.name != "*"}
             elif node.level == 0 and (node.module or "").startswith("deliverome_analysis."):
                 sub = (node.module or "").removeprefix("deliverome_analysis.").split(".")
-                if len(sub) == 1:
-                    found.add(sub[0])
-                    found |= {f"{sub[0]}.{a.name}" for a in node.names if a.name != "*"}
-                else:
-                    found.add(".".join(sub[:2]))
+                found.add(".".join(sub))
+                found |= {f"{'.'.join(sub)}.{a.name}" for a in node.names if a.name != "*"}
             elif node.level >= 1 and in_package:
                 up = node.level - 1
                 base = cur_parts[: len(cur_parts) - up] if up <= len(cur_parts) else []
                 if node.module:
                     mod_parts = base + node.module.split(".")
-                    if len(mod_parts) == 1:
-                        found.add(mod_parts[0])
-                        found |= {f"{mod_parts[0]}.{a.name}" for a in node.names if a.name != "*"}
-                    elif mod_parts:
-                        found.add(".".join(mod_parts[:2]))
+                    if mod_parts:
+                        found.add(".".join(mod_parts))
+                        found |= {
+                            f"{'.'.join(mod_parts)}.{a.name}" for a in node.names if a.name != "*"
+                        }
                 else:
                     for a in node.names:
                         if a.name == "*":
                             continue
                         mod_parts = [*base, a.name]
-                        found.add(".".join(mod_parts[:2]))
+                        found.add(".".join(mod_parts))
     return found
 
 
@@ -376,9 +373,10 @@ def package_modules(ref: str, files: dict[str, bytes]) -> dict[str, bytes]:
         if name in needed or name not in by_name:
             continue
         needed.add(name)
-        if "." in name:
-            # Ensure the containing domain subpackage's __init__.py is also exported.
-            parent_pkg = name.split(".", 1)[0]
+        parts = name.split(".")
+        for depth in range(1, len(parts)):
+            # Ensure every ancestor package's __init__.py is also exported.
+            parent_pkg = ".".join(parts[:depth])
             if parent_pkg in by_name and parent_pkg not in needed:
                 todo.add(parent_pkg)
         for path in by_name[name]:

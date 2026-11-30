@@ -2,6 +2,7 @@ candidate_id	design_id	gene_symbol	placement	site	site_residue	deeptmhmm_v1_site
 l1-p0001	l1-p0001	ABCA8	internal	loop_best after 1014	1014	out	none	no_evidence	segment 883-1021			
 l1-p0001	l1-p0001	ABCA8	internal	loop_2 after 52	52	out	out	concordant	segment 49-222; items out:1		topdb:ABCA8_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218
 l1-p0002	l1-p0002	ABCB1	internal	loop_best after 102	102	out	out	concordant	segment 73-118; items out:15		topdb:MDR1_HUMAN(exact;topdb:Fusion/PL); topdb:MDR1_HUMAN(exact;topdb:Immunolocalisation/Endogen Epitope); topdb:MDR1_HUMAN(exact;topdb:PostTransMod/NGlyc); topdb:MDR1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6C0V; PDB:6FN1; PDB:6FN4; PDB:6QEX; PDB:7A65; PDB:7A69; PDB:7A6C; PDB:7A6E; PDB:7A6F; PDB:7O9W; PDB:8Y6H; PDB:8Y6I; PubMed:7678410; PubMed:7901209; PubMed:8096511
+l1-p0002	l1-p0002	ABCB1	internal	lit_backup after 741	741	out	out	concordant	segment 732-755; items out:15 in:1	PubMed:7759475=in	topdb:MDR1_HUMAN(exact;topdb:Chemical_modification/Cys); topdb:MDR1_HUMAN(exact;topdb:Immunolocalisation/Endogen Epitope); topdb:MDR1_HUMAN(exact;topdb:Immunolocalisation/Epitope Insertion); topdb:MDR1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6C0V; PDB:6FN1; PDB:6FN4; PDB:6QEX; PDB:7A65; PDB:7A69; PDB:7A6C; PDB:7A6E; PDB:7A6F; PDB:7O9W; PDB:8Y6H; PDB:8Y6I; PubMed:7505264; PubMed:7678410; PubMed:7822320
 l1-p0003	l1-p0003	ABCB11	internal	loop_best after 130	130	out	out	concordant	segment 83-143; items out:5		topdb:ABCBB_HUMAN(exact;topdb:PostTransMod/NGlyc); topdb:ABCBB_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6LR0; PDB:7DV5; PDB:7E1A; PDB:8PMJ; PubMed:17082223
 l1-p0004	l1-p0004	ABCB4	internal	loop_best after 101	101	out	out	concordant	segment 76-116; items out:4		topdb:MDR3_HUMAN(mapped;topdb:Structure/PDBTM)	PDB:6S7P; PDB:7NIU; PDB:7NIV; PDB:7NIW
 l1-p0005	l1-p0005	ABCC1	N at residue 1, multipass	residue 1	1	out	out	concordant	segment 1-35; items out:5		topdb:MRP1_HUMAN(exact;topdb:Immunolocalisation/Epitope Insertion); topdb:MRP1_HUMAN(exact;topdb:PostTransMod/NGlyc); topdb:MRP1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:8VT4; PDB:8VUX; PDB:8VVC; PubMed:9295302; PubMed:9334225
@@ -374,6 +375,7 @@ l1-p0322	l1-p0322	CD86	N after SP	N after SP	27	out	none	no_evidence	segment 26-
 l1-p0323	l1-p0323	CD8A	N after SP	N after SP	23	out	none	no_evidence	segment 22-182			
 l1-p0324	l1-p0324	CD8B2	N after SP	N after SP	20	out	none	no_evidence	segment 19-170			
 l1-p0325	l1-p0325	CD9	internal	loop_best after 50	50	out	out	concordant	segment 38-56; items out:1		topdb:CD9_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6K4J
+l1-p0325	l1-p0325	CD9	internal	lit_backup after 174	174	out	out	concordant	segment 112-194; items out:2		topdb:CD9_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:CD9_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6K4J; PubMed:36613715
 l1-p0326	l1-p0326	CD93	N after SP	N after SP	27	out	out	concordant	segment 24-581; items out:2		topdb:C1QR1_HUMAN(exact;topdb:Chemical_modification/Lys)	PubMed:32483232; PubMed:36613715
 l1-p0327	l1-p0327	CD96	N after SP	N after SP	24	out	out	concordant	segment 22-503; items out:1		topdb:TACT_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19349973
 l1-p0328	l1-p0328	CD99	N after SP	N after SP	41	out	out	concordant	segment 21-124; items out:1		topdb:CD99_HUMAN(exact;topdb:Chemical_modification/Lys)	PubMed:36613715
@@ -994,11 +996,11 @@ l1-p0855	l1-p0855	HEPHL1	N after SP	N after SP	29	out	out	concordant	segment 26-
 l1-p0856	l1-p0856	HFE	N after SP	N after SP	24	out	none	no_evidence	segment 23-308			
 l1-p0857	l1-p0857	HHLA2	N after SP	N after SP	24	out	none	no_evidence	segment 23-345			
 l1-p0858	l1-p0858	HJV	N after SP	N after SP	37	out	none	no_evidence	segment 36-426			
-l1-p0859	l1-p0859	HLA-A	N after SP	N after SP	26	out	out	concordant	segment 25-305; items out:4		topdb:HLAA_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAA_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAA_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:31673029; PubMed:32483232; PubMed:36613715
-l1-p0860	l1-p0860	HLA-B	N after SP	N after SP	26	out	out	concordant	segment 25-305; items out:5		topdb:HLAB_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAB_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAB_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:28211907; PubMed:31673029; PubMed:32483232; PubMed:36613715
-l1-p0861	l1-p0861	HLA-C	N after SP	N after SP	26	out	out	concordant	segment 25-307; items out:5		topdb:HLAC_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAC_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAC_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:19349973; PubMed:31673029; PubMed:32483232; PubMed:36613715
-l1-p0862	l1-p0862	HLA-E	N after SP	N after SP	23	out	out	concordant	segment 22-301; items out:3		topdb:HLAE_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAE_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAE_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19349973; PubMed:31673029; PubMed:32483232
-l1-p0863	l1-p0863	HLA-G	N after SP	N after SP	27	out	out	concordant	segment 25-307; items out:1		topdb:HLAG_HUMAN(exact;topdb:Chemical_modification/Lys)	PubMed:32483232
+l1-p0859	l1-p0859	HLA-A	internal	loop_best after 303	303	out	out	concordant	segment 25-305; items out:4		topdb:HLAA_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAA_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAA_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:31673029; PubMed:32483232; PubMed:36613715
+l1-p0860	l1-p0860	HLA-B	internal	loop_best after 303	303	out	out	concordant	segment 25-305; items out:5		topdb:HLAB_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAB_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAB_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:28211907; PubMed:31673029; PubMed:32483232; PubMed:36613715
+l1-p0861	l1-p0861	HLA-C	internal	loop_best after 303	303	out	out	concordant	segment 25-307; items out:5		topdb:HLAC_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAC_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAC_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:19349973; PubMed:31673029; PubMed:32483232; PubMed:36613715
+l1-p0862	l1-p0862	HLA-E	internal	loop_best after 299	299	out	out	concordant	segment 22-301; items out:3		topdb:HLAE_HUMAN(exact;topdb:Chemical_modification/COOH); topdb:HLAE_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:HLAE_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19349973; PubMed:31673029; PubMed:32483232
+l1-p0863	l1-p0863	HLA-G	internal	loop_best after 301	301	out	out	concordant	segment 25-307; items out:1		topdb:HLAG_HUMAN(exact;topdb:Chemical_modification/Lys)	PubMed:32483232
 l1-p0864	l1-p0864	HPN	C-terminal	C-terminus	417	out	out	concordant	segment 43-417; items out:1		topdb:HEPS_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218
 l1-p0865	l1-p0865	HRH1	N at residue 1, multipass	residue 1	1	out	out	concordant	segment 1-27; items out:4		topdb:HRH1_HUMAN(exact;topdb:Structure/PDBTM); uniprot:P35367(exact;experimental)	PDB:8X5Y; PDB:8X63; PDB:8X64; PubMed:21697825
 l1-p0866	l1-p0866	HRH2	N at residue 1, multipass	residue 1	1	out	out	concordant	segment 1-18; items out:1		uniprot:P25021(mapped;experimental)	PubMed:38418462
@@ -1431,7 +1433,7 @@ l1-p1233	l1-p1233	MPZ	N after SP	N after SP	31	out	none	no_evidence	segment 30-1
 l1-p1234	l1-p1234	MPZL1	N after SP	N after SP	39	out	out	concordant	segment 38-164; items out:3		topdb:MPZL1_HUMAN(exact;topdb:Chemical_modification/Lys); topdb:MPZL1_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19349973; PubMed:30392906; PubMed:36613715
 l1-p1235	l1-p1235	MPZL2	N after SP	N after SP	28	out	out	concordant	segment 27-152; items out:2		topdb:MPZL2_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:29741879
 l1-p1236	l1-p1236	MPZL3	N after SP	N after SP	33	out	none	no_evidence	segment 32-158			
-l1-p1237	l1-p1237	MR1	N after SP	N after SP	25	out	out	concordant	segment 23-298; items out:1		topdb:HMR1_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:12794138
+l1-p1237	l1-p1237	MR1	internal	loop_best after 296	296	out	out	concordant	segment 23-298; items out:1		topdb:HMR1_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:12794138
 l1-p1238	l1-p1238	MRAP	N at residue 1, single-pass (type III)	residue 1	1	out	out	concordant	segment 1-37; items out:1		topdb:MRAP_HUMAN(exact;topdb:Structure/PDBTM)	PDB:8GY7
 l1-p1239	l1-p1239	MRAP2	N at residue 1, single-pass (type III)	residue 1	1	out	out	concordant	segment 1-43; items out:1		topdb:MRAP2_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19329486
 l1-p1240	l1-p1240	MRC1	N after SP	N after SP	21	out	out	concordant	segment 20-1387; items out:1		topdb:MRC1_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:18780401
@@ -1774,6 +1776,8 @@ l1-p1563	l1-p1563	P2RY6	N at residue 1, multipass	residue 1	1	out	none	no_eviden
 l1-p1564	l1-p1564	P2RY8	N at residue 1, multipass	residue 1	1	out	out	concordant	segment 1-22; items out:1		topdb:P2RY8_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:19349973
 l1-p1565	l1-p1565	PACC1	internal	loop_best after 272	272	out	out	concordant	segment 87-301; items out:4		topdb:PACC1_HUMAN(exact;topdb:PostTransMod/NGlyc); topdb:PACC1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7JNA; PDB:7JNC; PDB:7SQG; PubMed:19349973
 l1-p1566	l1-p1566	PAM	N after SP	N after SP	34	out	none	no_evidence	segment 21-866			
+l1-p1567	l1-p1567	PANX1	internal	loop_best after 241	241	out	out	concordant	segment 239-266; items out:24		topdb:PANX1_HUMAN(exact;topdb:PostTransMod/NGlyc); topdb:PANX1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6LTN; PDB:6LTO; PDB:6M02; PDB:6M66; PDB:6M67; PDB:6M68; PDB:6V6D; PDB:6WBF; PDB:6WBG; PDB:6WBI; PDB:6WBK; PDB:6WBL; PDB:6WBM; PDB:6WBN; PDB:7DWB; PDB:7F8J; PDB:7F8N; PDB:7F8O; PDB:7WSV; PDB:8GTS; PDB:8GTT; PDB:8GYO; PubMed:17715132; PubMed:30918116
+l1-p1567	l1-p1567	PANX1	internal	loop_2 after 62	62	out	conflict	conflict	segment 62-106; items out:14 membrane:8		topdb:PANX1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:6LTN; PDB:6LTO; PDB:6M02; PDB:6M66; PDB:6M67; PDB:6M68; PDB:6V6D; PDB:6WBF; PDB:6WBG; PDB:6WBI; PDB:6WBK; PDB:6WBL; PDB:6WBM; PDB:6WBN; PDB:7DWB; PDB:7F8J; PDB:7F8N; PDB:7F8O; PDB:7WSV; PDB:8GTS; PDB:8GTT; PDB:8GYO
 l1-p1568	l1-p1568	PANX3	internal	loop_best after 97	97	out	out	concordant	segment 60-108; items out:6		topdb:PANX3_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7XL6; PDB:8GTR; PDB:8GYP; PDB:8GYT; PDB:8HWQ; PDB:8WZA
 l1-p1569	l1-p1569	PAQR5	internal	loop_best after 211	211	out	none	no_evidence	segment 203-222			
 l1-p1570	l1-p1570	PAQR6	internal	loop_best after 212	212	out	none	no_evidence	segment 203-224			
@@ -2096,7 +2100,7 @@ l1-p1845	l1-p1845	SLC14A2	internal	loop_best after 731	731	out	out	concordant	se
 l1-p1845	l1-p1845	SLC14A2	internal	loop_2 after 269	269	out	out	concordant	segment 251-298; items out:2		topdb:UT2_HUMAN(exact;topdb:Structure/PDBTM)	PDB:8BLO; PDB:8XDE
 l1-p1846	l1-p1846	SLC15A1	internal	loop_best after 448	448	out	out	concordant	segment 383-581; items out:4		topdb:S15A1_HUMAN(exact;topdb:Immunolocalisation/Epitope Insertion); topdb:S15A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMW; PDB:7PMX; PDB:7PN1; PubMed:9790685
 l1-p1846	l1-p1846	SLC15A1	internal	loop_2 after 536	536	out	out	concordant	segment 383-581; items out:4		topdb:S15A1_HUMAN(exact;topdb:Immunolocalisation/Epitope Insertion); topdb:S15A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMW; PDB:7PMX; PDB:7PN1; PubMed:9790685
-l1-p1846	l1-p1846	SLC15A1	internal	loop_3 after 392	392	out	out	concordant	segment 383-581; items out:4		topdb:S15A1_HUMAN(exact;topdb:Immunolocalisation/Epitope Insertion); topdb:S15A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMW; PDB:7PMX; PDB:7PN1; PubMed:9790685
+l1-p1846	l1-p1846	SLC15A1	internal	lit_backup after 106	106	out	out	concordant	segment 104-121; items out:4		topdb:S15A1_HUMAN(exact;topdb:Immunolocalisation/Epitope Insertion); topdb:S15A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMW; PDB:7PMX; PDB:7PN1; PubMed:9790685
 l1-p1847	l1-p1847	SLC15A2	internal	loop_best after 437	437	out	out	concordant	segment 402-608; items out:1		topdb:S15A2_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMY
 l1-p1847	l1-p1847	SLC15A2	internal	loop_2 after 508	508	out	out	concordant	segment 402-608; items out:1		topdb:S15A2_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMY
 l1-p1847	l1-p1847	SLC15A2	internal	loop_3 after 410	410	out	out	concordant	segment 402-608; items out:1		topdb:S15A2_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7PMY
@@ -2206,6 +2210,7 @@ l1-p1913	l1-p1913	SLC29A2	C-terminal	C-terminus	456	out	none	no_evidence	segment
 l1-p1914	l1-p1914	SLC29A4	C-terminal	C-terminus	530	out	out	concordant	segment 506-530; items out:1		topdb:S29A4_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:16873718
 l1-p1915	l1-p1915	SLC2A1	internal	loop_best after 428	428	out	out	concordant	segment 427-429; items out:6		topdb:GTR1_HUMAN(exact;topdb:Structure/PDBTM); uniprot:P11166(exact;experimental)	PDB:4PYP; PDB:5EQG; PDB:5EQH; PDB:5EQI; PDB:6THA; PubMed:24847886
 l1-p1915	l1-p1915	SLC2A1	internal	loop_2 after 361	361	out	out	concordant	segment 359-362; items out:6		topdb:GTR1_HUMAN(exact;topdb:Structure/PDBTM); uniprot:P11166(exact;experimental)	PDB:4PYP; PDB:5EQG; PDB:5EQH; PDB:5EQI; PDB:6THA; PubMed:24847886
+l1-p1915	l1-p1915	SLC2A1	internal	lit_backup after 56	56	out	out	concordant	segment 36-65; items out:8		topdb:GTR1_HUMAN(exact;topdb:PostTransMod/NGlyc); topdb:GTR1_HUMAN(exact;topdb:Structure/PDBTM); uniprot:P11166(exact;experimental)	PDB:4PYP; PDB:5EQG; PDB:5EQH; PDB:5EQI; PDB:6THA; PubMed:19349973; PubMed:24847886; PubMed:3839598
 l1-p1916	l1-p1916	SLC2A11	internal	loop_best after 368	368	out	none	no_evidence	segment 365-369			
 l1-p1916	l1-p1916	SLC2A11	internal	loop_2 after 435	435	out	none	no_evidence	segment 434-438			
 l1-p1917	l1-p1917	SLC2A12	internal	loop_best after 445	445	out	none	no_evidence	segment 367-459			
@@ -2312,7 +2317,7 @@ l1-p1993	l1-p1993	SLC60A2	internal	loop_best after 156	156	out	none	no_evidence	
 l1-p1994	l1-p1994	SLC61A1	N at residue 1, multipass	residue 1	1	out	none	no_evidence	segment 1-6			
 l1-p1995	l1-p1995	SLC68A1	C-terminal	C-terminus	517	in	out	concordant	segment 490-517; items out:1		uniprot:Q14CX5(exact;experimental)	PubMed:31615651
 l1-p1996	l1-p1996	SLC6A1	internal	loop_2 after 357	357	out	out	concordant	segment 349-373; items out:5		topdb:SC6A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7SK2; PDB:7Y7V; PDB:7Y7W; PDB:7Y7Y; PDB:7Y7Z
-l1-p1996	l1-p1996	SLC6A1	internal	loop_3 after 522	522	out	out	concordant	segment 519-534; items out:5		topdb:SC6A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7SK2; PDB:7Y7V; PDB:7Y7W; PDB:7Y7Y; PDB:7Y7Z
+l1-p1996	l1-p1996	SLC6A1	internal	loop_3 after 524	524	out	out	concordant	segment 519-534; items out:5		topdb:SC6A1_HUMAN(exact;topdb:Structure/PDBTM)	PDB:7SK2; PDB:7Y7V; PDB:7Y7W; PDB:7Y7Y; PDB:7Y7Z
 l1-p1997	l1-p1997	SLC6A11	internal	loop_best after 194	194	out	none	no_evidence	segment 159-223			
 l1-p1998	l1-p1998	SLC6A12	internal	loop_best after 176	176	out	none	no_evidence	segment 146-208			
 l1-p1999	l1-p1999	SLC6A13	internal	loop_best after 167	167	out	none	no_evidence	segment 142-203			
@@ -2383,10 +2388,9 @@ l1-p2042	l1-p2042	SLCO3A1	internal	loop_2 after 167	167	out	none	no_evidence	seg
 l1-p2043	l1-p2043	SLCO4A1	internal	loop_3 after 495	495	out	none	no_evidence	segment 475-578			
 l1-p2043	l1-p2043	SLCO4A1	internal	loop_best after 216	216	out	none	no_evidence	segment 193-227			
 l1-p2043	l1-p2043	SLCO4A1	internal	loop_2 after 540	540	out	none	no_evidence	segment 475-578			
+l1-p2044	l1-p2044	SLCO4C1	internal	loop_2 after 219	219	out	none	no_evidence	segment 196-229			
 l1-p2044	l1-p2044	SLCO4C1	internal	loop_best after 556	556	out	none	no_evidence	segment 475-578			
-l1-p2044	l1-p2044	SLCO4C1	internal	loop_2 after 212	212	out	none	no_evidence	segment 196-229			
 l1-p2045	l1-p2045	SLCO5A1	internal	loop_best after 625	625	out	none	no_evidence	segment 525-650			
-l1-p2046	l1-p2046	SLCO6A1	internal	loop_best after 299	299	out	none	no_evidence	segment 286-314			
 l1-p2046	l1-p2046	SLCO6A1	internal	loop_2 after 200	200	out	none	no_evidence	segment 194-230			
 l1-p2047	l1-p2047	SLITRK1	N after SP	N after SP	20	out	none	no_evidence	segment 16-619			
 l1-p2048	l1-p2048	SLITRK2	N after SP	N after SP	27	out	none	no_evidence	segment 22-619			
@@ -2794,7 +2798,7 @@ l1-p2438	l1-p2438	F3	N after SP	N after SP	35	out	out	concordant	segment 33-257;
 l1-p2439	l1-p2439	FGFR2	N after SP	N after SP	26	out	out	concordant	segment 22-376; items out:1		topdb:FGFR2_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:16844695
 l1-p2441	l1-p2441	GHR	N after SP	N after SP	22	out	out	concordant	segment 19-263; items out:2		topdb:GHR_HUMAN(mapped;topdb:Structure/PDBTM)	PDB:5OEK; PDB:5OHD
 l1-p2446	l1-p2446	GYPC	N at residue 1, single-pass (type III)	residue 1	1	out	none	no_evidence	segment 1-37			
-l1-p2447	l1-p2447	HLA-C	N after SP	N after SP	27	out	out	concordant	segment 25-307; items out:5		topdb:HLAC_HUMAN(mapped;topdb:Chemical_modification/COOH); topdb:HLAC_HUMAN(mapped;topdb:Chemical_modification/Lys); topdb:HLAC_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:19349973; PubMed:31673029; PubMed:32483232; PubMed:36613715
+l1-p2447	l1-p2447	HLA-C	internal	loop_best after 303	303	out	out	concordant	segment 25-307; items out:5		topdb:HLAC_HUMAN(mapped;topdb:Chemical_modification/COOH); topdb:HLAC_HUMAN(mapped;topdb:Chemical_modification/Lys); topdb:HLAC_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:19349973; PubMed:31673029; PubMed:32483232; PubMed:36613715
 l1-p2448	l1-p2448	HLA-G	N after SP	N after SP	27	out	none	no_evidence	segment 25-123			
 l1-p2450	l1-p2450	IL31RA	N after SP	N after SP	34	out	none	no_evidence	segment 33-532			
 l1-p2452	l1-p2452	ILDR2	N after SP	N after SP	27	out	none	no_evidence	segment 21-187			

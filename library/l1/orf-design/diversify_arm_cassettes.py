@@ -232,20 +232,21 @@ def issue(
         fixed_codons=fixed,
         max_junction_identity=LINKER_ONLY_JUNCTION_IDENTITY,
     )
+    batch = max((int(r["issued_batch"]) for r in previous.values()), default=0) + 1
+    batch_seed = SEED if batch == 1 else SEED + batch
     # Crowded arms first, with C-terminal and earlier issues pinned; then everyone else.
     first = seqtools.diversify_library_linkers(
         {a: members[a] for a in crowded | set(existing)},
         CASSETTE_AA,
         existing=existing,
-        rng=random.Random(SEED),
+        rng=random.Random(batch_seed),
         max_homopolymer=CROWDED_MAX_HOMOPOLYMER,
         **common,
     )
     existing = existing | {a: first.variants[a].sequence for a in crowded}
     plan = seqtools.diversify_library_linkers(
-        members, CASSETTE_AA, existing=existing, rng=random.Random(SEED), **common
+        members, CASSETTE_AA, existing=existing, rng=random.Random(batch_seed), **common
     )
-    batch = max((int(r["issued_batch"]) for r in previous.values()), default=0) + 1
     rows: dict[str, dict[str, str]] = dict(kept_retired)
     for arm, (rung, _, _) in sorted(arms.items()):
         nt = plan.variants[arm].sequence

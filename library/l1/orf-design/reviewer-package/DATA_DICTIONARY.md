@@ -1,8 +1,8 @@
 # Data dictionary: `l1_order_catalog.tsv.gz`
 
-`l1_order_catalog.tsv.gz` is a single flat, plate-ordered table of all **3,352** ordered
-constructs (across **2,730** built CDSs and **35** 96-well plates) for the Deliverome v1
-surface-protein ORF library (order of record `2026-11-25-pre-freeze-e`). It is generated
+`l1_order_catalog.tsv.gz` is a single flat, plate-ordered table of all **3,357** ordered
+constructs (across **2,731** built CDSs and **35** 96-well plates) for the Deliverome v1
+surface-protein ORF library (order of record `2026-11-30-pre-freeze-f`). It is generated
 deterministically by [`build_l1_order_catalog.py`](build_l1_order_catalog.py) and every DNA
 sequence is verified against `synthesis_compliance.tsv` (`recoded_insert_sha256`) and
 `l1_order_inserts_recoded.fasta`.
@@ -12,7 +12,7 @@ Unpack with `gunzip -k l1_order_catalog.tsv.gz` (or open directly in Python with
 
 | Column | Type | Description |
 |---|---|---|
-| `insert_id` | string | Plate-ordered insert identifier (`l1-i0001`..`l1-i3352`), sorted shortest to longest. |
+| `insert_id` | string | Plate-ordered insert identifier (`l1-i0001`..`l1-i3357`), sorted shortest to longest. |
 | `plate` | integer | 96-well synthesis stock plate (`1`..`35`). |
 | `well` | string | Column-major 96-well coordinate (`A01`..`H12`). |
 | `arm_id` | string | Stable construct arm identifier (`<design_id>-a1`, `-a2`, `-a3`, or `-sn1` for snorkels). |
@@ -34,7 +34,7 @@ Unpack with `gunzip -k l1_order_catalog.tsv.gz` (or open directly in Python with
 | `vector_bp` | integer | Total assembled lentiviral plasmid length in base pairs inside destination vector `p0039` (`EFS–insert–IRES2–PuroR–WPRE`). |
 | `synthesis_category` | enum | Vendor-calibrated synthesis complexity tier after synonymous recoding (`Low`, `Medium`, `High`; `0` constructs are `Not Accepted`). |
 | `codons_recoded` | integer | Number of synonymous codons edited in `synthesis_compliance.py` to clear GC, repeat, or Tn5-ME synthesis thresholds (protein, cassette, and readout block unchanged). |
-| `refold_verdict` | string | Legacy ColabFold (`alphafold2_ptm`) binary tag-refold check verdict (`pass` or flagged/dispositioned; all 3,352 constructs refolded). |
+| `refold_verdict` | string | Legacy ColabFold (`alphafold2_ptm`) binary tag-refold check verdict (`pass` or flagged/dispositioned; all 3,357 constructs refolded). |
 | `refold_risk_tier` | enum | Pre-registered 3-tier mechanistic risk classification from [`compute_l1_order_refold_covariates.py`](compute_l1_order_refold_covariates.py): `clean`, `afdb_drift_only` (legacy fail only on AFDB lDDT with `< 5` steric clashes, `< 20` cassette contacts, and zero mechanistic flags), or `clash_or_burial_risk` (`refold_clash_pairs_2p5A >= 5`, `refold_cassette_contact_res >= 20`, epitope RSA `< 0.25`, `>= 5` confident epitope contacts, confident cassette helix, or lost TM1 helix). |
 | `refold_mean_plddt` | float | Mean per-residue pLDDT of the ColabFold-predicted tagged protein structure. |
 | `refold_clash_pairs_2p5A` | integer | Pre-registered covariate: heavy-atom `< 2.5 Å` cassette–native steric clash residue pairs (excluding covalent junction ±1; benchmark AUROC `0.71` vs. known failures / `0.82` vs. buried cores; `14.6×` failure enrichment at `>= 8`). |

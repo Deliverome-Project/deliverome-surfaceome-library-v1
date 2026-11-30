@@ -35,6 +35,9 @@ BUNDLE_PREFIX = "sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/"
 RUNGS = ("nterm", "multipass", "type3", "internal", "cterm")
 #: commit -> what was made from it
 COMMITS = {
+    "88c509250e90f1faea9f81d2bd7043bcabe0eaa6": (
+        "order of record 2026-11-30-pre-freeze-f (7 MHC-I/MR1 alpha3-stalks, PANX1 rescue, 2 clash swaps, SLCO6A1 a2 drop, 4 backup arms, own_ref rescoring)"
+    ),
     "4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2": (
         "order of record 2026-11-25-pre-freeze-e (built from pre-freeze-d rung arms)"
     ),

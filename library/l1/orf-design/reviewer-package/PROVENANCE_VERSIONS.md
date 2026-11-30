@@ -2,7 +2,7 @@
 
 This file consolidates the exact runtime environment, non-replayed upstream predictor builds,
 model weight checksums, and reference database releases used to design and verify the
-Deliverome v1 surface-protein ORF library (order of record `2026-11-25-pre-freeze-e`).
+Deliverome v1 surface-protein ORF library (order of record `2026-11-30-pre-freeze-f`).
 
 All **3,591** frozen input files used by the offline replay pipeline (`run_review.py`, 30/30
 stages + `brief_numbers.json`) are SHA-256-pinned in [`bundle_manifest.tsv`](bundle_manifest.tsv).
@@ -27,7 +27,7 @@ upstream predictions on new targets.
 
 | Tool | Exact Version & Runtime | Settings / Notes | Weight / Package Provenance |
 |---|---|---|---|
-| **ColabFold** | `1.6.2` (`ghcr.io/sokrypton/colabfold@sha256:22f1243a8feca427b6942889d4dc3b549a3b75b23df9cf85c5f512a85e4f7f77`), `alphafold-colabfold 2.3.18`, `jax 0.10.2`, `jaxlib 0.10.2`, `dm-haiku 0.0.16`, `numpy 2.5.1` | `alphafold2_ptm`, `model_1`, `num_recycle=3`, unrelaxed, no templates; MSAs from `api.colabfold.com` (`mmseqs2_uniref_env`, `use_env=True`, `use_filter=True`), cached per native protein SHA-256 with cassette gap columns | All 12 `alphafold_params_2021-07-14` weight files SHA-256-pinned in [`tag_refold/colabfold_provenance.json`](../tag_refold/colabfold_provenance.json); all 3,352 tagged PDBs hashed in [`tag_refold_structures.tsv`](../tag_refold_structures.tsv) |
+| **ColabFold** | `1.6.2` (`ghcr.io/sokrypton/colabfold@sha256:22f1243a8feca427b6942889d4dc3b549a3b75b23df9cf85c5f512a85e4f7f77`), `alphafold-colabfold 2.3.18`, `jax 0.10.2`, `jaxlib 0.10.2`, `dm-haiku 0.0.16`, `numpy 2.5.1` | `alphafold2_ptm`, `model_1`, `num_recycle=3`, unrelaxed, no templates; MSAs from `api.colabfold.com` (`mmseqs2_uniref_env`, `use_env=True`, `use_filter=True`), cached per native protein SHA-256 with cassette gap columns | All 12 `alphafold_params_2021-07-14` weight files SHA-256-pinned in [`tag_refold/colabfold_provenance.json`](../tag_refold/colabfold_provenance.json); all 3,357 tagged PDBs hashed in [`tag_refold_structures.tsv`](../tag_refold_structures.tsv) |
 | **DeepTMHMM** | `1.0.24` (`deeptmhmm-1.0-academic`, DTU, license-gated) | Executed on exact built protein sequences on Modal GPU volume | Model checkpoints (`deeptmhmm_cv_0..4.model`) SHA-256-pinned in [`library_pipeline_inputs_saved.json`](../library_pipeline_inputs_saved.json); predictions frozen in pinned topology parquet |
 | **SignalP 6** | `6.0+h` (`torch 1.13.1+cu117`, DTU, license-gated) | Slow/accurate eukaryotic mode (`--organism eukarya`); run on native and candidate tagged N-termini | All CPU/GPU `.pt` checkpoints and package files SHA-256-pinned in [`nterm/signalp6_identity.json`](nterm/signalp6_identity.json); outputs frozen in [`nterm/nterm_bundle_manifest.tsv`](nterm/nterm_bundle_manifest.tsv) |
 | **NetGPI** | `1.1` (DTU web service) | Executed on candidate human, isoform, and ortholog sequences | Raw HTTP exchanges and parsed outputs archived with SHA-256 in [`library_pipeline_inputs_saved.tsv`](../library_pipeline_inputs_saved.tsv) |

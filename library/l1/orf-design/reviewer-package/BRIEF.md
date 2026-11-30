@@ -10,13 +10,13 @@ The v1 library is a single pooled lentiviral library expressing human cell-surfa
 
 | Dimension | Design | Details |
 |---|---|---|
-| **Construct & vector** | 51-aa dual-epitope tag (`GGGGS`–SpyTag003–`GGGGSGGGGS`–`P`–ALFA–`P`–`GGGGS`) currently designed in `p0039` (`EFS – insert – IRES2 – PuroR – WPRE`, one transcript using Fragmid's domesticated `IRES2_v1`, Esp3I-shuttled; EFS vs. EF1α promoter remains open); **3,352** constructs for **2,730** of the **2,740** active CDSs (`10` held) | [Section 1](#1-the-library-construct-and-vector) |
-| **Barcodes & readout** | 20-nt barcodes (Levenshtein ≥ 3, Hamming ≥ 4 across 30k pool; adopted ISS standard **12-nt prefix, Hamming ≥ 3**, leaving +8,896 extra barcodes while v1's 3,352 constructs satisfy the stricter 10-nt `d ≥ 3`); sense T7 promoter directly before the 5′ PCR amplification primer binding site (`JT832`; [Tycko et al., 2020](https://pubmed.ncbi.nlm.nih.gov/33326746/)), padlock arm and T9A reverse-transcription site adapted from `lentiGuide-BC` ([Feldman et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31626775/); [Addgene #127168](https://www.addgene.org/127168/)), and 10x Genomics Capture Sequence 1 (CS1) | [Section 2](#2-the-barcode-and-readout-region-and-the-assays-it-could-support) |
+| **Construct & vector** | 51-aa dual-epitope tag (`GGGGS`–SpyTag003–`GGGGSGGGGS`–`P`–ALFA–`P`–`GGGGS`) currently designed in `p0039` (`EFS – insert – IRES2 – PuroR – WPRE`, one transcript using Fragmid's domesticated `IRES2_v1`, Esp3I-shuttled; EFS vs. EF1α promoter remains open); **3,357** constructs for **2,731** of the **2,740** active CDSs (`9` held) | [Section 1](#1-the-library-construct-and-vector) |
+| **Barcodes & readout** | 20-nt barcodes (Levenshtein ≥ 3, Hamming ≥ 4 across 30k pool; adopted ISS standard **12-nt prefix, Hamming ≥ 3**, leaving +8,896 extra barcodes while v1's 3,357 constructs satisfy the stricter 10-nt `d ≥ 3`); sense T7 promoter directly before the 5′ PCR amplification primer binding site (`JT832`; [Tycko et al., 2020](https://pubmed.ncbi.nlm.nih.gov/33326746/)), padlock arm and T9A reverse-transcription site adapted from `lentiGuide-BC` ([Feldman et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31626775/); [Addgene #127168](https://www.addgene.org/127168/)), and 10x Genomics Capture Sequence 1 (CS1) | [Section 2](#2-the-barcode-and-readout-region-and-the-assays-it-could-support) |
 | **Template-switching risk** | Linkers and snorkel modules diversified per construct; SpyTag003/ALFA keep a single validated codon encoding (modeled upper bounds: 3.1% fusions from the shared tags, 2.2% from the constant pre-barcode tail with T7, **5.6%** total wrong-protein integrants, plus 2.0% SP-to-SP leader swaps = **7.6%** combined) | [Section 3](#3-barcode-swapping-in-the-pool), [Section 9](#9-domestication-linker-encoding-and-synthesis-compliance) |
 | **Gene selection** | Nine sequential gates from `accessible-surfaceome` v1.3.0 + 3 evidence tiers enforcing the ≥ 30-aa ectodomain floor uniformly across all non-GPI tiers (2,349 genes after removing `EPPIN`), plus 50 active dated additions (32 under the 42-line co-receptor rule after dropping MHC class II; 18 from our [intact-cell surface proteomics meta-analysis](https://surfaceome.deliverome.org/surface-proteomics/)): **2,399** genes; ORF cap 5,000 nt | [Section 4](#4-genes-from-the-surfaceome-universe-to-2399-candidates) |
 | **Proteoforms & panels** | One reference CDS per gene (`2,395` built — all 4 identical paralogs deduplicated, all 5 segregating LoF alleles including `OR52P1` from UniProt `Q8NH57` restored plus unedited patch `OR4Q2`; MANE Select from Ensembl 115 GTF / APPRIS + PeptideAtlas evidence + `31` named overrides), plus `149` membrane-anchored, non-fragment human isoforms (each tagged on its own topology) and `196` mouse/cynomolgus orthologs (`97` mouse, `99` cyno) stratified by membrane class and sequence-identity band (near vs. diverged) | [Section 5](#5-proteoforms-one-reference-protein-per-gene), [Section 6](#6-isoforms-and-orthologs) |
-| **Topology & tag placement** | DeepTMHMM v1.0.24 ([Hallgren et al., 2022](https://doi.org/10.1101/2022.04.08.487609)) on every built sequence (`0.5%` discordant across `1,120` CDSs with experimental UniProt/TOPDB topology, [section 7](#7-tag-placement-topology-and-placement-rules)); placed after SP (`1,321` built, `230` Igκ-swapped), at residue 1 on extracellular-N multipass (`565` of `566` behind Igκ; only `CRHR2` leader-free) and type III (`7` of `41` behind Igκ), at C-terminus (`217` built), or in an extracellular loop (`585` built: `1,066` loop arms + `141` C-terminal *snorkels*, [Brown et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24023844/)) | [Section 7](#7-tag-placement-topology-and-placement-rules) |
-| **Internal-site ranking, refold & QC** | Audited 156-site ranker (`v8_prodomino` combining AlphaFold pLDDT and ProDomino, [Wolf et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40759748/), + retained `v5` arms) + TMDET structure-based membrane-plane gate ([Tusnády et al., 2005](https://pubmed.ncbi.nlm.nih.gov/15539454/); TmAlphaFold, [Dobson et al., 2023](https://pubmed.ncbi.nlm.nih.gov/36318239/)) + literature ligand-contact screen across internal genes; 100% ColabFold ([Mirdita et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35637307/)) refold coverage (`3,352/3,352` folded; `94.1%` pass; binary verdicts flag rather than hold after [refold check validation](#how-well-the-refold-check-predicts-display)); steric clashes, matched `own_ref` lDDT, and pre-order biological audits drove 39 site upgrades/drops with zero CDSs lost | [Section 8](#8-internal-site-ranking-refold-validation-and-build-status) |
+| **Topology & tag placement** | DeepTMHMM v1.0.24 ([Hallgren et al., 2022](https://doi.org/10.1101/2022.04.08.487609)) on every built sequence (`0.5%` discordant across `1,121` CDSs with experimental UniProt/TOPDB topology, [section 7](#7-tag-placement-topology-and-placement-rules)); placed after SP (`1,314` built, `229` Igκ-swapped), at residue 1 on extracellular-N multipass (`565` of `566` behind Igκ; only `CRHR2` leader-free) and type III (`7` of `41` behind Igκ), at C-terminus (`217` built), or in an extracellular loop (`593` built: `1,077` loop arms + `142` C-terminal *snorkels*, [Brown et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24023844/); includes 7 α3-stalk MHC-I/`MR1` constructs) | [Section 7](#7-tag-placement-topology-and-placement-rules) |
+| **Internal-site ranking, refold & QC** | Audited 156-site ranker (`v8_prodomino` combining AlphaFold pLDDT and ProDomino, [Wolf et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40759748/), + retained `v5` arms + 4 literature-validated backup arms) + TMDET structure-based membrane-plane gate ([Tusnády et al., 2005](https://pubmed.ncbi.nlm.nih.gov/15539454/); TmAlphaFold, [Dobson et al., 2023](https://pubmed.ncbi.nlm.nih.gov/36318239/)) + literature ligand-contact screen across internal genes; 100% ColabFold ([Mirdita et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35637307/)) refold coverage (`3,357/3,357` folded; `95.7%` pass, `90.9%` clean after matched `own_ref` scoring cleared `51/102` AFDB-drift flags and rescued `PANX1`); binary verdicts flag rather than hold after [refold check validation](#how-well-the-refold-check-predicts-display) | [Section 8](#8-internal-site-ranking-refold-validation-and-build-status) |
 | **Domestication & synthesis** | Native human codons preserved (no wholesale codon optimization); minimal synonymous edits for Esp3I/BsaI/BbsI domestication, per-construct linker/snorkel diversification, motif cleanup (`0` domestication/recoding poly(A) signals or 6-mer `GT[AG]AGT` splice donors remain), and High/Not-Accepted synthesis compliance only (`223` inserts / `798` codons recoded across `181` CDSs; `0` Not Accepted, `24` High warnings solely in protected native SP codons) | [Section 9](#9-domestication-linker-encoding-and-synthesis-compliance) |
 | **Ordering & pooling** | **35** 96-well plates sorted by construct length; direct `100 ng/µL` (`2 µL`/well) subplate pooling (`2`–`4` subpools/plate) calibrated by a **6-plasmid** backbone-matched titer ladder before pooling | [Section 10](#10-how-the-library-is-ordered) |
 | **Reproducibility & provenance** | 30-stage offline `verify` pipeline from SHA-256-pinned inputs, public R2 / release bundles, and structured per-construct decision logs in the GitHub review repo | [Section 11](#11-reproducibility-and-provenance) |
@@ -27,14 +27,14 @@ The brief is organized vector-first: **sections 1–3** cover the construct, vec
 
 ## Decisions we would like reviewers to weigh in on
 
-All six questions below remain open before order placement (`3,352` constructs across `2,730` built CDSs).
+All six questions below remain open before order placement (`3,357` constructs across `2,731` built CDSs).
 
 | Question | Why it matters | What would resolve it |
 |---|---|---|
 | **1. Promoter: EFS (current baseline) vs. EF1α**, with IRES2–PuroR selection chosen ([section 1](#the-vector-backbone-promoter-and-selection-marker)). | **TL;DR:** The library is currently designed in EFS, but EF1α vs. EFS is open. On TfR1 across three cell lines, EF1α gives ~1.5–2.4× brighter SpyCatcher display and more Spy+ cells (92–95% vs. 76–87%), whereas EFS gives ~6–13 pp higher `% internalized` and a slightly shorter packaged genome (+967 bp for EF1α is a minor length difference). All data so far are on TfR1 in a fluorescent reporter layout rather than the library's direct `IRES2–PuroR` backbone. | Results from our broader pilot panel across receptor classes in direct `IRES2–PuroR` (EFS vs. EF1α), plus your experience trading higher expression against potential overexpression effects on trafficking and internalization. |
 | **2. MANE Select default where MANE and APPRIS disagree** ([section 5](#5-proteoforms-one-reference-protein-per-gene)). | Of 178 MANE/APPRIS protein disagreements (177 single-winner/unresolved + 1 dual-strong `NFASC`), 21 have strong PeptideAtlas support for MANE and 0 for APPRIS alone, while 123 have no distinguishing peptides; MANE is the NCBI/Ensembl clinical consensus whereas 82 disagreements carry APPRIS's lowest-confidence labels. Among the 14 dual-observed genes, 5 (`APP, GRIN1, KCNMA1, NFASC, SIRPA`) use MANE and 9 (`ADGRG6, ATP1A3, CSPG5, DPP10, DPP6, KCNQ2, ROBO2, SLC12A3, SLC4A7`) stay on APPRIS on PeptideAtlas evidence. | Your view on defaulting to MANE Select, or biological context arguing to flip any of the 14 dual-observed genes or 33 weak-evidence genes. |
 | **3. Isoform (149) and ortholog (196) panel stratification** ([section 6](#6-isoforms-and-orthologs)). | The 149 active human isoforms (150 drawn, minus 1 whose `<30 aa` parent gene `TMEM222` was retired) span **six membrane classes** (type I, type II, type III, GPI-anchored, multipass N-out, multipass N-in) from membrane-anchored, non-fragment alternative forms (`≥25%` of reference length, and if `<100 aa` then `≥50%` of reference length), each tagged on its own DeepTMHMM v1 topology. The 196 active orthologs (`97` mouse, `99` cynomolgus; 200 drawn minus 4 whose `<30 aa` parent genes were retired) are stratified by membrane class **and** split 50/50 into near vs. diverged sequence-identity bands. Isoforms are not currently stratified by divergence (89/150 drawn are within ≥95% of reference length). | Your view on the six membrane classes, whether isoforms should also be stratified into near vs. diverged bands like orthologs, and whether any specific isoforms or orthologs should be swapped. |
-| **4. Murine Igκ signal peptide on 802 CDSs and residue-1 tagging of type III proteins** ([section 7](#7-tag-placement-topology-and-placement-rules)). | We prepend the cleavable murine Igκ signal peptide in three cases: `565/566` multipass proteins whose N-terminus is extracellular without a native signal peptide (all except `CRHR2`, which displayed leader-free), `7/41` single-pass **type III** proteins (extracellular N-terminus, no native SP) with predicted membrane-insertion risk (`34` carry tag alone), and `230/1,321` N-after-SP proteins whose native SP cleavage is predicted by SignalP 6 to be lost or weakened after adding the tag (`1,091` keep their native SP). | Whether Igκ should be the default on extracellular-N multipass proteins (we are testing three matched ±Igκ GPCR pairs before ordering), whether SignalP re-prediction across an engineered tag junction justifies replacing a native SP, and whether leaderless type III proteins need a leader. |
+| **4. Murine Igκ signal peptide on 801 CDSs and residue-1 tagging of type III proteins** ([section 7](#7-tag-placement-topology-and-placement-rules)). | We prepend the cleavable murine Igκ signal peptide in three cases: `565/566` multipass proteins whose N-terminus is extracellular without a native signal peptide (all except `CRHR2`, which displayed leader-free), `7/41` single-pass **type III** proteins (extracellular N-terminus, no native SP) with predicted membrane-insertion risk (`34` carry tag alone), and `229/1,314` N-after-SP proteins whose native SP cleavage is predicted by SignalP 6 to be lost or weakened after adding the tag (`1,085` keep their native SP). | Whether Igκ should be the default on extracellular-N multipass proteins (we are testing three matched ±Igκ GPCR pairs before ordering), whether SignalP re-prediction across an engineered tag junction justifies replacing a native SP, and whether leaderless type III proteins need a leader. |
 | **5. Preserving native human codons (no wholesale codon optimization)** ([section 9](#9-domestication-linker-encoding-and-synthesis-compliance)). | Rather than codon-optimizing the library, we keep native human codons across Low/Medium-complexity inserts and apply minimal synonymous edits only for Type IIS domestication, motif cleanup, or High/Not-Accepted synthesis blockers (`223` inserts / `798` codons edited). This leaves **`0` unmanufacturable inserts** and **`24` inserts carrying a synthesis-complexity warning solely inside protected native signal-peptide codons**, which we left unedited to avoid disrupting translation/cleavage. | Your experience preserving native human codons vs. codon-optimizing membrane-protein ORFs, and whether leaving those 24 protected signal-peptide warnings for vendor review is preferable to editing signal-peptide codons. |
 | **6. Length-weighted pooling hypothesis** ([section 10](#10-how-the-library-is-ordered)). | Our packaged lentiviral genomes span 4.6–9.5 kb, where published estimates of titer drop per kb range from ~2× (Sweeney & Vink) to ~3.5× (Moon et al.). Overcorrecting would invert the length bias, whereas calibrated subplate pooling (`2`–`4` subpools/plate directly from `100 ng/µL` stocks) holds library-wide skew tightly bounded. | How much length-weighted pooling improves representation in pooled lentiviral screens over this size range, and whether our planned **6-plasmid** backbone-matched titer ladder ([section 10](#10-how-the-library-is-ordered)) is sufficient to calibrate it before pooling. |
 
@@ -42,18 +42,18 @@ All six questions below remain open before order placement (`3,352` constructs a
 
 ### What is in the library
 
-The v1 library has **2,740** designed CDSs. **2,730** of them have at least one construct in the order, which
-holds **3,352** constructs (one plasmid each); the other **10** are held with no construct
+The v1 library has **2,740** designed CDSs. **2,731** of them have at least one construct in the order, which
+holds **3,357** constructs (one plasmid each); the other **9** are held with no construct
 ([section 8](#where-every-cds-stands)). Every terminally tagged CDS is one construct, while an
-internally tagged CDS may be ordered at two or three sites (including a C-terminal *snorkel*
-companion, [Brown et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24023844/); [section 7](#7-tag-placement-topology-and-placement-rules)), which **390** CDSs are,
-accounting for **1,012** constructs under the order rule (one construct when a single loop region
+internally tagged CDS may be ordered at two to four sites (1–3 loop arms plus an optional C-terminal *snorkel*
+companion, [Brown et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24023844/); [section 7](#7-tag-placement-topology-and-placement-rules)), which **392** CDSs are,
+accounting for **1,018** constructs under the order rule (one construct when a single loop region
 clears the published-tag median with no close runner-up; two when a second region is within 10%;
-three when no region clears the median).
+three when no region clears the median, plus targeted literature-validated backup arms).
 
 **Size.** CDSs span 186–5,139 nt (shortest is CD52, a 61-aa GPI protein).
 Adding the 153-nt tag cassette (and the Igκ leader where used) and the constant 158 nt of Esp3I sites, Kozak, barcode, and readout
-block (Figure 2a) gives a median full insert of 1,769 nt (497–5,450;
+block (Figure 2a) gives a median full insert of 1,763 nt (497–5,450;
 [`l1_insert_lengths.py`](../l1_insert_lengths.py), [`l1_order_plan.tsv`](l1_order_plan.tsv)).
 Finished vectors span 7,974–12,927 bp, within the lentiviral packaging cap
 ([section 4](#4-genes-from-the-surfaceome-universe-to-2399-candidates)).
@@ -70,11 +70,11 @@ Finished vectors span 7,974–12,927 bp, within the lentiviral packaging cap
 
 | Where the tag goes | CDSs |
 |---|---:|
-| after the signal peptide | 1,322 |
+| after the signal peptide | 1,315 |
 | after Met1 of a multipass protein (behind the Igκ leader for 565 of 566; only `CRHR2` is leader-free because its N-terminal pseudo-SP is uncleaved and displayed leader-free, caught by our systematic multipass SP screen in [section 7](#7-tag-placement-topology-and-placement-rules)) | 566 |
 | after Met1 of a single-pass type III protein | 41 |
 | at the C-terminus | 219 |
-| in an extracellular loop | 592 |
+| in an extracellular loop | 599 |
 | **total** | **2,740** |
 
 Each CDS is counted once, at the placement its DeepTMHMM v1 topology calls for
@@ -231,7 +231,7 @@ IRES:
 |---|---|---|
 | T7 promoter | `TAATACGACTCACTATAGGG` | T7 class III promoter, −17 to +3, sense; lets T7 RNA polymerase copy the barcode region in fixed cells (below) |
 | 5′ handle | `AGTCGTTAGCTGCCGTTCC` | [Tycko et al., 2020](https://pubmed.ncbi.nlm.nih.gov/33326746/), subpool-3 PCR amplification primer binding site (`JT-832`; constructs at [Addgene #28228872](https://www.addgene.org/browse/article/28228872/)) |
-| Barcode | 20 nt, one per construct | the library's barcode pool ([below](#how-the-barcodes-were-designed)); 3,644 are provisionally reserved for L1 (3,200 initial block + 444 extension), covering all 3,352 constructs with 292 to spare, and assigned at order placement |
+| Barcode | 20 nt, one per construct | the library's barcode pool ([below](#how-the-barcodes-were-designed)); 3,644 are provisionally reserved for L1 (3,200 initial block + 444 extension), covering all 3,357 constructs with 287 to spare, and assigned at order placement |
 | Padlock arm | `ACTGGCTATTCATTCGC` | `lentiGuide-BC`, verbatim ([Feldman et al., 2019](https://pubmed.ncbi.nlm.nih.gov/31626775/); [Addgene #127168](https://www.addgene.org/127168/)) |
 | RT site | `CCTTTGGGAAAGCACACGTC` | `lentiGuide-BC` RT site with `T→A` at position 9 (`T9A`, removing a `GGG·GTAAG` splice-donor motif with +0.6 °C Tm shift; below) |
 | 10x Genomics Capture Sequence 1 (CS1) | `GCTTTAAGGCCGGTCCTAGCAA` | 10x Genomics Feature Barcoding |
@@ -345,7 +345,7 @@ differ from ours:
   (miR-575/4676-5p), `CTATTCA` (miR-5585-3p), `CTTTGGG` (miR-186-3p), and `AAGCACA`
   (miR-218-5p, broadly conserved). The flank carries no `GT[AG]AG` splice donor and no BbsI,
   Esp3I, or BsaI site, and no 15-mer of the padlock arm or arm-plus-RT region occurs anywhere else
-  in the backbone or the 3,352 v1 inserts. A full map of one CDS with the adopted readout
+  in the backbone or the 3,357 v1 inserts. A full map of one CDS with the adopted readout
   (T7 promoter, handle, barcode slot, padlock arm, RT site, CS1) is
   [`l1_example_AXL_ires_puro.gb`](../l1_example_AXL_ires_puro.gb), built by
   [`l1_example_vector_maps.py`](../l1_example_vector_maps.py). Priming RT directly from CS1
@@ -371,13 +371,13 @@ differ from ours:
   either barcode junction.
 - *Reserved v1 barcode block and ISS prefix distance.* The **3,644** reserved v1 barcodes
   ([`reserve_l1_block.py`](../reserve_l1_block.py)) pass every internal, flanking-junction, and RBP
-  screen plus a 10-nt prefix Hamming distance `d ≥ 3`, covering all **3,352** constructs with
-  **292** to spare (assigned one-to-one in place of the `20-N` placeholder at order freeze; unused
+  screen plus a 10-nt prefix Hamming distance `d ≥ 3`, covering all **3,357** constructs with
+  **287** to spare (assigned one-to-one in place of the `20-N` placeholder at order freeze; unused
   rows are released). Keeping `d ≥ 3` enables 1-base error correction in situ (recovering ~9–26% of
   cells at 1–3% per-cycle SBS error rates with <0.06% miscorrection); extending future reservations
   to a **12-nt `d ≥ 3` prefix** in [`barcode_prefix_screen.py`](../barcode_prefix_screen.py) leaves
   +8,896 additional barcodes available alongside the 3,644 reserved block (`12,540` combined; `12,356`
-  drawn greedily from scratch over the 21,394 T9A-passing pool) while v1's 3,352 constructs already satisfy
+  drawn greedily from scratch over the 21,394 T9A-passing pool) while v1's 3,357 constructs already satisfy
   the stricter 10-nt `d ≥ 3` rule. Intercistronic barcode expression is expected (as in
   `lentiGuide-BC`) but not yet directly measured.
 
@@ -428,13 +428,13 @@ construct's barcode beside the other's ORF.
 [Walton et al. (2024)](https://pubmed.ncbi.nlm.nih.gov/38558968/) fit this as a per-base switch
 rate *k* = 5.3 × 10⁻⁴ per bp of shared sequence, so a particle carrying two constructs that share
 an identical block of *L* bp gives a discordant barcode with probability
-*Y*(*L*) = ½ (1 − e^(−2*kL*)) ([`seqtools.barcode_swap_rate`](../../../../src/deliverome_analysis/cloning/seqtools.py)).
+*Y*(*L*) = ½ (1 − e^(−2*kL*)) ([`seqtools.barcode_swap_rate`](../../../../src/deliverome_analysis/cloning/seqtools/__init__.py)).
 That is a rate for a particle that carries both constructs. In the pool, a construct's
 co-packaged partner is any other construct with probability equal to that construct's share of the
-pool. The pool has 3,352 constructs, so the average share is 1 in 3,352, but the
+pool. The pool has 3,357 constructs, so the average share is 1 in 3,357, but the
 pool is length-weighted (3.5× more per kilobase, to offset the lower titer of long
 constructs; [section 10](#10-how-the-library-is-ordered)), so long constructs take a much larger
-share and the median construct's share is 1 in 11,960.
+share and the median construct's share is 1 in 12,069.
 
 **Modeled swap rates.** Assuming every virion packages two distinct constructs (an upper bound),
 without codon diversification at most 7.0% of integrants would carry a barcode mapping to a
@@ -456,7 +456,7 @@ constant tail before the barcode (T7 promoter included), the tag cassette, and s
 (siblings, isoforms, orthologs, paralogs, and any other pair sharing ≥20 nt). Top, no codon
 diversification (7.0%); middle, the order of record with the `GGGGS` linkers diversified (5.6%);
 bottom, tags recoded too (2.4%). SP-to-SP leader swaps (2.0% on the order of record) are tracked
-separately. Unit: integrant; n = 3,352 constructs. Each bar is one value from the pooled model
+separately. Unit: integrant; n = 3,357 constructs. Each bar is one value from the pooled model
 ([`l1_swap_pool_model.py`](../l1_swap_pool_model.py), [Walton et al., 2024](https://pubmed.ncbi.nlm.nih.gov/38558968/) fit), not a mean of
 measurements. The bottom bar is a scenario, not the order: recoded tags have not been shown to
 display. Scenarios: [`swap_nothing_diversified_scenario.py`](../swap_nothing_diversified_scenario.py),
@@ -492,9 +492,9 @@ longest shared cassette stretch to 53 nt and drops the cassette term to 0.03%
 untested tag codons.
 
 **Specific partners and length weighting.** [`l1_swap_pool_model.py`](../l1_swap_pool_model.py)
-evaluates every sequence-similar pair across all 3,352 constructs (weighted by molar pool share under 3.5×/kb weighting in
-[`l1_order_plan.tsv`](l1_order_plan.tsv)). Same-CDS siblings share a median 317 nt (14.3% per
-co-packaged pair), but multiplied by a partner's pool share (median 1 in 11,960) each contributes
+evaluates every sequence-similar pair across all 3,357 constructs (weighted by molar pool share under 3.5×/kb weighting in
+[`l1_order_plan.tsv`](l1_order_plan.tsv)). Same-CDS siblings share a median 312 nt (14.1% per
+co-packaged pair), but multiplied by a partner's pool share (median 1 in 12,069) each contributes
 ~0.0016%. Summed across all specific partners, the median is 0.12% of a barcode's cells and
 0.30% of the library (0.22% chimeras, 0.09% mislabels). Under 3.5×/kb weighting, specific-partner
 impurity rises mildly with insert length — the median is 0.14% of a barcode's cells in the longest
@@ -1088,29 +1088,29 @@ topology because v1 recalls 99.5% of signal peptides vs. v2's 92.9%, while **Sig
 signal-peptide cleavage site. Every one of the **2,740** active CDSs has a DeepTMHMM v1 prediction
 on its exact built sequence.
 
-**Experimental topology concordance: 99.5% across 1,120 CDSs.** Across all **2,740** active CDSs,
-**1,120** (`40.9%`: `1,042` human, `40` cynomolgus, `38` mouse) overlap experimental membrane-topology
+**Experimental topology concordance: 99.5% across 1,121 CDSs.** Across all **2,740** active CDSs,
+**1,121** (`40.9%`: `1,043` human, `40` cynomolgus, `38` mouse) overlap experimental membrane-topology
 annotations from UniProtKB/Swiss-Prot (`ECO:0000269` experimental and `ECO:0007744` structure-derived
 features only) and TOPDB v3.3 (structures, glycosylation, fusions, chemical labeling, epitope
-insertions, proteolysis — excluding similarity inferences and soluble fragments). Of those **1,120**
-CDSs, **1,114 (99.5%) agree with DeepTMHMM v1** and only **6 (0.5%, 95% CI 0.2–1.2%) disagree**:
+insertions, proteolysis — excluding similarity inferences and soluble fragments). Of those **1,121**
+CDSs, **1,115 (99.5%) agree with DeepTMHMM v1** and only **6 (0.5%, 95% CI 0.2–1.2%) disagree**:
 **3** on membrane side (each resting on a single weak/contradicted item: `KCNE2`, `PDCD1LG2`,
 `SEL1L2`) and **3** internal loop sites sitting 4–10 residues inside an experimental helix boundary
 (`ABCC4`, `SLC12A6`, `XPR1`, where `XPR1` also carries a concordant second arm; full breakdown in
-[Supplemental Table S1](#supplemental-table-s1-topology-discordances-6-of-1120-cdss)). Identical
-sequences match directly (`872/1,120`); remaining CDSs align at `≥ 60%` identity without upstream
+[Supplemental Table S1](#supplemental-table-s1-topology-discordances-6-of-1121-cdss)). Identical
+sequences match directly (`873/1,121`); remaining CDSs align at `≥ 60%` identity without upstream
 helix gain/loss, with per-segment consensus requiring a two-thirds majority across deduplicated PDB
 entries and papers ([`topology_vs_experiment.py`](../topology_vs_experiment.py),
 [`topology_vs_experiment.tsv`](../topology_vs_experiment.tsv)).
 
 | Placement | Members | With experimental evidence | Concordant | Discordant | Discordant, % (95% CI) | Wrong side | Site inside a helix |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| N after SP | 1,322 | 558 | 556 | 2 | 0.4 (0.1–1.3) | 2 | 0 |
+| N after SP | 1,315 | 551 | 549 | 2 | 0.4 (0.1–1.3) | 2 | 0 |
 | N at residue 1, multipass | 566 | 208 | 208 | 0 | 0.0 (0.0–1.8) | 0 | 0 |
 | N at residue 1, single-pass (type III) | 41 | 10 | 9 | 1 | 10.0 (1.8–40.4) | 1 | 0 |
 | C-terminal | 219 | 82 | 82 | 0 | 0.0 (0.0–4.5) | 0 | 0 |
-| Internal | 592 | 262 | 259 | 3 | 1.1 (0.4–3.3) | 0 | 3 |
-| **All** | **2,740** | **1,120** | **1,114** | **6** | **0.5 (0.2–1.2)** | **3** | **3** |
+| Internal | 599 | 270 | 267 | 3 | 1.1 (0.4–3.2) | 0 | 3 |
+| **All** | **2,740** | **1,121** | **1,115** | **6** | **0.5 (0.2–1.2)** | **3** | **3** |
 
 *(Note: because the 40.9% with experimental evidence are enriched for well-studied receptors used to
 train predictors, true error rates on the remaining 59.1% are likely modestly higher. Multi-item
@@ -1128,17 +1128,17 @@ or forms a spurious helix.
 ![Five L1 tag placement rules by membrane topology](figures/placement_rules_schematic.png)
 
 *Figure 8a. The five L1 tag-placement rules by membrane topology. Each CDS takes the first matching
-rule from DeepTMHMM v1 on its exact built sequence (plus 33 structural/experimental overrides).
+rule from DeepTMHMM v1 on its exact built sequence (plus 40 structural/experimental overrides).
 Teal box = 51-aa SpyTag003–ALFA cassette; dashed box = cleaved native signal peptide or murine Igκ
 leader. Drawn from live tables by [`plot_placement_rules_schematic.py`](plot_placement_rules_schematic.py).*
 
 | Placement | Topology rule | How the tag is built | Active CDSs (built / held) |
 |---|---|---|---:|
-| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,091`) or Igκ swap (`230`) | **1,322** (1,321 / 1) |
+| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,085`) or Igκ swap (`229`) | **1,315** (1,314 / 1) |
 | **2. Multipass, residue 1** | Extracellular N-terminus, no SP, > 1 TM helix | Cleaved murine Igκ leader + cassette (`565/566`; only `CRHR2` leader-free) | **566** (566 / 0) |
 | **3. Type III, residue 1** | Extracellular N-terminus, no SP, 1 TM helix | Cassette directly after Met1 (`34`), or behind Igκ (`7`) where topogenesis risk is flagged | **41** (41 / 0) |
 | **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Cassette at native C-terminus (`214`), or moved to stalk/pre-furin site (`3`) | **219** (217 / 2) |
-| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,066` arms) + C-terminal snorkel companions (`141`) | **592** (585 / 7) |
+| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,077` arms) + C-terminal snorkel companions (`142`) | **599** (593 / 6) |
 
 ![Tag placement per CDS by candidate set](figures/l1_tag_rungs.png)
 
@@ -1192,14 +1192,14 @@ That gives 157 GPI genes with 191 L1 CDSs.
 #### Topology overrides and proteolytic shedding
 
 Where structural biology or experimental topology contradicts DeepTMHMM v1, a recorded override in
-[`lane_overrides.tsv`](../lane_overrides.tsv) (**33** active overrides total) moves the CDS to the
+[`lane_overrides.tsv`](../lane_overrides.tsv) (**40** active overrides total) moves the CDS to the
 experimentally supported placement:
 
 | Override group | CDSs | Concrete examples and reason |
 |---|---|---|
 | Experimental/structural topology reversal | 5 | `MFSD2A` & `AQP12B` → internal (both termini cytoplasmic by cryo-EM/aquaporin fold); `SLC68A1` → C-terminal (`Q14CX5` C-out); `SLC41A2` → multipass residue 1 ([Sahni et al., 2007](https://pubmed.ncbi.nlm.nih.gov/16984228/)); `GLP2R` → N after SP with Igκ replacing cleaved 1–66 |
 | Signal-peptide correction | 5 | `OR11H6`, `TMEM63B`, `OR10G6` → multipass residue 1 (unsupported v1 SP call; cryo-EM or leader-free GPCR screen confirms intact N-tail); `ENTPD2` (human & cyno) → internal (predicted SP is TM1 signal anchor) |
-| Terminal-tag failure rescued by an internal loop | 23 | 21 N-after-SP CDSs (incl. `CDH3`, `EFNA1`, `LYPD6`, `PRND`, `MDGA2`) and 2 C-terminal CDSs (`VTCN1` human & cyno) moved to passing internal loop sites |
+| Terminal-tag failure or groove-obstruction rescued by an internal loop/stalk | 30 | 21 N-after-SP CDSs (incl. `CDH3`, `EFNA1`, `LYPD6`, `PRND`, `MDGA2`), 7 α3-containing MHC-I/`MR1` CDSs (`HLA-A`, `HLA-B`, `HLA-C` ×2, `HLA-E`, `HLA-G` canonical, `MR1`) moved from N-after-SP to 0-clash α3-to-TM stalk junctions to keep the peptide-binding groove clear, and 2 C-terminal CDSs (`VTCN1` human & cyno) |
 
 **Proteolytic shedding and furin processing.** Ectodomain shedding annotations are recorded across
 695 surfaceome genes (**527** active L1 genes / `658` CDSs in [`l1_tag_paths.tsv`](../l1_tag_paths.tsv)). For most shed receptors, there is no alternative membrane-anchored extracellular loop
@@ -1219,10 +1219,10 @@ SpyTag003's hydrophobic `VPHIVMV` core does not sit directly behind Met1 and tri
 signal-peptide cleavage (DeepTMHMM v1 called a false cleavage inside SpyTag003 on 12/62 trimmed
 type III constructs vs. 0/62 with `GGGGS`; [`TYPE3_NTERM.md`](../TYPE3_NTERM.md)).
 
-#### 1. N after the signal peptide (`1,322` CDSs on the placement: `1,321` built, `1` held)
+#### 1. N after the signal peptide (`1,315` CDSs on the placement: `1,314` built, `1` held)
 
-The decision table tracks **1,324** rows: **1,322** stay on this placement (`1,091` native SP +
-`230` Igκ swap + `1` held `EFNA1` isoform) and **2** (`ATRN`, `NRG2`) route to internal sites.
+The decision table tracks **1,317** rows: **1,315** stay on this placement (`1,085` native SP +
+`229` Igκ swap + `1` held `EFNA1` isoform) and **2** (`ATRN`, `NRG2`) route to internal sites.
 
 **Three-step site rule** (adapted from the signal-peptide GPCR screen of
 [Tedman et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42736269/);
@@ -1247,20 +1247,20 @@ at cleavage+1 keeps cleavage for 726 CDSs, the most
 disordered residue in the first 20 for 728, and the re-prediction-gated choice for 905.
 ([`nterm/nterm_build_options.json`](nterm/nterm_build_options.json)).
 
-Of the 1,324 CDSs decided here, 1,091 keep their own signal
-peptide, 230 have it replaced by the Igκ leader, 1 gets no N-terminal construct (`EFNA1` isoform)
+Of the 1,317 CDSs decided here, 1,085 keep their own signal
+peptide, 229 have it replaced by the Igκ leader, 1 gets no N-terminal construct (`EFNA1` isoform)
 and 2 route to internal sites (`ATRN`, `NRG2`; Figure 9 and worked examples in Figure 10):
 
-- **Native SP kept (`1,091`):** cleavage preserved before the fold (`511`), inside the fold at the
-  most disordered cleavage-keeping site (`331`), slightly shifted but still upstream (`43`),
-  ortholog/round-2 SignalP runs (`46` + `56`), past a UniProt propeptide (`49`), at the next
+- **Native SP kept (`1,085`):** cleavage preserved before the fold (`511`), inside the fold at the
+  most disordered cleavage-keeping site (`327`), slightly shifted but still upstream (`43`),
+  ortholog/round-2 SignalP runs (`46` + `55`), past a UniProt propeptide (`49`), at the next
   SignalP-passing site after an initial refold failure (`23`), or built and flagged when every
-  surviving native site fails refold (`32` native-SP failures out of `37` total N-after-SP refold
-  failures). Three ambiguous weak-SP calls (`TMEM81, MXRA8, IL1RAPL2`) and
+  surviving native site fails refold (`31` decided by fallback branch; `27` total N-after-SP
+  refold failures remain after matched `own_ref` scoring). Three ambiguous weak-SP calls (`TMEM81, MXRA8, IL1RAPL2`) and
   `KIAA0319` stay native and flagged.
-- **Swapped to Igκ leader (`230`):** native cleavage lost at every tagged site (`104` + `20`
+- **Swapped to Igκ leader (`229`):** native cleavage lost at every tagged site (`104` + `20`
   round-2 + `3` refold fallbacks = `127`), weak SignalP 6 cleavage probability `< 0.5` on either
-  the native or tagged sequence (`46`; [`nterm/weak_sp.py`](nterm/weak_sp.py)), or DeepTMHMM-only SP
+  the native or tagged sequence (`45`; [`nterm/weak_sp.py`](nterm/weak_sp.py)), or DeepTMHMM-only SP
   confirmed (`46`) or re-anchored (`11`) by UniProt/DeepTMHMM v2.
 
 ![Which signal peptide each CDS placed after it ends with](figures/signal_peptide_rule_simple.png)
@@ -1311,22 +1311,22 @@ cassette pushes N-tail length past the signal-anchor translocation window (`1`: 
 positive-inside flank-charge bias ≤ 1 (`3`: `TEX29` ×2, `TNFRSF17`), or an internal signal-like
 segment where tag-alone flips cytosolic (`2`: `KLB` ×2).
 
-#### Summary of Igκ leader usage (`802` CDSs)
+#### Summary of Igκ leader usage (`801` CDSs)
 
-Of the CDSs tagged after a signal peptide, 1,091 keep their own and
-230 have it replaced by the Igκ leader; at residue 1, 565 multipass and 7 type III CDSs
+Of the CDSs tagged after a signal peptide, 1,085 keep their own and
+229 have it replaced by the Igκ leader; at residue 1, 565 multipass and 7 type III CDSs
 carry the leader ahead of the tag. The murine Igκ leader is used only under these three named
-code rules and never otherwise, and 802 CDSs carry it:
+code rules and never otherwise, and 801 CDSs carry it:
 
 | Placement | Igκ | Without Igκ | Concrete rule (code) |
 |---|---:|---:|---|
-| N after SP | 230: [cleavage lost](igk_lists/nterm_igk_native_cleavage_lost.tsv), [weak SP](igk_lists/nterm_igk_weak_signal_peptide.tsv), [v1-only confirmed](igk_lists/nterm_igk_deeptmhmm_only_cleaved_sp_confirmed.tsv), [re-anchored](igk_lists/nterm_igk_deeptmhmm_only_unconfirmed.tsv) | [1,091 native](igk_lists/nterm_native.tsv) | [`nterm_decide.py`](nterm/nterm_decide.py): native cleavage lost at every tagged site (`127`), weak native or tagged SP `< 0.5` (`46`), or v1-only SP confirmed/re-anchored (`46` + `11`) |
+| N after SP | 229: [cleavage lost](igk_lists/nterm_igk_native_cleavage_lost.tsv), [weak SP](igk_lists/nterm_igk_weak_signal_peptide.tsv), [v1-only confirmed](igk_lists/nterm_igk_deeptmhmm_only_cleaved_sp_confirmed.tsv), [re-anchored](igk_lists/nterm_igk_deeptmhmm_only_unconfirmed.tsv) | [1,085 native](igk_lists/nterm_native.tsv) | [`nterm_decide.py`](nterm/nterm_decide.py): native cleavage lost at every tagged site (`127`), weak native or tagged SP `< 0.5` (`45`), or v1-only SP confirmed/re-anchored (`46` + `11`) |
 | Multipass, residue 1 | [565](igk_lists/multipass_igk_tag.tsv) | [1](igk_lists/multipass_tag_alone.tsv) | [`build_l1_multipass_arms.py`](../build_l1_multipass_arms.py): default Igκ on extracellular-N multipass (`504` GPCR + `61` non-GPCR); only `CRHR2` leader-free |
 | Type III, residue 1 | [7](igk_lists/type3_igk_tag.tsv) | [34 tag alone](igk_lists/type3_tag_alone.tsv) | [`build_l1_type3_arms.py`](../build_l1_type3_arms.py): Igκ only on flagged topogenesis risk (`IGSF5`, `PMEPA1`, `TEX29` ×2, `TNFRSF17`, `KLB` ×2); all 34 others carry tag alone |
 
 *(Lists generated by [`igk_leader_lists.py`](igk_leader_lists.py) → [`igk_lists/`](igk_lists/README.md);
 full SignalP details in [N-terminal placement brief](nterm/BRIEF.md). **Main N-terminal weak spots:**
-531 of 1,321 N-after-SP builds have cleavage-keeping sites only inside the predicted fold; 37 fail
+525 of 1,314 N-after-SP builds have cleavage-keeping sites only inside the predicted fold; 27 fail
 refold at every surviving site and are built flagged; SignalP evaluates engineered junctions it was
 not trained on; L1 has no within-gene ±Igκ control on the 565 multipass CDSs [three matched pairs
 are being piloted before ordering]; and the 572 residue-1 Igκ constructs were refolded as the mature
@@ -1347,19 +1347,19 @@ Edge cases are logged in [`l1_cterm_decisions.tsv`](../l1_cterm_decisions.tsv):
 | Weak C-out call (< 5-aa tail, v2 no TM/cyto/absent) | Kept on v1 unless another source places C-terminus inside with no C-out support: **2 isoforms held** (`SLC1A6` `l1-p3274`, `TSPAN6` `l1-p3320`) | 22 kept, 2 held |
 | Tagged refold fails | Stalk site if passing (`HPN`, `KLRF1`); otherwise kept at C-terminus (`BRICD5, CD209, CD70, MCEMP1, SCARA5, TNFSF18, EDA` ×2) or pre-furin (`ITM2B`) and flagged | 11 decided |
 
-Including the `141` C-terminal snorkel companions below, **355** ordered constructs terminate in
-the tag cassette (`214` C-terminal + `141` snorkel; the `3` stalk/pre-furin constructs `HPN`,
+Including the `142` C-terminal snorkel companions below, **356** ordered constructs terminate in
+the tag cassette (`214` C-terminal + `142` snorkel; the `3` stalk/pre-furin constructs `HPN`,
 `KLRF1`, `ITM2B` do not).
 
-### Internal loops and snorkels (`592` CDSs: `585` built, `7` held)
+### Internal loops and snorkels (`599` CDSs: `593` built, `6` held)
 
 When neither terminus is freely extracellular (typically even-TM multipass proteins with both ends
-cytoplasmic, plus `BST2` and the 23 terminal-fallback overrides), we insert the cassette into a
+cytoplasmic, plus `BST2` and the 30 terminal-fallback/MHC-I stalk overrides), we insert the cassette into a
 ranked extracellular loop ([section 8](#8-internal-site-ranking-refold-validation-and-build-status)).
 Because the ≥ 30-aa ectodomain gate is now enforced uniformly across all non-GPI tiers, every
 remaining internal CDS has a substantial extracellular region (minimum 89 aa among single/no-TM
-members, median 51 aa inter-TM loop). Of the **592** internal CDSs, **585** carry at least one
-built construct (**1,066** loop constructs + **141** snorkels = **1,207** constructs) and **7** are
+members, median 51 aa inter-TM loop). Of the **599** internal CDSs, **593** carry at least one
+built construct (**1,077** loop constructs + **142** snorkels = **1,219** constructs) and **6** are
 held.
 
 **Loop site rule.** An internal CDS is tagged at the highest-ranked extracellular junction that
@@ -1372,13 +1372,14 @@ act as a **hard ±2 veto** (catching `SLC1A3 @156`, `STEAP4 @234`, `XKR8 @40`, a
 clean site scores within 10%, else flagged — a hard partner veto would discard 17/176 working
 literature sites vs. 2/176 for ligand contacts).
 
-**How many constructs an internal CDS gets (1–3).** Comparing each CDS's best region ceiling
+**How many constructs an internal CDS gets (1–3; up to 4 with snorkel + backup).** Comparing each CDS's best region ceiling
 against the 143 published-tag regions (median 0.695, 25th percentile 0.557): **1 construct** if
 one region clears the median with no runner-up within 10%; **2** if a second region is within 10%;
 **3** if no region clears the median; and **2 loops + 1 snorkel** if every candidate loop falls
 below the 25th percentile (when the C-terminus is cytoplasmic and the snorkel passes refold).
-Multiple loop sites on one CDS are separated by another loop or ≥ 25 residues. Across the **585**
-built internal CDSs, **195** carry 1 construct, **158** carry 2, and **232** carry 3 (counting
+Multiple loop sites on one CDS are separated by another loop or ≥ 25 residues. Across the **593**
+built internal CDSs, **201** carry 1 construct, **159** carry 2, **232** carry 3, and **1** (`SLC2A1`,
+carrying a literature-validated EC1 backup arm alongside its snorkel) carries 4 (counting
 snorkels; [`l1_internal_arm_decisions.tsv`](../../tag-site-benchmarking/l1_internal_arm_decisions.tsv)).
 
 **Snorkels: companion constructs when loops are tight or buried.** For proteins whose extracellular
@@ -1388,9 +1389,9 @@ cytoplasmic C-terminus (Figure 11b; [Brown et al., 2013](https://pubmed.ncbi.nlm
 [`snorkel_design.py`](../../tag-site-benchmarking/snorkel_design.py)). Because a
 snorkel reports surface arrival rather than native loop accessibility, **a snorkel is never a CDS's
 only construct**: every snorkel pairs with at least one loop construct of the same CDS, and any CDS
-with no usable loop construct is held (`7` internal CDSs held; listed in
-[section 8](#where-every-cds-stands)). The order carries 141 snorkel constructs, 137 of which
-pass refold (`4` built flagged). Lengthening the first linker from 11 to 30 aa rescued 0 of 5
+with no usable loop construct is held (`6` internal CDSs held; listed in
+[section 8](#where-every-cds-stands)). The order carries 142 snorkel constructs, 140 of which
+pass refold (`2` built flagged). Lengthening the first linker from 11 to 30 aa rescued 0 of 5
 failing snorkels and broke both passing controls
 ([`snorkel_spacer_test.json`](../../tag-site-benchmarking/snorkel_spacer_test.json)),
 so the 11-aa linker stands.
@@ -1409,7 +1410,7 @@ remains unconfirmed by the membrane-side gate [built and flagged].)*
 
 ## 8. Internal-site ranking, refold validation, and build status
 
-When neither terminus can carry an extracellular tag (**592** CDSs, 96% multipass), we place the
+When neither terminus can carry an extracellular tag (**599** CDSs, 95% multipass), we place the
 cassette into an extracellular loop using structure-guided ranking (`v8_prodomino`, combining
 AlphaFold low pLDDT and [ProDomino](https://pubmed.ncbi.nlm.nih.gov/40759748/)) gated by a 3D
 membrane-plane check (TMDET) and ligand/disulfide/glycan vetoes. Three validation results govern how
@@ -1418,13 +1419,15 @@ we build and filter the final order:
 1. **Internal-site ranking recovers a literature-validated loop for ~74% of multipass proteins in
    top-3 picks** (`46%` on top-1 vs. `19%` random) on an audited 156-site gold standard, driven
    primarily by local flexibility (pLDDT) and solvent exposure.
-2. **Every built construct (`3,352 / 3,352`) is refolded with ColabFold, but binary AFDB pass/fail
+2. **Every built construct (`3,357 / 3,357`) is refolded with ColabFold, but binary AFDB pass/fail
    verdicts do not discriminate working from failing insertions** (AUROC `0.51–0.53`) and falsely
    penalize proteins ≤ 300 aa — so refold **flags rather than holds** constructs (except mechanistic
    epitope packing or cassette helices), while **matched untagged (`own_ref`) lDDT** (AUROC `0.69–0.78`)
-   and **tag–protein steric clashes (`< 2.5 Å`, 6.5× enrichment)** capture genuine risk.
-3. **Final build status:** **2,730 of 2,740** CDSs are built across **3,352 constructs** (`3,153`
-   pass refold [`94.1%`], `199` built and flagged, `0` pending, **`10` held**), with **100%
+   and **tag–protein steric clashes (`< 2.5 Å`, 6.5× enrichment)** capture genuine risk. Scoring all
+   `102` `afdb_drift_only` constructs against matched ColabFold `own_ref` models cleared `51/102` to
+   `PASS` (bringing clean constructs to `3,053/3,357` [`90.9%`]) and rescued `PANX1` back into L1.
+3. **Final build status:** **2,731 of 2,740** CDSs are built across **3,357 constructs** (`3,211`
+   pass refold [`95.7%`], `146` built and flagged, `0` pending, **`9` held**), with **100%
    residue-for-residue match** between every folded model and the recoded synthesis FASTA.
 
 ### Structure models
@@ -1452,11 +1455,12 @@ missing; [`library_manifest_l1.tsv`](../library_manifest_l1.tsv)).
 
 ### How L1 selects internal loop sites (and the 3D membrane-side gate)
 
-Of **592** CDSs on the internal placement (`537` genes; `95.8%` multipass), **585** are built
-(**`1,066` loop arms + `141` C-terminal snorkel companions = `1,207` constructs**) and **7** are
-held (`532` built genes; `1,038` built arms come from `v8_prodomino` [`955` loop + `83` snorkel],
-`168` retained from `v5` [`110` loop + `58` snorkel], and `1` from `v6`; `568` CDSs carry ≥ 1 `v8`
-arm).
+Of **599** CDSs on the internal placement (`543` genes; `94.7%` multipass), **593** are built
+(**`1,077` loop arms + `142` C-terminal snorkel companions = `1,219` constructs**) and **6** are
+held (`539` built genes; `1,039` built arms come from `v8_prodomino` [`955` loop + `84` snorkel],
+`168` retained from `v5` [`110` loop + `58` snorkel], `1` from `v6`, `7` α3-stalk MHC-I/`MR1`
+constructs, and `4` literature-validated backup arms [`CD9`, `SLC2A1`, `SLC15A1`, `ABCB1`]; `569`
+CDSs carry ≥ 1 `v8` arm).
 
 [`design_l1_internal_v8_prodomino.py`](../design_l1_internal_v8_prodomino.py) chooses loop sites in
 four deterministic steps:
@@ -1484,14 +1488,14 @@ four deterministic steps:
 3. **Hard biological vetoes & automated CI invariants.** Candidates are vetoed on flanking
    disulfide Cys (`0..+1`), split N-glycan sequons (`-1..0`), and deposited/homolog/literature
    ligand contacts (`n-2..n+3`; screened across all internal genes). Automated CI checks enforce
-   four invariants across all **1,066** built loop arms: (1) zero cytoplasmic or membrane-core arms,
+   four invariants across all **1,077** built loop arms: (1) zero cytoplasmic or membrane-core arms,
    (2) zero arms inside cleaved UniProt `PROPEP` propeptides, (3) ≥ 12 residues upstream of any GPI
    ω-site, and (4) ≥ 25 residues between same-loop arm pairs
    ([`membrane-side-gate/`](../membrane-side-gate/README.md); two edge cases are built and flagged:
    `ATRN @1038`, single-pass with no multipass slab, and `SLC44A1 @273`, 26.8 Å out with unconfirmed
    face).
 4. **Construct count & refold screen.** A 5-feature logistic rule assigns 1–3 loop arms plus a
-   C-terminal snorkel companion when loop confidence is low ([section 7](#internal-loops-and-snorkels-592-cdss-585-built-7-held)).
+   C-terminal snorkel companion when loop confidence is low ([section 7](#internal-loops-and-snorkels-599-cdss-593-built-6-held)).
    Every candidate site is refolded before building; refold failures are built and flagged, whereas
    mechanistic failures (epitope packed on a native domain, spurious cassette helix, or buried
    SpyTag003) are rejected.
@@ -1521,16 +1525,16 @@ in human canonical UniProt numbering ([`tag_site_ranker_confirmed.py`](../tag_si
   [IUPHAR](https://pubmed.ncbi.nlm.nih.gov/37897341/)). Literature-curated contacts are held out of
   training and act only as pick-time vetoes.
 
-| Protein class (DeepTMHMM v1 helices) | Benchmark proteins | Confirmed sites | Unlabeled residues | Hard negatives | L1 internal CDSs (`n = 592`) |
+| Protein class (DeepTMHMM v1 helices) | Benchmark proteins | Confirmed sites | Unlabeled residues | Hard negatives | L1 internal CDSs (`n = 599`) |
 |---|---:|---:|---:|---:|---:|
-| single-pass (1 TM) | 27 (25%) | 39 | 15,673 | 888 | 21 (3.5%) |
-| multipass, 2–6 TM | 38 (35%) | 48 | 4,426 | 352 | 297 (50.2%) |
-| multipass, 7+ TM | 37 (34%) | 56 | 6,701 | 579 | 270 (45.6%) |
+| single-pass (1 TM) | 27 (25%) | 39 | 15,673 | 888 | 28 (4.7%) |
+| multipass, 2–6 TM | 38 (35%) | 48 | 4,426 | 352 | 297 (49.6%) |
+| multipass, 7+ TM | 37 (34%) | 56 | 6,701 | 579 | 270 (45.1%) |
 | no TM helix (GPI and others) | 6 (6%) | 6 | 3,959 | 195 | 4 (0.7%) |
-| **All** | **108** | **149** | **30,759** | **2,014** | **592** |
+| **All** | **108** | **149** | **30,759** | **2,014** | **599** |
 
 Because single-pass proteins represent 25% of benchmark proteins (and half of unlabeled residues) but
-only **3.5%** of L1's internal CDSs (**96%** are multipass), we report every metric both unweighted
+only **4.7%** of L1's internal CDSs (**95%** are multipass), we report every metric both unweighted
 and **reweighted to L1's class mix**, evaluated under five-fold `GroupKFold` held out both **by
 gene** and **by HGNC gene family** (preventing close paralogs from straddling train/test folds).
 
@@ -1589,7 +1593,7 @@ gene; green squares: held out by HGNC gene family; gold diamonds: reweighted to 
 ![Top-3 hit rate by protein class](figures/tag_site_ranker_by_class.png)
 
 *Figure 13. Left: protein-class mix of the gold-standard benchmark (n = 108) vs. L1's internal CDSs
-(n = 592 in the current build; 609 in the benchmark snapshot). Middle and right: held-out top-3 and
+(n = 599 in the current build; 609 in the benchmark snapshot). Middle and right: held-out top-3 and
 top-1 hit rates by DeepTMHMM v1 helix class (95% bootstrap intervals; black bars mark random
 residues). Regenerated by [`tag_site_ranker_confirmed.py`](../tag_site_ranker_confirmed.py).*
 
@@ -1686,38 +1690,42 @@ medians; dashed lines: production thresholds). Right: pass rates overall (solid)
 - **Policy for v1 (and limits):** With only 9 observed literature failures (mostly shorter tags and
   zero terminal/snorkel controls), we do not hard-hold CDSs on binary AFDB refold verdicts; refold
   **flags rather than holds** (except mechanistic epitope burial or cassette helices on internal
-  sites). Steric clashes and `own_ref` lDDT guided targeted site upgrades across the internal panel
-  and are recorded as pre-registered continuous covariates to calibrate an empirical filter on the
-  **3,352-construct** v1 readout.
+  sites). Steric clashes and matched `own_ref` lDDT guided targeted pre-order upgrades — clearing
+  `51/102` `afdb_drift_only` constructs (including `30/37` proteins `> 270 aa`), rescuing `PANX1`
+  (`+3` 0-clash arms), swapping 2 high-clash sites (`SLCO4C1`, `SLC6A1`), and dropping 1 redundant
+  failing arm (`SLCO6A1 a2`) — and are recorded as pre-registered continuous covariates
+  ([`l1_order_refold_covariates.tsv`](l1_order_refold_covariates.tsv): `3,053` `clean` [`90.9%`],
+  `51` `afdb_drift_only` [`1.5%`], `253` `clash_or_burial_risk` [`7.5%`]) to calibrate an empirical
+  filter on the **3,357-construct** v1 readout.
 
 ### Where every CDS stands
 
 | Placement | CDSs | Built | Held | Refold of the built constructs |
 |---|---:|---:|---:|---|
-| N after SP | 1,322 | 1,321 | 1 | 1,284 pass; 37 fail (built and flagged) |
-| N at residue 1, multipass | 566 | 566 | 0 | 495 pass; 71 fail (built and flagged; [`multipass_refold_dispositions.tsv`](../multipass_refold_dispositions.tsv)) |
+| N after SP | 1,315 | 1,314 | 1 | 1,287 pass; 27 fail (built and flagged) |
+| N at residue 1, multipass | 566 | 566 | 0 | 502 pass; 64 fail (built and flagged; [`multipass_refold_dispositions.tsv`](../multipass_refold_dispositions.tsv)) |
 | N at residue 1, type III | 41 | 41 | 0 | 37 pass; 4 fail (built and flagged; [`type3_decisions.tsv`](../type3_decisions.tsv)) |
-| C-terminal | 219 | 217 | 2 | 217 constructs: 208 pass (206 C-terminal, 2 stalk), 9 fail (8 C-terminal, 1 `ITM2B` before furin); 0 pending |
-| internal | 592 | 585 | 7 | 1,066 loop + 141 snorkel = 1,207 constructs: 1,129 pass (992 loop + 137 snorkel), 78 fail (74 loop + 4 snorkel); no CDS's only construct is a snorkel |
-| **All with a tag path** | **2,740** | **2,730** | **10** | **3,352 constructs: 3,153 pass, 199 fail, 0 pending (94.1% pass); every failure is built and flagged** |
+| C-terminal | 219 | 217 | 2 | 217 constructs: 211 pass (209 C-terminal, 2 stalk), 6 fail (5 C-terminal, 1 `ITM2B` before furin); 0 pending |
+| internal | 599 | 593 | 6 | 1,077 loop + 142 snorkel = 1,219 constructs: 1,174 pass (1,034 loop + 140 snorkel), 45 fail (43 loop + 2 snorkel); no CDS's only construct is a snorkel |
+| **All with a tag path** | **2,740** | **2,731** | **9** | **3,357 constructs: 3,211 pass, 146 fail, 0 pending (95.7% pass); every failure is built and flagged** |
 
-Every built CDS is in the order of record (nothing has been ordered yet), and **10 CDSs are held**
+Every built CDS is in the order of record (nothing has been ordered yet), and **9 CDSs are held**
 with no built construct (down from 19 after enforcing the ≥ 30-aa ectodomain gate, which retired
-`CATSPERH`, `TMEM134`, `TMEM169`, `TMEM174`, `TMEM210` ×3, `TMEM222` isoform, and `TMEM238`):
+`CATSPERH`, `TMEM134`, `TMEM169`, `TMEM174`, `TMEM210` ×3, `TMEM222` isoform, and `TMEM238`, and
+rescuing `PANX1` via matched `own_ref` ColabFold scoring):
 
 | Placement | Held | CDSs | Reason |
 |---|---:|---|---|
 | N after SP | 1 | `EFNA1` (isoform `l1-p3238`) | both native-SP and Igκ N-terminal forms pack 13–14 epitope residues on the folded ephrin domain (`lDDT 0.776`) |
 | internal | 2 | `NRG2`, `P2RX5` | no usable loop site (ligand contact on `P2RX5`; ectodomain shed on `NRG2`); a snorkel is never a CDS's only construct |
-| internal | 1 | `PANX1` | best loop packs 8 epitope residues and snorkel fails refold |
 | internal | 1 | `SLC22A9` (isoform) | only designed site fails mechanistically (5 packed epitope residues) |
 | internal | 3 | `P2RX6`, `ENTPD2` (human & cyno) | every candidate site fails refold mechanistically (`ENTPD2` cyno held with human) |
 | C-terminal | 2 | `SLC1A6` (isoform), `TSPAN6` (isoform) | C-terminal orientation unconfirmed (DeepTMHMM v2 or UniProt places C-terminus cytoplasmic with no independent C-out support) |
 
 Every count is verified in CI by [`l1_consistency.py`](../l1_consistency.py) (0 mismatches), and
-[`fold_order_check.py`](fold_order_check.py) translates each of the 3,352 constructs from the
+[`fold_order_check.py`](fold_order_check.py) translates each of the 3,357 constructs from the
 recoded order FASTA to confirm **100% residue-for-residue fold-to-order match** (**0 pending**;
-All 3,352 folded constructs match residue for residue, 572 of them as the mature chain after the
+All 3,357 folded constructs match residue for residue, 572 of them as the mature chain after the
 20-residue Igκ leader; [`fold_order_check.tsv`](../fold_order_check.tsv)).
 
 ## 9. Domestication, linker encoding and synthesis compliance
@@ -1737,10 +1745,10 @@ spanning 10 inserts), and **13** early (`≤ 60 nt`) internal ATGs. Rather than 
 hazardous motifs in place, [`synthesis_compliance.py`](../synthesis_compliance.py) swaps all
 **18** fixable motif codons (all `4/4` poly(A) inserts, all `10/10` 6-mer splice-donor inserts,
 and `4` fixable early-ATG inserts: `EPHA10`, `HTR1B`, `KCNE3` ×2) to common synonymous human
-codons (`≥ 24%` usage), and [`seqtools.domesticate()`](../../../../src/deliverome_analysis/cloning/seqtools.py)
+codons (`≥ 24%` usage), and [`seqtools.domesticate()`](../../../../src/deliverome_analysis/cloning/seqtools/__init__.py)
 is now hardened to avoid creating `AATAAA`, `ATTAAA`, or `GT[AG]AGT` at source. As a result,
 **0** domestication- or recoding-introduced poly(A) signals and **0** 6-mer `GT[AG]AGT` splice
-donors remain anywhere in the 3,352 ordered inserts (the remaining 44 5-mer-only `GT[AG]AG[ACG]`
+donors remain anywhere in the 3,357 ordered inserts (the remaining 44 5-mer-only `GT[AG]AG[ACG]`
 motifs lack the consensus +6 `T`, and the remaining internal out-of-frame ATGs sit downstream of a
 strong Kozak start where elongating ribosomes read through them normally, just as in native human
 ORFs).
@@ -1752,7 +1760,7 @@ our first untagged draft as a stringent local benchmark (`2,290` Low, `316` Medi
 `CLEC4M`). Local rules in [`synthesis_compliance.py`](../synthesis_compliance.py) reproduce all 25
 refusals and screen every tagged insert in the final order:
 
-- **Before recoding (3,352 inserts):** `2,407` Low, `722` Medium, `179` High, `44` Not Accepted.
+- **Before recoding (3,357 inserts):** `2,410` Low, `724` Medium, `179` High, `44` Not Accepted.
 - **Minimal-edit policy:** Because `Low` and `Medium` inserts are already manufacturable without
   special handling, **native codons are kept untouched on all Low and Medium inserts** except for
   the `17` (`13` Low + `4` Medium) inserts receiving a single synonymous domestication motif swap
@@ -1763,7 +1771,7 @@ refusals and screen every tagged insert in the final order:
 - **After recoding:** **223 inserts total (`206` High/Not-Accepted + `17` Low/Medium motif swaps;
   798 codons across 181 CDSs** — `528` high-GC, `239` direct-repeat, `13` Tn5-ME, plus the `18`
   motif-cleanup codons above; [`synthesis_recodes.tsv`](../synthesis_recodes.tsv)) change, yielding
-  **`2,420` Low, `908` Medium, `24` High, and `0` Not Accepted**
+  **`2,423` Low, `910` Medium, `24` High, and `0` Not Accepted**
   ([`synthesis_compliance.tsv`](../synthesis_compliance.tsv)).
 - **Why 24 High inserts remain:** Only `Not Accepted` is order-blocking (`0` remain). All 24
   remaining `High` inserts have a 90–98% GC 50-bp window strictly inside protected native
@@ -1786,10 +1794,10 @@ refusals and screen every tagged insert in the final order:
 
 **Linker and snorkel diversification.** As modeled in
 [section 3](#3-barcode-swapping-in-the-pool), every construct's four `GGGGS` linkers are
-synonymously diversified so all **3,352 cassettes are unique** (checked in CI by
+synonymously diversified so all **3,357 cassettes are unique** (checked in CI by
 [`l1_pool_qc.py`](../l1_pool_qc.py); terminal 15-nt blocks unique across C-terminal and snorkel
 constructs, dropping worst-partner C-terminal tracts to the 56-nt floor), while SpyTag003 (48 nt)
-and P-ALFA-P (45 nt) retain validated `p003` codons. Each of the 141 snorkel constructs also
+and P-ALFA-P (45 nt) retain validated `p003` codons. Each of the 142 snorkel constructs also
 carries its own diversified 55-aa module DNA ([`diversify_snorkel_modules.py`](../diversify_snorkel_modules.py);
 pairs share ≤ 29 nt). All **245** CDSs exceeding our 100-nt shared-tract gate arise from native 3′
 ORF homology (same-gene isoform/ortholog pairs and paralogs, including `OR9G1/OR9G9` at
@@ -1802,8 +1810,8 @@ recoded.
 buffer (10 mM Tris, 0.1 mM EDTA, pH 8.0) at a target concentration of **100 ng/µL**, stored at
 −80 °C in 96-well low-binding plates (V-bottom vs. skirted PCR plate open before ordering) and
 sorted shortest-first by synthesized insert length so each plate holds similar-length inserts
-([`l1_order_plan.tsv`](l1_order_plan.tsv)). The **2,730** built CDSs fill **35** plates with
-their **3,352** constructs (plate 35 holds 88); the 10 held CDSs are not ordered.
+([`l1_order_plan.tsv`](l1_order_plan.tsv)). The **2,731** built CDSs fill **35** plates with
+their **3,357** constructs (plate 35 holds 93); the 9 held CDSs are not ordered.
 
 Total DNA ordered per construct depends on the chosen synthesis vendor's prep tiers: **`4 µg`**
 (`3 µg` assumed delivered = 30 µL at 100 ng/µL: two 5-µL pooling plates + one 20-µL stock plate)
@@ -1820,8 +1828,8 @@ single construct requires at most **`8.8 µg`** ordered (`6.6 µg` delivered):
   `+6 µg` for `> 4.9 kb`) covers every long construct cleanly with minimal ordering overhead.
 
 Delivered concentration scales total master-pool mass proportionally without changing relative
-pooling weights (at 3.5×/kb: **236.9 µg** per pool at 100 ng/µL, **177.7 µg** at 75 ng/µL,
-**118.4 µg** at 50 ng/µL).
+pooling weights (at 3.5×/kb: **237.3 µg** per pool at 100 ng/µL, **178 µg** at 75 ng/µL,
+**118.7 µg** at 50 ng/µL).
 
 **Length-weighted pooling strategy (direct `100 ng/µL`, `2 µL`/well subplate pooling).** Because
 longer lentiviral genomes package at lower functional titer (~2×/kb in
@@ -1849,20 +1857,20 @@ per-well cherry-picking while keeping total library-wide skew tightly bounded:
 | Strategy (at `100 ng/µL`, `2 µL`/well; evaluated at `3.5×/kb`) | Subpool tubes | Worst construct vs. ideal | **Total library skew (max / min)** | 95% of constructs within | Master-pool transfer range (tubes `< 2 µL` needing 1:10 dil.) |
 |---|---:|---:|---:|---:|---|
 | No length weighting (equimolar) | 35 | ~100× | **495×** (molar) | — | uniform |
-| **1 pool / plate** (all 35 plates) | 35 | 1.95× (plate 35) | **3.80×** | 1.20× | 3.6–1,045 µL (`0` tubes `< 2 µL`) |
-| **2 subpools / plate** *(recommended)* | 70 | 1.64× (plate 35) | **2.71×** | 1.08× | 1.7–620 µL (`1` tube `< 2 µL`; `0` at ≤2.5×/kb) |
-| **4 subpools / plate** | 140 | 1.46× (plate 35) | **2.12×** | 1.04× | 0.8–350 µL (`27` tubes `< 2 µL`; `0` at ≤2.5×/kb) |
+| **1 pool / plate** (all 35 plates) | 35 | 2.05× (plate 35) | **4.20×** | 1.19× | 3.6–1,050 µL (`0` tubes `< 2 µL`) |
+| **2 subpools / plate** *(recommended)* | 70 | 1.66× (plate 35) | **2.75×** | 1.09× | 1.7–657 µL (`1` tube `< 2 µL`; `0` at ≤2.5×/kb) |
+| **4 subpools / plate** | 140 | 1.46× (plate 35) | **2.12×** | 1.04× | 0.8–382 µL (`27` tubes `< 2 µL`; `0` at ≤2.5×/kb) |
 
 At `2.0×/kb` or `2.5×/kb`, `2 subpools/plate` drops total library max/min skew to
-**`1.78×`–`2.10×`** (95% of constructs within **`1.05×`–`1.06×`**) with **0** tubes below 2 µL.
+**`1.80×`–`2.13×`** (95% of constructs within **`1.05×`–`1.06×`**) with **0** tubes below 2 µL.
 Taking `2 µL`/well covers plates 1–32 directly; plates 33–35 (the longest 3 plates) contribute
 slightly larger uniform well volumes matching the high-mass tail. Thus **`2 subpools/plate` (70 tubes)**
-hits the sweet spot — keeping 95% of constructs within **`1.08×`** of ideal with just one extra
+hits the sweet spot — keeping 95% of constructs within **`1.09×`** of ideal with just one extra
 multichannel pass per plate — and `4 subpools/plate` pushes 95% within **`1.04×`** if desired.
 
 ![Expected library skew and subplate pooling discretization error](figures/l1_pooling_volume_by_length.png)
 
-*Figure 17. (A) Expected representation vs. ideal across insert length (`n = 3,352` constructs)
+*Figure 17. (A) Expected representation vs. ideal across insert length (`n = 3,357` constructs)
 comparing equimolar pooling under a 3.5×/kb titer drop (crimson, 495× span), guessing 3.5×/kb if
 the true slope is 2.0×/kb (amber dashed, 16× overcorrection — showing why pre-pooling slope
 calibration matters), and calibrated 2-subpool/plate pooling (teal).
@@ -1907,8 +1915,8 @@ our public R2 bucket (`https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev/<buck
 the full pinned reviewer bundle is published as the
 [latest GitHub release](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/latest).
 
-**Order of record (`2026-11-25-pre-freeze-e`).** **3,352** constructs across **2,730** built CDSs
-(`10` held) in one synthesis-recoded FASTA (`l1_order_inserts_recoded.fasta`), verified end-to-end
+**Order of record (`2026-11-30-pre-freeze-f`).** **3,357** constructs across **2,731** built CDSs
+(`9` held) in one synthesis-recoded FASTA (`l1_order_inserts_recoded.fasta`), verified end-to-end
 by offline CI ([`run_review.py`](run_review.py), [`order_plan.py`](order_plan.py),
 [`fold_order_check.py`](fold_order_check.py), [`l1_consistency.py`](../l1_consistency.py),
 [`synthesis_compliance.py`](../synthesis_compliance.py) `--check`, and biological-invariant tests).
@@ -1921,7 +1929,7 @@ table without changing the set of genes, forms, or summaries. Because every down
 pick, CDS sequence, tag site, and recoded insert is SHA-256-pinned and 100% deterministic, **this
 affects zero ordered constructs and does not need to be rerun before ordering**.
 
-### Supplemental Table S1: Topology discordances (6 of 1,120 CDSs)
+### Supplemental Table S1: Topology discordances (6 of 1,121 CDSs)
 
 | Gene | Placement | DeepTMHMM v1 says | Experiment says | Evidence | Disposition |
 |---|---|---|---|---|---|

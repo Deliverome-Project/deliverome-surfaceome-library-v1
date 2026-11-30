@@ -1,27 +1,28 @@
 {
   "tranche": "l1",
   "rung": "internal",
-  "members_on_rung": 592,
-  "members_with_an_arm": 585,
-  "arms": 1066,
+  "members_on_rung": 599,
+  "members_with_an_arm": 593,
+  "arms": 1077,
   "arm_decisions": "l1_internal_arm_decisions.tsv",
   "members_by_arm_count": {
-    "1": 215,
-    "2": 259,
-    "3": 111
+    "1": 221,
+    "2": 260,
+    "3": 112
   },
   "arms_by_decision": {
     "hold_no_passing_arm": 5,
-    "internal_loop": 1024,
+    "internal_loop": 1032,
     "internal_loop_orientation_unconfirmed": 1,
-    "snorkel": 36
+    "internal_loop_v8_ownref_rescued": 2,
+    "snorkel": 37
   },
   "arms_by_confidence": {
-    "": 1066
+    "": 1077
   },
   "arms_by_refold_verdict": {
-    "fail": 74,
-    "pass": 992
+    "fail": 43,
+    "pass": 1034
   },
   "decided_no_arm_here": [
     {
@@ -47,12 +48,6 @@
       "gene_symbol": "P2RX6",
       "decision": "hold_no_passing_arm",
       "reason": "v5 rank-1 eligible junction under membrane-side mask r4; v8 (2026-11-22): every built loop site failed refold mechanistically (epitope packed on the native domain); a snorkel cannot be the only construct: held"
-    },
-    {
-      "design_id": "l1-p1567",
-      "gene_symbol": "PANX1",
-      "decision": "hold_no_passing_arm",
-      "reason": "the snorkel arm fails refold (native-region lDDT 0.843 < 0.85), and no internal site is left: every designed internal site fails refold (after 92: native-region lDDT 0.835 < 0.85; lDDT within 15 of the site 0.656 < 0.7; 8 epitope residues confidently packed on the native domain; alternatives: 241, 62), so a snorkel (Brown et al. 2013, PMID 24023844) displays the tag without opening a loop; v1 C-terminus 'I', 2 K/R after the last TM, face confirmed by the membrane-side gate (r8 usable). Held with no arm"
     },
     {
       "design_id": "l1-p2987",

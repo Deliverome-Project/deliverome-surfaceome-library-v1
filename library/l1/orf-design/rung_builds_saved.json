@@ -1,5 +1,22 @@
 {
   "bundles": {
+    "88c509250e90f1faea9f81d2bd7043bcabe0eaa6": {
+      "made": "order of record 2026-11-30-pre-freeze-f (7 MHC-I/MR1 alpha3-stalks, PANX1 rescue, 2 clash swaps, SLCO6A1 a2 drop, 4 backup arms, own_ref rescoring)",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/88c50925/rung_builds.tar",
+      "sha256": "6ddc9715e9bf89b8350a07a90ba981b0e34d9c1f3a0ee726a1241584a38de856",
+      "files": {
+        "constructs_l1_cterm.fasta": "4d42044d82951a06cadcf90a66663c53b25af31afab1643729f8d2074802e510",
+        "constructs_l1_cterm.tsv": "5f673331f3435be3463e685cfabe623d8c2d4a51e08951f2ae9c21453b5b132a",
+        "constructs_l1_internal.fasta": "dd6cff8f6ea6b9150da68221c942aa493fafcfeb90ea8f869eaa65eef201e10f",
+        "constructs_l1_internal.tsv": "8308f7968eed1d19af66e67824549b558168e928ba4c08cb771b41c6d3ac6b36",
+        "constructs_l1_multipass.fasta": "a92e291588fcc6292c5f5961e6ee9ba7f728781e1bd65589c829994874ce413e",
+        "constructs_l1_multipass.tsv": "2adabfb67c02fd92880df9383e1610619f6a6ad3d16f345b5433cd98b8e9f31d",
+        "constructs_l1_nterm.fasta": "f0de176cbc0dba9cb7588ba50c4c9166f1bd98f801fe31c3cb740df91f03c5d2",
+        "constructs_l1_nterm.tsv": "6e5b8f75b702862cff62824edf430990f43ad913fee9c9394b393e6734dcc1c3",
+        "constructs_l1_type3.fasta": "c3c20e57270032971ecc1290b56a30c9c2cb3956e8508d934ceb0d6e644e828a",
+        "constructs_l1_type3.tsv": "7b55bd84947cf2278883323611d78f7d0f88bcb7ce6afee8ad62968a378c9b22"
+      }
+    },
     "4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2": {
       "made": "order of record 2026-11-25-pre-freeze-e (built from pre-freeze-d rung arms)",
       "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/4422a9c4/rung_builds.tar",

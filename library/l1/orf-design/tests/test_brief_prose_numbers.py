@@ -27,7 +27,7 @@ NUMBERS = json.loads((RP / "brief_numbers.json").read_text())
 CLAIMS = [
     # section 7 placements
     (
-        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,091`) or Igκ swap (`230`) | **{}** (1,321 / 1) |",
+        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,085`) or Igκ swap (`229`) | **{}** (1,314 / 1) |",
         ["tag_paths.placement.N after SP"],
     ),
     (
@@ -35,7 +35,7 @@ CLAIMS = [
         ["tag_paths.placement.C-terminal"],
     ),
     (
-        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,066` arms) + C-terminal snorkel companions (`141`) | **{}** (585 / 7) |",
+        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,077` arms) + C-terminal snorkel companions (`142`) | **{}** (593 / 6) |",
         ["tag_paths.placement.internal"],
     ),
     (
@@ -260,7 +260,7 @@ CLAIMS = [
     ),
     # section 11 reproducibility order count
     (
-        "**Order of record (`2026-11-25-pre-freeze-e`).** **{}** constructs across **2,730** built CDSs",
+        "**Order of record (`2026-11-30-pre-freeze-f`).** **{}** constructs across **2,731** built CDSs",
         ["order_plan.inserts"],
     ),
 ]

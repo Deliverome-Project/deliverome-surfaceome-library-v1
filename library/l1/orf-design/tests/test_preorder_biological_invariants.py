@@ -90,7 +90,7 @@ def _built_internal_loop_arms() -> list[dict[str, str]]:
     return [
         row
         for row in _read_tsv(DECISIONS_TSV)
-        if row["decision"] == "build" and row["arm_role"].startswith("loop")
+        if row["decision"] == "build" and row["arm_kind"] == "loop"
     ]
 
 
