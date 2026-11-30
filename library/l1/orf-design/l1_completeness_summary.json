@@ -10,11 +10,11 @@
    "held": 2
   },
   "N after SP": {
-   "built": 1314,
+   "built": 1315,
    "held": 1
   },
   "N at residue 1, multipass": {
-   "built": 566
+   "built": 565
   },
   "N at residue 1, single-pass (type III)": {
    "built": 41
@@ -44,6 +44,7 @@
    "fail: 8 epitope residues confidently packed on the native domain": 3,
    "fail: 9 epitope residues confidently packed on the native domain": 2,
    "fail: SpyTag003 buried (RSA 0.175); 10 epitope residues confidently packed on the native domain": 1,
+   "fail: SpyTag003 buried (RSA 0.195)": 1,
    "fail: lDDT within 15 of the site 0.634 < 0.7": 1,
    "fail: lDDT within 15 of the site 0.644 < 0.7": 1,
    "fail: lDDT within 15 of the site 0.698 < 0.7": 1,
@@ -59,12 +60,12 @@
    "pass": 1278
   },
   "N at residue 1, multipass": {
-   "fail (kept as built)": 71,
+   "fail (kept as built)": 70,
    "pass": 495
   },
   "N at residue 1, single-pass (type III)": {
-   "fail": 4,
-   "pass": 37
+   "fail": 2,
+   "pass": 39
   },
   "internal": {
    "fail": 43,

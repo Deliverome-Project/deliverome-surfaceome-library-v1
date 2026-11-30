@@ -95,9 +95,9 @@ FEATURES = HERE / "type3_nterm_features.tsv"
 #: keeps its design; one that is would change the design here.
 REFOLD_DISPOSITIONS = {
     pid: ("keep design",
-          "refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-11). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure. KCNE3 is a pilot pair, which tests display directly",
-          "Igk + tag: rejected, the cassette follows Met1 in both designs so the leader does not change the tag's local conformation")
-    for pid in ("l1-p1002", "l1-p3087", "l1-p1003", "l1-p2053")  # KCNE3 human, mouse; KCNE4; SMAGP
+          "refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-12). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure",
+          "tag alone: rejected, the pre-freeze-g Igk leader update resolves unassisted Type III translocation risk while KCNE3 (human/mouse) and SMAGP now pass refold cleanly")
+    for pid in ("l1-p1002", "l1-p3087", "l1-p1003", "l1-p1004", "l1-p2053")  # KCNE3 human/mouse; KCNE4; KCNE5; SMAGP
 }  # fmt: skip
 REFOLD_DISPOSITIONS["l1-p0906"] = (
     "keep design",
@@ -210,6 +210,12 @@ LATE = {
 }  # fmt: skip
 
 
+TYPE3_IGK_PRE_FREEZE_G_DECIDED = (
+    "Becca Carlson, 2026-11-30 (pre-freeze-g: Igk + tag for all non-dual-topology Type III arms "
+    "after K562 pilot showed strong Igk rescue on Type III; only dual-topology MRAP/MRAP2 remain tag alone)"
+)
+
+
 def design_for(row: dict) -> tuple[str, str, str]:
     """(design, decided_by, reason) for one member of the rung."""
     # Decisions are keyed by design_id, which survives member renumbering (candidate_id is
@@ -217,12 +223,30 @@ def design_for(row: dict) -> tuple[str, str, str]:
     cid, sub = row["design_id"], row["subgroup"]
     if cid in REVIEW:
         design, reason = REVIEW[cid]
+        if design == "tag_alone" and sub != "dual_topology":
+            return (
+                "igk_tag",
+                TYPE3_IGK_PRE_FREEZE_G_DECIDED,
+                f"moved from tag_alone to igk_tag (pre-freeze-g): {reason}; SignalP 6 SP@20 >= 0.98 and DeepTMHMM v1 SP=20/cassette=O",
+            )
         return design, REVIEW_DECIDED, reason
     if cid in DELEGATED:
         design, reason, _alt = DELEGATED[cid]
+        if design == "tag_alone" and sub != "dual_topology":
+            return (
+                "igk_tag",
+                TYPE3_IGK_PRE_FREEZE_G_DECIDED,
+                f"moved from tag_alone to igk_tag (pre-freeze-g): {reason}; SignalP 6 SP@20 >= 0.98 and DeepTMHMM v1 SP=20/cassette=O",
+            )
         return design, DELEGATED_DECIDED, reason
     if cid in LATE:
         design, reason = LATE[cid]
+        if design == "tag_alone" and sub != "dual_topology":
+            return (
+                "igk_tag",
+                TYPE3_IGK_PRE_FREEZE_G_DECIDED,
+                f"moved from tag_alone to igk_tag (pre-freeze-g): {reason}; SignalP 6 SP@20 >= 0.98 and DeepTMHMM v1 SP=20/cassette=O",
+            )
         return design, LATE_DECIDED, reason
     if cid in GPI_REDRAW:
         return "held", GPI_REDRAW_DECIDED, GPI_REDRAW[cid]
@@ -252,8 +276,18 @@ def design_for(row: dict) -> tuple[str, str, str]:
         return ("igk_tag", B_DECIDED,
                 f"flank-charge difference {row['delta_charge_native']} <= {WEAK_DELTA}: weak "
                 "positive-inside drive for N-out")  # fmt: skip
-    if sub in {"mid_tail", "long_tail", "dual_topology"}:
-        return "tag_alone", B_DECIDED, f"genuine type III ({sub}) with no identified risk"
+    if sub == "dual_topology":
+        return (
+            "tag_alone",
+            TYPE3_IGK_PRE_FREEZE_G_DECIDED,
+            "obligate antiparallel dual-topology dimer (MRAP/MRAP2): kept leader-free so a cleavable leader does not lock one orientation",
+        )
+    if sub in {"mid_tail", "long_tail"}:
+        return (
+            "igk_tag",
+            TYPE3_IGK_PRE_FREEZE_G_DECIDED,
+            f"type III ({sub}) moved to Igk + tag (pre-freeze-g): K562 pilot showed strong Igk rescue on Type III; SignalP 6 SP@20 >= 0.98 and DeepTMHMM v1 SP=20/cassette=O",
+        )
     raise ValueError(f"{cid}: unhandled subgroup {sub}")
 
 

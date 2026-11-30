@@ -564,7 +564,7 @@ l1-p0471	l1-p0471	CRB1	N after SP	N after SP	46	out	none	no_evidence	segment 28-
 l1-p0472	l1-p0472	CRB2	N after SP	N after SP	36	out	out	concordant	segment 29-1224; items out:1		topdb:CRUM2_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:29671580
 l1-p0473	l1-p0473	CRB3	N after SP	N after SP	47	out	out	concordant	segment 27-55; items out:1		topdb:CRUM3_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:12527193
 l1-p0474	l1-p0474	CRHR1	N after SP	N after SP	28	out	out	concordant	segment 24-113; items out:4		uniprot:P34998(exact;experimental)	PDB:6P9X; PDB:6PB0; PubMed:32004469; PubMed:32004470
-l1-p0475	l1-p0475	CRHR2	N at residue 1, multipass	residue 1	1	out	out	concordant	segment 1-113; items out:5		topdb:CRFR2_HUMAN(exact;topdb:Structure/PDBTM); uniprot:Q13324(exact;experimental)	PDB:6PB1; PDB:7TRY; PDB:7TS0; PubMed:32004470; PubMed:36335102
+l1-p0475	l1-p0475	CRHR2	N after SP	N after SP	20	out	out	concordant	segment 1-113; items out:5		topdb:CRFR2_HUMAN(exact;topdb:Structure/PDBTM); uniprot:Q13324(exact;experimental)	PDB:6PB1; PDB:7TRY; PDB:7TS0; PubMed:32004470; PubMed:36335102
 l1-p0476	l1-p0476	CRIM1	N after SP	N after SP	36	out	none	no_evidence	segment 35-939			
 l1-p0477	l1-p0477	CRIPTO	N after SP	N after SP	47	out	none	no_evidence	segment 31-188			
 l1-p0478	l1-p0478	CRLF2	N after SP	N after SP	26	out	out	concordant	segment 23-231; items out:2		topdb:CRLF2_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:28368013; PubMed:36420884

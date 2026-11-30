@@ -670,7 +670,7 @@ constructs_l1_nterm	#254	l1-p0256	l1-p0256	CD14	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1054	l1-p1054	KIR2DL5A	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0302	l1-p0302	CD46	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1739	l1-p1739	RNF215	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0250	l1-p0250	CCR7	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0250	l1-p0250	CCR7	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0942	l1-p0942	IL3RA	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2143	l1-p2143	TIMD4	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0916	l1-p0916	IL13RA2	N after SP	ok	ok	folded	pass		
@@ -709,7 +709,7 @@ constructs_l1_nterm	#254	l1-p2413	l1-p2413	CD46	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p0481	l1-p0481	CSF2RA	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0692	l1-p0692	GFRA3	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2068	l1-p2068	SPN	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0806	l1-p0806	GPRC5B	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0806	l1-p0806	GPRC5B	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0094	l1-p0094	AGER	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0227	l1-p0227	CADM2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2968	l1-p2968	PVR	N after SP	ok	ok (igk: native tail intact)	folded	pass		
@@ -758,7 +758,7 @@ constructs_l1_nterm	#254	l1-p1345	l1-p1345	OMG	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1774	l1-p1774	SCTR	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2225	l1-p2225	TNFRSF10B	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2592	l1-p2592	OMG	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0807	l1-p0807	GPRC5C	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0807	l1-p0807	GPRC5C	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1750	l1-p1750	RTN4RL1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0542	l1-p0542	EDNRB	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1269	l1-p1269	MXRA8	N after SP	ok	ok	folded	pass		
@@ -1152,7 +1152,7 @@ constructs_l1_nterm	#254	l1-p0974	l1-p0974	ITGB7	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1599	l1-p1599	PCDHB13	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1600	l1-p1600	PCDHB14	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1603	l1-p1603	PCDHB2	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p2029	l1-p2029	SLC9A4	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p2029	l1-p2029	SLC9A4	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0352	l1-p0352	CDH8	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0972	l1-p0972	ITGB5	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2998	l1-p2998	ITGB5	N after SP	ok	ok	folded	pass		
@@ -1199,7 +1199,7 @@ constructs_l1_nterm	#254	l1-p0339	l1-p0339	CDH17	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p0346	l1-p0346	CDH26	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3104	l1-p3104	SLC39A10	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1681	l1-p1681	PROM2	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p2028	l1-p2028	SLC9A3	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p2028	l1-p2028	SLC9A3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2500	l1-p2500	SEMA4C	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0065	l1-p0065	ADGRE5	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1294	l1-p1294	NLGN2	N after SP	ok	ok	folded	pass		
@@ -1281,7 +1281,7 @@ constructs_l1_nterm	#254	l1-p0946	l1-p0946	IL6ST	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p0386	l1-p0386	CLCA4	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0818	l1-p0818	GRIK3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2024	l1-p2024	SLC8A2	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p2025	l1-p2025	SLC8A3	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p2025	l1-p2025	SLC8A3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1326	l1-p1326	NRP1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1625	l1-p1625	PCDHGB4	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1626	l1-p1626	PCDHGB5	N after SP	ok	ok	folded	pass		
@@ -1344,13 +1344,13 @@ constructs_l1_nterm	#254	l1-p1129	l1-p1129	LRP8	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1594	l1-p1594	PCDHAC1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0036	l1-p0036	ADAM22	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1086	l1-p1086	LGR6	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p2514	l1-p2514	SLC8A1	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p2514	l1-p2514	SLC8A1	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2425	l1-p2425	CSF1R	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1725	l1-p1725	RECK	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0480	l1-p0480	CSF1R	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2460	l1-p2460	KIT	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1566	l1-p1566	PAM	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p2023	l1-p2023	SLC8A1	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p2023	l1-p2023	SLC8A1	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2480	l1-p2480	PCDH8	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0572	l1-p0572	EPHA1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0574	l1-p0574	EPHA2	N after SP	ok	ok	folded	pass		
@@ -1622,7 +1622,7 @@ constructs_l1_nterm	#254	l1-p3260	l1-p3260	NT5E	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p3261	l1-p3261	NTM	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3264	l1-p3264	PRSS41	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3267	l1-p3267	SEMA7A	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p3284	l1-p3284	SLC8A3	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p3284	l1-p3284	SLC8A3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p3290	l1-p3290	TMIGD2	N after SP	ok	ok	folded	fail	N after SP rule: built_and_flagged_refold_flag_never_hold	
 constructs_l1_nterm	#254	l1-p3296	l1-p3296	FLT4	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3297	l1-p3297	TMEM67	N after SP	ok	ok	folded	pass		
@@ -1653,7 +1653,7 @@ constructs_l1_nterm	#254	l1-p1714	l1-p1714	PTPRM	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p0076	l1-p0076	ADGRL3	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0058	l1-p0058	ADGRB2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3309	l1-p3309	RNF150	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p3310	l1-p3310	SIGLEC16	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p3310	l1-p3310	SIGLEC16	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p3312	l1-p3312	EFNA3	N after SP	ok	ok	folded (same protein folded as l1-p3117)	pass		
 constructs_l1_nterm	#254	l1-p3313	l1-p3313	UMOD	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3321	l1-p3321	ADGRE5	N after SP	ok	ok	folded	pass		
@@ -1661,7 +1661,7 @@ constructs_l1_nterm	#254	l1-p3323	l1-p3323	APP	N after SP	ok	ok	folded	fail	N af
 constructs_l1_nterm	#254	l1-p3324	l1-p3324	CD46	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3325	l1-p3325	CNTNAP3	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3326	l1-p3326	ERBB4	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p3327	l1-p3327	L1CAM	N after SP	ok	ok	folded (same protein folded as l1-p3132)	pass		
+constructs_l1_nterm	#254	l1-p3327	l1-p3327	L1CAM	N after SP	ok	ok (igk: native tail intact)	folded (same protein folded as l1-p3132)	pass		
 constructs_l1_nterm	#254	l1-p3328	l1-p3328	NRP2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3329	l1-p3329	PCDH10	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3330	l1-p3330	PCDHA1	N after SP	ok	ok	folded	pass		
@@ -1672,6 +1672,7 @@ constructs_l1_nterm	#254	l1-p3334	l1-p3334	SIGLEC10	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p3337	l1-p3337	SLC39A14	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3338	l1-p3338	NRP2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3341	l1-p3341	PCDH11X	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0475	l1-p0475	CRHR2	N after SP	ok	ok (igk: native tail intact)	folded	fail	N after SP rule: l1-tag-refold verdict	
 constructs_l1_multipass	#280	l1-p0005:igk_tag	l1-p0005	ABCC1	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p0006:igk_tag	l1-p0006	ABCC10	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p0008:igk_tag	l1-p0008	ABCC2	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
@@ -1729,7 +1730,6 @@ constructs_l1_multipass	#280	l1-p0439:igk_tag	l1-p0439	CMKLR1	N at residue 1, mu
 constructs_l1_multipass	#280	l1-p0440:igk_tag	l1-p0440	CMKLR2	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p0448:igk_tag	l1-p0448	CNR1	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p0449:igk_tag	l1-p0449	CNR2	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_multipass	#280	l1-p0475:tag_alone	l1-p0475	CRHR2	N at residue 1, multipass	ok	ok	folded	fail	multipass: keep as built, flagged: SpyTag003 is called buried with no confident epitope packing (pLDDT < 50 for most), typical of AF2 compacting a disordered tag. ALFA stays exposed, so read ALFA as the display control	
 constructs_l1_multipass	#280	l1-p0487:igk_tag	l1-p0487	CX3CR1	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	fail	multipass: keep as built, flagged; display risk: the model packs SpyTag003 onto the receptor's extracellular surface. ALFA stays exposed, so read ALFA as the display control	
 constructs_l1_multipass	#280	l1-p0490:igk_tag	l1-p0490	CXCR1	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p0491:igk_tag	l1-p0491	CXCR2	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
@@ -2238,46 +2238,46 @@ constructs_l1_multipass	#280	l1-p3295:igk_tag	l1-p3295	TTYH3	N at residue 1, mul
 constructs_l1_multipass	#280	l1-p3308:igk_tag	l1-p3308	OR8J2	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p3319:igk_tag	l1-p3319	TMEM182	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_multipass	#280	l1-p3322:igk_tag	l1-p3322	GPRC5D	N at residue 1, multipass	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p0181	l1-p0181	BMPR1B	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p0201	l1-p0201	C11orf87	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p0203	l1-p0203	C16orf54	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p0540	l1-p0540	EDA2R	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p0836	l1-p0836	GYPC	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p0904	l1-p0904	IGSF23	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p0181	l1-p0181	BMPR1B	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p0201	l1-p0201	C11orf87	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p0203	l1-p0203	C16orf54	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p0540	l1-p0540	EDA2R	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p0836	l1-p0836	GYPC	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p0904	l1-p0904	IGSF23	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p0906	l1-p0906	IGSF5	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p1001	l1-p1001	KCNE2	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1002	l1-p1002	KCNE3	N at residue 1, single-pass (type III)	ok	ok	folded	fail	"type III: keep design (l1-nterm-type3 (delegated by Becca 2026-11-12, ""use your best judgment"")): refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-11). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure. KCNE3 is a pilot pair, which tests display directly; rejected: Igk + tag: rejected, the cassette follows Met1 in both designs so the leader does not change the tag's local conformation"	
-constructs_l1_type3	#282	l1-p1003	l1-p1003	KCNE4	N at residue 1, single-pass (type III)	ok	ok	folded	fail	"type III: keep design (l1-nterm-type3 (delegated by Becca 2026-11-12, ""use your best judgment"")): refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-11). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure. KCNE3 is a pilot pair, which tests display directly; rejected: Igk + tag: rejected, the cassette follows Met1 in both designs so the leader does not change the tag's local conformation"	
-constructs_l1_type3	#282	l1-p1004	l1-p1004	KCNE5	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p1001	l1-p1001	KCNE2	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1002	l1-p1002	KCNE3	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1003	l1-p1003	KCNE4	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	fail	"type III: keep design (l1-nterm-type3 (delegated by Becca 2026-11-12, ""use your best judgment"")): refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-12). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure; rejected: tag alone: rejected, the pre-freeze-g Igk leader update resolves unassisted Type III translocation risk while KCNE3 (human/mouse) and SMAGP now pass refold cleanly"	
+constructs_l1_type3	#282	l1-p1004	l1-p1004	KCNE5	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	fail	"type III: keep design (l1-nterm-type3 (delegated by Becca 2026-11-12, ""use your best judgment"")): refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-12). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure; rejected: tag alone: rejected, the pre-freeze-g Igk leader update resolves unassisted Type III translocation risk while KCNE3 (human/mouse) and SMAGP now pass refold cleanly"	
 constructs_l1_type3	#282	l1-p1068	l1-p1068	KLB	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p1078	l1-p1078	LAX1	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p1078	l1-p1078	LAX1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p1238	l1-p1238	MRAP	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
 constructs_l1_type3	#282	l1-p1239	l1-p1239	MRAP2	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1320	l1-p1320	NRG1	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1323	l1-p1323	NRG4	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1346	l1-p1346	OPALIN	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1666	l1-p1666	PMEPA1	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1682	l1-p1682	PRRG1	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1684	l1-p1684	PRRG3	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1800	l1-p1800	SERTM2	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p1809	l1-p1809	SIGIRR	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p2053	l1-p2053	SMAGP	N at residue 1, single-pass (type III)	ok	ok	folded	fail	"type III: keep design (l1-nterm-type3 (delegated by Becca 2026-11-12, ""use your best judgment"")): refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-11). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure. KCNE3 is a pilot pair, which tests display directly; rejected: Igk + tag: rejected, the cassette follows Met1 in both designs so the leader does not change the tag's local conformation"	
-constructs_l1_type3	#282	l1-p2086	l1-p2086	SUSD3	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p1320	l1-p1320	NRG1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1323	l1-p1323	NRG4	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1346	l1-p1346	OPALIN	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1666	l1-p1666	PMEPA1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1682	l1-p1682	PRRG1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1684	l1-p1684	PRRG3	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1800	l1-p1800	SERTM2	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p1809	l1-p1809	SIGIRR	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p2053	l1-p2053	SMAGP	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p2086	l1-p2086	SUSD3	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p2127	l1-p2127	TEX29	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p2230	l1-p2230	TNFRSF13B	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p2231	l1-p2231	TNFRSF13C	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p2230	l1-p2230	TNFRSF13B	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p2231	l1-p2231	TNFRSF13C	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p2233	l1-p2233	TNFRSF17	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p2446	l1-p2446	GYPC	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p2472	l1-p2472	NRG1	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p2591	l1-p2591	NRG1	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p2641	l1-p2641	C11orf87	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p2446	l1-p2446	GYPC	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p2472	l1-p2472	NRG1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p2591	l1-p2591	NRG1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p2641	l1-p2641	C11orf87	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p2958	l1-p2958	MRAP	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
 constructs_l1_type3	#282	l1-p2972	l1-p2972	TEX29	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p2974	l1-p2974	TNFRSF13B	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p2974	l1-p2974	TNFRSF13B	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p3000	l1-p3000	KLB	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p3048	l1-p3048	SIGIRR	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
-constructs_l1_type3	#282	l1-p3087	l1-p3087	KCNE3	N at residue 1, single-pass (type III)	ok	ok	folded	fail	"type III: keep design (l1-nterm-type3 (delegated by Becca 2026-11-12, ""use your best judgment"")): refold flag 'confident SpyTag003 helix in the cassette' (AF2 model_1_ptm): the helix makes no contact with the native protein (cassette_contact_res 0), TM1 stays one confident helix, the native domain is intact (lDDT >= 0.96 vs the native model), DeepTMHMM v1 calls no TM or signal peptide in the cassette, and passing members carry SpyTag003 helices of the same length (10-11). Free SpyTag peptides are disordered and bind SpyCatcher as a strand; a predicted helix in the unbound tag is not evidence of a topology failure. KCNE3 is a pilot pair, which tests display directly; rejected: Igk + tag: rejected, the cassette follows Met1 in both designs so the leader does not change the tag's local conformation"	
-constructs_l1_type3	#282	l1-p3228	l1-p3228	BMPR1B	N at residue 1, single-pass (type III)	ok	ok	folded	pass		
+constructs_l1_type3	#282	l1-p3048	l1-p3048	SIGIRR	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p3087	l1-p3087	KCNE3	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p3228	l1-p3228	BMPR1B	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p3340	l1-p3340	PMEPA1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0001-a3	l1-p0001	ABCA8	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0001-a4	l1-p0001	ABCA8	internal	ok	ok	folded	pass		

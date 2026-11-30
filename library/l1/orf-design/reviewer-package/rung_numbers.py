@@ -144,7 +144,14 @@ NTERM_RULES = {
         r["arm"] in ("routed_internal", "routed_multipass") and r["reason"].startswith(V1_ONLY)
     ),
     "igk: weak predicted signal peptide (cleavage-site probability < 0.5; Becca 2026-11-14)": lambda r: (
-        r["arm"] == "igk_swap" and r["reason"].startswith("weak predicted SP")
+        r["arm"] == "igk_swap"
+        and r["reason"].startswith(("weak predicted SP", "pre-freeze-g weak-SP igk_swap"))
+    ),
+    "igk: short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa; Becca 2026-11-30)": lambda r: (
+        r["arm"] == "igk_swap" and r["reason"].startswith("pre-freeze-g short-N-tail multipass")
+    ),
+    "igk: class B1 pseudo-SP replaced with Igκ (CRHR2; Becca 2026-11-30)": lambda r: (
+        r["arm"] == "igk_swap" and r["reason"].startswith("Class B1 GPCR with uncleaved 1-19")
     ),
     "native: refold fails at every SignalP-passing form; built and flagged (disposition rule)": lambda r: (
         r["arm"] == "native_site" and r["reason"].startswith("refold failed at every")
@@ -226,7 +233,11 @@ TYPE3_RULES = {
     "igk: internal signal-like segment (KLB)": lambda r: (
         r["design"] == "igk_tag" and r["reason"].startswith("internal signal-like")
     ),
-    "tag alone: genuine type III with no identified risk": lambda r: r["design"] == "tag_alone",
+    "igk: non-dual-topology type III moved to Igκ (Becca 2026-11-30)": lambda r: (
+        r["design"] == "igk_tag"
+        and r["reason"].startswith(("moved from tag_alone to igk_tag", "type III ("))
+    ),
+    "tag alone: obligate dual-topology dimer (MRAP/MRAP2)": lambda r: r["design"] == "tag_alone",
 }
 
 MULTIPASS_RULES = {

@@ -12,20 +12,20 @@
   "folded": 3357
  },
  "verdict": {
-  "pass": 3211,
-  "fail": 146
+  "pass": 3213,
+  "fail": 144
  },
  "failing_arms_disposition": {
   "C-terminal decision": 6,
   "internal arm built with flag": 45,
-  "N after SP rule": 27,
-  "multipass": 64,
-  "type III": 4
+  "N after SP rule": 28,
+  "multipass": 63,
+  "type III": 2
  },
  "by_table": {
   "constructs_l1_cterm": 359,
-  "constructs_l1_nterm": 1314,
-  "constructs_l1_multipass": 566,
+  "constructs_l1_nterm": 1315,
+  "constructs_l1_multipass": 565,
   "constructs_l1_type3": 41,
   "constructs_l1_internal": 1077
  },

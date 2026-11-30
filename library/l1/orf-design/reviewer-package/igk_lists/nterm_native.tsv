@@ -124,7 +124,6 @@ l1-p0229	CADM4	library_reference		nterm_native	re-prediction-gated site before t
 l1-p0230	CALCR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0236	CASR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0237	CATSPERE	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (86)
-l1-p0250	CCR7	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0254	CD101	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (82)
 l1-p0255	CD109	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2934	CD109	ortholog		nterm_native	ortholog SignalP release admitted; gated site
@@ -435,8 +434,6 @@ l1-p0741	GPIHBP1	library_reference		nterm_native	refold failed at every SignalP-
 l1-p0762	GPR158	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0784	GPR37L1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0800	GPR83	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
-l1-p0806	GPRC5B	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0807	GPRC5C	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0809	GPRC6A	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0811	GRIA2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (90)
 l1-p0812	GRIA3	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (89)
@@ -587,7 +584,6 @@ l1-p2460	KIT	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form 
 l1-p1066	KITLG	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (64)
 l1-p1067	KL	library_reference		nterm_native	refold of native_site after 38 failed (lDDT within 15 of the site 0.622 < 0.7); next SignalP-passing form
 l1-p1073	KREMEN1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (72)
-l1-p3327	L1CAM	isoform		nterm_native	only preserved sites are inside the predicted fold (re-predicted after the sweep); gated pick
 l1-p1077	LAIR1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (53)
 l1-p1079	LAYN	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1080	LCTL	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -927,7 +923,6 @@ l1-p1811	SIGLEC11	library_reference		nterm_native	only preserved sites are insid
 l1-p1812	SIGLEC12	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1813	SIGLEC14	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (89)
 l1-p1814	SIGLEC15	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
-l1-p3310	SIGLEC16	library_reference		nterm_native	cleavage shifts to 14 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p1815	SIGLEC5	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (82)
 l1-p1816	SIGLEC6	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1817	SIGLEC7	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -951,14 +946,8 @@ l1-p1950	SLC39A4	library_reference		nterm_native	re-prediction-gated site before
 l1-p1951	SLC39A5	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1952	SLC39A6	library_reference		nterm_native	re-prediction-gated site before the predicted fold; refold failed at every SignalP-passing form (native-region lDDT 0.783 < 0.85): built at the first pick, flagged
 l1-p1953	SLC39A8	library_reference		nterm_native	cleavage shifts to 24 but stays upstream of the cassette, which stays at the mature N-terminus
-l1-p2023	SLC8A1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2514	SLC8A1	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2024	SLC8A2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2025	SLC8A3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3284	SLC8A3	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2027	SLC9A2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2028	SLC9A3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2029	SLC9A4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2034	SLC9D1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2047	SLITRK1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2048	SLITRK2	library_reference		nterm_native	refold of native_site after 25 failed (lDDT within 15 of the site 0.698 < 0.7); next SignalP-passing form

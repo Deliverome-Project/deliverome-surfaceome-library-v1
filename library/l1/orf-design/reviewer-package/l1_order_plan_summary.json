@@ -33,7 +33,7 @@
  "conc_ng_ul": 100.0,
  "insert_nt_min_median_max": [
   497,
-  1763,
+  1769,
   5450
  ],
  "vector_bp_min_max": [
@@ -51,43 +51,43 @@
    "extra_ug_assumed_total": 40.6,
    "order_ug_max": 5.91,
    "pool_ul_shortest": 0.2423,
-   "pool_ul_median": 0.6753,
+   "pool_ul_median": 0.6786,
    "pool_ul_longest": 12.1688,
    "inserts_below_hand_pipetting": 1059,
-   "pool_ug_total_per_pool": 394.6,
+   "pool_ug_total_per_pool": 394.7,
    "longest_vs_shortest_pmol": 31.0,
-   "longest_vs_median_pmol": 12.9
+   "longest_vs_median_pmol": 12.8
   },
   "x2.5": {
    "inserts_needing_extra": 105,
    "extra_ug_assumed_total": 56.2,
    "order_ug_max": 6.86,
    "pool_ul_shortest": 0.1037,
-   "pool_ul_median": 0.3834,
+   "pool_ul_median": 0.3858,
    "pool_ul_longest": 15.7288,
    "inserts_below_hand_pipetting": 2093,
-   "pool_ug_total_per_pool": 305.7,
+   "pool_ug_total_per_pool": 305.8,
    "longest_vs_shortest_pmol": 93.5,
-   "longest_vs_median_pmol": 29.3
+   "longest_vs_median_pmol": 29.2
   },
   "x3.5": {
    "inserts_needing_extra": 105,
    "extra_ug_assumed_total": 84.3,
    "order_ug_max": 8.84,
    "pool_ul_shortest": 0.0289,
-   "pool_ul_median": 0.1633,
+   "pool_ul_median": 0.1646,
    "pool_ul_longest": 23.1602,
    "inserts_below_hand_pipetting": 2538,
    "pool_ug_total_per_pool": 237.3,
    "longest_vs_shortest_pmol": 495.2,
-   "longest_vs_median_pmol": 101.4
+   "longest_vs_median_pmol": 100.6
   }
  },
  "pooling_plates": {
   "x2.0": {
    "plate_dilution_plates": 33,
    "conc_ng_ul_range": [
-    6.146,
+    6.162,
     63.498
    ],
    "max_error_fold_plate_dilution": 1.27,
@@ -97,17 +97,17 @@
   "x2.5": {
    "plate_dilution_plates": 33,
    "conc_ng_ul_range": [
-    2.808,
+    2.816,
     55.778
    ],
-   "max_error_fold_plate_dilution": 1.35,
+   "max_error_fold_plate_dilution": 1.36,
    "max_error_fold_excluding_plate_1": 1.19,
    "per_well_inserts": 189
   },
   "x3.5": {
    "plate_dilution_plates": 33,
    "conc_ng_ul_range": [
-    0.862,
+    0.864,
     45.872
    ],
    "max_error_fold_plate_dilution": 1.49,
@@ -155,7 +155,7 @@
     "worst_plate": 35,
     "total_max_min_skew_fold": 1.8,
     "p95_from_target_fold": 1.05,
-    "master_pool_ul_min": 13.08,
+    "master_pool_ul_min": 13.11,
     "master_pool_ul_max": 426.5,
     "tubes_below_2ul": 0
    },
@@ -165,7 +165,7 @@
     "worst_plate": 35,
     "total_max_min_skew_fold": 2.13,
     "p95_from_target_fold": 1.06,
-    "master_pool_ul_min": 5.78,
+    "master_pool_ul_min": 5.8,
     "master_pool_ul_max": 506.6,
     "tubes_below_2ul": 0
    },
@@ -175,7 +175,7 @@
     "worst_plate": 35,
     "total_max_min_skew_fold": 2.75,
     "p95_from_target_fold": 1.09,
-    "master_pool_ul_min": 1.69,
+    "master_pool_ul_min": 1.7,
     "master_pool_ul_max": 656.5,
     "tubes_below_2ul": 1
    }
@@ -187,7 +187,7 @@
     "worst_plate": 35,
     "total_max_min_skew_fold": 1.55,
     "p95_from_target_fold": 1.02,
-    "master_pool_ul_min": 6.31,
+    "master_pool_ul_min": 6.35,
     "master_pool_ul_max": 234.9,
     "tubes_below_2ul": 0
    },
@@ -197,7 +197,7 @@
     "worst_plate": 35,
     "total_max_min_skew_fold": 1.75,
     "p95_from_target_fold": 1.03,
-    "master_pool_ul_min": 2.76,
+    "master_pool_ul_min": 2.78,
     "master_pool_ul_max": 285.1,
     "tubes_below_2ul": 0
    },

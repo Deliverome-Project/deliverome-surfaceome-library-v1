@@ -94,6 +94,7 @@ MOVED = {
     "l1-p2466": ("internal (TM5-TM6 extracellular domain)", "MFSD2A isoform with the same N-terminus as l1-p1213", "keep on this rung with Igk"),
     "l1-p0128": ("internal", "AQP12B: v1's extra N-terminal helix conflicts with the aquaporin fold (N- and C-termini cytoplasmic); AQP12 is intracellular when expressed (PMID 19726746)", "keep on this rung with Igk"),
     "l1-p0724": ("N after SP", "GLP2R: class B GPCR; v2 calls a signal peptide (cleavage near G64/S66, lane check medium confidence); a residue-1 tag would sit on a cleaved segment; Tedman's HA-after-Met1 construct read 121 a.u.", "keep on this rung with Igk"),
+    "l1-p0475": ("N after SP", "CRHR2 (pre-freeze-g, Becca 2026-11-30): class B1 GPCR with uncleaved 1-19 pseudo-SP (UniProt Q13324 SIGNAL 1-19, Rutz 2006 PMID 16766521); moved to N after SP igk_swap replacing 1-19 (Igk + D + cassette + CRHR2[19:]; SignalP 6 SP@20 p=0.9822, DeepTMHMM v1 SP=20/7 TM/cassette=O), matching the GLP2R precedent and avoiding an internal hydrophobic pseudo-SP + unpaired Cys14 behind Igk", "keep leader-free (multipass tag_alone) or keep 1-19 behind Igk (multipass igk_tag)"),
 }  # fmt: skip
 
 #: design_id -> (reason, rejected) for members not built because the member itself should be

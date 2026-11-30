@@ -38,6 +38,9 @@ COMMITS = {
     "88c509250e90f1faea9f81d2bd7043bcabe0eaa6": (
         "order of record 2026-11-30-pre-freeze-f (7 MHC-I/MR1 alpha3-stalks, PANX1 rescue, 2 clash swaps, SLCO6A1 a2 drop, 4 backup arms, own_ref rescoring)"
     ),
+    "3d2819077b40a0dc04d7436fa678b87602c53ac9": (
+        "order of record 2026-11-30-pre-freeze-g (31 Type III Igk, 9 short-N-tail multipass Igk, CRHR2 Igk 1-19 swap, L1CAM/SIGLEC16 weak-SP Igk)"
+    ),
     "4422a9c4c6e2a5569e8a38a7190ef12046e5ddf2": (
         "order of record 2026-11-25-pre-freeze-e (built from pre-freeze-d rung arms)"
     ),

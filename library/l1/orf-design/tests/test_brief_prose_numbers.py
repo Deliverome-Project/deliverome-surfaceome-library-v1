@@ -27,7 +27,7 @@ NUMBERS = json.loads((RP / "brief_numbers.json").read_text())
 CLAIMS = [
     # section 7 placements
     (
-        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,085`) or Igκ swap (`229`) | **{}** (1,314 / 1) |",
+        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,074`) or Igκ swap (`241`) | **{}** (1,315 / 1) |",
         ["tag_paths.placement.N after SP"],
     ),
     (
@@ -260,7 +260,7 @@ CLAIMS = [
     ),
     # section 11 reproducibility order count
     (
-        "**Order of record (`2026-11-30-pre-freeze-f`).** **{}** constructs across **2,731** built CDSs",
+        "**Order of record (`2026-11-30-pre-freeze-g`).** **{}** constructs across **2,731** built CDSs",
         ["order_plan.inserts"],
     ),
 ]

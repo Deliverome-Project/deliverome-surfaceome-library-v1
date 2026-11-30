@@ -2,7 +2,7 @@
 
 `l1_order_catalog.tsv.gz` is a single flat, plate-ordered table of all **3,357** ordered
 constructs (across **2,731** built CDSs and **35** 96-well plates) for the Deliverome v1
-surface-protein ORF library (order of record `2026-11-30-pre-freeze-f`). It is generated
+surface-protein ORF library (order of record `2026-11-30-pre-freeze-g`). It is generated
 deterministically by [`build_l1_order_catalog.py`](build_l1_order_catalog.py) and every DNA
 sequence is verified against `synthesis_compliance.tsv` (`recoded_insert_sha256`) and
 `l1_order_inserts_recoded.fasta`.
@@ -42,6 +42,10 @@ Unpack with `gunzip -k l1_order_catalog.tsv.gz` (or open directly in Python with
 | `refold_cassette_contact_res` | integer | Pre-registered covariate: distinct cassette residues within `4.5 Å` heavy-atom contact of native residues `> 4` aa from the insertion junction (benchmark AUROC `0.75` vs. known failures / `0.87` vs. buried cores). |
 | `refold_epitope_confident_contact_res` | integer | Distinct SpyTag003 or ALFA epitope residues confidently packed (`PAE < 10 Å`, `pLDDT >= 50`) onto the native domain (`>= 5` triggers a mechanistic flag). |
 | `refold_min_epitope_rsa` | float | Minimum relative solvent-accessible surface area (`min(spytag003_rsa, alfa_rsa)`) across the two epitopes (`< 0.25` triggers a burial flag). |
+| `refold_spytag003_min_dist_to_tm_A` | float | Minimum heavy-atom distance (Å) from SpyTag003 to any DeepTMHMM v1 native transmembrane (`M`) helix residue in the ColabFold model (blank for 0-TM GPI/secreted proteins). Tracks juxtamembrane steric occlusion of SpyCatcher003 capture. |
+| `refold_alfa_min_dist_to_tm_A` | float | Minimum heavy-atom distance (Å) from the ALFA epitope (`SRLEEELRRRLTE`) to any DeepTMHMM v1 native TM helix residue (blank for 0-TM proteins). |
+| `refold_spytag003_z_above_bilayer_A` | float | Mean SpyTag003 Cα height (Å) above the predicted outer leaflet (`median TM Cα projection + 15 Å` along the directed `I → O` TM-helix bundle axis; blank for 0-TM proteins; negative values on long disordered N-tails reflect vacuum AF2 tail looping past the bilayer plane). |
+| `refold_alfa_z_above_bilayer_A` | float | Mean ALFA Cα height (Å) above the predicted outer leaflet along the same directed `I → O` TM-helix bundle axis (blank for 0-TM proteins). |
 | `refold_lddt_confident` | float | Global Cα lDDT over confident (`pLDDT >= 70`) native residues compared against the untagged reference structure. |
 | `refold_lddt_site` | float | Local Cα lDDT over confident native residues within `±15 aa` of the insertion site (blank if no confident native residues lie within ±15 aa). |
 | `refold_native_ref_kind` | enum | Reference structure used for lDDT comparison: `afdb`, `own_untagged` (matched ColabFold), or `s3_colabfold`. |

@@ -45,6 +45,8 @@ def nterm_group(r: dict[str, str]) -> tuple[str, str] | None:
         return None
     if (r.get("weak_sp_flag") or "").strip():
         return "nterm_igk_weak_signal_peptide", r["weak_sp_flag"]
+    if r.get("reason", "").startswith("pre-freeze-g short-N-tail multipass"):
+        return "nterm_igk_short_n_tail_multipass", r.get("reason", "")
     verdict = (r.get("sp_review_verdict") or "").strip()
     if verdict:
         return f"nterm_igk_deeptmhmm_only_{verdict}", r.get("sp_sources_checked", "")

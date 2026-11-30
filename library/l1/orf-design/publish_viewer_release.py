@@ -325,6 +325,11 @@ def main(argv: list[str] | None = None) -> int:
                 ]
             )
         )
+        cloud_dir = str(viewer_repo / "scripts/cloud")
+        sub_env = {
+            **os.environ,
+            "PYTHONPATH": f"{cloud_dir}:{os.environ.get('PYTHONPATH', '')}".rstrip(":"),
+        }
         subprocess.run(
             [
                 "uv",
@@ -340,6 +345,7 @@ def main(argv: list[str] | None = None) -> int:
                 str(REPO),
             ],
             cwd=viewer_repo,
+            env=sub_env,
             check=True,
         )
         sql_out = work / "l1_design_load.redacted.sql"
@@ -357,6 +363,7 @@ def main(argv: list[str] | None = None) -> int:
                 "--redact-internal",
             ],
             cwd=viewer_repo,
+            env=sub_env,
             check=True,
         )
         if not args.execute or args.skip_d1:

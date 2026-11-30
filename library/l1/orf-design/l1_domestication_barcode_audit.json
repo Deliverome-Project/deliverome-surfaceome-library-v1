@@ -1,10 +1,10 @@
 {
-  "integration_ref": "88c509250e90f1faea9f81d2bd7043bcabe0eaa6",
+  "integration_ref": "3d2819077b40a0dc04d7436fa678b87602c53ac9",
   "inserts": 3357,
   "by_rung": {
     "C-terminal/snorkel": 359,
-    "N after SP": 1314,
-    "N at residue 1, multipass": 566,
+    "N after SP": 1315,
+    "N at residue 1, multipass": 565,
     "N at residue 1, type III": 41,
     "internal": 1077
   },
@@ -82,7 +82,7 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-11-30-pre-freeze-f2/l1_order_inserts_recoded.fasta",
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-11-30-pre-freeze-g2/l1_order_inserts_recoded.fasta",
     "recoded_inserts": 3357,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
@@ -100,6 +100,6 @@
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "807dae289b833eb334e04832fc7c2b62331cb049931556f44ed50dcfa467635e"
+    "recoded_fasta_sha256": "f4d026eaaa1ec177568bd0efc5472354cd76ed3a191088b383133354fb972677"
   }
 }

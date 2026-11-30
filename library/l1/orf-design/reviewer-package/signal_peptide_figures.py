@@ -111,7 +111,8 @@ def _v1_only_node(get) -> dict:
             leaf(
                 "Yes: the Igκ leader replaces the called peptide",
                 "igk",
-                get("igk: only DeepTMHMM v1 calls the signal peptide; a second source confirms it"),
+                get("igk: only DeepTMHMM v1 calls the signal peptide; a second source confirms it")
+                + get("igk: class B1 pseudo-SP replaced with Igκ (CRHR2; Becca 2026-11-30)"),
             ),
             leaf(
                 "Yes, but it places the cleavage elsewhere: the leader is re-anchored there",
@@ -209,6 +210,13 @@ def build_tree(by_rule: dict[str, list[dict]]) -> dict:
                 "igk",
                 get(
                     "igk: weak predicted signal peptide (cleavage-site probability < 0.5; Becca 2026-11-14)"
+                ),
+            ),
+            leaf(
+                "Short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa): Igκ leader",
+                "igk",
+                get(
+                    "igk: short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa; Becca 2026-11-30)"
                 ),
             ),
             node(

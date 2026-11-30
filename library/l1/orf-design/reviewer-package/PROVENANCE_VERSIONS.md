@@ -2,7 +2,7 @@
 
 This file consolidates the exact runtime environment, non-replayed upstream predictor builds,
 model weight checksums, and reference database releases used to design and verify the
-Deliverome v1 surface-protein ORF library (order of record `2026-11-30-pre-freeze-f`).
+Deliverome v1 surface-protein ORF library (order of record `2026-11-30-pre-freeze-g`).
 
 All **3,591** frozen input files used by the offline replay pipeline (`run_review.py`, 30/30
 stages + `brief_numbers.json`) are SHA-256-pinned in [`bundle_manifest.tsv`](bundle_manifest.tsv).
