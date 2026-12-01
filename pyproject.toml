@@ -122,7 +122,6 @@ exclude-newer = "7 days"
 # Security fixes that cannot wait out the quarantine. certifi 2026.10.19 drops the root behind
 # the compromised eMudhra intermediates (requests, boto3 and httpx verify against it). Remove
 # an entry once its release is older than 7 days.
-exclude-newer-package = { certifi = false }
 # The dependency guard rejects any newly-pinned package
 # under 7 days old. The scanpy/pydeseq2/statsmodels stack pulled in day-old transitive
 # releases; hold them to the prior known-good versions until the newer ones age past the
