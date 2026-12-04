@@ -70,6 +70,13 @@ MODES = {
         "version": "topo_2026_11_22_isoform_refill",
         "key": PREFIX + "2026-11-22-isoform-refill/topology.parquet",
     },
+    "refill_2026_12_02": {
+        "changes": HERE / "panel_refill_2026-12-02_changes.tsv",
+        "base": PREFIX + "2026-11-23-pre-freeze/topology.parquet",
+        "base_sha256": "15373cecc098699394d6c9ad816d6b31ed4a6c87567eaa4ba1e6a9958f887ee8",
+        "version": "topo_2026_12_02_isoform_150_refill",
+        "key": PREFIX + "2026-12-02-isoform-150-refill/topology.parquet",
+    },
 }
 
 

@@ -1,7 +1,7 @@
 {
-  "cterm_members": 219,
-  "snorkel_members": 142,
-  "built": 359,
+  "cterm_members": 220,
+  "snorkel_members": 170,
+  "built": 388,
   "held": [
     {
       "candidate_id": "l1-p3274",
@@ -24,20 +24,20 @@
     "l1-p1070": "KLRF1: cassette after stalk residue 84"
   },
   "by_set": {
-    "library_reference": 297,
-    "isoform": 24,
+    "library_reference": 322,
+    "isoform": 28,
     "ortholog": 38
   },
   "junction_edits": {},
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
-  "inserts_with_cassette_features": 45,
+  "inserts_with_cassette_features": 48,
   "insert_nt_range": [
     623,
-    4988
+    4805
   ],
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)",
   "swap": {
-    "members_measured": 2740,
+    "members_measured": 2745,
     "cterm_median_nt": 56,
     "cterm_max_nt": 56,
     "cterm_over_preferred_80": 0,

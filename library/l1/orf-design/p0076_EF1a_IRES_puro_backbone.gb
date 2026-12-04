@@ -1,0 +1,473 @@
+LOCUS       p0076                   8639 bp    ds-DNA  circular UNK 09-NOV-2026
+DEFINITION  p0076: insert-agnostic puro-only lentiviral destination vector,
+            EF1a_v1 / IRES2-PuroR (p0039 with EFS->EF1a)..
+ACCESSION   p0076
+VERSION     p0076
+KEYWORDS    .
+SOURCE
+  ORGANISM  .
+            .
+COMMENT     p0076: insert-agnostic puro-only lentiviral destination vector,
+            EF1a_v1 / IRES2-PuroR (p0039 with EFS->EF1a). Built from
+            processed://constructs/ordered/p0039.gb by replacing EFS_v1 (212 nt)
+            with EF1a_v1 from processed://constructs/ordered/p011.gb (1179 nt)
+            at the same position; no other base changed.
+FEATURES             Location/Qualifiers
+     CDS             1..69
+                     /label="LacZ alpha"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+     primer_bind     complement(138..157)
+                     /label="pRS-marker"
+                     /ApEinfo_revcolor="#ffef86"
+                     /ApEinfo_fwdcolor="#ffef86"
+                     /note="pRS vectors, use to sequence yeast selectable
+                     marker"
+     primer_bind     257..279
+                     /label="pGEX 3'"
+                     /ApEinfo_revcolor="#c6c9d1"
+                     /ApEinfo_fwdcolor="#c6c9d1"
+                     /note="pGEX vectors, reverse primer"
+     primer_bind     complement(317..335)
+                     /label="pBRforEco"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+                     /note="pBR322 vectors, upsteam of EcoRI site, forward
+                     primer"
+     promoter        403..507
+                     /label="AmpR promoter"
+                     /ApEinfo_revcolor="#b1ff67"
+                     /ApEinfo_fwdcolor="#b1ff67"
+                     /gene="bla"
+     CDS             join(508..576,577..1368)
+                     /label="AmpR"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+                     /note="confers resistance to ampicillin, carbenicillin,
+                     andrelated antibiotics"
+                     /gene="bla"
+                     /product="beta-lactamase"
+                     /translation="MSIQHFRVALIPFFAAFCLPVFAHPETLVKVKDAEDQLGARVGYI
+                     ELDLNSGKILESFRPEERFPMMSTFKVLLCGAVLSRIDAGQEQLGRRIHYSQNDLVEYS
+                     PVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRW
+                     EPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSA
+                     LPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGAS
+                     LIKHW*"
+     CDS             706..1365
+                     /label="AmpR"
+                     /ApEinfo_revcolor="#ffef86"
+                     /ApEinfo_fwdcolor="#ffef86"
+     primer_bind     complement(726..745)
+                     /label="Amp-R"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="Ampicillin resistance gene, reverse primer"
+     rep_origin      1463..2145
+                     /label="ColE1 origin"
+                     /ApEinfo_revcolor="#9eafd2"
+                     /ApEinfo_fwdcolor="#9eafd2"
+     rep_origin      1539..2127
+                     /label="ori"
+                     /ApEinfo_revcolor="#ffef86"
+                     /ApEinfo_fwdcolor="#ffef86"
+                     /note="high-copy-number ColE1/pMB1/pBR322/pUC origin of
+                     replication"
+                     /direction=RIGHT
+     primer_bind     2028..2047
+                     /label="pBR322ori-F"
+                     /ApEinfo_revcolor="#b7e6d7"
+                     /ApEinfo_fwdcolor="#b7e6d7"
+                     /note="pBR322 origin, forward primer"
+     primer_bind     2281..2298
+                     /label="L4440"
+                     /ApEinfo_revcolor="#b7e6d7"
+                     /ApEinfo_fwdcolor="#b7e6d7"
+                     /note="L4440 vector, forward primer"
+     protein_bind    2415..2436
+                     /label="CAP binding site"
+                     /ApEinfo_revcolor="#f8d3a9"
+                     /ApEinfo_fwdcolor="#f8d3a9"
+                     /note="CAP binding activates transcription in the presence
+                     of cAMP."
+                     /bound_moiety="E. coli catabolite activator protein"
+     promoter        2451..2481
+                     /label="lac promoter"
+                     /ApEinfo_revcolor="#c7b0e3"
+                     /ApEinfo_fwdcolor="#c7b0e3"
+     promoter        2451..2456
+                     /label="lac promoter"
+                     /ApEinfo_revcolor="#b7e6d7"
+                     /ApEinfo_fwdcolor="#b7e6d7"
+                     /note="promoter for the E. coli lac operon"
+     promoter        2457..2474
+                     /label="lac promoter"
+                     /ApEinfo_revcolor="#85dae9"
+                     /ApEinfo_fwdcolor="#85dae9"
+                     /note="promoter for the E. coli lac operon"
+     promoter        2475..2481
+                     /label="lac promoter"
+                     /ApEinfo_revcolor="#75c6a9"
+                     /ApEinfo_fwdcolor="#75c6a9"
+                     /note="promoter for the E. coli lac operon"
+     misc_binding    2485..2507
+                     /label="LacO"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+     protein_bind    2489..2505
+                     /label="lac operator"
+                     /ApEinfo_revcolor="#faac61"
+                     /ApEinfo_fwdcolor="#faac61"
+                     /note="The lac repressor binds to the lac operator to
+                     inhibit transcription in E. coli. This inhibition can be
+                     relieved by adding lactose or
+                     isopropyl-beta-D-thiogalactopyranoside (IPTG)."
+                     /bound_moiety="lac repressor encoded by lacI"
+     primer_bind     2494..2516
+                     /label="M13/pUC Reverse"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="In lacZ gene"
+     primer_bind     2513..2533
+                     /label="M13-rev"
+                     /ApEinfo_revcolor="#85dae9"
+                     /ApEinfo_fwdcolor="#85dae9"
+     primer_bind     2513..2529
+                     /label="M13 Reverse"
+                     /ApEinfo_revcolor="#c7b0e3"
+                     /ApEinfo_fwdcolor="#c7b0e3"
+                     /note="In lacZ gene. Also called M13-rev"
+     primer_bind     2513..2529
+                     /label="M13 rev"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="common sequencing primer, one of multiple similar
+                     variants"
+     primer_bind     2578..2598
+                     /label="T3"
+                     /ApEinfo_revcolor="#85dae9"
+                     /ApEinfo_fwdcolor="#85dae9"
+                     /note="T3 promoter, forward primer"
+     promoter        2580..2598
+                     /label="T3 promoter"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="promoter for bacteriophage T3 RNA polymerase"
+     promoter        2580..2598
+                     /label="T3 promoter"
+                     /ApEinfo_revcolor="#9eafd2"
+                     /ApEinfo_fwdcolor="#9eafd2"
+     primer_bind     2581..2600
+                     /label="T3"
+                     /ApEinfo_revcolor="#85dae9"
+                     /ApEinfo_fwdcolor="#85dae9"
+     promoter        2626..2852
+                     /label="RSV promoter"
+                     /ApEinfo_revcolor="#b7e6d7"
+                     /ApEinfo_fwdcolor="#b7e6d7"
+                     /note="Rous sarcoma virus enhancer/promoter"
+     LTR             2853..3033
+                     /label="5' LTR (truncated)"
+                     /ApEinfo_revcolor="#b7e6d7"
+                     /ApEinfo_fwdcolor="#b7e6d7"
+                     /note="truncated 5' long terminal repeat (LTR) from HIV-1"
+     misc_feature    3080..3205
+                     /label="HIV-1 Psi"
+                     /ApEinfo_revcolor="#9eafd2"
+                     /ApEinfo_fwdcolor="#9eafd2"
+                     /note="packaging signal of human immunodeficiency virus
+                     type 1"
+     misc_feature    3698..3931
+                     /label="RRE"
+                     /ApEinfo_revcolor="#f58a5e"
+                     /ApEinfo_fwdcolor="#f58a5e"
+                     /note="The Rev response element (RRE) of HIV-1 allows for
+                     Rev-dependent mRNA export from the nucleus to the
+                     cytoplasm."
+     CDS             4116..4160
+                     /label="gp41 peptide"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+                     /note="recognized by the 2H10 single-chain llama nanobody"
+                     /product="antigenic peptide corresponding to amino acids
+                     655 to 669 of the HIV envelope protein gp41 (Lutje Hulsik
+                     et al., 2013)"
+                     /translation="KNEQELLELDKWASL"
+     misc_feature    4458..4575
+                     /label="cPPT/CTS"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+                     /note="central polypurine tract and central termination
+                     sequence of HIV-1"
+     promoter        4597..5775
+                     /label="EF1a_v1"
+                     /ApEinfo_revcolor="#75c6a9"
+                     /ApEinfo_fwdcolor="#75c6a9"
+                     /note="EF1a promoter with first intron, taken verbatim from
+                     P-0011"
+     misc_feature    5776..5803
+                     /label="MCS (AgeI-XbaI-AsiSI)"
+     misc_feature    5804..5970
+                     /label="stuffer (dropout)"
+                     /note="borrowed verbatim from p004
+                     (processed://constructs/ordered/p004.gb), feature Stuffer
+                     4597..4763"
+     misc_feature    5979..6553
+                     /label="IRES2_v1"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="internal ribosome entry site (IRES) of the
+                     encephalomyocarditis virus (EMCV)"
+     misc_feature    6554..6556
+                     /label="IRES2_v1"
+                     /ApEinfo_revcolor="#c7b0e3"
+                     /ApEinfo_fwdcolor="#c7b0e3"
+                     /note="internal ribosome entry site (IRES) of the
+                     encephalomyocarditis virus (EMCV)"
+     misc_feature    6557..6565
+                     /label="IRES2_v1"
+                     /ApEinfo_revcolor="#d6b295"
+                     /ApEinfo_fwdcolor="#d6b295"
+                     /note="internal ribosome entry site (IRES) of the
+                     encephalomyocarditis virus (EMCV)"
+     CDS             6599..7198
+                     /label="PuroR"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+                     /note="initiator ATG supplied by the IRES2 linker
+                     (mScarlet3's former Met); annotation extended 3 nt 5'
+                     relative to p003"
+                     /gene="pac from Streptomyces alboniger"
+                     /product="puromycin N-acetyltransferase"
+                     /translation="MTEYKPTVRLATRDDVPRAVRTLAAAFADYPATRHTVDPDRHIERV
+                     TELQELFLTRVGLDIGKVWVADDGAAVAVWTTPESVEAGAVFAEIGPRMAELSGSRLAA
+                     QQQMEGLLAPHRPKEPAWFLATVGVSPDHQGKGLGSAVVLPGVEAAERAGVPAFLETSA
+                     PRNLPFYERLGFTVTADVEVPEGPRTWCMTRKPGA*"
+     primer_bind     7095..7115
+                     /label="Puro-F"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="Puromycin resistance gene, forward primer"
+     misc_feature    7208..7795
+                     /label="WPRE"
+                     /ApEinfo_revcolor="#b1ff67"
+                     /ApEinfo_fwdcolor="#b1ff67"
+                     /note="woodchuck hepatitis virus posttranscriptional
+                     regulatory element"
+     primer_bind     complement(7261..7281)
+                     /label="WPRE-R"
+                     /ApEinfo_revcolor="#faac61"
+                     /ApEinfo_fwdcolor="#faac61"
+                     /note="WPRE, reverse primer"
+     CDS             complement(7679..7690)
+                     /label="Factor Xa site"
+                     /ApEinfo_revcolor="#84b0dc"
+                     /ApEinfo_fwdcolor="#84b0dc"
+                     /product="Factor Xa recognition and cleavage site"
+                     /translation="IEGR"
+     LTR             7868..8101
+                     /label="3' LTR (Delta-U3)"
+                     /ApEinfo_revcolor="#b1ff67"
+                     /ApEinfo_fwdcolor="#b1ff67"
+                     /note="self-inactivating 3' long terminal repeat (LTR)
+                     fromHIV-1"
+     polyA_signal    8179..8300
+                     /label="SV40 poly(A) signal"
+                     /ApEinfo_revcolor="#c7b0e3"
+                     /ApEinfo_fwdcolor="#c7b0e3"
+                     /note="SV40 polyadenylation signal"
+     primer_bind     complement(8216..8235)
+                     /label="SV40pA-R"
+                     /ApEinfo_revcolor="#faac61"
+                     /ApEinfo_fwdcolor="#faac61"
+                     /note="SV40 polyA, reverse primer"
+     primer_bind     8270..8289
+                     /label="EBV-rev"
+                     /ApEinfo_revcolor="#ffef86"
+                     /ApEinfo_fwdcolor="#ffef86"
+                     /note="SV40 polyA terminator, reverse primer"
+     rep_origin      8346..8481
+                     /label="SV40 ori"
+                     /ApEinfo_revcolor="#9eafd2"
+                     /ApEinfo_fwdcolor="#9eafd2"
+                     /note="SV40 origin of replication"
+     primer_bind     complement(8501..8521)
+                     /label="T7"
+                     /ApEinfo_revcolor="#85dae9"
+                     /ApEinfo_fwdcolor="#85dae9"
+     primer_bind     complement(8501..8520)
+                     /label="T7"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="T7 promoter, forward primer"
+     promoter        complement(8502..8520)
+                     /label="T7 promoter"
+                     /ApEinfo_revcolor="#faac61"
+                     /ApEinfo_fwdcolor="#faac61"
+                     /note="promoter for bacteriophage T7 RNA polymerase"
+     primer_bind     complement(8552..8569)
+                     /label="M13 Forward"
+                     /ApEinfo_revcolor="#ff9ccd"
+                     /ApEinfo_fwdcolor="#ff9ccd"
+                     /note="In lacZ gene. Also called M13-F20 or M13 (-21)
+                     Forward"
+     primer_bind     complement(8552..8569)
+                     /label="M13-fwd"
+                     /ApEinfo_revcolor="#85dae9"
+                     /ApEinfo_fwdcolor="#85dae9"
+     primer_bind     complement(8552..8568)
+                     /label="M13 fwd"
+                     /ApEinfo_revcolor="#ffef86"
+                     /ApEinfo_fwdcolor="#ffef86"
+                     /note="common sequencing primer, one of multiple similar
+                     variants"
+     primer_bind     complement(8561..8583)
+                     /label="M13/pUC Forward"
+                     /ApEinfo_revcolor="#9eafd2"
+                     /ApEinfo_fwdcolor="#9eafd2"
+                     /note="In lacZ gene"
+ORIGIN
+        1 tggcgtaata gcgaagaggc ccgcaccgat cgcccttccc aacagttgcg cagcctgaat
+       61 ggcgaatggc gcctgatgcg gtattttctc cttacgcatc tgtgcggtat ttcacaccgc
+      121 atatggtgca ctctcagtac aatctgctct gatgccgcat agttaagcca gccccgacac
+      181 ccgccaacac ccgctgacgc gccctgacgg gcttgtctgc tcccggcatc cgcttacaga
+      241 caagctgtga ccatctccgg gagctgcatg tgtcagaggt tttcaccgtc atcaccgaaa
+      301 cgcgcgagaa gaaagggcct cgtgatacgc ctatttttat aggttaatgt catgataata
+      361 atggtttctt agacgtcagg tggcactttt cggggaaatg tgcgcggaac ccctatttgt
+      421 ttatttttct aaatacattc aaatatgtat ccgctcatga gacaataacc ctgataaatg
+      481 cttcaataat attgaaaaag gaagagtatg agtattcaac atttccgtgt cgcccttatt
+      541 cccttttttg cggcattttg ccttcctgtt tttgctcacc cagaaacgct ggtgaaagta
+      601 aaagatgctg aagatcagtt gggtgcacga gtgggttaca tcgaactgga tctcaacagc
+      661 ggtaagatcc ttgagagttt tcgccccgaa gaacgttttc caatgatgag cacttttaaa
+      721 gttctgctat gtggcgcggt attatcccgt attgacgccg ggcaagagca actcggtcgc
+      781 cgcatacact attctcagaa tgacttggtt gagtactcac cagtcacaga aaagcatctt
+      841 acggatggca tgacagtaag agaattatgc agtgctgcca taaccatgag tgataacact
+      901 gcggccaact tacttctgac aacgatcgga ggaccgaagg agctaaccgc ttttttgcac
+      961 aacatggggg atcatgtaac tcgccttgat cgttgggaac cggagctgaa tgaagccata
+     1021 ccaaacgacg agcgtgacac cacgatgcct gtagcaatgg caacaacgtt gcgcaaacta
+     1081 ttaactggcg aactacttac tctagcttcc cggcaacaat taatagactg gatggaggcg
+     1141 gataaagttg caggaccact tctgcgctcg gcccttccgg ctggctggtt tattgctgat
+     1201 aaatctggag ccggtgagcg tgggtctcgc ggtatcattg cagcactggg gccagatggt
+     1261 aagccctccc gtatcgtagt tatctacacg acggggagtc aggcaactat ggatgaacga
+     1321 aatagacaga tcgctgagat aggtgcctca ctgattaagc attggtaact gtcagaccaa
+     1381 gtttactcat atatacttta gattgattta aaacttcatt tttaatttaa aaggatctag
+     1441 gtgaagatcc tttttgataa tctcatgacc aaaatccctt aacgtgagtt ttcgttccac
+     1501 tgagcgtcag accccgtaga aaagatcaaa ggatcttctt gagatccttt ttttctgcgc
+     1561 gtaatctgct gcttgcaaac aaaaaaacca ccgctaccag cggtggtttg tttgccggat
+     1621 caagagctac caactctttt tccgaaggta actggcttca gcagagcgca gataccaaat
+     1681 actgttcttc tagtgtagcc gtagttaggc caccacttca agaactctgt agcaccgcct
+     1741 acatacctcg ctctgctaat cctgttacca gtggctgctg ccagtggcga taagtcgtgt
+     1801 cttaccgggt tggactcaag acgatagtta ccggataagg cgcagcggtc gggctgaacg
+     1861 gggggttcgt gcacacagcc cagcttggag cgaacgacct acaccgaact gagataccta
+     1921 cagcgtgagc tatgagaaag cgccacgctt cccgaaggga gaaaggcgga caggtatccg
+     1981 gtaagcggca gggtcggaac aggagagcgc acgagggagc ttccaggggg aaacgcctgg
+     2041 tatctttata gtcctgtcgg gtttcgccac ctctgacttg agcgtcgatt tttgtgatgc
+     2101 tcgtcagggg ggcggagcct atggaaaaac gccagcaacg cggccttttt acggttcctg
+     2161 gccttttgct ggccttttgc tcacatgttc tttcctgcgt tatcccctga ttctgtggat
+     2221 aaccgtatta ccgcctttga gtgagctgat accgctcgcc gcagccgaac gaccgagcgc
+     2281 agcgagtcag tgagcgagga agcggaagag cgcccaatac gcaaaccgcc tctccccgcg
+     2341 cgttggccga ttcattaatg cagctggcac gacaggtttc ccgactggaa agcgggcagt
+     2401 gagcgcaacg caattaatgt gagttagctc actcattagg caccccaggc tttacacttt
+     2461 atgcttccgg ctcgtatgtt gtgtggaatt gtgagcggat aacaatttca cacaggaaac
+     2521 agctatgacc atgattacgc caagcttgca tgcctgcagc atgattacgc caagcgcgca
+     2581 attaaccctc actaaaggga acaaaagctg gagctgcaag cttaatgtag tcttatgcaa
+     2641 tactcttgta gtcttgcaac atggtaacga tgagttagca acatgcctta caaggagaga
+     2701 aaaagcaccg tgcatgccga ttggtggaag taaggtggta cgatcgtgcc ttattaggaa
+     2761 ggcaacagac gggtctgaca tggattggac gaaccactga attgccgcat tgcagagata
+     2821 ttgtatttaa gtgcctagct cgatacataa acgggtctct ctggttagac cagatctgag
+     2881 cctgggagct ctctggctaa ctagggaacc cactgcttaa gcctcaataa agcttgcctt
+     2941 gagtgcttca agtagtgtgt gcccgtctgt tgtgtgactc tggtaactag agatccctca
+     3001 gaccctttta gtcagtgtgg aaaatctcta gcagtggcgc ccgaacaggg acttgaaagc
+     3061 gaaagggaaa ccagaggagc tctctcgacg caggactcgg cttgctgaag cgcgcacggc
+     3121 aagaggcgag gggcggcgac tggtgagtac gccaaaaatt ttgactagcg gaggctagaa
+     3181 ggagagagat gggtgcgaga gcgtcagtat taagcggggg agaattagat cgcgatggga
+     3241 aaaaattcgg ttaaggccag ggggaaagaa aaaatataaa ttaaaacata tagtatgggc
+     3301 aagcagggag ctagaacgat tcgcagttaa tcctggcctg ttagaaacat cagaaggctg
+     3361 tagacaaata ctgggacagc tacaaccatc ccttcagaca ggatcagaag aacttagatc
+     3421 attatataat acagtagcaa ccctctattg tgtgcatcaa aggatagaga taaaagacac
+     3481 caaggaagct ttagacaaga tagaggaaga gcaaaacaaa agtaagacca ccgcacagca
+     3541 agcggccgct gatcttcaga cctggaggag gagatatgag ggacaattgg agaagtgaat
+     3601 tatataaata taaagtagta aaaattgaac cattaggagt agcacccacc aaggcaaaga
+     3661 gaagagtggt gcagagagaa aaaagagcag tgggaatagg agctttgttc cttgggttct
+     3721 tgggagcagc aggaagcact atgggcgcag cgtcaatgac gctgacggta caggccagac
+     3781 aattattgtc tggtatagtg cagcagcaga acaatttgct gagggctatt gaggcgcaac
+     3841 agcatctgtt gcaactcaca gtctggggca tcaagcagct ccaggcaaga atcctggctg
+     3901 tggaaagata cctaaaggat caacagctcc tggggatttg gggttgctct ggaaaactca
+     3961 tttgcaccac tgctgtgcct tggaatgcta gttggagtaa taaatctctg gaacagattt
+     4021 ggaatcacac gacctggatg gagtgggaca gagaaattaa caattacaca agcttaatac
+     4081 actccttaat tgaagaatcg caaaaccagc aagaaaagaa tgaacaagaa ttattggaat
+     4141 tagataaatg ggcaagtttg tggaattggt ttaacataac aaattggctg tggtatataa
+     4201 aattattcat aatgatagta ggaggcttgg taggtttaag aatagttttt gctgtacttt
+     4261 ctatagtgaa tagagttagg cagggatatt caccattatc gtttcagacc cacctcccaa
+     4321 ccccgagggg acccgacagg cccgaaggaa tagaagaaga aggtggagag agagacagag
+     4381 acagatccat tcgattagtg aacggatcgg cactgcgtgc gccaattctg cagacaaatg
+     4441 gcagtattca tccacaattt taaaagaaaa ggggggattg gggggtacag tgcaggggaa
+     4501 agaatagtag acataatagc aacagacata caaactaaag aattacaaaa acaaattaca
+     4561 aaaattcaaa attttcgggt ttatcagacc tgcaggggct ccggtgcccg tcagtgggca
+     4621 gagcgcacat cgcccacagt ccccgagaag ttggggggag gggtcggcaa ttgatccggt
+     4681 gcctagagaa ggtggcgcgg ggtaaactgg gaaagtgatg tcgtgtactg gctccgcctt
+     4741 tttcccgagg gtgggggaga accgtatata agtgcagtag tcgccgtgaa cgttcttttt
+     4801 cgcaacgggt ttgccgccag aacacaggta agtgccgtgt gtggttcccg cgggcctggc
+     4861 ctctttacgg gttatggccc ttgcgtgcct tgaattactt ccacctggct gcagtacgtg
+     4921 attcttgatc ccgagcttcg ggttggaagt gggtgggaga gttcgaggcc ttgcgcttaa
+     4981 ggagcccctt cgcctcgtgc ttgagttgag gcctggcctg ggcgctgggg ccgccgcgtg
+     5041 cgaatctggt ggcaccttcg cgcctgtctc gctgctttcg ataagtctct agccatttaa
+     5101 aatttttgat gacctgctgc gacgcttttt ttctggcaag atagtcttgt aaatgcgggc
+     5161 caagatctgc acactggtat ttcggttttt ggggccgcgg gcggcgacgg ggcccgtgcg
+     5221 tcccagcgca catgttcggc gaggcggggc ctgcgagcgc ggccaccgag aatcggacgg
+     5281 gggtagtctc aagctggccg gcctgctctg gtgcctggcc tcgcgccgcc gtgtatcgcc
+     5341 ccgccctggg cggcaaggct ggcccggtcg gcaccagttg cgtgagcgga aagatggccg
+     5401 cttcccggcc ctgctgcagg gagctcaaaa tggaggacgc ggcgctcggg agagcgggcg
+     5461 ggtgagtcac ccacacaaag gaaaagggcc tttccgtcct cagccgtcgc ttcatgtgac
+     5521 tccacggagt accgggcgcc gtccaggcac ctcgattagt tctcgagctt ttggagtacg
+     5581 tcgtctttag gttgggggga ggggttttat gcgatggagt ttccccacac tgagtgggtg
+     5641 gagactgaag ttaggccagc ttggcacttg atgtaattct ccttggaatt tgcccttttt
+     5701 gagtttggat cttggttcat tctcaagcct cagacagtgg ttcaaagttt ttttcttcca
+     5761 tttcaggtgt cgtgattacc ggttttctag attgcgatcg cttacttact aaaattttat
+     5821 ttagaagata agtcatgatt tgctgttcgc ccaagtggaa ctgaacctaa actaaaaatt
+     5881 tattttatag gtgttggtga atctgttcaa aacgctaaag ttaaagtaga cgaaattatt
+     5941 aaagaattaa aattaaaaat gaatatatag ggcgcgcccc cctctccctc ccccccccct
+     6001 aacgttactg gccgaagccg cttggaataa ggccggtgtg cgtttgtcta tatgttattt
+     6061 tccaccatat tgccgtcttt tggcaatgtg agggcccgga aacctggccc tgtcgtcttg
+     6121 acgagcattc ctaggggtct ttcccctctc gccaaaggaa tgcaaggtct gttgaatgtc
+     6181 gtgaaggaag cagttcctct ggaagcttct tgacgacaaa caacgtctgt agcgaccctt
+     6241 tgcaggcagc ggaacccccc acctggcgac aggtgcctct gcggccaaaa gccacgtgta
+     6301 taagatacac ctgcaaaggc ggcacaaccc cagtgccacg ttgtgagttg gatagttgtg
+     6361 gaaagagtca aatggctctc ctcaagcgta ttcaacaagg ggctgaagga tgcccagaag
+     6421 gtaccccatt gtatgggatc tgatctgggg cctcggtaca catgctttac atgtgtttag
+     6481 tcgaggttaa aaaaacgtct aggccccccg aaccacgggg acgtggtttt cctttgaaaa
+     6541 acacgatgat aatatggcca caaccgctag catgggggca ggtgccaccg gccgcgccat
+     6601 gaccgagtac aagcccacgg tgcgcctcgc cacccgcgac gacgtcccca gggccgtacg
+     6661 caccctcgcc gccgcgttcg ccgactaccc cgccacgcgc cacaccgtcg atccggaccg
+     6721 ccacatcgag cgggtcaccg agctgcaaga actcttcctc acgcgcgtcg ggctcgacat
+     6781 cggcaaggtg tgggtcgcgg acgacggcgc cgcggtggcg gtctggacca cgccggagag
+     6841 cgtcgaagcg ggggcggtgt tcgccgagat cggcccgcgc atggccgagt tgagcggttc
+     6901 ccggctggcc gcgcagcaac agatggaagg cctcctggcg ccgcaccggc ccaaggagcc
+     6961 cgcgtggttc ctggccaccg tcggagtctc gcccgaccac cagggcaagg gtctgggcag
+     7021 cgccgtcgtg ctccccggag tggaggcggc cgagcgcgcc ggggtgcccg ccttcctgga
+     7081 gacctccgcg ccccgcaacc tccccttcta cgagcggctc ggcttcaccg tcaccgccga
+     7141 cgtcgaggtg cccgaaggac cgcgcacctg gtgcatgacc cgcaagcccg gtgcctaagt
+     7201 cctcgagaat caacctctgg attacaaaat ttgtgaaaga ttgactggta ttcttaacta
+     7261 tgttgctcct tttacgctat gtggatacgc tgctttaatg cctttgtatc atgctattgc
+     7321 ttcccgtatg gctttcattt tctcctcctt gtataaatcc tggttgctgt ctctttatga
+     7381 ggagttgtgg cccgttgtca ggcaacgtgg cgtggtgtgc actgtgtttg ctgacgcaac
+     7441 ccccactggt tggggcattg ccaccacctg tcagctcctt tccgggactt tcgctttccc
+     7501 cctccctatt gccacggcgg aactcatcgc cgcctgcctt gcccgctgct ggacaggggc
+     7561 tcggctgttg ggcactgaca attccgtggt gttgtcgggg aaatcatcgt cctttccttg
+     7621 gctgctcgcc tgtgttgcca cctggattct gcgcgggacg tccttctgct acgtcccttc
+     7681 ggccctcaat ccagcggacc ttccttcccg cggcctgctg ccggctctgc ggcctcttcc
+     7741 gcgtcctcgc cttcgccctc agacgagtcg gatctccctt tgggccgcct ccccgcgtcg
+     7801 actttaagac caatgactta caaggcagct gtagatctta gccacttttt aaaagaaaag
+     7861 gggggactgg aagggctaat tcactcccaa cgaagataag atctgctttt tgcttgtact
+     7921 gggtctctct ggttagacca gatctgagcc tgggagctct ctggctaact agggaaccca
+     7981 ctgcttaagc ctcaataaag cttgccttga gtgcttcaag tagtgtgtgc ccgtctgttg
+     8041 tgtgactctg gtaactagag atccctcaga cccttttagt cagtgtggaa aatctctagc
+     8101 agtagtagtt catgtcatct tattattcag tatttataac ttgcaaagaa atgaatatca
+     8161 gagagtgaga ggtgtacaaa cttgtttatt gcagcttata atggttacaa ataaagcaat
+     8221 agcatcacaa atttcacaaa taaagcattt ttttcactgc attctagttg tggtttgtcc
+     8281 aaactcatca atgtatctta actagttcat gtctggctct agctatcccg cccctaactc
+     8341 cgcccatccc gcccctaact ccgcccagtt ccgcccattc tccgccccat ggctgactaa
+     8401 ttttttttat ttatgcagag gccgaggccg cctcggcctc tgagctattc cagaagtagt
+     8461 gaggaggctt ttttggaggc ctagggacgt acccaattcg ccctatagtg agtcgtatta
+     8521 cgcgcgctcc gcgggtaccg agctcgaatt cactggccgt cgttttacaa cgtcgtgact
+     8581 gggaaaaccc tggcgttacc caacttaatc gccttgcagc acatccccct ttcgccagc
+//

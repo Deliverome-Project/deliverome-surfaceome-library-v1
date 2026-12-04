@@ -192,6 +192,7 @@ l1-p0336	CDH13	library_reference		nterm_native	cassette after 25 lies in the N-t
 l1-p0337	CDH15	library_reference		nterm_native	cassette after 23 lies in the N-terminal pro-peptide 22-60 (UniProt, removed in the mature protein); moved to the mature N-terminus, SignalP keeps the cleavage site
 l1-p3023	CDH15	ortholog		nterm_native	cassette after 35 lies in the N-terminal pro-peptide 21-59 (UniProt, removed in the mature protein); moved to the mature N-terminus, where refold fails; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
 l1-p0338	CDH16	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p3346	CDH16	ortholog		nterm_native	ortholog SignalP release (2026-12-02 panel refill replacing <30aa-parent ortholog): native SP 1-17 preserved, tag after 18, ColabFold PASS
 l1-p0339	CDH17	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0340	CDH18	library_reference		nterm_native	cassette after 35 lies in the N-terminal pro-peptide 25-53 (UniProt, removed in the mature protein); moved to the mature N-terminus, SignalP keeps the cleavage site
 l1-p0341	CDH19	library_reference		nterm_native	cassette after 27 lies in the N-terminal pro-peptide 22-43 (UniProt, removed in the mature protein); moved to the mature N-terminus, SignalP keeps the cleavage site
@@ -501,6 +502,7 @@ l1-p2947	IL12RB1	ortholog		nterm_native	refold of native_site after 24 failed (l
 l1-p0915	IL13RA1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (75)
 l1-p0916	IL13RA2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0917	IL15RA	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (25)
+l1-p3345	IL15RA	ortholog		nterm_native	ortholog SignalP release (2026-12-02 panel refill replacing <30aa-parent ortholog): native SP 1-30 preserved, tag after 32, ColabFold PASS
 l1-p0918	IL17RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3037	IL17RA	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p0920	IL17RC	library_reference		nterm_native	re-prediction-gated site before the predicted fold

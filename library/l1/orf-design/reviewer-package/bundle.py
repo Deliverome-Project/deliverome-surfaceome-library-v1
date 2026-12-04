@@ -297,6 +297,11 @@ SOURCES: list[tuple[str, str, str]] = [
         "expression TPM tables (GTEx v10 / HPA / TCGA, Deliverome-compiled)",
     ),
     (
+        r"external/gtex/v10/",
+        "public_release",
+        "GTEx v10 raw gene median TPM",
+    ),
+    (
         r"external/hpa/v23/",
         "public_release",
         "Human Protein Atlas 23.0 cell-line RNA (rna_celline.tsv), the source of the co-receptor medians",
@@ -361,7 +366,7 @@ SOURCES: list[tuple[str, str, str]] = [
     ),
     (r"external/mygene/", "public_derived", "MyGene.info responses, 2026-11-02"),
     (
-        r"external/uniprot/rest-2026-11-[12][0-9]/",
+        r"external/uniprot/rest-2026-(?:11-[12][0-9]|12-[0-9]{2})/",
         "public_derived",
         "UniProt REST snapshots, C-terminal review",
     ),

@@ -846,9 +846,29 @@ def verify_universe_coverage(work: Path) -> str:
     )
 
 
+def _ortholog_refills_2026_12_02() -> list[dict[str, str]]:
+    """The 4 documented 2026-12-02 ortholog panel refills replacing <30 aa parent-dropped slots."""
+    import csv
+
+    excl = exclusions()
+    with (HERE / "ortholog_panel_adopted.tsv").open() as fh:
+        rows = [
+            r
+            for r in csv.DictReader(fh, delimiter="\t")
+            if "2026-12-02" in (r.get("decided_by") or "")
+        ]
+    for r in rows:
+        replaced_gene = (r.get("replaces") or "").split(":")[1]
+        assert replaced_gene in excl, (
+            f"{r['form_id']}: unexpected 2026-12-02 ortholog refill replacing {replaced_gene}"
+        )
+    return rows
+
+
 def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
-    """Undo the 4 documented 2026-11-22 narrower-feature-rule restorations in ``manifest_tsv``
-    so the pre-2026-11-22 ortholog adoption rows can be compared byte-for-byte."""
+    """Undo post-2026-11-10 ortholog manifest updates (the 4 documented 2026-11-22 narrower-feature
+    restorations, the 4 <30 aa parent-gene retirements, and their 4 2026-12-02 refills) so the
+    pre-2026-11-22 ortholog adoption rows can be compared byte-for-byte."""
     import csv
 
     rule_path = HERE / "ortholog_rule_2026-11-22.tsv"
@@ -860,18 +880,32 @@ def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
         ]
     restored_ids = {r["restored_form_design_id"] for r in restored}
     retired_repl = {r["replacement_design_id"] for r in restored}
-    moved_reasons = {f"moved_to:{did}" for did in restored_ids}
+
+    refill_keys = {f"ort:{r['form_id']}" for r in _ortholog_refills_2026_12_02()}
 
     lines = manifest_tsv.splitlines(keepends=True)
     header = lines[0].rstrip("\r\n").split("\t")
     cid_col = header.index("candidate_id")
+    key_col = header.index("key")
+    lib_col = header.index("library")
     ret_col = header.index("retired_reason")
+
+    refill_ids: set[str] = set()
+    for line in lines[1:]:
+        fields = line.rstrip("\r\n").split("\t")
+        if fields[lib_col] == "l1" and not fields[ret_col] and fields[key_col] in refill_keys:
+            refill_ids.add(fields[cid_col])
+    assert len(refill_ids) == len(refill_keys), (
+        f"expected {len(refill_keys)} active L1 ortholog refills in manifest, found {len(refill_ids)}"
+    )
+
+    moved_reasons = {f"moved_to:{did}" for did in restored_ids | refill_ids}
     out = [lines[0]]
     excl = exclusions()
     for line in lines[1:]:
         fields = line.rstrip("\r\n").split("\t")
         cid = fields[cid_col]
-        if cid in restored_ids:
+        if cid in restored_ids or cid in refill_ids:
             continue
         if (
             cid in retired_repl
@@ -894,8 +928,11 @@ def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
 
 
 def verify_ortholog_adoption(work: Path) -> str:
-    """The L1 ortholog panel: the final-v2 draw, the correspondence swaps, the members,
-    and the 2026-11-22 narrower-feature-rule restorations."""
+    """The L1 ortholog panel: the Compara 116 CDS-eligible draw (final-v2), the correspondence
+    swaps, the members, the 2026-11-22 narrower-feature-rule restorations, and the 2026-12-02
+    refills for the 4 <30 aa parent-dropped slots."""
+    import csv
+
     import adopt_ortholog_cds_policy as adopt
     import review_ortholog_correspondence as review
     import write_panels_of_record as wpr
@@ -922,16 +959,63 @@ def verify_ortholog_adoption(work: Path) -> str:
     ):
         got = Path(processed.download(adopt.RECORDS + name, work / f"rec_{name}")).read_bytes()
         assert got == data, f"processed://{adopt.RECORDS}{name} does not reproduce"
-    # Also verify the current ortholog_panel_adopted.tsv (2026-11-10 adoption + 4 restorations).
-    ort_cols = list(wpr.read(wpr.ORT_ADOPTED_2026_11_10)[0])
-    assert wpr.ORT_ADOPTED.read_text() == wpr.tsv_text(wpr.ortholog_panel(), ort_cols), (
-        "ortholog_panel_adopted.tsv does not reproduce from the 2026-11-10 adoption + 4 restorations"
+    # Verify ortholog_panel_adopted.tsv: the 2026-11-10 adoption + 4 restorations, with the 4
+    # <30 aa parent-dropped slots refilled on 2026-12-02 from pinned final-v2 eligible_proteins.
+    base_ort = wpr.ortholog_panel()
+    cur_ort = wpr.read(wpr.ORT_ADOPTED)
+    assert len(cur_ort) == len(base_ort) == 200, "ortholog_panel_adopted.tsv must hold 200 rows"
+    excl = exclusions()
+    eligible = json.loads((work / "adopt/inputs/eligible_proteins.json").read_text())
+    picks = {
+        f"{p['species']}:{p['gene']}:{p['picked_acc']}": p
+        for p in adopt.read_tsv(work / "adopt/inputs/ortholog_provisional_picks.tsv")
+    }
+    n_refills = 0
+    for base_row, cur_row in zip(base_ort, cur_ort, strict=True):
+        if base_row == cur_row:
+            continue
+        assert cur_row["replaces"] == base_row["form_id"], (
+            f"unexpected ortholog_panel_adopted.tsv change: {base_row['form_id']} -> {cur_row['form_id']}"
+        )
+        assert base_row["human_symbol"] in excl, (
+            f"ortholog_panel_adopted.tsv replaced non-excluded parent gene {base_row['human_symbol']}"
+        )
+        assert (cur_row["species"], cur_row["band"], cur_row["topology_class"]) == (
+            base_row["species"],
+            base_row["band"],
+            base_row["topology_class"],
+        ), f"{cur_row['form_id']}: refill stratum differs from {base_row['form_id']}"
+        p = picks[cur_row["form_id"]]
+        enc = eligible[cur_row["species"]][cur_row["sequence_sha256"]]["by_gene"][
+            p["ortholog_ensembl_gene"]
+        ]
+        assert enc["eligibility_status"] == "eligible", f"{cur_row['form_id']}: not eligible"
+        assert (
+            enc["cds_sha256"] == cur_row["selected_cds_sha256"] == p["picked_cds_sha256"]
+            and enc["transcript"] == cur_row["cds_transcript"] == p["picked_cds_transcript"]
+            and p["picked_sequence_sha256"] == cur_row["sequence_sha256"]
+        ), f"{cur_row['form_id']}: refill CDS/sequence differs from pinned final-v2 record"
+        n_refills += 1
+    assert n_refills == 4, f"expected 4 2026-12-02 ortholog refills, found {n_refills}"
+    # Also assert 1:1 agreement with the 200 active L1 ortholog members in the manifest.
+    with (HERE / "candidate_manifest_tranches.tsv").open() as fh:
+        active_ort = [
+            row
+            for row in csv.DictReader(fh, delimiter="\t")
+            if row["library"] == "l1" and not row["retired_reason"] and row["set"] == "ortholog"
+        ]
+    assert len(active_ort) == len(cur_ort) == 200, "active L1 ortholog count != 200"
+    wpr.check_manifest(
+        wpr.read(wpr.MANIFEST),
+        wpr.read(wpr.ISO_PANEL),
+        cur_ort,
     )
     s = r["summary"]
     return (
         f"final-v2 draw over {len(rows)} sampleable forms reproduces the panel; "
         f"{s['panel_forms']} adopted forms ({len(s['replacements'])} replaced by review) "
-        f"reproduce plus 4 narrower-feature-rule restorations in ortholog_panel_adopted.tsv"
+        f"reproduce plus 4 narrower-feature-rule restorations and {n_refills} <30 aa parent-drop "
+        "refills in ortholog_panel_adopted.tsv (200 active L1 orthologs 1:1)"
     )
 
 

@@ -48,34 +48,43 @@ from shuttle import DOWNSTREAM, PAD, UPSTREAM, add_shuttle, digest
 from deliverome_analysis.cloning import seqtools
 
 HERE = Path(__file__).parent
-BACKBONE = HERE / "p0039_EFS_IRES_puro_backbone.gb"
+BACKBONE = HERE / "p0076_EF1a_IRES_puro_backbone.gb"
+BACKBONE_ID = "p0076"
 SLOT = len(MCS) + STUFFER_LEN
-CUT = INSERT[0] - 1  # 0-based start of the slot, immediately 3' of EFS
+
+
+def _slot_start(rec) -> int:
+    """0-based start of the MCS+stuffer slot immediately 3' of the promoter."""
+    for f in rec.features:
+        if f.qualifiers.get("label", [""])[0].startswith("MCS"):
+            return int(f.location.start)
+    return INSERT[0] - 1
 
 
 def assemble(construct: str, insert: str):
     """``insert`` is the bare design; what lands in the vector is the shuttled form."""
     shuttled = add_shuttle(insert)
     rec = SeqIO.read(BACKBONE, "genbank")
+    cut = _slot_start(rec)
     # slicing keeps each side's own features and drops the MCS/stuffer in between
-    new = rec[:CUT] + Seq(shuttled) + rec[CUT + SLOT :]
-    new.id = new.name = f"p0039_{construct}"[:16]
-    new.description = f"p0039 backbone carrying the {construct} insert"
+    new = rec[:cut] + Seq(shuttled) + rec[cut + SLOT :]
+    new.id = new.name = f"{BACKBONE_ID}_{construct}"[:16]
+    new.description = f"{BACKBONE_ID} backbone carrying the {construct} insert"
     new.annotations = {
         "molecule_type": "ds-DNA",
         "topology": "circular",
         "date": BUILD_DATE,
-        "accession": f"p0039_{construct}",
+        "accession": f"{BACKBONE_ID}_{construct}",
     }
     # the insert begins past the 5' Esp3I wrapper, so every block shifts by its length
-    off = CUT + len(UPSTREAM)
+    off = cut + len(UPSTREAM)
     for label, s, e, kind in blocks(insert):
         new.features.append(
             SeqFeature(FeatureLocation(off + s, off + e), type=kind, qualifiers={"label": [label]})
         )
     for label, s, e in (
-        ("Esp3I (shuttle out)", CUT, CUT + len(UPSTREAM)),
-        ("Esp3I (shuttle out)", CUT + len(shuttled) - len(DOWNSTREAM), CUT + len(shuttled)),
+        ("Esp3I (shuttle out)", cut, cut + len(UPSTREAM)),
+        ("Esp3I (shuttle out)", cut + len(shuttled) - len(DOWNSTREAM), cut + len(shuttled)),
     ):
         new.features.append(
             SeqFeature(FeatureLocation(s, e), type="misc_feature", qualifiers={"label": [label]})
@@ -137,8 +146,10 @@ def verify(record, insert: str) -> tuple[list[str], list[str]]:
     # BsaI was only ever printed as information. The insert must contribute none: the
     # backbone's own copies are pre-existing and expected, so compare against the
     # backbone with the slot excised rather than against a hard-coded count.
-    bb = str(SeqIO.read(BACKBONE, "genbank").seq).upper()
-    expected_bsai = len(seqtools.find_sites(bb[:CUT] + bb[CUT + SLOT :], ["BsaI"]))
+    bb_rec = SeqIO.read(BACKBONE, "genbank")
+    bb = str(bb_rec.seq).upper()
+    cut = _slot_start(bb_rec)
+    expected_bsai = len(seqtools.find_sites(bb[:cut] + bb[cut + SLOT :], ["BsaI"]))
     n_bsai = len(seqtools.find_sites(circular, ["BsaI"]))
     if n_bsai != expected_bsai:
         problems.append(
@@ -207,7 +218,9 @@ def main(argv=None) -> int:
     for w in warnings:
         print(f"  WARN  {w}")
 
-    print(f"p0039 + {args.construct}   {len(seq):,} bp circular, {len(rec.features)} features")
+    print(
+        f"{BACKBONE_ID} + {args.construct}   {len(seq):,} bp circular, {len(rec.features)} features"
+    )
     print(
         f"  backbone {len(SeqIO.read(BACKBONE, 'genbank').seq):,} - {SLOT} slot "
         f"+ {len(insert):,} insert + {len(add_shuttle(insert)) - len(insert)} nt Esp3I wrapper "
@@ -228,11 +241,11 @@ def main(argv=None) -> int:
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
     out = args.out_dir.expanduser()
-    gbk = out / f"p0039_{args.construct}_vector.gb"
-    fa = out / f"p0039_{args.construct}_vector.fasta"
+    gbk = out / f"{BACKBONE_ID}_{args.construct}_vector.gb"
+    fa = out / f"{BACKBONE_ID}_{args.construct}_vector.fasta"
     SeqIO.write(rec, gbk, "genbank")
     fa.write_text(
-        f">p0039_{args.construct} | {len(seq)} bp circular | p0039 backbone + {args.construct} insert\n"
+        f">{BACKBONE_ID}_{args.construct} | {len(seq)} bp circular | {BACKBONE_ID} backbone + {args.construct} insert\n"
         + "\n".join(seq[i : i + 60] for i in range(0, len(seq), 60))
         + "\n"
     )

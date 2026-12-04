@@ -127,9 +127,15 @@ def reproduce(work: Path) -> dict:
         reader = csv.DictReader(fh, delimiter="\t")
         cols, rows = list(reader.fieldnames or []), to_design_space(list(reader))
     excl = lp.exclusions()
+    refill_keys = {f"ort:{r['form_id']}" for r in lp._ortholog_refills_2026_12_02()}
 
     def _adopted_member(r: dict) -> bool:
         if r["library"] != ld.LIBRARY_L1 or r["set"] != "ortholog":
+            return False
+        if r["key"] in refill_keys:
+            # 2026-12-02 panel refill replacing the 4 <30 aa parent-dropped slots;
+            # those 4 retired original slots are counted below to keep the 200-member
+            # pre-refill adopted panel intact.
             return False
         if ld.is_active(r):
             return True

@@ -73,7 +73,7 @@ KEYS = {
 DESCRIPTION = {
     "ires": (
         "Worked example, not a registered construct: L1 AXL insert (l1-p0168, barcode 20 N "
-        "placeholder) in the p0039 library layout, EFS - insert - IRES2 - PuroR - WPRE"
+        "placeholder) in the p0076 library layout, EF1a - insert - IRES2 - PuroR - WPRE"
     ),
     "sv40": (
         "Worked example, not a registered construct: L1 AXL insert (l1-p0168, barcode 20 N "
@@ -226,11 +226,11 @@ def main(argv=None) -> int:
 
     insert, protein_sha = member_insert()
 
-    # the committed backbone assemble_vector uses must be the registered p0039 map
+    # the committed backbone assemble_vector uses must be the registered p0076 map
     bb_local = str(SeqIO.read(assemble_vector.BACKBONE, "genbank").seq).upper()
-    bb_s3 = str(SeqIO.read(constructs.fetch("p0039"), "genbank").seq).upper()
+    bb_s3 = str(SeqIO.read(constructs.fetch("p0076"), "genbank").seq).upper()
     assert bb_local == bb_s3, (
-        "committed p0039 backbone differs from processed://" + constructs.map_key("p0039")
+        "committed p0076 backbone differs from processed://" + constructs.map_key("p0076")
     )
 
     # (a) library layout: assemble_vector, verified by its own checks
@@ -259,7 +259,7 @@ def main(argv=None) -> int:
     for kind, rec in (("ires", ires), ("sv40", sv40)):
         lines = check(rec, protein)
         labels = {label(f) for f in rec.features}
-        need = ["EFS_v1", "WPRE", "5' LTR (truncated)", "3' LTR (Delta-U3)", "cPPT/CTS"]
+        need = ["EF1a_v1", "WPRE", "5' LTR (truncated)", "3' LTR (Delta-U3)", "cPPT/CTS"]
         need += ["IRES2_v1"] if kind == "ires" else ["SV40 enhancer", "SV40 promoter"]
         missing = [n for n in need if n not in labels]
         assert not missing, f"{kind}: unannotated {missing}"

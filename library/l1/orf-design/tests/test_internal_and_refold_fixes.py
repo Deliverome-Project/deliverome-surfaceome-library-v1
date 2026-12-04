@@ -453,3 +453,68 @@ def test_cross_folder_paths_resolve_to_repo_files():
     assert V8SV.ARMS.is_file()
     assert LIA.TAG_REFOLD_VERDICTS.is_file()
     assert (LIA.REPO / "src" / "deliverome_analysis").is_dir()
+
+
+def test_v8_homomer_interface_veto_subregion_split_and_snorkel_trigger():
+    import design_l1_internal_v8_prodomino as V8
+
+    # Simulate a CD20-like 40-aa loop (145..184) split by a homomer interface at 158..166
+    res = list(range(145, 185))
+    hom_rows = []
+    for r in res:
+        if 158 <= r <= 166:
+            d = 3.2  # hard veto <= 5.0 A
+        elif r in (156, 157, 167, 168):
+            d = 6.5  # soft penalty 5..8 A
+        else:
+            d = 11.0  # dimer-clear
+        hom_rows.append({"sequence_sha256": "sha_hom", "residue": r, "d_homomer": d})
+    hom_df = pd.DataFrame(hom_rows)
+
+    pool = pd.DataFrame(
+        {
+            "sequence_sha256": ["sha_hom"] * len(res),
+            "residue": res,
+            "region_index": [0] * len(res),
+            "eligible": [True] * len(res),
+            "hard_veto": [False] * len(res),
+            # Peak pre-veto s_rank is at 162 (inside dimer interface!); dimer-clear peaks at 150 & 172
+            "s_rank": [
+                0.95 if r == 162 else (0.78 if r == 172 else (0.75 if r == 150 else 0.50))
+                for r in res
+            ],
+            "s_abs": [0.80 if r == 172 else 0.70 for r in res],
+            "plddt": [85.0] * len(res),
+            "prodomino": [0.7] * len(res),
+            "protrusion_14": [150.0] * len(res),
+            "d_other_domain": [30.0] * len(res),
+        }
+    )
+    out, hv, hn = V8.apply_homomer_interface_rules(pool, hom_df)
+    # Insertion after 157 flanks 158 (3.2 A) -> vetoed; 155 flanks 156 (6.5 A) -> soft near
+    assert bool(hv[res.index(157)]) is True
+    assert bool(hv[res.index(162)]) is True
+    assert bool(hv[res.index(172)]) is False
+    assert bool(hn[res.index(155)]) is True
+    assert bool(hn[res.index(172)]) is False
+
+    out["hard_veto"] = out["hard_veto"] | hv
+    out["s_rank"] = out["s_rank"] - V8.HOMOMER_NEAR_PENALTY * hn.astype(float)
+
+    # Even with pub_q25=0.5 (best_ceil=0.80 > 0.5), pre-veto peak @162 was homomer-vetoed and
+    # surviving top pick @172 has s_abs=0.80 < 0.82 -> triggers homomer-constrained snorkel!
+    # Also 150 is only 22 aa from 172 on the SAME physical loop -> blocked by >=25 aa invariant,
+    # whereas 147 (25 aa away on the dimer-clear N-flank) is allowed.
+    res_cyto = V8.pick_arms(out, pub_med=0.88, pub_q25=0.50, cterm_cytoplasmic=True)
+    assert res_cyto["snorkel_companion"] is True
+    assert res_cyto["homomer_constrained_snorkel"] is True
+    assert [p["residue"] for p in res_cyto["picks"]] == [172, 145]
+    assert all(
+        abs(p["residue"] - 172) >= V8.MIN_SEPARATION or p["residue"] == 172
+        for p in res_cyto["picks"]
+    )
+
+    # C-out protein must never get a snorkel companion
+    res_ecto = V8.pick_arms(out, pub_med=0.88, pub_q25=0.50, cterm_cytoplasmic=False)
+    assert res_ecto["snorkel_companion"] is False
+    assert res_ecto["homomer_constrained_snorkel"] is False

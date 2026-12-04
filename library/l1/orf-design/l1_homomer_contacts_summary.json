@@ -1,0 +1,11 @@
+{
+  "precedence_rule": "d_homomer = d_pdb if resolved in experimental PDB biological assembly else d_schweke",
+  "n_internal_cdss_evaluated": 594,
+  "n_cdss_with_pdb_assembly": 144,
+  "n_cdss_with_schweke_model": 170,
+  "n_cdss_union": 232,
+  "pct_internal_cdss_covered": 39.1,
+  "n_residue_rows": 90666,
+  "n_residues_from_pdb_assembly": 62204,
+  "n_residues_from_schweke_2024": 28462
+}

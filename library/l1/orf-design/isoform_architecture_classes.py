@@ -283,6 +283,7 @@ def plot(rows: list[dict]) -> None:
     import numpy as np
 
     from deliverome_analysis.core.plotting import (
+        COLORS,
         get_categorical_colors,
         save_figure,
         setup_plotting_style,
@@ -294,51 +295,114 @@ def plot(rows: list[dict]) -> None:
     data = {r["class"]: r for r in rows}
     series = [
         ("Library genes", [data[c]["library_genes"] for c in drawn]),
-        ("Cohort forms", [data[c]["cohort_forms"] for c in drawn]),
-        ("Gate-passing forms", [data[c]["drawable_forms_gate_of_record"] for c in drawn]),
-        ("Panel forms", [data[c]["panel_forms"] for c in drawn]),
+        ("Gate-passing isoforms", [data[c]["drawable_forms_gate_of_record"] for c in drawn]),
+        ("Isoform panel drawn", [data[c]["panel_forms"] for c in drawn]),
     ]
-    colors = get_categorical_colors(len(series))
-    fig, (a, b) = plt.subplots(1, 2, figsize=(16, 6.5), gridspec_kw={"width_ratios": [3, 2]})
+    colors = get_categorical_colors(4)
+    bar_colors = [colors[0], colors[2], colors[3]]
+
+    fig, ax = plt.subplots(figsize=(11.5, 5.6))
     x = np.arange(len(drawn))
-    width = 0.2
+    width = 0.25
     for i, (name, vals) in enumerate(series):
         tot = sum(vals)
         share = [100 * v / tot for v in vals]
-        bars = a.bar(
-            x + (i - 1.5) * width, share, width, label=f"{name} (n = {tot:,})", color=colors[i]
+        bars = ax.bar(
+            x + (i - 1) * width,
+            share,
+            width,
+            label=f"{name} (n = {tot:,})",
+            color=bar_colors[i],
+            alpha=0.92,
         )
         for bar, v in zip(bars, vals, strict=True):
-            a.text(
+            ax.text(
                 bar.get_x() + bar.get_width() / 2,
                 bar.get_height() + 0.8,
                 f"{v:,}",
                 ha="center",
                 va="bottom",
-                fontsize=9,
-                rotation=90,
+                fontsize=9.5,
+                color=COLORS["dark"],
             )
-    a.set_xticks(x, labels)
-    a.set_ylabel("Share of the six drawn classes (%)")
-    a.set_ylim(0, 75)
-    a.legend(frameon=False, fontsize=11, loc="upper left")
-    a.text(-0.08, 1.02, "a", transform=a.transAxes, fontsize=18, fontweight="bold")
 
-    enr = [data[c]["enrichment_vs_uniform_cohort"] for c in drawn]
-    enr_d = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
-    b.barh(x + 0.18, enr, 0.34, color=colors[1], label="vs uniform over the cohort")
-    b.barh(x - 0.18, enr_d, 0.34, color=colors[2], label="vs uniform over gate-passing forms")
-    b.axvline(1, color="0.3", lw=1, ls="--")
-    for xs, vals in ((x + 0.18, enr), (x - 0.18, enr_d)):
-        for yy, v in zip(xs, vals, strict=True):
-            b.text(v + 0.04, yy, f"{v:.2f}", va="center", fontsize=10)
-    b.set_xlim(0, 3.2)
-    b.set_yticks(x, labels)
-    b.invert_yaxis()
-    b.set_xlabel("Panel count / uniform expectation")
-    b.legend(frameon=False, fontsize=11, loc="lower right")
-    b.text(-0.2, 1.02, "b", transform=b.transAxes, fontsize=18, fontweight="bold")
-    fig.tight_layout()
+    ax.set_xticks(x, labels)
+    ax.set_ylabel("Share of the six classes (%)")
+    ax.set_ylim(0, 62)
+    ax.spines["top"].set_visible(False)
+
+    # Separate right-hand axis showing enrichment vs. uniform draw over gate-passing forms
+    ax2 = ax.twinx()
+    enr = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
+    ax2.axhline(1.0, color="0.55", lw=1.0, ls="--", zorder=1)
+    diamond_x = x + width
+    ax2.scatter(
+        diamond_x,
+        enr,
+        s=75,
+        marker="D",
+        color=COLORS["dark"],
+        edgecolor="white",
+        linewidth=1.1,
+        zorder=5,
+        label="Panel enrichment vs. uniform draw (right axis)",
+    )
+    for cls_name, xi, e in zip(drawn, diamond_x, enr, strict=True):
+        if e >= 1.0:
+            ax2.text(
+                xi,
+                e + 0.09,
+                f"{e:.2f}x",
+                ha="center",
+                va="bottom",
+                fontsize=9.5,
+                fontweight="bold",
+                color=COLORS["dark"],
+            )
+        elif cls_name == "multipass N-out":
+            ax2.text(
+                xi + 0.11,
+                e,
+                f"{e:.2f}x",
+                ha="left",
+                va="center",
+                fontsize=9.5,
+                fontweight="bold",
+                color=COLORS["dark"],
+                bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.85, "pad": 1.0},
+            )
+        else:
+            ax2.text(
+                xi,
+                e - 0.10,
+                f"{e:.2f}x",
+                ha="center",
+                va="top",
+                fontsize=9.5,
+                fontweight="bold",
+                color=COLORS["dark"],
+                bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.78, "pad": 1.2},
+            )
+    ax2.set_ylabel("Panel / uniform expectation (fold)", color=COLORS["dark"])
+    ax2.set_ylim(0, 2.65)
+    ax2.spines["top"].set_visible(False)
+    ax2.spines["right"].set_visible(True)
+    ax2.spines["right"].set_color("0.4")
+
+    h1, l1 = ax.get_legend_handles_labels()
+    h2, l2 = ax2.get_legend_handles_labels()
+    ax.legend(
+        h1 + h2,
+        l1 + l2,
+        frameon=False,
+        fontsize=10.0,
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.02),
+        ncol=2,
+        columnspacing=1.8,
+        handletextpad=0.6,
+    )
+    fig.tight_layout(rect=[0, 0, 1, 0.94])
     save_figure(fig, str(FIGURE))
     plt.close(fig)
 

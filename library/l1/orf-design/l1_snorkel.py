@@ -143,7 +143,7 @@ ARM_DECISIONS = (
 # (SLCO4C1 @219, SLC6A1 @524), SLCO6A1 failing a2 @299 dropped, and 4 cherry-picked backup arms
 # (CD9 @174, SLC2A1 @56, SLC15A1 @106 replacing rank-3 EC5 @392, ABCB1 @741); 32 internal/snorkel
 # arms cleared from AFDB-drift fail -> pass via own_ref.
-ARM_DECISIONS_SHA256 = "db4e9cca55fbf72c49177833a771784289467a6fb8623e2190445e342de06871"
+ARM_DECISIONS_SHA256 = "ec6c8dd9d140b04a8bc4a368421a365cbbe98509d0585fa48981a5ba60e69c3b"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:
@@ -198,4 +198,29 @@ def reserved_designs() -> dict[str, dict]:
     """
     built = built_designs()
     ever = {**_read(ISSUED_KEY, ISSUED_SHA256), **pinned_designs()}
+    if ARM_DECISIONS.exists():
+        # Only held snorkel rows that actually hold an issued cassette encoding belong in reserved_designs
+        enc_path = Path(__file__).resolve().parent / "l1_cassette_encodings.tsv"
+        issued_cids = set()
+        if enc_path.exists():
+            with enc_path.open() as efh:
+                for er in csv.DictReader(efh, delimiter="\t"):
+                    if er.get("scheme") == "linkers_only":
+                        issued_cids.add(er["candidate_id"])
+        with ARM_DECISIONS.open() as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                if (
+                    r["arm_kind"] == "snorkel"
+                    and r["decision"] != "build"
+                    and (not issued_cids or r["design_id"] in issued_cids)
+                ):
+                    ever.setdefault(
+                        r["design_id"],
+                        {
+                            "design_id": r["design_id"],
+                            "arm_id": r["arm_id"],
+                            "gene": r["gene"],
+                            "sequence_sha256": r["sequence_sha256"],
+                        },
+                    )
     return {d: r for d, r in ever.items() if d not in built}

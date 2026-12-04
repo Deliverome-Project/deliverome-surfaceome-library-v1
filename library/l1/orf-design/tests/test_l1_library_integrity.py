@@ -265,8 +265,11 @@ def test_snorkel_lists_are_committed_at_their_pinned_hashes():
     # 2026-11-22: l1-p2421 and l1-p3149 retired, and TMEM134 (l1-p2171) redecided on its GTF MANE
     # Select protein, where its best region clears the median, so no snorkel; 38 later on
     # 2026-11-22: the v8_prodomino internal sites dropped 12 more of the ever-built snorkels;
-    # 37 on 2026-11-30: PANX1 (l1-p1567) rescued back into L1 via matched own_ref ColabFold scoring.
-    assert len(l1_snorkel.reserved_designs()) == 37
+    # 37 on 2026-11-30: PANX1 (l1-p1567) rescued back into L1 via matched own_ref ColabFold scoring;
+    # 52 on 2026-12-02: S8E1 union snorkel rule moved 16 excess snorkels + C-out GABRA2 to decision=hold
+    # (keeping their issued encodings reserved) while re-enabling 2 previously reserved snorkels;
+    # 48 on 2026-12-02: Clause-3 homomer-constrained snorkel backup re-enabled 4 previously reserved snorkels.
+    assert len(l1_snorkel.reserved_designs()) == 48
 
 
 @pytest.mark.skipif(not _credentials(), reason="needs S3 for the pinned snorkel lists")

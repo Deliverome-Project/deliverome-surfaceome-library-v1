@@ -3245,7 +3245,7 @@ l2-p0518	l2-p0518	iso:F11R:Q9Y624-2	isoform	human	ENST00000537746	named transcri
 l2-p0519	l2-p0519	iso:FAM171A1:ENST00000946313	isoform	human	ENST00000946313	named transcript	0	2670	10237	7	9	6	2	2760	False	deferred	not reserved	l2		l1-p2932		
 l2-p0520	l2-p0520	iso:FAM171A2:ENST00000912942	isoform	human	ENST00000912942	named transcript	0	2487	10054	2	3	6	2	2577	False	deferred	not reserved	l2		l1-p2933		
 l2-p0521	l2-p0521	iso:FAP:ENST00000856821	isoform	human	ENST00000856821	named transcript	0	2268	9835	5	5	6	2	2358	False	deferred	not reserved	l2		l1-p2934		
-l2-p0522	l2-p0522	iso:FAP:ENST00000856822	isoform	human	ENST00000856822	named transcript	0	2259	9826	5	5	6	2	2349	False	deferred	not reserved	l2		l1-p2935		
+l2-p0522	l2-p0522	iso:FAP:ENST00000856822	isoform	human	ENST00000856822	named transcript	0	2259	9826	5	5	6	2	2349	False	deferred	not reserved	l2		l1-p2935	moved_to:l1-p3342	
 l2-p0523	l2-p0523	iso:FAS:ENST00000477270	isoform	human	ENST00000477270	named transcript	0	1053	8620	3	4	6	2	1143	False	deferred	not reserved	l2		l1-p2936		
 l2-p0524	l2-p0524	iso:FAS:P25445-6	isoform	human	ENST00000357339	named transcript	0	945	8512	1	1	6	2	1035	False	deferred	not reserved	l2		l1-p2937		
 l2-p0525	l2-p0525	iso:FCAMR:ENST00000400962	isoform	human	ENST00000400962	named transcript	0	798	8365	0	0	6	2	888	False	deferred	not reserved	l2		l1-p2938		
@@ -4639,7 +4639,7 @@ l2-p1913	l2-p1913	ort:cyno:CDH11:A0A2K5TN17	ortholog	cyno	ENSMFAT00000029606	pro
 l2-p1914	l2-p1914	ort:cyno:CDH12:G7P7A5	ortholog	cyno	ENSMFAT00000064815	protein match	0	2385	9952	6	7	6	2	2475	False	deferred	not reserved	l2		l1-p4433		
 l2-p1915	l2-p1915	ort:cyno:CDH13:ENSMFAP00000033357	ortholog	cyno	ENSMFAT00000007584	gene symbol	0	2142	9709	4	7	6	2	2232	False	deferred	not reserved	l2		l1-p4434		
 l2-p1916	l2-p1916	ort:cyno:CDH15:A0A2K5UJ87	ortholog	cyno	ENSMFAT00000058408	protein match	0	2313	9880	4	4	6	2	2403	False	deferred	not reserved	l2		l1-p4435		
-l2-p1917	l2-p1917	ort:cyno:CDH16:A0A2K5W421	ortholog	cyno	ENSMFAT00000006049	protein match	0	2490	10057	2	3	6	2	2580	False	deferred	not reserved	l2		l1-p4436		
+l2-p1917	l2-p1917	ort:cyno:CDH16:A0A2K5W421	ortholog	cyno	ENSMFAT00000006049	protein match	0	2490	10057	2	3	6	2	2580	False	deferred	not reserved	l2		l1-p4436	moved_to:l1-p3346	
 l2-p1918	l2-p1918	ort:cyno:CDH17:A0A2K5X8I8	ortholog	cyno	ENSMFAT00000020098	protein match	0	2523	10090	3	4	6	2	2613	False	deferred	not reserved	l2		l1-p4437		
 l2-p1919	l2-p1919	ort:cyno:CDH18:A0A2K5UPM6	ortholog	cyno	ENSMFAT00000064868	protein match	0	2373	9940	3	3	6	2	2463	False	deferred	not reserved	l2		l1-p4438		
 l2-p1920	l2-p1920	ort:cyno:CDH1:A0A2K5V299	ortholog	cyno	ENSMFAT00000069381	protein match	0	2649	10216	4	7	6	2	2739	False	deferred	not reserved	l2		l1-p4440		
@@ -6192,7 +6192,7 @@ l2-p3466	l2-p3466	ort:mouse:GPC6:Q9R087	ortholog	mouse	ENSMUST00000088483	protei
 l2-p3467	l2-p3467	ort:mouse:GPM6A:P35802	ortholog	mouse	ENSMUST00000033915	protein match	0	837	8404	1	1	6	2	927	False	deferred	not reserved	l2		l1-p6105		
 l2-p3468	l2-p3468	ort:mouse:GPM6B:ENSMUSP00000107848	ortholog	mouse	ENSMUST00000112229	gene symbol	0	987	8554	1	2	6	2	1077	False	deferred	not reserved	l2		l1-p6106		
 l2-p3469	l2-p3469	ort:mouse:GPNMB:Q99P91	ortholog	mouse	ENSMUST00000031840	protein match	0	1725	9292	5	8	6	2	1815	False	deferred	not reserved	l2		l1-p6107		
-l2-p3470	l2-p3470	ort:mouse:GPR119:Q7TQP3	ortholog	mouse	ENSMUST00000053970	protein match	0	1008	8575	3	3	6	2	1098	False	deferred	not reserved	l2		l1-p6109		
+l2-p3470	l2-p3470	ort:mouse:GPR119:Q7TQP3	ortholog	mouse	ENSMUST00000053970	protein match	0	1008	8575	3	3	6	2	1098	False	deferred	not reserved	l2		l1-p6109	moved_to:l1-p3343	
 l2-p3471	l2-p3471	ort:mouse:GPR12:P35412	ortholog	mouse	ENSMUST00000036211	protein match	0	1005	8572	3	5	6	2	1095	False	deferred	not reserved	l2		l1-p6110		
 l2-p3472	l2-p3472	ort:mouse:GPR139:Q80UC8	ortholog	mouse	ENSMUST00000084650	protein match	0	1038	8605	3	3	6	2	1128	False	deferred	not reserved	l2		l1-p6111		
 l2-p3473	l2-p3473	ort:mouse:GPR141:Q7TQP0	ortholog	mouse	ENSMUST00000065335	protein match	0	918	8485	2	2	6	2	1008	False	deferred	not reserved	l2		l1-p6112		
@@ -7491,3 +7491,8 @@ l1-p3338	l1-p3338	iso:NRP2:O60462-4	isoform	human	ENST00000357118	named transcri
 l1-p3339	l1-p3339	iso:ATP1B3:ENST00000874841	isoform	human	ENST00000874841	named transcript	0	816	8383	1	1	6	2	906	False	deferred	not reserved	l1	isoform_panel	l2-p0202		
 l1-p3340	l1-p3340	iso:PMEPA1:Q969W9-3	isoform	human	ENST00000265626	named transcript	0	714	8281	0	0	6	2	804	False	deferred	not reserved	l1	isoform_panel	l2-p1162		
 l1-p3341	l1-p3341	lib:PCDH11X	library_reference	human	ENST00000682573	named transcript	0	4044	11611	1	1	6	2	4134	False	deferred	not reserved	l1		l1-p3341		
+l1-p3342	l1-p3342	iso:FAP:ENST00000856822	isoform	human	ENST00000856822	named transcript	0	2259	9826	5	5	6	2	2349	False	deferred	not reserved	l1	isoform_panel	l2-p0522		
+l1-p3343	l1-p3343	ort:mouse:GPR119:Q7TQP3	ortholog	mouse	ENSMUST00000053970	protein match	0	1008	8575	3	3	6	2	1098	False	deferred	not reserved	l1	ortholog_panel	l2-p3470		
+l1-p3344	l1-p3344	ort:mouse:GDPD4:Q3TT99	ortholog	mouse	ENSMUST00000041860	named transcript	0	1899	9466	2	2	6	2	1989	False	deferred	not reserved	l1	ortholog_panel	l1-p3344		
+l1-p3345	l1-p3345	ort:mouse:IL15RA:Q60819	ortholog	mouse	ENSMUST00000078834	protein match	0	792	8359	2	2	6	2	882	False	deferred	not reserved	l1	ortholog_panel	l1-p3022		
+l1-p3346	l1-p3346	ort:cyno:CDH16:A0A2K5W421	ortholog	cyno	ENSMFAT00000006049	protein match	0	2490	10057	2	3	6	2	2580	False	deferred	not reserved	l1	ortholog_panel	l2-p1917		

@@ -108,7 +108,7 @@ import assemble_candidates  # noqa: E402
 #: The commit whose arm tables are audited: main at cdb78068 (2026-11-14), the build the
 #: 2026-11-14-final order of record was made from (synthesis_compliance.INPUT_REF). Earlier
 #: audits read the draft integration branch (496d3482, then 5cfd91c0, PR #299), not on main.
-INTEGRATION_REF = "3d2819077b40a0dc04d7436fa678b87602c53ac9"
+INTEGRATION_REF = "7954d3b73beb753bf48220474a6ca2a45e20b527"
 RUNGS = {
     "C-terminal/snorkel": "constructs_l1_cterm",
     "N after SP": "constructs_l1_nterm",
@@ -759,16 +759,14 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-11-30-pre-freeze-g2/l1_order_inserts_recoded.fasta"
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-02-pre-freeze-i3/l1_order_inserts_recoded.fasta"
 #: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), regenerated
-#: by l1-reviewer-package from main at cdb78068 on 2026-11-14: 2,629 inserts on the five rungs,
-#: named by member id (ordered-length numbering). Superseded pins: 2026-11-30-pre-freeze-f2/
-#: 807dae28, 2026-11-13-one-arm-renamed/
-#: b426e433 (2,678 inserts, draft integration 496d3482), 2026-11-13/ d1257f0a (2,716 inserts,
-#: with the 25 retired rescue arms) and the undated #303 slice 9b1c9f55.
-RECODED_SHA256 = "f4d026eaaa1ec177568bd0efc5472354cd76ed3a191088b383133354fb972677"
-#: The synthesis_recodes.tsv this order was made with (l1-reviewer-package, final regeneration).
-RECODES_REF = "3d2819077b40a0dc04d7436fa678b87602c53ac9"
+#: on 2026-12-02 (2026-12-02-pre-freeze-i3): 3,368 inserts on the five rungs, EF1a p0076 default,
+#: 150 isoforms + 200 orthologs, S8E1 union + systemic PDB/Schweke homomer veto, >=25 aa physical-loop
+#: spacing, & Clause-3 snorkels.
+RECODED_SHA256 = "2de97febf6c1600006a6dc0e47af8268e642756ea7944b3930740db5846a890d"
+#: The synthesis_recodes.tsv this order was made with.
+RECODES_REF = "83805483ff8087c9c7184c4909724a5e9d7a70c4"
 RUNG_OF_TAG = {
     "cterm": "C-terminal/snorkel",
     "nterm": "N after SP",

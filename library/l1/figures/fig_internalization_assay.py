@@ -239,7 +239,7 @@ def labels() -> str:
 
     # the cut, beside the scissors the master already draws
     x, y = art(1024, 74)
-    o.append(lines(x, y, ("Reducing agent", "or protease"), size=MED,
+    o.append(lines(x, y, ("Reducing agent", "(TCEP)"), size=MED,
                    weight=500))
 
     # the axis of the readout column

@@ -2739,3 +2739,8 @@ l1-p3338	l1	isoform	human	NRP2	N after SP	N after SP	0		1	22	901	0	811	23	n_term
 l1-p3339	l1	isoform	human	ATP1B3	C-terminal	C-terminal	0		1	0	271	0	217	55	c_terminal			human_isoforms	topo_2026_11_23_pre_freeze	54b41c61efdd14e2aa01a02cfafff427191012405f5ea82b2c1a9a0680a1700e
 l1-p3340	l1	isoform	human	PMEPA1	N at residue 1, single-pass (type III)	N at residue 1	0		1	0	237	0	1	1	n_terminal			human_isoforms	topo_2026_05_25	7f1c47a46721675271abff7398a598a80d18f09e6578ac7e0a2e779ff44590b1
 l1-p3341	l1	library_reference	human	PCDH11X	N after SP	N after SP	0		1	23	1347	0	789	24	n_terminal			human_canonical	topo_2026_05_16	63d9ee002765ac8f69ea7413c3507933668f3db1cd501d794f97e1de08502868
+l1-p3342	l1	isoform	human	FAP	C-terminal	C-terminal	0		1	0	752	0	726	27	c_terminal	moderate	moderate	human_isoforms	topo_2026_12_02_isoform_150_refill	fb7edd8ac08ca4e9a87bd9806ae878de09214bfc1fc9ca55f8b045e3832be304
+l1-p3343	l1	ortholog	mouse	GPR119	N at residue 1, multipass	N at residue 1	0		7	0	335	19	19	147	inter_tm			mouse_ortholog	topo_2026_05_16	1e19382900889cce31a70cee8defa8dc1ee517c69c4cfe8baf5dd1d492b9b212
+l1-p3344	l1	ortholog	mouse	GDPD4	internal	internal	0		6	0	632	283	283	262	inter_tm			mouse_ortholog	topo_2026_05_16	9028e481c3ba721bba1ef298633fa42087d5c6931b82ae89f0a48f831fb87d0b
+l1-p3345	l1	ortholog	mouse	IL15RA	N after SP	N after SP	0		1	32	263	0	186	33	n_terminal	moderate	moderate	mouse_ortholog	topo_2026_05_16	97db62239005fc1bc63eb19188874b68708e37347c4b640d338731da6cefe94a
+l1-p3346	l1	ortholog	cyno	CDH16	N after SP	N after SP	0		1	18	829	0	767	19	n_terminal			cyno_ortholog	topo_2026_05_16	06f9bb5a21f5b07b1675d8aa2b96dbfb8dc2dc129223e264fd4d06b750ee40ae

@@ -27,16 +27,27 @@ NUMBERS = json.loads((RP / "brief_numbers.json").read_text())
 CLAIMS = [
     # section 7 placements
     (
-        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`1,074`) or Igκ swap (`241`) | **{}** (1,315 / 1) |",
-        ["tag_paths.placement.N after SP"],
+        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`{}`) or Igκ swap (`{}`) | **{}** ({} / 1) |",
+        [
+            "rungs.n_after_sp.arm.native_site",
+            "rungs.n_after_sp.arm.igk_swap",
+            "tag_paths.placement.N after SP",
+            "rungs.n_after_sp.built",
+        ],
     ),
     (
-        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Cassette at native C-terminus (`214`), or moved to stalk/pre-furin site (`3`) | **{}** (217 / 2) |",
-        ["tag_paths.placement.C-terminal"],
+        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Cassette at native C-terminus (`{}`), or moved to stalk/pre-furin site (`3`) | **{}** (218 / 2) |",
+        [
+            "rungs.cterm.built_arms_by_placement.C-terminal",
+            "tag_paths.placement.C-terminal",
+        ],
     ),
     (
-        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,077` arms) + C-terminal snorkel companions (`142`) | **{}** (593 / 6) |",
-        ["tag_paths.placement.internal"],
+        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,056` loop constructs) + C-terminal snorkel companions (`{}`; capped at `≤ 3` constructs/protein) | **{}** (594 / 6) |",
+        [
+            "rungs.snorkel.built_arms",
+            "tag_paths.placement.internal",
+        ],
     ),
     (
         # Reworded 2026-11-22: the brief now counts the decisions, not the built ones; built is
@@ -53,7 +64,7 @@ CLAIMS = [
     ("| N after SP | {} | {} |", ["tag_paths.placement.N after SP", "rungs.n_after_sp.built"]),
     ("and never otherwise, and {} CDSs carry it:", ["rungs.igk.members_with_igk_leader"]),
     (
-        "Over the {} re-predicted CDSs, {} have no",
+        "Across the {} human reference CDSs\nwith a native SignalP 6 call tested across candidate sites, {} have no",
         [
             "rungs.igk.rule_comparison.repredicted_members",
             "rungs.igk.native_confidence.no_candidate_preserved",
@@ -88,7 +99,7 @@ CLAIMS = [
         ["refold.fold_check_ok", "refold.ordered_igk_leader_inserts"],
     ),
     (
-        "The **{}** built CDSs fill **{}** plates",
+        "The **{}** built CDSs fill\n**{}** plates",
         ["order_plan.members", "order_plan.plates_per_set"],
     ),
     # swap risk
@@ -165,8 +176,8 @@ CLAIMS = [
         ],
     ),
     (
-        "({} of the {} picks in the panel draw were replaced",
-        ["isoform_panel.replaced", "isoform_panel.size"],
+        "({} picks from an initial pre-gate draw were replaced",
+        ["isoform_panel.replaced"],
     ),
     # The class table since the 2026-11-22 redraw: multipass is two strata, the cohort and gate
     # are the rebuilt ones, and the panel column splits observed + prediction-only.
@@ -182,8 +193,8 @@ CLAIMS = [
                     "panel_forms",
                     "panel_forms_observed",
                     "panel_forms_prediction_only",
-                    "uniform_expected_from_cohort",
-                    "enrichment_vs_uniform_cohort",
+                    "uniform_expected_from_drawable",
+                    "enrichment_vs_uniform_drawable",
                 )
             ],
         )
@@ -209,7 +220,7 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "Diversifying the four `GGGGS` linkers, as ordered, lowers\nthat to {}%",
+        "Diversifying the four `GGGGS` linkers, as planned, lowers\nthat to {}%",
         ["swap_pool.total_pct"],
     ),
     (
@@ -217,7 +228,7 @@ CLAIMS = [
         ["swap_pool.shared_tag_chimera_pct"],
     ),
     (
-        "the median is {}% of a barcode's cells and\n0.30% of the library ({}% chimeras, {}% mislabels)",
+        "the median is {}% of a barcode's cells and\n0.27% of the library ({}% chimeras, {}% mislabels)",
         [
             "swap_pool.specific_median_per_barcode_pct",
             "swap_pool.specific_chimera_pct",
@@ -247,21 +258,21 @@ CLAIMS = [
         ["order_plan.inserts_over_threshold"],
     ),
     (
-        "| 2.0× | 13× / 18× | 31× / 50× | {} µg / 54.1 µg |",
+        "| 2.0× | 13× / 17× | 31× / 48× | {} µg / 51.5 µg |",
         [("order_plan", "weighting", "x2.0", "extra_ug_assumed_total")],
     ),
     (
-        "| 2.5× | 29× / 41× | 94× / 152× | {} µg / 74.9 µg |",
+        "| 2.5× | 29× / 40× | 94× / 145× | {} µg / 71.5 µg |",
         [("order_plan", "weighting", "x2.5", "extra_ug_assumed_total")],
     ),
     (
-        "| 3.5× | 101× / 141× | 495× / 801× | {} µg / 112.4 µg |",
+        "| 3.5× | 100× / 136× | 495× / 769× | {} µg / 107.3 µg |",
         [("order_plan", "weighting", "x3.5", "extra_ug_assumed_total")],
     ),
     # section 11 reproducibility order count
     (
-        "**Order of record (`2026-11-30-pre-freeze-g`).** **{}** constructs across **2,731** built CDSs",
-        ["order_plan.inserts"],
+        "**Order of record (`2026-12-02-pre-freeze-i3`).** **{}** constructs across **{}** built CDSs",
+        ["order_plan.inserts", "order_plan.members"],
     ),
 ]
 
@@ -274,7 +285,9 @@ def get(path: str | tuple[str, ...]):
     return node
 
 
-def fmt(v) -> str:
+def fmt(v, path="") -> str:
+    if isinstance(path, str) and path.endswith("uniform_expected_from_drawable"):
+        return f"{float(v):.1f}"
     if isinstance(v, float) and v.is_integer():
         v = int(v)
     return f"{v:,}" if isinstance(v, int) else str(v)
@@ -282,5 +295,5 @@ def fmt(v) -> str:
 
 @pytest.mark.parametrize(("fragment", "paths"), CLAIMS, ids=[c[0][:40] for c in CLAIMS])
 def test_brief_states_the_measured_number(fragment, paths):
-    expected = fragment.format(*(fmt(get(p)) for p in paths))
+    expected = fragment.format(*(fmt(get(p), p) for p in paths))
     assert expected in BRIEF, f"brief should say: {expected!r}"

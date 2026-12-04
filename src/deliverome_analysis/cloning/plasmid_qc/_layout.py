@@ -119,10 +119,13 @@ L1_AFTER_BARCODE = FELDMAN_3PRIME + CS1
 STOP_TO_BARCODE = L1_BEFORE_BARCODE
 #: The 24 nt before the barcode in the p003 layout (stop, pad, 5' handle), for pre-L1 maps.
 P003_STOP_TO_BARCODE = STOP + SPACER + FWD_PRIMER
-#: Where the wrapped insert replaces p0039's MCS + stuffer: 0-based start, immediately 3' of
-#: EFS, and the length replaced (MCS 28 + stuffer 167).
+#: Where the wrapped insert replaces the empty backbone's MCS + stuffer (MCS 28 + stuffer 167 = 195 bp):
+#: 0-based start immediately 3' of EFS in p0039 (4808) and immediately 3' of EF1a_v1 in p0076 (5775).
 BACKBONE_SLOT_START = 4808
+P0076_SLOT_START = 5775
 BACKBONE_SLOT_LEN = 195
+BACKBONE_SLOT_PREFIX = "TTACCGGTTTTCTAGATTGC"
+BACKBONE_SLOT_SUFFIX = "AATTAAAAATGAATATATAG"
 #: The enzymes every ORF is domesticated against, in the order the builders search them.
 DOMESTICATION_ENZYMES: tuple[str, ...] = ("BbsI", SHUTTLE_ENZYME, "BsaI")
 
@@ -155,13 +158,24 @@ def wrapper_sites_only(insert: str, enzymes: tuple[str, ...] = DOMESTICATION_ENZ
     return len(sites) == 2 and all(s[0] == SHUTTLE_ENZYME for s in sites)
 
 
+def backbone_slot_start(backbone: str) -> int:
+    """0-based start of the 195-bp MCS + stuffer cloning slot in ``p0076`` (5775) or ``p0039`` (4808)."""
+    upper = backbone.upper()
+    idx = upper.find(BACKBONE_SLOT_PREFIX)
+    if (
+        idx >= 0
+        and idx + BACKBONE_SLOT_LEN <= len(upper)
+        and upper[idx + BACKBONE_SLOT_LEN - len(BACKBONE_SLOT_SUFFIX) : idx + BACKBONE_SLOT_LEN]
+        == BACKBONE_SLOT_SUFFIX
+    ):
+        return idx
+    return BACKBONE_SLOT_START
+
+
 def place_in_backbone(backbone: str, insert: str) -> str:
-    """The finished plasmid: ``insert`` in place of the empty p0039's MCS + stuffer slot."""
-    return (
-        backbone[:BACKBONE_SLOT_START]
-        + insert
-        + backbone[BACKBONE_SLOT_START + BACKBONE_SLOT_LEN :]
-    )
+    """The finished plasmid: ``insert`` in place of the empty backbone's MCS + stuffer slot."""
+    slot = backbone_slot_start(backbone)
+    return backbone[:slot] + insert + backbone[slot + BACKBONE_SLOT_LEN :]
 
 
 def check_inserts_in_backbone(

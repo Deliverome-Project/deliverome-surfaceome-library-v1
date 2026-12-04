@@ -8404,3 +8404,17 @@ l1-p3338	l1-p3338	NRP2	847	2539	TCC	AGC	S	True	False	False	False
 l1-p3338	l1-p3338	NRP2	865	2593	AAG	AAA	K	True	False	False	False
 l1-p3339	l1-p3339	ATP1B3	101	301	GAC	GAT	D	True	False	False	False
 l1-p3341	l1-p3341	PCDH11X	1072	3214	GAC	GAT	D	True	False	False	False
+l1-p3342	l1-p3342	FAP	2	4	AAG	AAA	K	True	False	False	False
+l1-p3342	l1-p3342	FAP	215	643	TCT	TCG	S	True	False	False	False
+l1-p3342	l1-p3342	FAP	326	976	GAC	GAT	D	True	False	False	False
+l1-p3342	l1-p3342	FAP	591	1771	GAC	GAT	D	True	False	False	False
+l1-p3342	l1-p3342	FAP	659	1975	CTC	CTA	L	True	False	False	False
+l1-p3343	l1-p3343	GPR119	75	223	AAG	AAA	K	True	False	False	False
+l1-p3343	l1-p3343	GPR119	183	547	TTC	TTT	F	True	False	False	False
+l1-p3343	l1-p3343	GPR119	239	715	TCT	TCG	S	True	False	False	False
+l1-p3344	l1-p3344	GDPD4	4	10	ACC	ACA	T	True	False	False	False
+l1-p3344	l1-p3344	GDPD4	149	445	TTC	TTT	F	True	False	False	False
+l1-p3345	l1-p3345	IL15RA	99	295	GAC	GAT	D	True	False	False	False
+l1-p3345	l1-p3345	IL15RA	260	778	GAC	GAT	D	True	False	False	False
+l1-p3346	l1-p3346	CDH16	205	613	AAG	AAA	K	True	False	False	False
+l1-p3346	l1-p3346	CDH16	614	1840	TCC	AGC	S	True	False	False	False

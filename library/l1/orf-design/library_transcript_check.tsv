@@ -2630,7 +2630,7 @@ l1-p3193	lib:C1orf159	library_reference	human	C1orf159	ENST00000421241	named tra
 l1-p3195	lib:CSF1	library_reference	human	CSF1	ENST00000329608	named transcript	115	protein_coding	chromosome:GRCh38:1:109910849:109930992:1	True	1665	True	True	True	0	True	identical	0	0	P09603	True
 l1-p3196	lib:FAM171B	library_reference	human	FAM171B	ENST00000304698	named transcript	115	protein_coding	chromosome:GRCh38:2:186694060:186765959:1	True	2481	True	True	True	0	True	identical	0	0	Q6P995	True
 l1-p3197	lib:FAM234A	library_reference	human	FAM234A	ENST00000399932	named transcript	115	protein_coding	chromosome:GRCh38:16:234821:266096:1	True	1659	True	True	True	0	True	identical	0	0	Q9H0X4	True
-l1-p3199	lib:LNPEP	library_reference	human	LNPEP	ENST00000231368	named transcript	115	protein_coding	chromosome:GRCh38:5:96936080:97037513:1	True	3078	True	True	True	0	True	identical	0	0	Q9UIQ6	False
+l1-p3199	lib:LNPEP	library_reference	human	LNPEP	ENST00000231368	named transcript	115	protein_coding	chromosome:GRCh38:5:96936080:97037513:1	True	3078	True	True	True	0	True	identical	0	0	Q9UIQ6	True
 l1-p3200	lib:MFAP3	library_reference	human	MFAP3	ENST00000522782	named transcript	115	protein_coding	chromosome:GRCh38:5:154038967:154057450:1	True	1089	True	True	True	0	True	identical	0	0	P55082	True
 l1-p3201	lib:MYORG	library_reference	human	MYORG	ENST00000297625	named transcript	115	protein_coding	chromosome:GRCh38:9:34366666:34376898:-1	True	2145	True	True	True	0	True	identical	0	0	Q6NSJ0	True
 l1-p3203	lib:RNF149	library_reference	human	RNF149	ENST00000295317	named transcript	115	protein_coding	chromosome:GRCh38:2:101275601:101308701:-1	True	1203	True	True	True	0	True	identical	0	0	Q8NC42	True
@@ -2738,4 +2738,9 @@ l1-p3337	iso:SLC39A14:Q15043-3	isoform	human	SLC39A14	ENST00000359741	named tran
 l1-p3338	iso:NRP2:O60462-4	isoform	human	NRP2	ENST00000357118	named transcript	115	protein_coding	chromosome:GRCh38:2:205683260:205777156:1	True	2706	True	True	True	0	True	identical	0	0	O60462-4	False
 l1-p3339	iso:ATP1B3:ENST00000874841	isoform	human	ATP1B3	ENST00000874841	named transcript	115	protein_coding	chromosome:GRCh38:3:141876641:141926198:1	True	816	True	True	True	0	True	identical	0	0		False
 l1-p3340	iso:PMEPA1:Q969W9-3	isoform	human	PMEPA1	ENST00000265626	named transcript	115	protein_coding	chromosome:GRCh38:20:57648394:57711536:-1	True	714	True	True	True	0	True	identical	0	0	Q969W9-3	False
-l1-p3341	lib:PCDH11X	library_reference	human	PCDH11X	ENST00000682573	named transcript	115	protein_coding	chromosome:GRCh38:X:91779375:92623230:1	True	4044	True	True	True	0	True	identical	0	0	Q9BZA7	False
+l1-p3341	lib:PCDH11X	library_reference	human	PCDH11X	ENST00000682573	named transcript	115	protein_coding	chromosome:GRCh38:X:91779375:92623230:1	True	4044	True	True	True	0	True	identical	0	0	Q9BZA7	True
+l1-p3342	iso:FAP:ENST00000856822	isoform	human	FAP	ENST00000856822	named transcript	115	protein_coding	chromosome:GRCh38:2:162170684:162243464:-1	True	2259	True	True	True	0	True	identical	0	0		False
+l1-p3343	ort:mouse:GPR119:Q7TQP3	ortholog	mouse	GPR119	ENSMUST00000053970	protein match	115	protein_coding	chromosome:GRCm39:X:47756856:47763355:-1	True	1008	True	True	True	0	True	identical	0	0		
+l1-p3344	ort:mouse:GDPD4:Q3TT99	ortholog	mouse	GDPD4	ENSMUST00000041860	named transcript	115	protein_coding	chromosome:GRCm39:7:97569162:97698870:1	True	1899	True	True	True	0	True	identical	0	0		
+l1-p3345	ort:mouse:IL15RA:Q60819	ortholog	mouse	IL15RA	ENSMUST00000078834	protein match	115	protein_coding	chromosome:GRCm39:2:11710588:11738797:1	True	792	True	True	True	0	True	identical	0	0		
+l1-p3346	ort:cyno:CDH16:A0A2K5W421	ortholog	cyno	CDH16	ENSMFAT00000006049	protein match	115	protein_coding	primary_assembly:Macaca_fascicularis_6.0:20:52867145:52877928:-1	False	2490	True	True	True	0	True	identical	0	0		

@@ -129,6 +129,16 @@ def issue(
     if REISSUES.exists():
         with REISSUES.open() as fh:
             retired |= {r["design_id"] for r in csv.DictReader(fh, delimiter="\t")}
+    # A snorkel arm intentionally held in l1_internal_arm_decisions.tsv (e.g. dropped under
+    # the 2026-12-02 S8E1 union rule or invalid C-out topology) keeps its issued module pinned.
+    arm_dec = HERE.parents[1] / "l1/tag-site-benchmarking" / "l1_internal_arm_decisions.tsv"
+    if arm_dec.exists():
+        with arm_dec.open() as fh:
+            retired |= {
+                r["design_id"]
+                for r in csv.DictReader(fh, delimiter="\t")
+                if r.get("arm_kind") == "snorkel" and r.get("decision") == "hold"
+            }
     stale = sorted(set(previous) - set(arms) - retired)
     assert not stale, f"issued modules for arms no longer built: {stale[:5]}"
     members = {c: (f5, f3) for c, (_, f5, f3) in arms.items()}

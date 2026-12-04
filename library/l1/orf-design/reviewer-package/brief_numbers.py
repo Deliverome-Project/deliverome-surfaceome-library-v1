@@ -557,28 +557,29 @@ def figures(n: dict) -> None:
 
     setup_plotting_style()
 
-    # Figure 1 (Figure 6 in BRIEF.md): the reference ladder, one bar per decision, split by source.
-    order = [
-        "mane_appris_agree",
-        "appris_only",
-        "no_reference_uniprot_canonical",
-        "both_observed",
-        "resolved_mane",
-        "weak_evidence_mane",
-        "weak_evidence_appris",
-        "unresolved_default_mane",
+    # Figure 1 (Figure 7 in BRIEF.md): reference protein selection, simplified to 4 rows.
+    groups = [
+        ("MANE = APPRIS", ["mane_appris_agree"]),
+        (
+            "MANE vs. APPRIS disagree\n(default MANE)",
+            [
+                "both_observed",
+                "resolved_mane",
+                "weak_evidence_mane",
+                "weak_evidence_appris",
+                "unresolved_default_mane",
+            ],
+        ),
+        ("APPRIS only", ["appris_only"]),
+        ("UniProt canonical only", ["no_reference_uniprot_canonical"]),
     ]
-    labels = [
-        "MANE = APPRIS",
-        "APPRIS only",
-        "neither (UniProt)",
-        "disagree: both strongly observed",
-        "disagree: strong MANE evidence",
-        "disagree: weak MANE evidence",
-        "disagree: weak APPRIS evidence",
-        "disagree: no evidence",
+    labels = [g[0] for g in groups]
+    sources = [
+        ("mane", "MANE Select"),
+        ("appris", "APPRIS"),
+        ("uniprot_canonical", "UniProt canonical"),
+        ("named", "Manual override"),
     ]
-    sources = ["mane", "appris", "uniprot_canonical", "named"]
     colors = {
         "mane": get_color("secondary"),
         "appris": get_color("accent"),
@@ -586,20 +587,25 @@ def figures(n: dict) -> None:
         "named": get_color("primary"),
     }
     by = n["reference"]["decision_by_source"]
-    fig, ax = create_figure(figsize=(12, 7))
-    y = np.arange(len(order))[::-1]
-    left = np.zeros(len(order))
-    for s in sources:
-        vals = np.array([by.get(d, {}).get(s, 0) for d in order], dtype=float)
-        ax.barh(y, vals, left=left, color=colors[s], label=f"taken: {s.replace('_', ' ')}")
+    fig, ax = create_figure(figsize=(10, 4.4))
+    y = np.arange(len(groups))[::-1]
+    left = np.zeros(len(groups))
+    for s, slabel in sources:
+        vals = np.array(
+            [sum(by.get(d, {}).get(s, 0) for d in keys) for _, keys in groups],
+            dtype=float,
+        )
+        ax.barh(y, vals, left=left, height=0.58, color=colors[s], label=slabel)
         left += vals
+    total_genes = float(left.sum())
     for yi, tot in zip(y, left, strict=True):
-        ax.text(tot * 1.15, yi, f"{int(tot):,}", va="center")
+        pct = 100.0 * tot / total_genes
+        ax.text(tot * 1.15, yi, f"{int(tot):,} ({pct:.1f}%)", va="center", fontsize=11)
     ax.set_xscale("log")
-    ax.set_xlim(1, 2.0e4)
+    ax.set_xlim(1, 2.5e4)
     ax.set_yticks(y, labels)
-    ax.set_xlabel("library genes (log scale)")
-    ax.legend(loc="lower right", frameon=False)
+    ax.set_xlabel("Library genes (log scale)")
+    ax.legend(loc="lower right", frameon=False, title="Final reference built")
     save_figure(fig, "l1_reference_ladder", output_dir=FIGURES)
 
     # Figure 2: placement rung per member, by candidate set.
@@ -779,8 +785,8 @@ def _draw_promoter_panel_a(ax) -> None:
     xa = np.arange(len(cells_a))
     w = 0.25
     series_a = [
-        ("EF1a", -w, _PROMOTER_COLORS["ef1a"], 0.8),
-        ("EFS", 0.0, _PROMOTER_COLORS["efs"], 1.8),
+        ("EF1a", -w, _PROMOTER_COLORS["ef1a"], 1.8),
+        ("EFS", 0.0, _PROMOTER_COLORS["efs"], 0.8),
         ("EFS_orig", w, _PROMOTER_COLORS["orig"], 0.8),
     ]
     ax.axhline(1.0, color=_PROMOTER_COLORS["pgk"], ls="--", lw=1.8, zorder=1)
@@ -850,8 +856,8 @@ def _draw_promoter_panel_b(ax) -> None:
     xb = np.arange(len(cells_bc))
     wb = 0.25
     for key, dx, col, lw in [
-        ("EF1a", -wb, _PROMOTER_COLORS["ef1a"], 0.8),
-        ("EFS", 0.0, _PROMOTER_COLORS["efs"], 1.8),
+        ("EF1a", -wb, _PROMOTER_COLORS["ef1a"], 1.8),
+        ("EFS", 0.0, _PROMOTER_COLORS["efs"], 0.8),
         ("SV40", wb, _PROMOTER_COLORS["sv40"], 0.8),
     ]:
         vals = spy_pct[key]
@@ -888,33 +894,54 @@ def _draw_promoter_panel_b(ax) -> None:
 
 
 def _draw_promoter_panel_c(ax) -> None:
-    """Panel C: Post-selection % internalized (37 C, repeat run; first run in diamonds)."""
+    """Panel C: Post-selection % internalized (37 C, repeat run; EF1a Q1-Q4 vs Q5; r1 in diamonds)."""
     import numpy as np
 
     cells_bc = ["HEK293T", "K562", "Nalm-6"]
-    pct_int = {"EF1a": [34, 45, 23], "EFS": [41, 53, 36], "SV40": [41, 41, 41]}
-    pct_int_r1 = {"EF1a": [None, 44, 23], "EFS": [None, 57, 26], "SV40": [None, 42, 35]}
-    xb = np.arange(len(cells_bc))
-    wb = 0.25
-    for key, dx, col, lw in [
-        ("EF1a", -wb, _PROMOTER_COLORS["ef1a"], 0.8),
-        ("EFS", 0.0, _PROMOTER_COLORS["efs"], 1.8),
-        ("SV40", wb, _PROMOTER_COLORS["sv40"], 0.8),
+    # EF1a split into bottom 80% (Q1-Q4) vs top expression quintile (Q5) from S8E9 binned flow:
+    # HEK293T: 34% Q1-Q4 vs 32% Q5 (bulk 34%); K562 15uL: 44% Q1-Q4 vs 46% Q5 (bulk 45%);
+    # Nalm-6: 22% Q1-Q4 vs 22% Q5 (bulk 23%).
+    pct_int = {
+        "EF1a_rest": [34, 44, 22],
+        "EF1a_q5": [32, 46, 22],
+        "EFS": [41, 53, 36],
+        "SV40": [41, 41, 41],
+    }
+    pct_int_r1 = {
+        "EF1a_rest": [None, 44, 23],
+        "EF1a_q5": [None, None, None],
+        "EFS": [None, 57, 26],
+        "SV40": [None, 42, 35],
+    }
+    xb = np.arange(len(cells_bc)) * 1.12
+    wb = 0.22
+    for key, dx, col, lw, hatch in [
+        ("EF1a_rest", -1.55 * wb, _PROMOTER_COLORS["ef1a"], 1.6, None),
+        ("EF1a_q5", -0.52 * wb, "#89B6AE", 1.2, "///"),
+        ("EFS", 0.52 * wb, _PROMOTER_COLORS["efs"], 0.8, None),
+        ("SV40", 1.55 * wb, _PROMOTER_COLORS["sv40"], 0.8, None),
     ]:
         vals = pct_int[key]
         ax.bar(
-            xb + dx, vals, width=wb * 0.92, color=col, edgecolor="#1F2933", linewidth=lw, zorder=2
+            xb + dx,
+            vals,
+            width=wb * 0.88,
+            color=col,
+            edgecolor="#1F2933",
+            linewidth=lw,
+            hatch=hatch,
+            zorder=2,
         )
         for i, v in enumerate(vals):
             r1 = pct_int_r1[key][i]
             top = max(v, r1 or 0)
-            ax.text(xb[i] + dx, top + 2.2, f"{v}%", ha="center", va="bottom", fontsize=9)
+            ax.text(xb[i] + dx, top + 2.0, f"{v}%", ha="center", va="bottom", fontsize=7.6)
             if r1 is not None:
                 ax.scatter(
                     xb[i] + dx,
                     r1,
                     marker="D",
-                    s=34,
+                    s=30,
                     facecolor="white",
                     edgecolor="#1F2933",
                     linewidth=1.1,
@@ -944,14 +971,21 @@ def _promoter_legend_handles() -> list:
         Patch(
             facecolor=_PROMOTER_COLORS["ef1a"],
             edgecolor="#1F2933",
-            linewidth=0.8,
-            label="EF1α + domesticated IRES2",
+            linewidth=1.6,
+            label="EF1α + domesticated IRES2 (library default; Q1–Q4 in C)",
+        ),
+        Patch(
+            facecolor="#89B6AE",
+            edgecolor="#1F2933",
+            linewidth=1.2,
+            hatch="///",
+            label="EF1α top expression quintile Q5 (Panel C)",
         ),
         Patch(
             facecolor=_PROMOTER_COLORS["efs"],
             edgecolor="#1F2933",
-            linewidth=1.8,
-            label="EFS + domesticated IRES2 (current baseline)",
+            linewidth=0.8,
+            label="EFS + domesticated IRES2 (shorter alternative)",
         ),
         Patch(
             facecolor=_PROMOTER_COLORS["orig"],
@@ -993,7 +1027,7 @@ def _draw_promoter_comparison_figure(out_dir: Path) -> None:
     from deliverome_analysis.core.plotting import save_figure
 
     fig, (ax_a, ax_b, ax_c) = plt.subplots(
-        1, 3, figsize=(16.5, 5.2), gridspec_kw={"width_ratios": [1.25, 1.0, 1.0]}
+        1, 3, figsize=(13.2, 4.7), gridspec_kw={"width_ratios": [1.18, 0.96, 1.12]}
     )
     _draw_promoter_panel_a(ax_a)
     _draw_promoter_panel_b(ax_b)
@@ -1004,9 +1038,9 @@ def _draw_promoter_comparison_figure(out_dir: Path) -> None:
         bbox_to_anchor=(0.5, -0.02),
         ncol=3,
         frameon=False,
-        fontsize=9.8,
+        fontsize=9.2,
     )
-    fig.tight_layout(rect=(0, 0.10, 1, 0.94), w_pad=2.0)
+    fig.tight_layout(rect=(0, 0.13, 1, 0.94), w_pad=1.8)
     save_figure(fig, "l1_promoter_comparison", output_dir=out_dir)
 
 

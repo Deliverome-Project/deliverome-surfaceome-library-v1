@@ -1,0 +1,68 @@
+panel	metric	cell_line	construct	promoter	ires_or_selection	virus_dose_or_bin	run	value	units	notes
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0011	EF1a	IRES2_v1	dose_1	pre_selection	10.83	fold_vs_PGK	Lowest virus dose
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0011	EF1a	IRES2_v1	dose_2	pre_selection	10.61	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0011	EF1a	IRES2_v1	dose_3	pre_selection	11.59	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0011	EF1a	IRES2_v1	dose_4	pre_selection	12.48	fold_vs_PGK	Highest virus dose
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0011	EF1a	IRES2_v1	dose_1	pre_selection	5.21	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0011	EF1a	IRES2_v1	dose_2	pre_selection	5.13	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0011	EF1a	IRES2_v1	dose_3	pre_selection	5.52	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0011	EF1a	IRES2_v1	dose_4	pre_selection	5.50	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0011	EF1a	IRES2_v1	dose_1	pre_selection	3.43	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0011	EF1a	IRES2_v1	dose_2	pre_selection	3.44	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0011	EF1a	IRES2_v1	dose_3	pre_selection	3.13	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0011	EF1a	IRES2_v1	dose_4	pre_selection	3.02	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	K562	P-0011	EF1a	IRES2_v1	dose_1	pre_selection	2.51	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	K562	P-0011	EF1a	IRES2_v1	dose_2	pre_selection	2.43	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	K562	P-0011	EF1a	IRES2_v1	dose_3	pre_selection	2.25	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0003	EFS	IRES2_v1	dose_1	pre_selection	2.68	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0003	EFS	IRES2_v1	dose_2	pre_selection	2.91	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0003	EFS	IRES2_v1	dose_3	pre_selection	3.08	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0003	EFS	IRES2_v1	dose_4	pre_selection	3.51	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0003	EFS	IRES2_v1	dose_2	pre_selection	2.12	fold_vs_PGK	dose_1 not measured
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0003	EFS	IRES2_v1	dose_3	pre_selection	3.27	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0003	EFS	IRES2_v1	dose_4	pre_selection	3.07	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0003	EFS	IRES2_v1	dose_1	pre_selection	1.56	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0003	EFS	IRES2_v1	dose_2	pre_selection	1.63	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0003	EFS	IRES2_v1	dose_3	pre_selection	1.76	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0003	EFS	IRES2_v1	dose_4	pre_selection	1.79	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0009	EFS	EMMA_IRES2_orig	dose_1	pre_selection	2.02	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0009	EFS	EMMA_IRES2_orig	dose_2	pre_selection	1.96	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0009	EFS	EMMA_IRES2_orig	dose_3	pre_selection	1.81	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HEK293T	P-0009	EFS	EMMA_IRES2_orig	dose_4	pre_selection	1.62	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0009	EFS	EMMA_IRES2_orig	dose_2	pre_selection	0.68	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0009	EFS	EMMA_IRES2_orig	dose_3	pre_selection	0.44	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	HeLa	P-0009	EFS	EMMA_IRES2_orig	dose_4	pre_selection	0.48	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0009	EFS	EMMA_IRES2_orig	dose_1	pre_selection	1.11	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0009	EFS	EMMA_IRES2_orig	dose_2	pre_selection	1.14	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0009	EFS	EMMA_IRES2_orig	dose_3	pre_selection	1.08	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	Nalm-6	P-0009	EFS	EMMA_IRES2_orig	dose_4	pre_selection	1.08	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	K562	P-0009	EFS	EMMA_IRES2_orig	dose_1	pre_selection	1.09	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	K562	P-0009	EFS	EMMA_IRES2_orig	dose_2	pre_selection	1.00	fold_vs_PGK	
+A	72h_mScarlet3_gMFI_fold_vs_PGK	K562	P-0009	EFS	EMMA_IRES2_orig	dose_3	pre_selection	0.90	fold_vs_PGK	
+B	post_selection_pct_SpyCatcher_pos_37C	HEK293T	P-0011	EF1a	IRES2_v1	all_live	repeat_run	95	percent	EF1a/EFS SpyCatcher gMFI gain on Spy+ cells = 2.0x
+B	post_selection_pct_SpyCatcher_pos_37C	K562	P-0011	EF1a	IRES2_v1	all_live	repeat_run	92	percent	EF1a/EFS SpyCatcher gMFI gain on Spy+ cells = 2.4x
+B	post_selection_pct_SpyCatcher_pos_37C	Nalm-6	P-0011	EF1a	IRES2_v1	all_live	repeat_run	94	percent	EF1a/EFS SpyCatcher gMFI gain on Spy+ cells = 1.5x
+B	post_selection_pct_SpyCatcher_pos_37C	HEK293T	P-0003	EFS	IRES2_v1	all_live	repeat_run	83	percent	
+B	post_selection_pct_SpyCatcher_pos_37C	K562	L-0019	EFS	IRES2_v1	all_live	repeat_run	76	percent	Stable line L-0019
+B	post_selection_pct_SpyCatcher_pos_37C	Nalm-6	P-0003	EFS	IRES2_v1	all_live	repeat_run	87	percent	
+B	post_selection_pct_SpyCatcher_pos_37C	HEK293T	P-0008	EFS	SV40_PuroR	all_live	repeat_run	60	percent	Uncoupled SV40-PuroR silencing control
+B	post_selection_pct_SpyCatcher_pos_37C	K562	P-0008	EFS	SV40_PuroR	all_live	repeat_run	45	percent	Uncoupled SV40-PuroR silencing control
+B	post_selection_pct_SpyCatcher_pos_37C	Nalm-6	P-0008	EFS	SV40_PuroR	all_live	repeat_run	27	percent	Uncoupled SV40-PuroR silencing control
+C	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	34	percent	Bulk EF1a = 34%
+C	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	32	percent	Top expression quintile
+C	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	44	percent	15 uL virus dose (bulk 45%; 4 uL dose bulk = 50%)
+C	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	46	percent	Top expression quintile
+C	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	22	percent	Bulk EF1a = 23%
+C	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	22	percent	Top expression quintile
+C	post_selection_pct_internalized_37C	HEK293T	P-0003	EFS	IRES2_v1	all_Spy_pos	repeat_run	41	percent	
+C	post_selection_pct_internalized_37C	K562	L-0019	EFS	IRES2_v1	all_Spy_pos	repeat_run	53	percent	Stable line L-0019
+C	post_selection_pct_internalized_37C	Nalm-6	P-0003	EFS	IRES2_v1	all_Spy_pos	repeat_run	36	percent	
+C	post_selection_pct_internalized_37C	HEK293T	P-0008	EFS	SV40_PuroR	all_Spy_pos	repeat_run	41	percent	
+C	post_selection_pct_internalized_37C	K562	P-0008	EFS	SV40_PuroR	all_Spy_pos	repeat_run	41	percent	
+C	post_selection_pct_internalized_37C	Nalm-6	P-0008	EFS	SV40_PuroR	all_Spy_pos	repeat_run	41	percent	
+C	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	all_Spy_pos	run_1	44	percent	First assay run
+C	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	all_Spy_pos	run_1	23	percent	First assay run
+C	post_selection_pct_internalized_37C	K562	L-0019	EFS	IRES2_v1	all_Spy_pos	run_1	57	percent	First assay run
+C	post_selection_pct_internalized_37C	Nalm-6	P-0003	EFS	IRES2_v1	all_Spy_pos	run_1	26	percent	First assay run
+C	post_selection_pct_internalized_37C	K562	P-0008	EFS	SV40_PuroR	all_Spy_pos	run_1	42	percent	First assay run
+C	post_selection_pct_internalized_37C	Nalm-6	P-0008	EFS	SV40_PuroR	all_Spy_pos	run_1	35	percent	First assay run

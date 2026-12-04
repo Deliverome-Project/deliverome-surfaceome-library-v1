@@ -179,10 +179,7 @@ def _protein_viewer_links() -> tuple[re.Pattern[str], dict[str, str], set[str]]:
                             urls[gene] = f"{DEV_VIEWER}/v1-review/?m={did}"
     if "TFRC" in urls:
         urls["TfR1"] = urls["TFRC"]
-    for path, col in (
-        (HERE / "gate_lists/01_surface_evidence.tsv", "gene"),
-        (s4e9 / "s3e8_gap_candidates.tsv", "gene_symbol"),
-    ):
+    for path, col in ((HERE / "gate_lists/01_surface_evidence.tsv", "gene"),):
         if not path.exists():
             continue
         with path.open() as fh:
@@ -283,7 +280,7 @@ def _link_proteins_in_html(body: str) -> str:
     return "".join(lhtml.tostring(c, encoding="unicode") for c in root)
 
 
-def body_html(md_path: Path, commit: str, *, clean_paths: bool = False) -> str:
+def body_html(md_path: Path, commit: str, *, clean_paths: bool = True) -> str:
     """The document as HTML, with repository-relative links pointed at the review repository.
 
     A link to a file the review repository does not publish would 404 for the reader it is
@@ -357,7 +354,7 @@ def body_html(md_path: Path, commit: str, *, clean_paths: bool = False) -> str:
     return out
 
 
-def stamp_text(md_path: Path, commit: str, *, clean_paths: bool = False) -> tuple[str, str]:
+def stamp_text(md_path: Path, commit: str, *, clean_paths: bool = True) -> tuple[str, str]:
     """(sentence, url): the source commit as text, linking the review repository's own copy."""
     import export_review_repo as ex
 
@@ -367,7 +364,7 @@ def stamp_text(md_path: Path, commit: str, *, clean_paths: bool = False) -> tupl
     return f"Rendered {datetime.now(UTC):%Y-%m-%d} from {SOURCE_REPO} {commit[:10]}.", url
 
 
-def to_html(md_path: Path, commit: str, *, clean_paths: bool = False) -> str:
+def to_html(md_path: Path, commit: str, *, clean_paths: bool = True) -> str:
     def embed(m: re.Match) -> str:
         png = base64.b64encode((md_path.parent / m.group(1)).read_bytes()).decode()
         return f'src="data:image/png;base64,{png}"'
@@ -579,7 +576,7 @@ def _add_page_number_footer(doc) -> None:
             _append_field(p, fld)
 
 
-def to_docx(md_path: Path, commit: str, out: Path, *, clean_paths: bool = False) -> None:
+def to_docx(md_path: Path, commit: str, out: Path, *, clean_paths: bool = True) -> None:
     """A Word copy with the figures embedded, which Google Docs opens with them in place."""
     import lxml.html
     from docx import Document
@@ -672,8 +669,9 @@ def main(argv=None) -> int:
     ap.add_argument("--dest", type=Path, required=True)
     ap.add_argument(
         "--clean-paths",
-        action="store_true",
-        help="rewrite repo links to library/l1/* clean paths (use once deliverome-surfaceome-library-v1 is re-exported with export_review_repo.py)",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="rewrite repo links to library/l1/* clean paths matching deliverome-surfaceome-library-v1 (default: True)",
     )
     a = ap.parse_args(argv)
     if git("status", "--porcelain", "--", str(HERE)):

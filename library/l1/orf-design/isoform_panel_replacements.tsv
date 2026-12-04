@@ -32,3 +32,4 @@ observed	type I	MUC13:Q9H3R2	its protein became its gene's reference (MANE GTF r
 observed	multipass N-out	ADGRB2:O60241	its protein became its gene's reference (MANE GTF rerun 2026-11-22); refilled after the draw by the same seeded RNG	TTYH1:Q9H313-2	88
 observed	multipass N-in	STEAP3:Q658P3-2	its protein became its gene's reference (MANE GTF rerun 2026-11-22); refilled after the draw by the same seeded RNG	SLC12A2:P55011-3	121
 observed	multipass N-in	TMEM134:Q9H6X4	its protein became its gene's reference (MANE GTF rerun 2026-11-22); refilled after the draw by the same seeded RNG	SLC4A7:Q9Y6M7-2	120
+prediction_only	type II	TMEM222:ENST00000915855	parent gene TMEM222 dropped on the 30-aa ectodomain gate (Becca 2026-11-25); refilled after the draw by the same seeded RNG (Becca 2026-12-02)	FAP:ENST00000856822	52

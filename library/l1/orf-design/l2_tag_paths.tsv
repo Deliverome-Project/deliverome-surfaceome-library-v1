@@ -799,7 +799,6 @@ l2-p1913	l2	ortholog	cyno	CDH11	N after SP	N after SP	0		1	22	796	0	597	23	n_ter
 l2-p1914	l2	ortholog	cyno	CDH12	N after SP	N after SP	0		1	25	794	0	591	26	n_terminal			cyno_ortholog	topo_2026_05_16	2858698f2613ec4f9ae0450392eb36a4af8b978fe5f81152a0a70866344c38ee
 l2-p1915	l2	ortholog	cyno	CDH13	N after SP	N after SP	0		0	22	713	0	691	23	no_tm	moderate	moderate	cyno_ortholog	topo_2026_05_16	756a02fbd6d0c8717cfa6c6c778566239b1bba7c0008ddc5b19a9376eb615402
 l2-p1916	l2	ortholog	cyno	CDH15	N after SP	N after SP	0		1	21	770	0	569	22	n_terminal			cyno_ortholog	topo_2026_05_16	7c53efca6284489b282034529f911add0826ea5e24bf4a3e11e19e710ae09796
-l2-p1917	l2	ortholog	cyno	CDH16	N after SP	N after SP	0		1	18	829	0	767	19	n_terminal			cyno_ortholog	topo_2026_05_16	06f9bb5a21f5b07b1675d8aa2b96dbfb8dc2dc129223e264fd4d06b750ee40ae
 l2-p1918	l2	ortholog	cyno	CDH17	N at residue 1, single-pass (type III)	N at residue 1	0		1	0	840	0	795	1	n_terminal			cyno_ortholog	topo_2026_05_16	d935f6e62b2e756a75df63df8822c95dc8111ef15a92fe1b48fa444b6dabf939
 l2-p1919	l2	ortholog	cyno	CDH18	N after SP	N after SP	0		1	24	790	0	589	25	n_terminal	moderate	moderate	cyno_ortholog	topo_2026_05_16	473c498200e14fe8770409279306e9c2a6113308dc618e74dbe1fc93b9f30023
 l2-p1920	l2	ortholog	cyno	CDH1	N after SP	N after SP	0		1	22	882	0	687	23	n_terminal	moderate	strong	cyno_ortholog	topo_2026_05_16	aa1156d4a6d9e5086b19923f70df0238b74f5f037bb8c28992401c64e1ee14eb
@@ -2238,7 +2237,6 @@ l2-p3465	l2	ortholog	mouse	GPC5	N after SP	N after SP	0		0	24	572	0	548	25	no_tm
 l2-p3467	l2	ortholog	mouse	GPM6A	internal	internal	0		4	0	278	59	59	154	inter_tm			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	71a9d60a80a4271109440dc40a82d19230a410be316f7396b6923aca5b38718c
 l2-p3468	l2	ortholog	mouse	GPM6B	internal	internal	0		4	0	328	62	62	202	inter_tm			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	c323f2af565c267afb28ac40c11644cf9faff4d99f925d516f8bd5025317fd97
 l2-p3469	l2	ortholog	mouse	GPNMB	N after SP	N after SP	0		1	21	574	0	481	22	n_terminal	high	strong	mouse_ortholog	topo_2026_05_16	5467e9f1d042902c2a9c8045ae2249629eeb2de9c74bfc521fd1a5cdfad9ac4d
-l2-p3470	l2	ortholog	mouse	GPR119	N at residue 1, multipass	N at residue 1	0		7	0	335	19	19	147	inter_tm			mouse_ortholog	topo_2026_05_16	1e19382900889cce31a70cee8defa8dc1ee517c69c4cfe8baf5dd1d492b9b212
 l2-p3471	l2	ortholog	mouse	GPR12	N at residue 1, multipass	N at residue 1	0		7	0	334	19	48	1	n_terminal			mouse_ortholog	topo_2026_05_16	0ab727e5f618bbd434a4e28a32186af034a14cbb7891f0be9baad43e0e083ead
 l2-p3472	l2	ortholog	mouse	GPR139	N at residue 1, multipass	N at residue 1	0		7	0	345	16	22	1	n_terminal			mouse_ortholog	topo_2026_05_16	9eb33346a4ff885e3c0be125d80479179b69f9b6947edde303f807b6083f9f51
 l2-p3473	l2	ortholog	mouse	GPR141	N at residue 1, multipass	N at residue 1	0		7	0	305	27	27	153	inter_tm			mouse_ortholog	topo_2026_05_16	cc0f21c8a2f30bb4394e794faf1ee9c619a121d21e731f77c5443381ed694ada

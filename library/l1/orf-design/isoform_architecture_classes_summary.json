@@ -1,7 +1,7 @@
 {
   "library_genes": 2419,
   "cohort_forms": 1899,
-  "panel_forms": 149,
+  "panel_forms": 150,
   "class_rows": {
     "type I": {
       "library_genes": 834,
@@ -28,14 +28,14 @@
       "cohort_forms_prediction_only": 61,
       "cohort_forms": 108,
       "drawable_forms_gate_of_record": 102,
-      "panel_forms": 16,
+      "panel_forms": 17,
       "panel_forms_observed": 10,
-      "panel_forms_prediction_only": 6,
-      "panel_genes": 14,
+      "panel_forms_prediction_only": 7,
+      "panel_genes": 15,
       "uniform_expected_from_cohort": 8.7,
-      "enrichment_vs_uniform_cohort": 1.84,
+      "enrichment_vs_uniform_cohort": 1.95,
       "uniform_expected_from_drawable": 9.0,
-      "enrichment_vs_uniform_drawable": 1.78
+      "enrichment_vs_uniform_drawable": 1.89
     },
     "type III": {
       "library_genes": 33,

@@ -3,14 +3,14 @@
   "rung": "N after SP",
   "decisions": {
     "igk_swap": 241,
-    "native_site": 1074,
+    "native_site": 1076,
     "no_nterm_arm": 1,
     "routed_internal": 2
   },
-  "built": 1315,
+  "built": 1317,
   "built_by_arm": {
     "igk_swap": 241,
-    "native_site": 1074
+    "native_site": 1076
   },
   "built_inside_predicted_fold": 525,
   "seam_failures": [],
@@ -20,7 +20,7 @@
   "by_set": {
     "isoform": 87,
     "library_reference": 1133,
-    "ortholog": 95
+    "ortholog": 97
   },
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
   "insert_nt_range": [

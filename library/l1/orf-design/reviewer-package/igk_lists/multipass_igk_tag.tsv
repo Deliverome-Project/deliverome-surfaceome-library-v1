@@ -94,6 +94,7 @@ l1-p0729	GNRHR	library_reference	human	multipass_igk_tag	one arm per gene: the e
 l1-p0734	GPBAR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0745	GPR101	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0746	GPR119	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3343	GPR119	ortholog	mouse	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0747	GPR12	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0748	GPR132	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0749	GPR135	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung

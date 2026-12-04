@@ -148,3 +148,4 @@ TNFSF10		ENST00000855871	279	281	ensembl_only	False	full_only	prediction (TRIFID
 TNFSF12		ENST00000700053	248	249	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6682	ALTERNATIVE:1	type II	prediction_only
 BMPR1B		ENST00000873511	500	502	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7125	ALTERNATIVE:1	type III	prediction_only
 PMEPA1	Q969W9-3	ENST00000265626;ENST00000395814;ENST00000395816	237	287	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9685	PRINCIPAL	type III	prediction_only
+FAP		ENST00000856822	752	760	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.679	MINOR	type II	prediction_only

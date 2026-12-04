@@ -48,9 +48,71 @@ DATA = HERE / "tag-site-models" / "data"
 OUT = HERE / "tag-site-models"
 MIN_REGION_LEN = 4
 MIN_SEPARATION = 25
+SUBREGION_SPLIT_GAP = 5
 CLEAR_MARGIN = 0.90
 Q75_PROT = 380.0
 Q90_PROT = 459.0
+HOMOMER_VETO_A = 5.0
+HOMOMER_NEAR_A = 8.0
+HOMOMER_NEAR_PENALTY = 0.15
+HOMOMER_CONSTRAINED_RUN_AA = 10
+HOMOMER_CONSTRAINED_ABS_CEIL = 0.82
+HOMOMER_CONTACTS_PATH = HERE / "l1_homomer_contacts.tsv.gz"
+
+
+def apply_homomer_interface_rules(
+    pool: pd.DataFrame, hom_df: pd.DataFrame | None = None
+) -> tuple[pd.DataFrame, np.ndarray, np.ndarray]:
+    """Attach PDB-primary / Schweke-secondary homomer distances and compute veto & soft masks.
+
+    Returns (annotated_pool, hom_veto_5a_flank, hom_near_8a_flank) where:
+      - hom_veto_5a_flank: True if junction flank residue r or r+1 has d_homomer <= 5.0 A.
+      - hom_near_8a_flank: True if junction flank r or r+1 has 5.0 < d_homomer <= 8.0 A.
+    """
+    out = pool.copy()
+    if hom_df is None:
+        if HOMOMER_CONTACTS_PATH.is_file():
+            hom_df = pd.read_csv(
+                HOMOMER_CONTACTS_PATH,
+                sep="\t",
+                usecols=["sequence_sha256", "residue", "d_homomer"],
+            )
+        else:
+            hom_df = pd.DataFrame(columns=["sequence_sha256", "residue", "d_homomer"])
+
+    if hom_df.empty:
+        out["d_homomer"] = np.nan
+        out["d_homomer_flank"] = np.nan
+        z = np.zeros(len(out), dtype=bool)
+        out["hom_veto_5A"] = z
+        out["hom_near_8A"] = z
+        return out, z, z
+
+    d_map = {
+        (str(r.sequence_sha256), int(r.residue)): float(r.d_homomer)
+        for r in hom_df.dropna(subset=["sequence_sha256", "residue", "d_homomer"]).itertuples(
+            index=False
+        )
+    }
+    shas = out["sequence_sha256"].astype(str).tolist()
+    ress = out["residue"].astype(int).tolist()
+    d_self = np.array([d_map.get((s, r), np.nan) for s, r in zip(shas, ress, strict=True)], float)
+    d_flank = np.array(
+        [
+            min(vals)
+            if (vals := [d_map[(s, p)] for p in (r, r + 1) if (s, p) in d_map])
+            else np.nan
+            for s, r in zip(shas, ress, strict=True)
+        ],
+        float,
+    )
+    hom_veto = np.isfinite(d_flank) & (d_flank <= HOMOMER_VETO_A)
+    hom_near = np.isfinite(d_flank) & (d_flank > HOMOMER_VETO_A) & (d_flank <= HOMOMER_NEAR_A)
+    out["d_homomer"] = d_self
+    out["d_homomer_flank"] = d_flank
+    out["hom_veto_5A"] = hom_veto
+    out["hom_near_8A"] = hom_near
+    return out, hom_veto, hom_near
 
 
 def fit_absolute_model(
@@ -144,12 +206,51 @@ def pick_arms(
     cterm_cytoplasmic: bool = False,
 ) -> dict:
     """Apply L1's 1/2/3 construct + snorkel order rule on eligible, non-vetoed junctions."""
+    # Detect whether the pre-homomer-veto top eligible site sat on a homomer interface
+    pre_hom_vetoed = False
+    if "hom_veto_5A" in g.columns and g["hom_veto_5A"].any():
+        non_hom_veto = g["hard_veto"] & ~g["hom_veto_5A"]
+        pre_elig = g[g["eligible"] & ~non_hom_veto]
+        if not pre_elig.empty:
+            top_pre = pre_elig.sort_values(
+                ["s_rank", "residue"], ascending=[False, True], kind="mergesort"
+            ).iloc[0]
+            pre_hom_vetoed = bool(top_pre["hom_veto_5A"])
+
     elig = g[g["eligible"] & ~g["hard_veto"]].copy()
     if elig.empty:
-        return {"status": "no_eligible_site", "n_arms": 0, "picks": []}
+        return {
+            "status": "no_eligible_site",
+            "n_arms": 0,
+            "snorkel_companion": bool(pre_hom_vetoed and cterm_cytoplasmic),
+            "homomer_constrained_snorkel": bool(pre_hom_vetoed and cterm_cytoplasmic),
+            "picks": [],
+        }
 
     if "region_index" not in elig.columns or elig["region_index"].isna().any():
         elig["region_index"] = MM.masked_regions(elig["residue"], None)
+        elig["physical_region_index"] = elig["region_index"]
+    else:
+        # Preserve original physical extracellular loop index so same-loop spacing
+        # (>= MIN_SEPARATION = 25 aa) is enforced across sub-regions split by a
+        # hard-vetoed barrier (e.g. homomer interface or ligand pocket).
+        elig = elig.sort_values(["region_index", "residue"], kind="mergesort").copy()
+        elig["physical_region_index"] = elig["region_index"]
+        new_regs = []
+        cur_reg = 0
+        prev_orig = None
+        prev_res = None
+        for orig_r, res_i in zip(
+            elig["region_index"].to_numpy(), elig["residue"].astype(int).to_numpy(), strict=True
+        ):
+            if prev_orig is not None and (
+                orig_r != prev_orig or (res_i - prev_res) >= SUBREGION_SPLIT_GAP
+            ):
+                cur_reg += 1
+            new_regs.append(cur_reg)
+            prev_orig = orig_r
+            prev_res = res_i
+        elig["region_index"] = new_regs
 
     # Prefer regions of length >= MIN_REGION_LEN if any exist
     r_lens = elig.groupby("region_index")["residue"].transform("count")
@@ -166,7 +267,19 @@ def pick_arms(
     best_ceil = float(reg_ceil["s_abs"].iloc[0])
     runner_ceil = float(reg_ceil["s_abs"].iloc[1]) if len(reg_ceil) >= 2 else 0.0
 
-    snorkel_companion = best_ceil < pub_q25 and cterm_cytoplasmic
+    # Greedy picks separated by >= MIN_SEPARATION (or in different regions)
+    order = elig.sort_values(["s_rank", "residue"], ascending=[False, True], kind="mergesort")
+    top_row = order.iloc[0]
+    top_run_len = int((elig["region_index"] == top_row["region_index"]).sum())
+    homomer_constrained = bool(
+        pre_hom_vetoed
+        and (
+            top_run_len < HOMOMER_CONSTRAINED_RUN_AA
+            or float(top_row["s_abs"]) < HOMOMER_CONSTRAINED_ABS_CEIL
+        )
+    )
+
+    snorkel_companion = (best_ceil < pub_q25 or homomer_constrained) and cterm_cytoplasmic
     if snorkel_companion:
         n_target = 2  # + 1 snorkel companion = 3
     elif best_ceil < pub_med:
@@ -176,12 +289,10 @@ def pick_arms(
     else:
         n_target = 1
 
-    # Greedy picks separated by >= MIN_SEPARATION (or in different regions)
-    order = elig.sort_values(["s_rank", "residue"], ascending=[False, True], kind="mergesort")
     picks = []
     for r in order.itertuples(index=False):
         if all(
-            (r.region_index != p["region_index"])
+            (r.physical_region_index != p["physical_region_index"])
             or (abs(int(r.residue) - p["residue"]) >= MIN_SEPARATION)
             for p in picks
         ):
@@ -189,6 +300,9 @@ def pick_arms(
                 {
                     "residue": int(r.residue),
                     "region_index": int(r.region_index) if pd.notna(r.region_index) else -1,
+                    "physical_region_index": int(r.physical_region_index)
+                    if pd.notna(r.physical_region_index)
+                    else -1,
                     "s_rank": round(float(r.s_rank), 4),
                     "s_abs": round(float(r.s_abs), 4),
                     "plddt": float(r.plddt) if pd.notna(r.plddt) else np.nan,
@@ -209,6 +323,7 @@ def pick_arms(
         "best_ceiling": round(best_ceil, 4),
         "n_loop_arms": len(picks),
         "snorkel_companion": snorkel_companion,
+        "homomer_constrained_snorkel": bool(homomer_constrained and cterm_cytoplasmic),
         "picks": picks,
     }
 
@@ -364,7 +479,8 @@ def _annotate_and_score_pool(pool: pd.DataFrame, imp_f, sca_f, m_f) -> pd.DataFr
         "literature_protein_ligand",
         "literature_peptide_ligand",
     }
-    lit_part_classes = {"literature_partner", "literature_homomer"}
+    lit_part_classes = {"literature_partner"}
+    lit_hom_classes = {"literature_homomer"}
     lig_keys = set(
         zip(
             c_df.loc[c_df["class"].isin(lig_classes), "sequence_sha256"],
@@ -379,9 +495,19 @@ def _annotate_and_score_pool(pool: pd.DataFrame, imp_f, sca_f, m_f) -> pd.DataFr
             strict=True,
         )
     )
+    lh_keys = set(
+        zip(
+            c_df.loc[c_df["class"].isin(lit_hom_classes), "sequence_sha256"],
+            c_df.loc[c_df["class"].isin(lit_hom_classes), "residue"],
+            strict=True,
+        )
+    )
     pkeys = list(zip(pool["sequence_sha256"], pool["residue"], strict=True))
     lig_win = N.window_mask(pool, np.array([k in lig_keys for k in pkeys], bool))
     lp_win = N.window_mask(pool, np.array([k in lp_keys for k in pkeys], bool))
+    lh_win = S.window_custom(pool, np.array([k in lh_keys for k in pkeys], bool), 0, 1)
+
+    pool, hom_veto_5a, hom_near_8a = apply_homomer_interface_rules(pool)
 
     u = pd.read_csv(B.MODELS / "uniprot_site_features.tsv", sep="\t")
     dis_keys = set()
@@ -403,10 +529,11 @@ def _annotate_and_score_pool(pool: pd.DataFrame, imp_f, sca_f, m_f) -> pd.DataFr
     buried = (pool["rsa"].fillna(1.0) < 0.1) & (pool["plddt"].fillna(0.0) >= 80.0)
     buried_win = N.window_mask(pool, buried.to_numpy(bool))
 
-    pool["hard_veto"] = lig_win | dis_flank | split_seq
+    pool["hard_veto"] = lig_win | dis_flank | split_seq | hom_veto_5a | lh_win
     pool["lig_win"] = lig_win
     pool["dis_flank"] = dis_flank
     pool["split_seq"] = split_seq
+    pool["hom_lit_veto"] = lh_win
     pool, soft_pen = compute_soft_penalties(pool, dis_wide, buried_win)
 
     r_plddt = A.rank_pct_within_protein(pool, -pool["plddt_w5"].to_numpy(float))
@@ -416,7 +543,12 @@ def _annotate_and_score_pool(pool: pd.DataFrame, imp_f, sca_f, m_f) -> pd.DataFr
         r_plddt,
         np.where(np.isnan(r_plddt), r_prodom, 0.5 * r_plddt + 0.5 * r_prodom),
     )
-    pool["s_rank"] = base_rank - 0.08 * soft_pen - 0.05 * lp_win.astype(float)
+    pool["s_rank"] = (
+        base_rank
+        - 0.08 * soft_pen
+        - 0.05 * lp_win.astype(float)
+        - HOMOMER_NEAR_PENALTY * hom_near_8a.astype(float)
+    )
 
     x_abs = np.column_stack(
         [

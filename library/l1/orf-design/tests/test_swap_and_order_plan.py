@@ -74,8 +74,8 @@ class TestLeaderSwapClassification:
 
     def test_cleavable_leader_keys_exclude_non_leader_constructs(self) -> None:
         cleavable = swap_model._cleavable_leader_keys()
-        # 1,315 nterm + 565 multipass igk_tag + 38 type3 igk_tag = 1,918
-        assert len(cleavable) == 1315 + 565 + 38
+        # 1,317 nterm + 566 multipass igk_tag + 38 type3 igk_tag = 1,921
+        assert len(cleavable) == 1317 + 566 + 38
         # CRHR2 (moved to nterm igk_swap), HPN (cterm stalk), internal loops, type3 tag_alone (MRAP)
         assert ("multipass", "l1-p0475") not in cleavable  # CRHR2 moved off multipass
         assert ("nterm", "l1-p0475") in cleavable  # CRHR2 now nterm igk_swap

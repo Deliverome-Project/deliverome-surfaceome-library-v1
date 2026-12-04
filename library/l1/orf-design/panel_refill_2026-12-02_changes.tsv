@@ -1,0 +1,2 @@
+change	candidate_id	key	prior_candidate_id	form_id	stratum	refills	detail	v1_topology	decided_by	implemented_by
+added	l1-p3342	iso:FAP:ENST00000856822	l2-p0522	FAP:ENST00000856822	prediction_only / type II	l1-p3289	refills l1-p3289 (iso:TMEM222:ENST00000915855, retired parent_gene_dropped_ectodomain_below_30aa:TMEM222): next form in the same stratum by the panel's seeded RNG, continued after the applied draw (52 candidates); moved from L2 l2-p0522	no	Becca Carlson, 2026-12-02 (draw 150, refill TMEM222 slot)	Antigravity session, 2026-12-02

@@ -1,26 +1,26 @@
 {
- "active_members": 2740,
+ "active_members": 2745,
  "status": {
-  "built": 2731,
+  "built": 2736,
   "held": 9
  },
  "by_placement": {
   "C-terminal": {
-   "built": 217,
+   "built": 218,
    "held": 2
   },
   "N after SP": {
-   "built": 1315,
+   "built": 1317,
    "held": 1
   },
   "N at residue 1, multipass": {
-   "built": 565
+   "built": 566
   },
   "N at residue 1, single-pass (type III)": {
    "built": 41
   },
   "internal": {
-   "built": 593,
+   "built": 594,
    "held": 6
   }
  },
@@ -33,7 +33,7 @@
  "refold_verdicts_by_placement": {
   "C-terminal": {
    "fail": 9,
-   "pass": 206
+   "pass": 207
   },
   "N after SP": {
    "fail: 10 epitope residues confidently packed on the native domain": 1,
@@ -57,21 +57,21 @@
    "fail: native-region lDDT 0.799 < 0.85": 2,
    "fail: native-region lDDT 0.825 < 0.85": 1,
    "fail: native-region lDDT 0.83 < 0.85": 1,
-   "pass": 1278
+   "pass": 1280
   },
   "N at residue 1, multipass": {
    "fail (kept as built)": 70,
-   "pass": 495
+   "pass": 496
   },
   "N at residue 1, single-pass (type III)": {
    "fail": 2,
    "pass": 39
   },
   "internal": {
-   "fail": 43,
+   "fail": 41,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 1034,
-   "pass (#301)": 140
+   "pass": 1015,
+   "pass (#301)": 168
   }
  },
  "arm_tables_missing": [],

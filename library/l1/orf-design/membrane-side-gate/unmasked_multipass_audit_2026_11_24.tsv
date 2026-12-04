@@ -74,3 +74,8 @@ l1-p3314	CLDN18	l1-p3314-a1	157	43.0	47.1	pass	True	helix_axis	4
 l1-p3314	CLDN18	l1-p3314-a2	32	24.98	68.1	pass	True	helix_axis	4
 l1-p3315	KCNK2	l1-p3315-a1	278	16.91	76.8	pass	True	helix_axis	4
 l1-p3315	KCNK2	l1-p3315-a2	135	25.94	61.0	pass	True	helix_axis	4
+l1-p3344	GDPD4	l1-p3344-a1	486	23.22	84.7	pass	True	helix_axis	6
+l1-p1028	KCNK2	l1-p1028-a7	93	27.81	97.3	pass	True	tmdet	4
+l1-p1971	SLC4A10	l1-p1971-a7	717	29.86	63.9	pass	True	tmdet	14
+l1-p1971	SLC4A10	l1-p1971-a8	691	49.46	72.5	pass	True	tmdet	14
+l1-p3207	SV2A	l1-p3207-a6	520	38.14	83.2	pass	True	tmdet	12

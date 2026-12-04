@@ -88,7 +88,7 @@ def check_backbone(seq: str, spec: Spec) -> Finding:
         return Finding(
             "backbone",
             True,
-            f"p0039 backbone, insert in the cloning site "
+            f"destination backbone, insert in the cloning site "
             f"(stuffer replaced: {stuffer} bp; shuttle scar: {scar} bp)",
         )
     return Finding(

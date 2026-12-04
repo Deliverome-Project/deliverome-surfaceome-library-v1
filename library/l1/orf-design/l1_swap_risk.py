@@ -439,7 +439,7 @@ def verify_issuance() -> str:
         cur_batches = batches if k >= 15 else all_batches
         strip_snorkels = (
             _PRE_BATCH15_RETIRED_SNORKELS
-            if k >= 15
+            if k == 15
             else (_PRE_BATCH14_RETIRED_SNORKELS if k == 14 else frozenset())
         )
         upto = {cid for cid, (_, b) in cur_batches.items() if b <= k}

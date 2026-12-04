@@ -6937,3 +6937,126 @@ cb714c3d900090414ccc31226f1b23f560d9e793797f1d8e2354f7d3b4233b2c	loop	l1-p3315:i
 25607fc998b21d18358483090ddac1e19271e377e067dfc1859d1653855b055c	nterm	l1-p3323	l1-p3323	APP	1	APP isoform alt @19 replacing failed @18						2026-11-23-pre-freeze r2
 47bc916b34a7b8c3bc92972ffb5a7cb0a9b53c49e979a968552450da8f01df11	nterm	l1-p3323	l1-p3323	APP	1	APP isoform alt @20 replacing failed @18						2026-11-23-pre-freeze r2
 a8098e2a301029867e2945c5c0957fa9bb304254eb8fc11d85c4ce72d1052b98	nterm	l1-p3330	l1-p3330	PCDHA1	1	PCDHA1 isoform @30						2026-11-23-pre-freeze r2
+df58b8253cb6cdcb284c9a30bdfe4f0394c2b91cc997395784a896047083ff29	cterm	l1-p3342	l1-p3342	FAP	1	2026-12-02 TMEM222 isoform refill (FAP:ENST00000856822)						2026-12-02-iso150-fap
+64a0874d4b9a04e37fb1dd43df0098f39823d38fccf6b478fb167b28c05c634a	internal	l1-p0129	l1-p0129	AQP2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.64a0874d4b9a04e3)						2026-12-02-s8e1-rules-ortho200
+40006c151f1319a079c8e4d5032a5aad0dee853797664dde602f79c8fda49f91	internal	l1-p0149	l1-p0149	ATP11A	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.40006c151f1319a0)						2026-12-02-s8e1-rules-ortho200
+6d474d0531eaa5da973da7a3795750d1180bdacb79195c087a212e70a5383a05	internal	l1-p0847	l1-p0847	HCN3	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.6d474d0531eaa5da)						2026-12-02-s8e1-rules-ortho200
+d717db7407ae31d365c71bf136cc2a7ca1f87c4b7ddc3755f696514d325ed39e	internal	l1-p1010	l1-p1010	KCNH6	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.d717db7407ae31d3)						2026-12-02-s8e1-rules-ortho200
+75ee2226ed7955dc34b464ec58c0dc8b1ba204d458cc508f44f0291a7d5316e0	internal	l1-p1569	l1-p1569	PAQR5	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.75ee2226ed7955dc)						2026-12-02-s8e1-rules-ortho200
+59cf068e19dc18d15f5918666c55b59da5e181e4ce5fa24a3665ba98d0bfa1a3	internal	l1-p1573	l1-p1573	PAQR9	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.59cf068e19dc18d1)						2026-12-02-s8e1-rules-ortho200
+d173c4e736296a38998bbec81634e3db5229c2b6253941ef69402fbb07f59807	internal	l1-p1850	l1-p1850	SLC16A12	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.d173c4e736296a38)						2026-12-02-s8e1-rules-ortho200
+32d0b230809a651442e99f55874f2176cddb4fe4377c08c58464fdf3d7f77375	internal	l1-p1853	l1-p1853	SLC16A3	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.32d0b230809a6514)						2026-12-02-s8e1-rules-ortho200
+a02ae2a146dbe9f6cb1f56467c86810b63de07d6fd96944568deccb5bbb7a725	internal	l1-p1855	l1-p1855	SLC16A5	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.a02ae2a146dbe9f6)						2026-12-02-s8e1-rules-ortho200
+9e17c8950ae4849461d048b9ee1a8c46debec33d3e04a06f65984db07098a384	internal	l1-p1856	l1-p1856	SLC16A6	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.9e17c8950ae48494)						2026-12-02-s8e1-rules-ortho200
+c820133b19d491c2091a8f405359a1a3f46786cdc1d35d51566607e9ed151a3d	internal	l1-p1857	l1-p1857	SLC16A7	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.c820133b19d491c2)						2026-12-02-s8e1-rules-ortho200
+033c199c2776e79f7526843d1bf7a9a8c75adba829d72a3136067c7e248eff3e	internal	l1-p1858	l1-p1858	SLC16A8	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.033c199c2776e79f)						2026-12-02-s8e1-rules-ortho200
+1684cfb162d05b6b18c78f84405a7d599cdabd8eb9e340850954597ba988479b	internal	l1-p1866	l1-p1866	SLC19A3	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.1684cfb162d05b6b)						2026-12-02-s8e1-rules-ortho200
+9406f912942d5920fc50068b63cc376f6f239937777d8783b3ebf08840715149	internal	l1-p1924	l1-p1924	SLC2A9	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.9406f912942d5920)						2026-12-02-s8e1-rules-ortho200
+ca32901d2b9add4c502730e9dbb34b12152da02e70c0b3218aa0ca6c8860c2ca	internal	l1-p2031	l1-p2031	SLC9B1	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.ca32901d2b9add4c)						2026-12-02-s8e1-rules-ortho200
+b6036e2b61c1d31ecb35e30f568b5080374e92fab48604d3331da75a770defb0	internal	l1-p2277	l1-p2277	TRPV1	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.b6036e2b61c1d31e)						2026-12-02-s8e1-rules-ortho200
+fcfd21a69bcd88af4582170e4d7c41d56cc2aa713cf9c13dbbbe6ec203216a4b	internal	l1-p3014	l1-p3014	SLC2A1	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (loop20.fcfd21a69bcd88af)						2026-12-02-s8e1-rules-ortho200
+6c8a5c5d107d7f17418a320972d302f80212020b92f70e58920704bec4ad0be4	cterm	l1-p0046	l1-p0046	ADCY2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.6c8a5c5d107d7f17)						2026-12-02-s8e1-rules-ortho200
+6f0ff41d3039750898a539e6906df5ecafdeff8b36c1278fa0549f3628fa6d78	cterm	l1-p0093	l1-p0093	ADTRP	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.6f0ff41d30397508)						2026-12-02-s8e1-rules-ortho200
+601b84c191a9584bb0343f94d1b865395cccbe058bc0531cd57db9a5fd44ba7d	cterm	l1-p0131	l1-p0131	AQP4	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.601b84c191a9584b)						2026-12-02-s8e1-rules-ortho200
+339a5019fa6594a0d3f1404c0f1e80708f51761f979fa2dbdc9b2f2f50963be1	cterm	l1-p0151	l1-p0151	ATP12A	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.339a5019fa6594a0)						2026-12-02-s8e1-rules-ortho200
+1c07ae2f64386a4b7a13955517071a1ae2a2128c82427df5b96321046438a322	cterm	l1-p0155	l1-p0155	ATP1A4	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.1c07ae2f64386a4b)						2026-12-02-s8e1-rules-ortho200
+a5e5e96ca17dce1537d718d41eb81a9d74e598bff3f9164bd7367126d07fbdb4	cterm	l1-p0502	l1-p0502	DAGLA	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.a5e5e96ca17dce15)						2026-12-02-s8e1-rules-ortho200
+37c6d8c3634811ec24203f4e762414b3e23c2198d993f174162ab5a4584e5952	cterm	l1-p0712	l1-p0712	GJB3	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.37c6d8c3634811ec)						2026-12-02-s8e1-rules-ortho200
+fc884f6734e36745b69358cfdff805c5cf25dac5a05205f0d2428d2c5c8c083a	cterm	l1-p1045	l1-p1045	KCNT2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.fc884f6734e36745)						2026-12-02-s8e1-rules-ortho200
+507ced66dbdb387955e51364e5acb4cae449d7694525b17bb9fb7098778c9a8d	cterm	l1-p1571	l1-p1571	PAQR7	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.507ced66dbdb3879)						2026-12-02-s8e1-rules-ortho200
+39e53c9cb51d611a1b0a32340e048ffe6a6156f2bea11f3eb7628c69ba33626d	cterm	l1-p1660	l1-p1660	PLPPR4	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.39e53c9cb51d611a)						2026-12-02-s8e1-rules-ortho200
+cc16570dcb15a8cc0630fa383823bc8b3556e952f4958530dd0b8f9d31f9cbbc	cterm	l1-p1799	l1-p1799	SERINC5	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.cc16570dcb15a8cc)						2026-12-02-s8e1-rules-ortho200
+f7216025080bbba1cb481dfca017c63c52ecd980fccfb59bbc4d1edd25de959a	cterm	l1-p1852	l1-p1852	SLC16A2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.f7216025080bbba1)						2026-12-02-s8e1-rules-ortho200
+98d7ffc726ddebe6297b146570a1cf37764fd529dee270a4b113ad6ad7d093ba	cterm	l1-p1926	l1-p1926	SLC30A10	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.98d7ffc726ddebe6)						2026-12-02-s8e1-rules-ortho200
+e339eca7204caf01b56b1dafcd99c2240016abaee4613bb64253657c78671ab0	cterm	l1-p1928	l1-p1928	SLC33A2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.e339eca7204caf01)						2026-12-02-s8e1-rules-ortho200
+f9229d54a4b74fe789f839106918ddcddee1a2b12303667576f59aa8a24fdb02	cterm	l1-p1932	l1-p1932	SLC35F2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.f9229d54a4b74fe7)						2026-12-02-s8e1-rules-ortho200
+64126d7e6339e7887fed5289b56e4e18596fb5ae7b350458eaeca20d7c0e09a6	cterm	l1-p2266	l1-p2266	TRPA1	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.64126d7e6339e788)						2026-12-02-s8e1-rules-ortho200
+ef38796f6e634f24c661a3f0625545333fff393c1fbfa4b168279c5f706f4bfc	cterm	l1-p2299	l1-p2299	TSPAN7	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.ef38796f6e634f24)						2026-12-02-s8e1-rules-ortho200
+8d2c29b6ad8b6ef367eafa15f7c0bbd519de1db66965c6d29b6014626945ad0e	cterm	l1-p2346	l1-p2346	XKR3	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.8d2c29b6ad8b6ef3)						2026-12-02-s8e1-rules-ortho200
+ba843221d15f3bf5577be486a4637bab59b78cf84cba5238736283e26ca2a678	cterm	l1-p2350	l1-p2350	XKR7	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.ba843221d15f3bf5)						2026-12-02-s8e1-rules-ortho200
+af358aa57a5727465fcdb8cbfcb0802675074edf1284907d7034952dd812673a	cterm	l1-p2351	l1-p2351	XKR8	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.af358aa57a572746)						2026-12-02-s8e1-rules-ortho200
+35f547da75a3790e6a32fc48d9b808a15c405483f92410b2cc451488f6d5c855	cterm	l1-p2352	l1-p2352	XKR9	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.35f547da75a3790e)						2026-12-02-s8e1-rules-ortho200
+4e50790d531a13d44a8329f72addf38904bef214d231500841c97b4709fbea50	cterm	l1-p3012	l1-p3012	SLC16A9	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.4e50790d531a13d4)						2026-12-02-s8e1-rules-ortho200
+0bc6ce432b6850c63f6672066eaf311bf9201487ee82b1c5728a7b35b255ebe1	cterm	l1-p3205	l1-p3205	SLC45A4	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.0bc6ce432b6850c6)						2026-12-02-s8e1-rules-ortho200
+f529febc4877213a1fe31ddbd1234d2ec5ec5e9df46eee4d1397cf6064c9bf71	cterm	l1-p3224	l1-p3224	ATP11C	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.f529febc4877213a)						2026-12-02-s8e1-rules-ortho200
+7b53735bd9b99381679fe5a8179a1b99456e1cea4e80e2ec88f4e997aba8a945	cterm	l1-p3227	l1-p3227	ATP1A2	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.7b53735bd9b99381)						2026-12-02-s8e1-rules-ortho200
+a1d4d3f539ef14fb6a299805d32723fe3d34a92835597f2d462d80d7b9e4762a	cterm	l1-p3247	l1-p3247	HCN1	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (snk26.a1d4d3f539ef14fb)						2026-12-02-s8e1-rules-ortho200
+9b3757a0b2fbabfa5eec58f44a4cfac4f06e4f0470a119c14db38462afe62793	multipass	l1-p3343	l1-p3343	GPR119	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (l1-p3343.multipass)						2026-12-02-s8e1-rules-ortho200
+597e9d9bdca110aa6b773e200ecae92e9b6a155dd053baa5b96cf96b23698750	internal	l1-p3344	l1-p3344	GDPD4	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (l1-p3344.internal)						2026-12-02-s8e1-rules-ortho200
+71aa04416b492d49d8c024591a102e8fcef5ec5b87c5107386477e36767c7016	nterm	l1-p3345	l1-p3345	IL15RA	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (l1-p3345.nterm)						2026-12-02-s8e1-rules-ortho200
+6fd74fe68e72c9df0e89d5f6edfc19b5079602db12f9bb324855490ad55cb15f	nterm	l1-p3346	l1-p3346	CDH16	1	2026-12-02 S8E1 loop/snorkel rules + ortho200 refill (l1-p3346.nterm)						2026-12-02-s8e1-rules-ortho200
+7aaab6d1d32a7c0cb6f24da2ec17ddb7b93993485dcf294c44cd28eef5ad5ee2	internal	l1-p0131@143	l1-p0131	AQP4	1	homomer veto shift from [152] (d=9.4A)						2026-12-02-homomer-upgrade
+b915e6454ca5fda2f4c31d081df39a490f90acdb8440a6a9c71295b5369e9648	internal	l1-p0133@153	l1-p0133	AQP7	1	homomer veto shift from [63, 144] (d=8.3A)						2026-12-02-homomer-upgrade
+79eb06c11a944bca11ce72bad6c1259be27476f99fdcc6d9e370a662f2d7605c	internal	l1-p0133@148	l1-p0133	AQP7	1	homomer veto shift from [63, 144] (d=5.2A)						2026-12-02-homomer-upgrade
+561a42fa73badd7f12f8261fcf3480ce66dd83b902d52ad6ea3c9288f92af13e	internal	l1-p0134@234	l1-p0134	AQP9	1	homomer veto shift from [55] (d=20.3A)						2026-12-02-homomer-upgrade
+23f0c01c542dae7df08a987e304f69558c388192f599f106f4cc23b91256a9ae	internal	l1-p0178@262	l1-p0178	BEST3	1	homomer veto shift from [266] (d=8.0A)						2026-12-02-homomer-upgrade
+b88994a2d6342591bb3bd8ce9452c35856c0378e2c3c0aa853fb39a201bdae63	internal	l1-p0232@138	l1-p0232	CALHM2	1	homomer veto shift from [146] (d=10.2A)						2026-12-02-homomer-upgrade
+34f8c7a18782d237fe87c0e37a0cfffc523901462fa00b2fdcbd523c0b337d3b	internal	l1-p0232@172	l1-p0232	CALHM2	1	homomer veto shift from [146] (d=8.7A)						2026-12-02-homomer-upgrade
+cbc6efce3aa52a05cbd4271bb9813a129dcadbf319df00ead151fe43809529e9	cterm	l1-p0232:snorkel	l1-p0232	CALHM2	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=8aa, best_s_abs=0.449)						2026-12-02-homomer-upgrade
+686ae2e81418e745de44b1471d192da69c944d6b5f0698ef8fbcb0916021e27e	internal	l1-p0325@175	l1-p0325	CD9	1	homomer veto shift from [174] (d=5.8A)						2026-12-02-homomer-upgrade
+ac480556f411f2e178b43deb3430c004e3b67c27aadf37900c7a75cf71a51967	internal	l1-p0387@518	l1-p0387	CLCN1	1	homomer veto shift from [513] (d=15.0A)						2026-12-02-homomer-upgrade
+01e55da35f3c9ea67b95da30dbf479b202f9955dfd5522cd18095269af754178	internal	l1-p0569@39	l1-p0569	ENTPD8	1	homomer veto shift from [464] (d=10.6A)						2026-12-02-homomer-upgrade
+3c2697e6372525606f24949838820b7ec8c32742ea0e8142204c0d10b59c13ca	internal	l1-p0703@45	l1-p0703	GJA1	1	homomer veto shift from [43] (d=5.4A)						2026-12-02-homomer-upgrade
+b978c88b25984cfa06ee939b72fc7f783cb53911a4aa1214d3b6fd33cb7cc7f5	internal	l1-p0704@188	l1-p0704	GJA10	1	homomer veto shift from [46, 184] (d=10.2A)						2026-12-02-homomer-upgrade
+31cc86e61b074d91003bf819c927c2fc1639152efae15adc6b2cbd564f93af3c	internal	l1-p0704@53	l1-p0704	GJA10	1	homomer veto shift from [46, 184] (d=5.3A)						2026-12-02-homomer-upgrade
+14e8ac7c540dae7fe245f511a0ce420d9a60913ef1b12658879f3a2fa4fb10bb	internal	l1-p0705@57	l1-p0705	GJA3	1	homomer veto shift from [43] (d=7.1A)						2026-12-02-homomer-upgrade
+de4d6d04c2e554a776acc0c03c41584e8d84703e5d095cbb663f5ceaf018b776	internal	l1-p0708@57	l1-p0708	GJA8	1	homomer veto shift from [43] (d=6.5A)						2026-12-02-homomer-upgrade
+6d2ae5466509578dc14c4e8ca60c4accf7b897668d9c5980705c1d29677cbec8	internal	l1-p0709@189	l1-p0709	GJA9	1	homomer veto shift from [43, 191] (d=8.9A)						2026-12-02-homomer-upgrade
+f2cc838b6bca076a11d0a84bb07d981cbaa5c741ac4af31115952cfb2210a0aa	internal	l1-p0709@54	l1-p0709	GJA9	1	homomer veto shift from [43, 191] (d=5.5A)						2026-12-02-homomer-upgrade
+6aa9366a4154d4e88efd91d3731334c4dbb3963e4ac229a6d43ac35ec0acbefa	internal	l1-p0711@68	l1-p0711	GJB2	1	homomer veto shift from [187] (d=5.3A)						2026-12-02-homomer-upgrade
+9b45489d0d3ba81bacff0ee9e6713a7ca043fcb36e209f3d8ff65d33693e0c03	internal	l1-p0712@175	l1-p0712	GJB3	1	homomer veto shift from [181] (d=5.9A)						2026-12-02-homomer-upgrade
+59875949f47e6fa73e7132863845bd920546f7c2730aa695bf622c1303528398	internal	l1-p0713@56	l1-p0713	GJB4	1	homomer veto shift from [42] (d=6.0A)						2026-12-02-homomer-upgrade
+d685d7a7f9bb6a6656c438a8cb2a4d54c03e023522797bdd3d579733029956f5	internal	l1-p0714@177	l1-p0714	GJB6	1	homomer veto shift from [45] (d=8.9A)						2026-12-02-homomer-upgrade
+a13ab2449ba2bc526140319d3420bd676c364cce38da04e6b2694012507a62a8	internal	l1-p0715@55	l1-p0715	GJB7	1	homomer veto shift from [45, 70] (d=6.7A)						2026-12-02-homomer-upgrade
+898388200624f31a2861f904cfe9bc2a5b0c5fa6c54c2855bf2947c244355e3a	internal	l1-p0717@52	l1-p0717	GJC3	1	homomer veto shift from [53] (d=6.3A)						2026-12-02-homomer-upgrade
+6f6a171a1fc212a58b9b875485699e139ad0ac5a54a6bb7923e6239103f5700c	internal	l1-p0718@68	l1-p0718	GJD3	1	homomer veto shift from [71] (d=6.4A)						2026-12-02-homomer-upgrade
+0c58106db2fe8cab243dae79915337a9fce7d56398173ad6923cef5b97809f8a	internal	l1-p0719@68	l1-p0719	GJD4	1	homomer veto shift from [71] (d=6.8A)						2026-12-02-homomer-upgrade
+8911312feed99db5cbf45ccd95cfca30091d88909f00e97dc0d6f04050282773	internal	l1-p0720@67	l1-p0720	GJE1	1	homomer veto shift from [70, 45] (d=6.0A)						2026-12-02-homomer-upgrade
+109e06b0dd5fe6f5ac91df05c37afbabcb9bfc6adb7600e98dde8a05f9f79d1d	internal	l1-p0720@56	l1-p0720	GJE1	1	homomer veto shift from [70, 45] (d=6.0A)						2026-12-02-homomer-upgrade
+a17bb60cc0e8b439d46a44f75a0c6de6c6b121b04ab58192bcdb6b7ac1b3af4a	internal	l1-p1025@67	l1-p1025	KCNK13	1	homomer veto shift from [88] (d=6.6A)						2026-12-02-homomer-upgrade
+f75da7fa8d563ecb6f9a417a8e039e16db6100b856142bd38b81d9df069dd708	internal	l1-p1026@97	l1-p1026	KCNK17	1	homomer veto shift from [98] (d=999.0A)						2026-12-02-homomer-upgrade
+526f3dc423d71e9bf7b734598a990f556bf039d526fc1e81cac137b3044b1d1a	internal	l1-p1028@104	l1-p1028	KCNK2	1	homomer veto shift from [130, 97] (d=5.4A)						2026-12-02-homomer-upgrade
+d5795ab1b477ac9274f05804eb9055f45ebb6a40fefcec6177b9a98c0bba7558	internal	l1-p1028@93	l1-p1028	KCNK2	1	homomer veto shift from [130, 97] (d=5.7A)						2026-12-02-homomer-upgrade
+439ac641c722066919096e3b8b96e52622948c82123b44560d3c3f2bfd95e30b	internal	l1-p1030@80	l1-p1030	KCNK4	1	homomer veto shift from [84, 59] (d=9.4A)						2026-12-02-homomer-upgrade
+b498b58cd63656b16529e285b996e31c5206226dd46ac6613d297d87d57d6f2b	internal	l1-p1030@40	l1-p1030	KCNK4	1	homomer veto shift from [84, 59] (d=5.7A)						2026-12-02-homomer-upgrade
+3754b2e5b4fb182bcf6db49e3839181317319aad1c8aa9bbf676f2c0a5f4022f	internal	l1-p1032@56	l1-p1032	KCNK9	1	homomer veto shift from [73, 42] (d=6.0A)						2026-12-02-homomer-upgrade
+e9be3f0c87aedee66a9b8819e6845a9f179d40987e7a1d2946b1dd0c55f259b3	internal	l1-p1032@49	l1-p1032	KCNK9	1	homomer veto shift from [73, 42] (d=6.2A)						2026-12-02-homomer-upgrade
+45cb7e696517fd92c49dc08a2edf073d108e3367f135b36e31621bb7a74f31f0	internal	l1-p1040@291	l1-p1040	KCNQ1	1	homomer veto shift from [292] (d=5.8A)						2026-12-02-homomer-upgrade
+900b12e7d622503ee3441755bf777766f1de43872d8299b7829a1d43234b6260	cterm	l1-p1040:snorkel	l1-p1040	KCNQ1	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=8aa, best_s_abs=0.782)						2026-12-02-homomer-upgrade
+a057b051ddad279dfd27d0f1c3407d41ca196a7ac52fcc43f83fb4d8b75839fb	internal	l1-p1219@114	l1-p1219	MIP	1	homomer veto shift from [123] (d=9.7A)						2026-12-02-homomer-upgrade
+b95a4a2cd7b9f479816106c34a99d790351d5eb34853dd9802d32a81ff4f3ab2	internal	l1-p1219@120	l1-p1219	MIP	1	homomer veto shift from [123] (d=8.2A)						2026-12-02-homomer-upgrade
+ac7048065e9bd414b0cfd884ab035080ee8822e17f35168fca94c71e26c0bf1d	internal	l1-p1249@149	l1-p1249	MS4A1	1	homomer veto shift from [162] (d=13.2A)						2026-12-02-homomer-upgrade
+a96f23c76e003cf34aa3d1aa99e15cba81b469bad67de48ce7a92b42afab70de	internal	l1-p1249@172	l1-p1249	MS4A1	1	homomer veto shift from [162] (d=9.5A)						2026-12-02-homomer-upgrade
+509969e80172c00a12d5ac855790f13df42daed795deaf8b3c0f832b68d6446c	internal	l1-p1549@175	l1-p1549	P2RX1	1	homomer veto shift from [282] (d=13.0A)						2026-12-02-homomer-upgrade
+3e775e8ccfd4433198d080893db034725ecfd859d13b942df355fa90d5fd6d85	internal	l1-p1550@166	l1-p1550	P2RX2	1	homomer veto shift from [129] (d=17.9A)						2026-12-02-homomer-upgrade
+a341f7ab8aed55b517a0aece3c72a02975e94d1cb8268a74a3c8dc42a393cb46	internal	l1-p1653@152	l1-p1653	PLPP1	1	homomer veto shift from [146] (d=13.6A)						2026-12-02-homomer-upgrade
+18caae4ecb7ca4cc9faff04b3380bbc3c9aad5d4ff480ee5649fd5f125fc6cff	internal	l1-p1656@46	l1-p1656	PLPP4	1	homomer veto shift from [33] (d=9.0A)						2026-12-02-homomer-upgrade
+b0434018d8caf75bce808b82858efec0f2c0d773da745a866d3e14f3604564fb	internal	l1-p1657@168	l1-p1657	PLPPR1	1	homomer veto shift from [169, 249] (d=9.2A)						2026-12-02-homomer-upgrade
+e28852b5ca823b70988466d85f2fbc5571e85edb5dc7e7e20d92ac6a4939f59e	internal	l1-p1657@179	l1-p1657	PLPPR1	1	homomer veto shift from [169, 249] (d=9.6A)						2026-12-02-homomer-upgrade
+8c8b269be069cad27ab542a4e6d2153aa1d4a8e4435b3c399cfed5bca7b75869	internal	l1-p1735@381	l1-p1735	RHBG	1	homomer veto shift from [244] (d=13.8A)						2026-12-02-homomer-upgrade
+a1abdf1d265f7c4bb49f31ff6d4478bd45b68ae8c862c47e30a1167a36c5deff	internal	l1-p1736@47	l1-p1736	RHCG	1	homomer veto shift from [39] (d=8.6A)						2026-12-02-homomer-upgrade
+4c032581aa89ee23c65dd5effbc82c69edb683e928c06082caedc7614552f591	internal	l1-p1772@314	l1-p1772	SCNN1A	1	homomer veto shift from [168] (d=11.3A)						2026-12-02-homomer-upgrade
+0e81bc4544cc1e778b16f478be76288dd893bd037f01b31b9c252255f4eb57f4	cterm	l1-p1772:snorkel	l1-p1772	SCNN1A	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=16aa, best_s_abs=0.814)						2026-12-02-homomer-upgrade
+9ce07d4e2e166706721c04af71c660f171647b6475cabff4c1622e38cde4ddda	internal	l1-p1834@398	l1-p1834	SLC12A4	1	homomer veto shift from [404] (d=8.9A)						2026-12-02-homomer-upgrade
+21f68d4c0e8a3f0e63f1d055600eb18893b5b16459e22fdb3891de5b570980bf	internal	l1-p1844@200	l1-p1844	SLC14A1	1	homomer veto shift from [206] (d=9.6A)						2026-12-02-homomer-upgrade
+e6710c0be5481064e7309a5c366723987d08669ac27940da11aa32895a0d9743	internal	l1-p1845@725	l1-p1845	SLC14A2	1	homomer veto shift from [731, 269] (d=8.2A)						2026-12-02-homomer-upgrade
+3a8ca30bb3851d2855f67d4f35dbea659a8871d8da5725c3d8771d56dd49a7b3	internal	l1-p1845@277	l1-p1845	SLC14A2	1	homomer veto shift from [731, 269] (d=9.6A)						2026-12-02-homomer-upgrade
+f196a3619f336ab8d50ce39c167ed72521e441ce4241607b1197175015ec596e	internal	l1-p1871@216	l1-p1871	SLC1A5	1	homomer veto shift from [82] (d=7.1A)						2026-12-02-homomer-upgrade
+d36f551b8de03699b718855412090d9443c73e478190db28d273cf757aabdfeb	internal	l1-p1925@304	l1-p1925	SLC30A1	1	homomer veto shift from [296] (d=9.5A)						2026-12-02-homomer-upgrade
+98e731047a7a027717f721387cdd736bae001b13e9a4831d9c83ef66cbeb7b0f	cterm	l1-p1925:snorkel	l1-p1925	SLC30A1	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=9aa, best_s_abs=0.853)						2026-12-02-homomer-upgrade
+8eafedc46b547f755792edfab608be81710a18006d25278f9a8a4e7bcac6c484	internal	l1-p1970@562	l1-p1970	SLC4A1	1	homomer veto shift from [558] (d=8.4A)						2026-12-02-homomer-upgrade
+8386b7e810b4ffe4441019403cb0af6062efb79cec6edee0aa0f8472f65a8bcf	internal	l1-p1971@717	l1-p1971	SLC4A10	1	homomer veto shift from [659] (d=9.1A)						2026-12-02-homomer-upgrade
+758b9f1c8a25fc3b51818197bfd4a7c1b52ee9b37915f1d5331775c19312cf50	internal	l1-p1971@691	l1-p1971	SLC4A10	1	homomer veto shift from [659] (d=13.3A)						2026-12-02-homomer-upgrade
+0e817d52bbe6fae28d80d850eac44acc8f3e2e3fea42aa20de2cdf60561410e5	internal	l1-p1974@864	l1-p1974	SLC4A3	1	homomer veto shift from [882] (d=999.0A)						2026-12-02-homomer-upgrade
+e6d6265e5fc59ac46d92378f00665a857c574ee0e940be6011c5b8be8229e5ca	internal	l1-p1974@958	l1-p1974	SLC4A3	1	homomer veto shift from [882] (d=26.8A)						2026-12-02-homomer-upgrade
+285b4cd18a771ef563c7566f670bae3ba384056a9df614803580f1ce7e0ce3b5	internal	l1-p2082@333	l1-p2082	STEAP4	1	homomer veto shift from [338] (d=5.8A)						2026-12-02-homomer-upgrade
+822d84539fd6410829f88583305eb0f032289a6bee266c4c1e0bcbe62b1d68f8	internal	l1-p3207@520	l1-p3207	SV2A	1	homomer veto shift from [478] (d=12.8A)						2026-12-02-homomer-upgrade
+96cdbab3a88c9b0e17ea1659c5f3447504c77029cecee001d41ecdf55b64a4a5	internal	l1-p2192@37	l1-p2192	TMEM229B	1	homomer veto shift from [38] (d=5.5A)						2026-12-02-homomer-upgrade
+cf87d2ba88554598c01bffe6326777bf72233f1101a6507bbe138f17fb4d8a03	internal	l1-p2266@758	l1-p2266	TRPA1	1	homomer veto shift from [895] (d=999.0A)						2026-12-02-homomer-upgrade
+425438089cf06edb067c68ca04952406df2b570bfd74d25fa0419277e0034816	internal	l1-p2274@1002	l1-p2274	TRPM4	1	homomer veto shift from [1005] (d=11.0A)						2026-12-02-homomer-upgrade
+9ae25dc6eb4494d8bb99117c88ef05b1d883c507f8fcbb5593bd6a7cfda9af42	internal	l1-p2274@958	l1-p2274	TRPM4	1	homomer veto shift from [1005] (d=6.6A)						2026-12-02-homomer-upgrade
+f25ccbcccb27bc1d550edc17c8a19d0f0824ab3b659c2e0188809a2b2a3624b0	cterm	l1-p2274:snorkel	l1-p2274	TRPM4	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=6aa, best_s_abs=0.737)						2026-12-02-homomer-upgrade
+fd76c7a4ff4ee16a76ee4cc126dde877bf50fb5ac4744938e277472cdc95cbe3	internal	l1-p2281@413	l1-p2281	TRPV6	1	homomer veto shift from [407, 588] (d=8.7A)						2026-12-02-homomer-upgrade
+fc9efcf9fd5386a50ad87912f8e0c248ade244b73fbb66986e5a70ad3e7b946c	internal	l1-p2281@397	l1-p2281	TRPV6	1	homomer veto shift from [407, 588] (d=9.9A)						2026-12-02-homomer-upgrade
+f64631b517e8143f31d2d0df288dee202e58399debf9083fa6ce9c2c92b5e4fe	cterm	l1-p2281:snorkel	l1-p2281	TRPV6	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=7aa, best_s_abs=0.740)						2026-12-02-homomer-upgrade
+5606275ade62dec289ddf7628b56312bb9dced4071de914726e864c83abd7744	internal	l1-p2321@210	l1-p2321	VANGL2	1	homomer veto shift from [208] (d=6.0A)						2026-12-02-homomer-upgrade

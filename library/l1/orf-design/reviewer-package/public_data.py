@@ -78,6 +78,14 @@ PUBLIC_SOURCES: list[tuple[str, str]] = [
         "CC BY 4.0 (Human Protein Atlas; cite the HPA and proteinatlas.org)",
     ),
     (
+        r"^external/gtex/",
+        "Open-access GTEx Portal summary TPM (GTEx Consortium 2020; cite gtexportal.org)",
+    ),
+    (
+        r"^external/tcga-target-gtex-toil/",
+        "Open-access UCSC Xena TCGA/TARGET/GTEx Toil RSEM summary TPM (Vivian et al. 2017)",
+    ),
+    (
         r"^external/ensembl/",
         "EMBL-EBI terms: no additional restrictions on redistribution (Ensembl)",
     ),
@@ -109,12 +117,9 @@ def manifest_rows() -> list[dict[str, str]]:
 
 
 #: Public files served unchanged at their original source (bundle key -> URL), each checked
-#: byte for byte against the bundle's SHA-256 when added. Pfam-A is over the API upload size.
-PUBLIC_SOURCE_URLS: dict[str, str] = {
-    "external/pfam/39.0/Pfam-A.hmm.gz": (
-        "https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam39.0/Pfam-A.hmm.gz"
-    ),
-}
+#: byte for byte against the bundle's SHA-256 when added. Empty now that Pfam-A and UCSC Xena
+#: are mirrored on public R2 via S3 multipart upload.
+PUBLIC_SOURCE_URLS: dict[str, str] = {}
 
 
 def home_of(row: dict[str, str]) -> tuple[str, str]:

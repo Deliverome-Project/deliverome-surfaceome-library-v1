@@ -96,11 +96,17 @@ def test_barcode_block_meets_the_pool_claims():
 
 
 def test_no_barcode_occurs_in_the_backbone():
-    text = (S4E9 / "p0039_EFS_IRES_puro_backbone.fasta").read_text().splitlines()
-    bb = "".join(line.strip() for line in text if not line.startswith(">")).upper()
-    hay = bb + bb + "|" + seqtools.reverse_complement(bb + bb)
-    hits = [r["barcode"] for r in _tsv("l1_barcode_block_provisional.tsv") if r["barcode"] in hay]
-    assert not hits, f"barcodes found in the backbone: {hits[:5]}"
+    from Bio import SeqIO
+
+    codes = [r["barcode"] for r in _tsv("l1_barcode_block_provisional.tsv")]
+    # Check both the active EF1a destination backbone (p0076, incl. 948-bp intron A) and legacy EFS (p0039).
+    p0076 = str(SeqIO.read(str(S4E9 / "p0076_EF1a_IRES_puro_backbone.gb"), "genbank").seq).upper()
+    p0039_lines = (S4E9 / "p0039_EFS_IRES_puro_backbone.fasta").read_text().splitlines()
+    p0039 = "".join(line.strip() for line in p0039_lines if not line.startswith(">")).upper()
+    for name, bb in (("p0076", p0076), ("p0039", p0039)):
+        hay = bb + bb + "|" + seqtools.reverse_complement(bb + bb)
+        hits = [c for c in codes if c in hay]
+        assert not hits, f"barcodes found in {name} backbone: {hits[:5]}"
     assert _audit()["barcodes"]["found_in_an_insert_or_backbone"] == []
 
 

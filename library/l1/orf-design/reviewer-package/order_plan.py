@@ -125,6 +125,15 @@ def verify_numbering_matches_compliance(
         )
 
 
+#: Default destination backbone switched from p0039 (EFS_v1, 7,672 bp) to p0076 (EF1a_v1, 8,639 bp;
+#: Becca Carlson, 2026-12-02). The tranche manifest's historical untagged draft vector_bp column
+#: reflects p0039, so ordered vector_bp adds this +967 bp promoter delta.
+DESTINATION_VECTOR = "p0076"
+DESTINATION_PROMOTER = "EF1a_v1"
+BACKBONE_BP = 8639
+BACKBONE_PROMOTER_DELTA_BP = 967
+
+
 def inserts() -> list[dict]:
     """Ordered L1 inserts, in plate order, with their ordered insert and vector lengths.
 
@@ -153,7 +162,12 @@ def inserts() -> list[dict]:
                 **n,
                 "set": m["set"],
                 "insert_nt": ordered,
-                "vector_bp": int(float(m["vector_bp"])) + ordered - int(float(m["insert_nt"])),
+                "vector_bp": (
+                    int(float(m["vector_bp"]))
+                    + BACKBONE_PROMOTER_DELTA_BP
+                    + ordered
+                    - int(float(m["insert_nt"]))
+                ),
             }
         )
     order = sorted(rows, key=lambda r: (r["insert_nt"], r["arm_id"]))
@@ -264,6 +278,9 @@ def plan(rows: list[dict]) -> tuple[list[dict], dict]:
             out[len(out) // 2]["insert_nt"],
             out[-1]["insert_nt"],
         ],
+        "destination_vector": DESTINATION_VECTOR,
+        "promoter": DESTINATION_PROMOTER,
+        "backbone_bp": BACKBONE_BP,
         "vector_bp_min_max": [min(r["vector_bp"] for r in out), max(r["vector_bp"] for r in out)],
         "inserts_over_threshold": sum(r["insert_nt"] > EXTRA_THRESHOLD_NT for r in out),
         "reference_insert": {"insert_nt": ref[0], "vector_bp": ref[1]},

@@ -1,0 +1,35 @@
+{
+  "library": "l1-alt",
+  "cassette_name": "gggs_3x",
+  "cassette_aa": "GGGSPSRLEEELRRRLTEPGGGGSGGGGSGGGGSPSRLEEELRRRLTEPGGGS",
+  "cassette_aa_len": 53,
+  "cassette_nt_len": 159,
+  "diversification_scheme": "fixed_alfa1_fixed_p003_alfa2_diversified_linkers",
+  "alfa1_nt": "CCTTCAAGATTGGAGGAGGAATTGCGCAGACGGTTGACCGAACCA",
+  "alfa2_nt_p003": "CCCAGTCGCCTCGAAGAAGAGCTCAGGCGGAGACTGACAGAGCCT",
+  "unique_cassette_encodings": 3368,
+  "unique_mid_linkers": 3368,
+  "mid_linker_shared_20mers": 23750,
+  "gggs_clean_pool_size": 216,
+  "base_order_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-02-pre-freeze-i3/l1_order_inserts_recoded.fasta",
+  "base_order_fasta_sha256": "2de97febf6c1600006a6dc0e47af8268e642756ea7944b3930740db5846a890d",
+  "inserts": 3368,
+  "igk_swaps_rescued_for_2xalfa": 62,
+  "seam_edits": 0,
+  "insert_nt_range": [
+    503,
+    5456
+  ],
+  "vector_bp_range": [
+    8947,
+    13900
+  ],
+  "synthesis_category": {
+    "Low": 2441,
+    "Medium": 906,
+    "High": 21
+  },
+  "not_accepted": 0,
+  "fasta_s3_uri": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-11-30-l1-alt-2xalfa/l1_alt_order_inserts_recoded.fasta",
+  "fasta_sha256": "eab0e0346a88334707f6c75d3d075d1d1ce8dc002377c2d6abd6b8b214f2e0c6"
+}

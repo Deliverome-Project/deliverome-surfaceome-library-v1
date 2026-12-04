@@ -95,6 +95,7 @@ S5E13 = "library/l1/tag-site-benchmarking"
 #: Files this package writes itself, from ``review-repo/`` templates (path in dest -> template).
 GENERATED = {
     "README.md": "README.md",
+    "LICENSING.md": "LICENSING.md",
     ".gitignore": "gitignore",
     ".dockerignore": "dockerignore",
     "Dockerfile": "Dockerfile",
@@ -174,23 +175,25 @@ _S1E3 = "library/l1/surface-filters"
 #: ``historical/git-snapshots/<commit>/<path>`` with ``SHA256SUMS.json`` so exported
 #: repos and Zenodo archives replay offline with zero ``.git`` history.
 PINNED_GIT_SNAPSHOTS: tuple[tuple[str, str], ...] = (
-    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-11-30-pre-freeze-g)
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_nterm.fasta"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_nterm.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_multipass.fasta"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_multipass.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_type3.fasta"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_type3.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_internal.fasta"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_internal.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_cterm.fasta"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/constructs_l1_cterm.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/candidate_manifest_tranches.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/l1_cassette_encodings.tsv"),
-    ("3d2819077b40a0dc04d7436fa678b87602c53ac9", f"{_S4E9}/synthesis_recodes.tsv"),
+    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-02-pre-freeze-i2)
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_nterm.fasta"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_nterm.tsv"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_multipass.fasta"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_multipass.tsv"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_type3.fasta"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_type3.tsv"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_internal.fasta"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_internal.tsv"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_cterm.fasta"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/candidate_manifest_tranches.tsv"),
+    ("7954d3b73beb753bf48220474a6ca2a45e20b527", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("83805483ff8087c9c7184c4909724a5e9d7a70c4", f"{_S4E9}/synthesis_recodes.tsv"),
     # reviewer-package/fold_order_check.py
-    ("3d281907", f"{_S4E9}/tag_refold_structures.tsv"),
+    ("7954d3b7", f"{_S4E9}/tag_refold_structures.tsv"),
     # Prior cut snapshots retained for historical comparison & exporter smoke tests
+    ("6f865f88fd570bfdceb3c6edcc3bfdbc1933bc1e", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("6f865f88", f"{_S4E9}/tag_refold_structures.tsv"),
     ("8432c0104c8fdaa57e78173d18fc5bb7064d91bd", f"{_S4E9}/constructs_l1_cterm.tsv"),
     ("8432c010", f"{_S4E9}/tag_refold_structures.tsv"),
     # s1e3/audit_coreceptors.py

@@ -75,9 +75,13 @@ import pandas as pd
 # (topo_2026_11_22_isoform_refill, human_isoforms), for the PAM and KIT forms that refill
 # isoform-panel slots left by the MANE switch (s4e9 publish_isoform_redraw_topology.py
 # --mode refill). 71,753 rows; every earlier row is preserved.
-SNAPSHOT_KEY = "accessible-surfaceome/topology/2026-11-23-pre-freeze/topology.parquet"
+# 2026-12-02: plus 1 existing v1 row copied unchanged from the isoform gate's snapshot under
+# (topo_2026_12_02_isoform_150_refill, human_isoforms), for FAP:ENST00000856822 (l1-p3342),
+# which refills the TMEM222 isoform slot (Becca Carlson, 2026-12-02; s4e9
+# publish_isoform_redraw_topology.py --mode refill_2026_12_02). 71,759 rows; all earlier rows kept.
+SNAPSHOT_KEY = "accessible-surfaceome/topology/2026-12-02-isoform-150-refill/topology.parquet"
 #: SHA-256 of the object at :data:`SNAPSHOT_KEY`.
-SNAPSHOT_SHA256 = "15373cecc098699394d6c9ad816d6b31ed4a6c87567eaa4ba1e6a9958f887ee8"
+SNAPSHOT_SHA256 = "16bda83dfed5856792952c3f67721303555cca0e7a7d0e2f687cd10f2c4105a0"
 
 # 2026-11-10: the ortholog CDS-policy snapshot, adopted with that panel (s4e9
 # adopt_ortholog_cds_policy.py). It is the 2026-11-01 export (topology_public with the

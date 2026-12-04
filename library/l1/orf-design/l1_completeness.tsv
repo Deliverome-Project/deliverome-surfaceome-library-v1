@@ -44,7 +44,7 @@ l1-p0042	l1-p0042	ADAM7	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0043	l1-p0043	ADAM8	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0044	l1-p0044	ADAM9	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0045	l1-p0045	ADCY1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0046	l1-p0046	ADCY2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0046	l1-p0046	ADCY2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0047	l1-p0047	ADCY3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0048	l1-p0048	ADCY5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0049	l1-p0049	ADCY6	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
@@ -91,7 +91,7 @@ l1-p0089	l1-p0089	ADRA2C	library_reference	human	N at residue 1, multipass	built
 l1-p0090	l1-p0090	ADRB1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0091	l1-p0091	ADRB2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0092	l1-p0092	ADRB3	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p0093	l1-p0093	ADTRP	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0093	l1-p0093	ADTRP	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0094	l1-p0094	AGER	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0095	l1-p0095	AGTR1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0096	l1-p0096	AGTR2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -107,7 +107,7 @@ l1-p0105	l1-p0105	AMIGO1	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0106	l1-p0106	AMIGO2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0107	l1-p0107	AMIGO3	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0108	l1-p0108	AMN	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p0109	l1-p0109	ANKH	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0109	l1-p0109	ANKH	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0110	l1-p0110	ANO1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0111	l1-p0111	ANO2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0112	l1-p0112	ANO3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
@@ -124,14 +124,14 @@ l1-p0122	l1-p0122	APLNR	library_reference	human	N at residue 1, multipass	built	
 l1-p0123	l1-p0123	APLP1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0124	l1-p0124	APLP2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0125	l1-p0125	APP	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p0126	l1-p0126	AQP1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0126	l1-p0126	AQP1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0127	l1-p0127	AQP10	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0128	l1-p0128	AQP12B	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0129	l1-p0129	AQP2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0129	l1-p0129	AQP2	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0130	l1-p0130	AQP3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0131	l1-p0131	AQP4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0131	l1-p0131	AQP4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0132	l1-p0132	AQP5	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p0133	l1-p0133	AQP7	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0133	l1-p0133	AQP7	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0134	l1-p0134	AQP9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0135	l1-p0135	AREG	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0136	l1-p0136	ARMH4	library_reference	human	N after SP	built	1	built:1	#254		
@@ -147,13 +147,13 @@ l1-p0145	l1-p0145	ASIC3	library_reference	human	internal	built	1	decided:1	#299 
 l1-p0146	l1-p0146	ASIC5	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0147	l1-p0147	ASTN1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0148	l1-p0148	ATP10D	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p0149	l1-p0149	ATP11A	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0150	l1-p0150	ATP11C	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p0151	l1-p0151	ATP12A	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0149	l1-p0149	ATP11A	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0150	l1-p0150	ATP11C	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0151	l1-p0151	ATP12A	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0152	l1-p0152	ATP1A1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0153	l1-p0153	ATP1A2	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0154	l1-p0154	ATP1A3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0155	l1-p0155	ATP1A4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0155	l1-p0155	ATP1A4	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0156	l1-p0156	ATP1B1	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p0157	l1-p0157	ATP1B2	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p0158	l1-p0158	ATP1B3	library_reference	human	C-terminal	built	1	built:1	#284		
@@ -230,7 +230,7 @@ l1-p0228	l1-p0228	CADM3	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0229	l1-p0229	CADM4	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0230	l1-p0230	CALCR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0231	l1-p0231	CALHM1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p0232	l1-p0232	CALHM2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0232	l1-p0232	CALHM2	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0233	l1-p0233	CALHM3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0234	l1-p0234	CALHM4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0235	l1-p0235	CALHM5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
@@ -321,7 +321,7 @@ l1-p0321	l1-p0321	CD84	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0322	l1-p0322	CD86	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0323	l1-p0323	CD8A	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0324	l1-p0324	CD8B2	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p0325	l1-p0325	CD9	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0325	l1-p0325	CD9	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0326	l1-p0326	CD93	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0327	l1-p0327	CD96	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0328	l1-p0328	CD99	library_reference	human	N after SP	built	1	built:1	#254		
@@ -439,7 +439,7 @@ l1-p0439	l1-p0439	CMKLR1	library_reference	human	N at residue 1, multipass	built
 l1-p0440	l1-p0440	CMKLR2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0441	l1-p0441	CNGA1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0442	l1-p0442	CNGA2	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p0443	l1-p0443	CNGA3	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0443	l1-p0443	CNGA3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0444	l1-p0444	CNNM1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0445	l1-p0445	CNNM2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0446	l1-p0446	CNNM3	library_reference	human	N after SP	built	1	built:1	#254		
@@ -497,7 +497,7 @@ l1-p0498	l1-p0498	CYBRD1	library_reference	human	internal	built	3	built:1;decide
 l1-p0499	l1-p0499	CYSLTR1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0500	l1-p0500	CYSLTR2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0501	l1-p0501	DAG1	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p0502	l1-p0502	DAGLA	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0502	l1-p0502	DAGLA	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0503	l1-p0503	DCBLD1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0504	l1-p0504	DCBLD2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0505	l1-p0505	DCC	library_reference	human	N after SP	built	1	built:1	#254		
@@ -564,7 +564,7 @@ l1-p0565	l1-p0565	ENPP6	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0566	l1-p0566	ENTPD1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p0567	l1-p0567	ENTPD2	library_reference	human	internal	held	0		#299 (loops) / #284 (snorkel)	decision=hold_no_passing_arm	coordinator, under Becca's 2026-11-12 delegation, on the N-terminal session's sp_disagree_review
 l1-p0568	l1-p0568	ENTPD3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p0569	l1-p0569	ENTPD8	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0569	l1-p0569	ENTPD8	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0570	l1-p0570	EPCAM	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0571	l1-p0571	EPGN	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0572	l1-p0572	EPHA1	library_reference	human	N after SP	built	1	built:1	#254		
@@ -644,7 +644,7 @@ l1-p0645	l1-p0645	FLT1	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0646	l1-p0646	FLT3	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0647	l1-p0647	FLT3LG	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0648	l1-p0648	FLT4	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p0649	l1-p0649	FLVCR1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0649	l1-p0649	FLVCR1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0650	l1-p0650	FLVCR2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0651	l1-p0651	FMR1NB	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0652	l1-p0652	FNDC10	library_reference	human	N after SP	built	1	built:1	#254		
@@ -669,7 +669,7 @@ l1-p0670	l1-p0670	FZD8	library_reference	human	N after SP	built	1	built:1	#254
 l1-p0671	l1-p0671	FZD9	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0672	l1-p0672	GABBR2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0673	l1-p0673	GABRA1	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p0674	l1-p0674	GABRA2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0674	l1-p0674	GABRA2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0675	l1-p0675	GABRA4	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0676	l1-p0676	GABRA6	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0677	l1-p0677	GABRE	library_reference	human	N after SP	built	1	built:1	#254		
@@ -706,16 +706,16 @@ l1-p0707	l1-p0707	GJA5	library_reference	human	internal	built	3	built:1;decided:
 l1-p0708	l1-p0708	GJA8	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0709	l1-p0709	GJA9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0710	l1-p0710	GJB1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0711	l1-p0711	GJB2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0712	l1-p0712	GJB3	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0711	l1-p0711	GJB2	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0712	l1-p0712	GJB3	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0713	l1-p0713	GJB4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0714	l1-p0714	GJB6	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p0714	l1-p0714	GJB6	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0715	l1-p0715	GJB7	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0716	l1-p0716	GJC2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0717	l1-p0717	GJC3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0718	l1-p0718	GJD3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0719	l1-p0719	GJD4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0720	l1-p0720	GJE1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0720	l1-p0720	GJE1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0721	l1-p0721	GLIPR1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0722	l1-p0722	GLIPR1L1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p0723	l1-p0723	GLP1R	library_reference	human	N after SP	built	1	built:1	#254		
@@ -842,7 +842,7 @@ l1-p0843	l1-p0843	HCAR2	library_reference	human	N at residue 1, multipass	built	
 l1-p0844	l1-p0844	HCAR3	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0845	l1-p0845	HCN1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p0846	l1-p0846	HCN2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p0847	l1-p0847	HCN3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p0847	l1-p0847	HCN3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0848	l1-p0848	HCN4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0849	l1-p0849	HCRTR1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p0850	l1-p0850	HCRTR2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -989,7 +989,7 @@ l1-p0990	l1-p0990	KCNA5	library_reference	human	internal	built	2	decided:2	#299 
 l1-p0991	l1-p0991	KCNA6	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0992	l1-p0992	KCNA7	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0993	l1-p0993	KCNB1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p0994	l1-p0994	KCNB2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p0994	l1-p0994	KCNB2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0995	l1-p0995	KCNC1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p0996	l1-p0996	KCNC2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p0997	l1-p0997	KCNC3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
@@ -1005,7 +1005,7 @@ l1-p1006	l1-p1006	KCNH2	library_reference	human	internal	built	2	decided:2	#299 
 l1-p1007	l1-p1007	KCNH3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1008	l1-p1008	KCNH4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1009	l1-p1009	KCNH5	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1010	l1-p1010	KCNH6	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1010	l1-p1010	KCNH6	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1011	l1-p1011	KCNH7	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1012	l1-p1012	KCNH8	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1013	l1-p1013	KCNJ1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
@@ -1021,13 +1021,13 @@ l1-p1022	l1-p1022	KCNJ6	library_reference	human	internal	built	3	built:1;decided
 l1-p1023	l1-p1023	KCNJ9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1024	l1-p1024	KCNK10	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1025	l1-p1025	KCNK13	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1026	l1-p1026	KCNK17	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1026	l1-p1026	KCNK17	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1027	l1-p1027	KCNK18	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1028	l1-p1028	KCNK2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p1029	l1-p1029	KCNK3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1028	l1-p1028	KCNK2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1029	l1-p1029	KCNK3	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1030	l1-p1030	KCNK4	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1031	l1-p1031	KCNK5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1032	l1-p1032	KCNK9	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p1032	l1-p1032	KCNK9	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1033	l1-p1033	KCNMA1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1034	l1-p1034	KCNMB1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1035	l1-p1035	KCNMB2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
@@ -1035,12 +1035,12 @@ l1-p1036	l1-p1036	KCNN1	library_reference	human	internal	built	3	decided:3	#299 
 l1-p1037	l1-p1037	KCNN2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1038	l1-p1038	KCNN3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1039	l1-p1039	KCNN4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1040	l1-p1040	KCNQ1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1041	l1-p1041	KCNQ2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1042	l1-p1042	KCNQ4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1040	l1-p1040	KCNQ1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1041	l1-p1041	KCNQ2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1042	l1-p1042	KCNQ4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1043	l1-p1043	KCNQ5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1044	l1-p1044	KCNT1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1045	l1-p1045	KCNT2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p1045	l1-p1045	KCNT2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1046	l1-p1046	KCNU1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1047	l1-p1047	KDR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1048	l1-p1048	KEL	library_reference	human	C-terminal	built	1	built:1	#284		
@@ -1214,7 +1214,7 @@ l1-p1215	l1-p1215	MFSD6	library_reference	human	internal	built	2	decided:2	#299 
 l1-p1216	l1-p1216	MICA	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1217	l1-p1217	MICB	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1218	l1-p1218	MILR1	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p1219	l1-p1219	MIP	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1219	l1-p1219	MIP	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1220	l1-p1220	MLNR	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1221	l1-p1221	MME	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1222	l1-p1222	MMEL1	library_reference	human	C-terminal	built	1	built:1	#284		
@@ -1225,7 +1225,7 @@ l1-p1226	l1-p1226	MMP17	library_reference	human	N after SP	built	1	built:1	#254
 l1-p1227	l1-p1227	MMP24	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1228	l1-p1228	MMP25	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1229	l1-p1229	MOG	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p1230	l1-p1230	MOSMO	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1230	l1-p1230	MOSMO	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1231	l1-p1231	MPIG6B	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1232	l1-p1232	MPL	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1233	l1-p1233	MPZ	library_reference	human	N after SP	built	1	built:1	#254		
@@ -1244,12 +1244,12 @@ l1-p1245	l1-p1245	MRGPRX1	library_reference	human	N at residue 1, multipass	buil
 l1-p1246	l1-p1246	MRGPRX2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1247	l1-p1247	MRGPRX3	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1248	l1-p1248	MRGPRX4	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p1249	l1-p1249	MS4A1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1249	l1-p1249	MS4A1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1250	l1-p1250	MS4A10	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1251	l1-p1251	MS4A12	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1251	l1-p1251	MS4A12	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1252	l1-p1252	MS4A13	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1253	l1-p1253	MS4A2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1254	l1-p1254	MS4A3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1254	l1-p1254	MS4A3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1255	l1-p1255	MS4A4A	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1257	l1-p1257	MS4A6A	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1258	l1-p1258	MS4A7	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
@@ -1534,15 +1534,15 @@ l1-p1539	l1-p1539	ORAI2	library_reference	human	internal	built	1	decided:1	#299 
 l1-p1540	l1-p1540	ORAI3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1541	l1-p1541	OSMR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1542	l1-p1542	OTOA	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p1543	l1-p1543	OTOP1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1543	l1-p1543	OTOP1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1544	l1-p1544	OTOP2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1545	l1-p1545	OTOP3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1546	l1-p1546	OXER1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1547	l1-p1547	OXGR1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1548	l1-p1548	OXTR	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p1549	l1-p1549	P2RX1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1550	l1-p1550	P2RX2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1551	l1-p1551	P2RX3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1549	l1-p1549	P2RX1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1550	l1-p1550	P2RX2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1551	l1-p1551	P2RX3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1552	l1-p1552	P2RX5	library_reference	human	internal	held	0		#299 (loops) / #284 (snorkel)	decision=hold_no_passing_arm	"Claude Code session l1-review-export-scope (subagent), under Becca's 2026-11-21 ""Yes, rebuild now"" and 2026-11-22 ""Yes, in this build""; site rules of PR #245, order rule adopted by the coordinator 2026-11-15"
 l1-p1553	l1-p1553	P2RX6	library_reference	human	internal	held	0		#299 (loops) / #284 (snorkel)	decision=hold_no_passing_arm	"ranker-pu-segment (delegated by Becca 2026-11-12, ""use your best judgment"")"
 l1-p1554	l1-p1554	P2RX7	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
@@ -1558,13 +1558,13 @@ l1-p1563	l1-p1563	P2RY6	library_reference	human	N at residue 1, multipass	built	
 l1-p1564	l1-p1564	P2RY8	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p1565	l1-p1565	PACC1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1566	l1-p1566	PAM	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p1567	l1-p1567	PANX1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1567	l1-p1567	PANX1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1568	l1-p1568	PANX3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1569	l1-p1569	PAQR5	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1569	l1-p1569	PAQR5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1570	l1-p1570	PAQR6	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p1571	l1-p1571	PAQR7	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1572	l1-p1572	PAQR8	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p1573	l1-p1573	PAQR9	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1571	l1-p1571	PAQR7	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1572	l1-p1572	PAQR8	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1573	l1-p1573	PAQR9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1574	l1-p1574	PCDH1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1575	l1-p1575	PCDH10	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1576	l1-p1576	PCDH12	library_reference	human	N after SP	built	1	built:1	#254		
@@ -1638,7 +1638,7 @@ l1-p1643	l1-p1643	PIGR	library_reference	human	N after SP	built	1	built:1	#254
 l1-p1644	l1-p1644	PIK3IP1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1645	l1-p1645	PILRA	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1646	l1-p1646	PILRB	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p1647	l1-p1647	PKD2L1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1647	l1-p1647	PKD2L1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1648	l1-p1648	PLA2R1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1649	l1-p1649	PLAUR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1650	l1-p1650	PLB1	library_reference	human	N after SP	built	1	built:1	#254		
@@ -1648,10 +1648,10 @@ l1-p1653	l1-p1653	PLPP1	library_reference	human	internal	built	3	built:1;decided
 l1-p1654	l1-p1654	PLPP2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1655	l1-p1655	PLPP3	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1656	l1-p1656	PLPP4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1657	l1-p1657	PLPPR1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p1657	l1-p1657	PLPPR1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1658	l1-p1658	PLPPR2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1659	l1-p1659	PLPPR3	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p1660	l1-p1660	PLPPR4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1660	l1-p1660	PLPPR4	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1661	l1-p1661	PLPPR5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1662	l1-p1662	PLVAP	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1663	l1-p1663	PLXDC1	library_reference	human	N after SP	built	1	built:1	#254		
@@ -1684,7 +1684,7 @@ l1-p1689	l1-p1689	PRSS8	library_reference	human	N after SP	built	1	built:1	#254
 l1-p1690	l1-p1690	PRTG	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1691	l1-p1691	PSCA	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1692	l1-p1692	PTAFR	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p1693	l1-p1693	PTCH1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1693	l1-p1693	PTCH1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1694	l1-p1694	PTCH2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1695	l1-p1695	PTCHD1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1696	l1-p1696	PTGDR	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -1762,7 +1762,7 @@ l1-p1768	l1-p1768	SCN1B	library_reference	human	N after SP	built	1	built:1	#254
 l1-p1769	l1-p1769	SCN2B	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1770	l1-p1770	SCN3B	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1771	l1-p1771	SCN4B	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p1772	l1-p1772	SCNN1A	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1772	l1-p1772	SCNN1A	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1773	l1-p1773	SCNN1D	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1774	l1-p1774	SCTR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1775	l1-p1775	SDC1	library_reference	human	N after SP	built	1	built:1	#254		
@@ -1789,7 +1789,7 @@ l1-p1795	l1-p1795	SEMA7A	library_reference	human	N after SP	built	1	built:1	#254
 l1-p1796	l1-p1796	SERINC1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1797	l1-p1797	SERINC2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1798	l1-p1798	SERINC3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1799	l1-p1799	SERINC5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1799	l1-p1799	SERINC5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1800	l1-p1800	SERTM2	library_reference	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p1801	l1-p1801	SEZ6	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p1802	l1-p1802	SEZ6L	library_reference	human	N after SP	built	1	built:1	#254		
@@ -1855,13 +1855,13 @@ l1-p1861	l1-p1861	SLC17A2	library_reference	human	internal	built	1	decided:1	#29
 l1-p1862	l1-p1862	SLC17A3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1863	l1-p1863	SLC17A4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1864	l1-p1864	SLC19A1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1865	l1-p1865	SLC19A2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1866	l1-p1866	SLC19A3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1865	l1-p1865	SLC19A2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1866	l1-p1866	SLC19A3	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1867	l1-p1867	SLC1A1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1868	l1-p1868	SLC1A2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1869	l1-p1869	SLC1A3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1870	l1-p1870	SLC1A4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1871	l1-p1871	SLC1A5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1871	l1-p1871	SLC1A5	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1872	l1-p1872	SLC1A6	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1873	l1-p1873	SLC1A7	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1874	l1-p1874	SLC20A1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -1898,14 +1898,14 @@ l1-p1904	l1-p1904	SLC26A5	library_reference	human	internal	built	3	decided:3	#29
 l1-p1905	l1-p1905	SLC26A6	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1906	l1-p1906	SLC26A7	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1907	l1-p1907	SLC26A8	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1908	l1-p1908	SLC26A9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1908	l1-p1908	SLC26A9	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1909	l1-p1909	SLC28A1	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1910	l1-p1910	SLC28A2	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1911	l1-p1911	SLC28A3	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1912	l1-p1912	SLC29A1	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1913	l1-p1913	SLC29A2	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1914	l1-p1914	SLC29A4	library_reference	human	C-terminal	built	1	built:1	#284		
-l1-p1915	l1-p1915	SLC2A1	library_reference	human	internal	built	4	built:1;decided:3	#299 (loops) / #284 (snorkel)		
+l1-p1915	l1-p1915	SLC2A1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1916	l1-p1916	SLC2A11	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1917	l1-p1917	SLC2A12	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1918	l1-p1918	SLC2A14	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
@@ -1915,14 +1915,14 @@ l1-p1921	l1-p1921	SLC2A4	library_reference	human	internal	built	1	decided:1	#299
 l1-p1922	l1-p1922	SLC2A5	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1923	l1-p1923	SLC2A7	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1924	l1-p1924	SLC2A9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p1925	l1-p1925	SLC30A1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1926	l1-p1926	SLC30A10	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p1925	l1-p1925	SLC30A1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1926	l1-p1926	SLC30A10	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1927	l1-p1927	SLC31A1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p1928	l1-p1928	SLC33A2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p1928	l1-p1928	SLC33A2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1929	l1-p1929	SLC34A1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1930	l1-p1930	SLC34A2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1931	l1-p1931	SLC34A3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1932	l1-p1932	SLC35F2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p1932	l1-p1932	SLC35F2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1933	l1-p1933	SLC35G2	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1934	l1-p1934	SLC36A1	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1935	l1-p1935	SLC36A2	library_reference	human	C-terminal	built	1	built:1	#284		
@@ -1953,18 +1953,18 @@ l1-p1959	l1-p1959	SLC43A2	library_reference	human	internal	built	1	decided:1	#29
 l1-p1960	l1-p1960	SLC43A3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1961	l1-p1961	SLC44A1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1962	l1-p1962	SLC44A2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1963	l1-p1963	SLC44A3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1963	l1-p1963	SLC44A3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1964	l1-p1964	SLC44A4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1965	l1-p1965	SLC44A5	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1966	l1-p1966	SLC46A1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p1967	l1-p1967	SLC46A2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1967	l1-p1967	SLC46A2	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1968	l1-p1968	SLC47A1	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1969	l1-p1969	SLC47A2	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p1970	l1-p1970	SLC4A1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p1971	l1-p1971	SLC4A10	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1971	l1-p1971	SLC4A10	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1972	l1-p1972	SLC4A11	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1973	l1-p1973	SLC4A2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p1974	l1-p1974	SLC4A3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p1974	l1-p1974	SLC4A3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p1975	l1-p1975	SLC4A4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p1976	l1-p1976	SLC4A7	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p1977	l1-p1977	SLC4A8	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
@@ -2009,7 +2009,7 @@ l1-p2015	l1-p2015	SLC7A11	library_reference	human	internal	built	2	decided:2	#29
 l1-p2016	l1-p2016	SLC7A2	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2017	l1-p2017	SLC7A3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2018	l1-p2018	SLC7A4	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p2019	l1-p2019	SLC7A5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2019	l1-p2019	SLC7A5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2020	l1-p2020	SLC7A6	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2021	l1-p2021	SLC7A7	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2022	l1-p2022	SLC7A8	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
@@ -2141,8 +2141,8 @@ l1-p2149	l1-p2149	TLR4	library_reference	human	N after SP	built	1	built:1	#254
 l1-p2150	l1-p2150	TLR5	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2151	l1-p2151	TLR6	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2152	l1-p2152	TM4SF1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p2153	l1-p2153	TM4SF18	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p2154	l1-p2154	TM4SF4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2153	l1-p2153	TM4SF18	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2154	l1-p2154	TM4SF4	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2155	l1-p2155	TM4SF5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2156	l1-p2156	TM7SF3	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2157	l1-p2157	TM9SF1	library_reference	human	N after SP	built	1	built:1	#254		
@@ -2161,7 +2161,7 @@ l1-p2169	l1-p2169	TMEM132D	library_reference	human	N after SP	built	1	built:1	#2
 l1-p2170	l1-p2170	TMEM132E	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2173	l1-p2173	TMEM145	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2174	l1-p2174	TMEM150A	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2175	l1-p2175	TMEM150C	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p2175	l1-p2175	TMEM150C	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2176	l1-p2176	TMEM154	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2177	l1-p2177	TMEM158	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2179	l1-p2179	TMEM170B	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -2174,7 +2174,7 @@ l1-p2186	l1-p2186	TMEM204	library_reference	human	internal	built	1	decided:1	#29
 l1-p2187	l1-p2187	TMEM205	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2189	l1-p2189	TMEM219	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2191	l1-p2191	TMEM225	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p2192	l1-p2192	TMEM229B	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2192	l1-p2192	TMEM229B	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2194	l1-p2194	TMEM26	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2198	l1-p2198	TMEM47	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2199	l1-p2199	TMEM63B	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -2242,22 +2242,22 @@ l1-p2262	l1-p2262	TREML2	library_reference	human	N after SP	built	1	built:1	#254
 l1-p2263	l1-p2263	TRHDE	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p2264	l1-p2264	TRHR	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2265	l1-p2265	TRIL	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p2266	l1-p2266	TRPA1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2266	l1-p2266	TRPA1	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2267	l1-p2267	TRPC1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2268	l1-p2268	TRPC3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2269	l1-p2269	TRPC4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2270	l1-p2270	TRPC5	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2271	l1-p2271	TRPC6	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p2272	l1-p2272	TRPC7	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2273	l1-p2273	TRPM2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2274	l1-p2274	TRPM4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2275	l1-p2275	TRPM5	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p2273	l1-p2273	TRPM2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2274	l1-p2274	TRPM4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2275	l1-p2275	TRPM5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2276	l1-p2276	TRPM8	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2277	l1-p2277	TRPV1	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2277	l1-p2277	TRPV1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2278	l1-p2278	TRPV3	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2279	l1-p2279	TRPV4	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2280	l1-p2280	TRPV5	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2281	l1-p2281	TRPV6	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2281	l1-p2281	TRPV6	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2282	l1-p2282	TSHR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2283	l1-p2283	TSPAN1	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2284	l1-p2284	TSPAN10	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
@@ -2275,7 +2275,7 @@ l1-p2295	l1-p2295	TSPAN33	library_reference	human	internal	built	3	decided:3	#29
 l1-p2296	l1-p2296	TSPAN4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2297	l1-p2297	TSPAN5	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p2298	l1-p2298	TSPAN6	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2299	l1-p2299	TSPAN7	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2299	l1-p2299	TSPAN7	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2300	l1-p2300	TSPAN8	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2301	l1-p2301	TSPAN9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2303	l1-p2303	TTYH1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -2320,13 +2320,13 @@ l1-p2342	l1-p2342	VTCN1	library_reference	human	internal	built	3	decided:3	#299 
 l1-p2343	l1-p2343	XCR1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2344	l1-p2344	XG	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2345	l1-p2345	XK	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2346	l1-p2346	XKR3	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2346	l1-p2346	XKR3	library_reference	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2347	l1-p2347	XKR4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2348	l1-p2348	XKR5	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2349	l1-p2349	XKR6	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2350	l1-p2350	XKR7	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2351	l1-p2351	XKR8	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p2352	l1-p2352	XKR9	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p2350	l1-p2350	XKR7	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2351	l1-p2351	XKR8	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2352	l1-p2352	XKR9	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2353	l1-p2353	XPNPEP2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2354	l1-p2354	XPR1	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
 l1-p2355	l1-p2355	ZACN	library_reference	human	N after SP	built	1	built:1	#254		
@@ -2423,7 +2423,7 @@ l1-p2935	l1-p2935	CD160	ortholog	cyno	N after SP	built	1	built:1	#254
 l1-p2936	l1-p2936	CD207	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2937	l1-p2937	CD72	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2938	l1-p2938	CHRM3	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2939	l1-p2939	CNGA3	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2939	l1-p2939	CNGA3	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2940	l1-p2940	FFAR1	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2942	l1-p2942	FOLR2	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2943	l1-p2943	GGT7	ortholog	cyno	C-terminal	built	1	built:1	#284		
@@ -2454,7 +2454,7 @@ l1-p2967	l1-p2967	PLAUR	ortholog	cyno	N after SP	built	1	built:1	#254
 l1-p2968	l1-p2968	PVR	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2969	l1-p2969	SLC47A1	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2970	l1-p2970	MRGPRX4	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2971	l1-p2971	SLC9B1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p2971	l1-p2971	SLC9B1	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2972	l1-p2972	TEX29	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2974	l1-p2974	TNFRSF13B	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2975	l1-p2975	TRPM2	ortholog	cyno	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
@@ -2494,7 +2494,7 @@ l1-p3008	l1-p3008	OPRL1	ortholog	cyno	N at residue 1, multipass	built	1	decided:
 l1-p3009	l1-p3009	OR4K2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3010	l1-p3010	OR51E2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3011	l1-p3011	PCDH9	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3012	l1-p3012	SLC16A9	ortholog	cyno	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p3012	l1-p3012	SLC16A9	ortholog	cyno	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3013	l1-p3013	SLC22A8	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3014	l1-p3014	SLC2A1	ortholog	cyno	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3015	l1-p3015	SLC4A11	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
@@ -2577,7 +2577,7 @@ l1-p3096	l1-p3096	OR51E2	ortholog	mouse	N at residue 1, multipass	built	1	decide
 l1-p3097	l1-p3097	PCDH7	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3098	l1-p3098	POPDC3	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3099	l1-p3099	PRTG	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3100	l1-p3100	PTCH1	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3100	l1-p3100	PTCH1	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3101	l1-p3101	RHO	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3102	l1-p3102	RTN4R	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3103	l1-p3103	SLC26A9	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
@@ -2634,7 +2634,7 @@ l1-p3199	l1-p3199	LNPEP	library_reference	human	C-terminal	built	1	built:1	#284
 l1-p3200	l1-p3200	MFAP3	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3201	l1-p3201	MYORG	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p3203	l1-p3203	RNF149	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p3205	l1-p3205	SLC45A4	library_reference	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p3205	l1-p3205	SLC45A4	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3206	l1-p3206	SUSD5	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3207	l1-p3207	SV2A	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3208	l1-p3208	TM2D1	library_reference	human	N after SP	built	1	built:1	#254		
@@ -2650,9 +2650,9 @@ l1-p3220	l1-p3220	ADGRL2	isoform	human	N after SP	built	1	built:1	#254
 l1-p3221	l1-p3221	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3222	l1-p3222	ADRA1A	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3223	l1-p3223	ART3	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3224	l1-p3224	ATP11C	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3224	l1-p3224	ATP11C	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3225	l1-p3225	ATP12A	isoform	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p3227	l1-p3227	ATP1A2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3227	l1-p3227	ATP1A2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3228	l1-p3228	BMPR1B	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p3229	l1-p3229	BMPR1B	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3230	l1-p3230	BOC	isoform	human	N after SP	built	1	built:1	#254		
@@ -2666,7 +2666,7 @@ l1-p3241	l1-p3241	FGFR1	isoform	human	N after SP	built	1	built:1	#254
 l1-p3243	l1-p3243	GGT7	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3244	l1-p3244	GLRA2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3246	l1-p3246	GRIK2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3247	l1-p3247	HCN1	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3247	l1-p3247	HCN1	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3249	l1-p3249	KCNJ1	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3250	l1-p3250	KCNMA1	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3251	l1-p3251	KCNN1	isoform	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
@@ -2739,3 +2739,8 @@ l1-p3338	l1-p3338	NRP2	isoform	human	N after SP	built	1	built:1	#254
 l1-p3339	l1-p3339	ATP1B3	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3340	l1-p3340	PMEPA1	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p3341	l1-p3341	PCDH11X	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3342	l1-p3342	FAP	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3343	l1-p3343	GPR119	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3344	l1-p3344	GDPD4	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3345	l1-p3345	IL15RA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3346	l1-p3346	CDH16	ortholog	cyno	N after SP	built	1	built:1	#254		

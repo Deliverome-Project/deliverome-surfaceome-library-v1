@@ -1,0 +1,102 @@
+design_id	gene_symbol	candidate_set	species	arm	group	n_tm	signal_peptide_aa	insert_after_residue	basis
+l1-p0060	ADGRD1	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	25	30	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p0062	ADGRE1	library_reference	human	igk_swap	nterm_igk_weak_signal_peptide	7	20	28	weak predicted SP; cut calls: SignalP 20 (p=0.9822), DeepTMHMM v1 20; c is the later call; swapped to Igκ
+l1-p0250	CCR7	library_reference	human	igk_swap	nterm_igk_short_n_tail_multipass	7	24	33	pre-freeze-g short-N-tail multipass filter (n_tm >= 2, mature N-tail <= 50 aa by DeepTMHMM v1): swapped native SP (1-24, prior clv=24, p=0.9818) to Igk leader to eliminate native-SP cleavage ambiguity and TM0 retention risk observed on SLC9A3 in the K562 pilot; SignalP 6 SP@20 p=0.9828, DeepTMHMM v1 SP=1-20/cassette=O, ColabFold PASS (0 clashes)
+l1-p0475	CRHR2	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	7	19	19	UniProt Q13324 (SIGNAL 1-19); Rutz 2006 PMID 16766521; SignalP 6 pre_freeze_g_2026_11_30; DeepTMHMM v1
+l1-p2991	FZD3	ortholog	cyno	igk_swap	nterm_igk_native_cleavage_lost	7	22	25	round-2 SignalP (igk_after_native_fail): tagged form keeps the cleavage
+l1-p0668	FZD6	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	18	19	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p0670	FZD8	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	24	28	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p0724	GLP2R	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	7	66	68	UniProt O95838 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
+l1-p0806	GPRC5B	library_reference	human	igk_swap	nterm_igk_short_n_tail_multipass	7	27	31	pre-freeze-g short-N-tail multipass filter (n_tm >= 2, mature N-tail <= 50 aa by DeepTMHMM v1): swapped native SP (1-28, prior clv=28, p=0.9791) to Igk leader to eliminate native-SP cleavage ambiguity and TM0 retention risk observed on SLC9A3 in the K562 pilot; SignalP 6 SP@20 p=0.9824, DeepTMHMM v1 SP=1-20/cassette=O, ColabFold PASS (0 clashes)
+l1-p0807	GPRC5C	library_reference	human	igk_swap	nterm_igk_short_n_tail_multipass	7	23	25	pre-freeze-g short-N-tail multipass filter (n_tm >= 2, mature N-tail <= 50 aa by DeepTMHMM v1): swapped native SP (1-23, prior clv=23, p=0.9836) to Igk leader to eliminate native-SP cleavage ambiguity and TM0 retention risk observed on SLC9A3 in the K562 pilot; SignalP 6 SP@20 p=0.9822, DeepTMHMM v1 SP=1-20/cassette=O, ColabFold PASS (0 clashes)
+l1-p0820	GRM1	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_unconfirmed	7	30	35	UniProt Q13255 (first 70 aa identical); UniProt SIGNAL 1-18 (not within 3 of 30); DeepTMHMM v2 (topo_2026_09_27_dtm2); DeepTMHMM v2 SP 1-24 (not within 3 of 30)
+l1-p0824	GRM5	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	7	18	23	UniProt P41594 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
+l1-p0877	HTR2C	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	7	32	36	UniProt P28335 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
+l1-p1752	RXFP1	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	22	25	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p2282	TSHR	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	20	22	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p0053	ADCYAP1R1	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold
+l1-p0055	ADGRA2	library_reference	human	native_site	nterm_native	7	33	35	re-prediction-gated site before the predicted fold
+l1-p0056	ADGRA3	library_reference	human	native_site	nterm_native	7	30	54	refold of native_site after 43 failed (lDDT within 15 of the site 0.338 < 0.7); next SignalP-passing form
+l1-p0057	ADGRB1	library_reference	human	native_site	nterm_native	7	30	38	re-prediction-gated site before the predicted fold
+l1-p3066	ADGRB1	ortholog	mouse	native_site	nterm_native	7	30	46	ortholog SignalP release admitted; gated site
+l1-p0058	ADGRB2	library_reference	human	native_site	nterm_native	7	32	38	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p0059	ADGRB3	library_reference	human	native_site	nterm_native	7	25	27	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (74)
+l1-p0061	ADGRD2	library_reference	human	native_site	nterm_native	7	18	33	re-prediction-gated site before the predicted fold
+l1-p0063	ADGRE2	library_reference	human	native_site	nterm_native	7	23	24	re-prediction-gated site before the predicted fold
+l1-p0064	ADGRE3	library_reference	human	native_site	nterm_native	7	21	23	re-prediction-gated site before the predicted fold
+l1-p0065	ADGRE5	library_reference	human	native_site	nterm_native	7	20	21	re-prediction-gated site before the predicted fold
+l1-p3298	ADGRE5	ortholog	mouse	native_site	nterm_native	7	23	26	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3321	ADGRE5	isoform	human	native_site	nterm_native	7	20	21	re-prediction-gated site before the predicted fold
+l1-p0066	ADGRF1	library_reference	human	native_site	nterm_native	7	19	20	re-prediction-gated site before the predicted fold
+l1-p0067	ADGRF3	library_reference	human	native_site	nterm_native	7	19	38	re-prediction-gated site before the predicted fold
+l1-p0068	ADGRF5	library_reference	human	native_site	nterm_native	7	21	26	re-prediction-gated site before the predicted fold
+l1-p0069	ADGRG1	library_reference	human	native_site	nterm_native	7	22	26	re-prediction-gated site before the predicted fold
+l1-p0070	ADGRG2	library_reference	human	native_site	nterm_native	7	37	51	re-prediction-gated site before the predicted fold
+l1-p0071	ADGRG3	library_reference	human	native_site	nterm_native	7	20	32	refold of native_site after 21 failed (SpyTag003 buried (RSA 0.168)); next SignalP-passing form
+l1-p0072	ADGRG5	library_reference	human	native_site	nterm_native	7	19	22	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
+l1-p0073	ADGRG6	library_reference	human	native_site	nterm_native	7	37	38	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (85)
+l1-p2978	ADGRG6	ortholog	cyno	native_site	nterm_native	7	37	42	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p0074	ADGRL1	library_reference	human	native_site	nterm_native	7	20	29	re-prediction-gated site before the predicted fold
+l1-p0075	ADGRL2	library_reference	human	native_site	nterm_native	7	25	27	re-prediction-gated site before the predicted fold
+l1-p3120	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	re-prediction-gated site before the predicted fold
+l1-p3218	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3219	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3220	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3221	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p0076	ADGRL3	library_reference	human	native_site	nterm_native	7	19	21	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p2933	ADGRL3	ortholog	cyno	native_site	nterm_native	7	19	21	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p0077	ADGRL4	library_reference	human	native_site	nterm_native	7	19	20	re-prediction-gated site before the predicted fold
+l1-p0230	CALCR	library_reference	human	native_site	nterm_native	7	24	25	re-prediction-gated site before the predicted fold
+l1-p0236	CASR	library_reference	human	native_site	nterm_native	7	19	22	re-prediction-gated site before the predicted fold
+l1-p0474	CRHR1	library_reference	human	native_site	nterm_native	7	23	27	re-prediction-gated site before the predicted fold
+l1-p0541	EDNRA	library_reference	human	native_site	nterm_native	7	20	40	re-prediction-gated site before the predicted fold
+l1-p0542	EDNRB	library_reference	human	native_site	nterm_native	7	26	45	re-prediction-gated site before the predicted fold
+l1-p0599	F2R	library_reference	human	native_site	nterm_native	7	21	23	re-prediction-gated site before the predicted fold
+l1-p0600	F2RL1	library_reference	human	native_site	nterm_native	7	23	43	re-prediction-gated site before the predicted fold
+l1-p0601	F2RL2	library_reference	human	native_site	nterm_native	7	21	32	re-prediction-gated site before the predicted fold
+l1-p0602	F2RL3	library_reference	human	native_site	nterm_native	7	19	29	re-prediction-gated site before the predicted fold
+l1-p0660	FSHR	library_reference	human	native_site	nterm_native	7	17	18	re-prediction-gated site before the predicted fold
+l1-p0663	FZD10	library_reference	human	native_site	nterm_native	7	20	30	re-prediction-gated site before the predicted fold
+l1-p0664	FZD2	library_reference	human	native_site	nterm_native	7	23	30	re-prediction-gated site before the predicted fold
+l1-p0665	FZD3	library_reference	human	native_site	nterm_native	7	22	24	cleavage shifts to 17 but stays upstream of the cassette, which stays at the mature N-terminus
+l1-p0666	FZD4	library_reference	human	native_site	nterm_native	7	36	39	re-prediction-gated site before the predicted fold
+l1-p0667	FZD5	library_reference	human	native_site	nterm_native	7	26	27	re-prediction-gated site before the predicted fold
+l1-p0669	FZD7	library_reference	human	native_site	nterm_native	7	28	41	re-prediction-gated site before the predicted fold
+l1-p0671	FZD9	library_reference	human	native_site	nterm_native	7	22	25	re-prediction-gated site before the predicted fold
+l1-p3168	GABBR1	library_reference	human	native_site	nterm_native	7	15	27	re-prediction-gated site before the predicted fold
+l1-p0672	GABBR2	library_reference	human	native_site	nterm_native	7	41	42	re-prediction-gated site before the predicted fold
+l1-p0686	GCGR	library_reference	human	native_site	nterm_native	7	25	27	cleavage shifts to 26 but stays upstream of the cassette, which stays at the mature N-terminus
+l1-p0700	GHRHR	library_reference	human	native_site	nterm_native	7	22	23	re-prediction-gated site before the predicted fold
+l1-p0702	GIPR	library_reference	human	native_site	nterm_native	7	25	26	re-prediction-gated site before the predicted fold
+l1-p0723	GLP1R	library_reference	human	native_site	nterm_native	7	23	24	refold of native_site after 29 failed (ALFA buried (RSA 0.219)); next SignalP-passing form
+l1-p0762	GPR158	library_reference	human	native_site	nterm_native	7	23	32	re-prediction-gated site before the predicted fold
+l1-p0784	GPR37L1	library_reference	human	native_site	nterm_native	7	24	29	re-prediction-gated site before the predicted fold
+l1-p0800	GPR83	library_reference	human	native_site	nterm_native	7	16	22	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
+l1-p0809	GPRC6A	library_reference	human	native_site	nterm_native	7	18	20	re-prediction-gated site before the predicted fold
+l1-p0821	GRM2	library_reference	human	native_site	nterm_native	7	18	21	re-prediction-gated site before the predicted fold
+l1-p0822	GRM3	library_reference	human	native_site	nterm_native	7	24	28	re-prediction-gated site before the predicted fold
+l1-p0823	GRM4	library_reference	human	native_site	nterm_native	7	32	39	re-prediction-gated site before the predicted fold
+l1-p0825	GRM6	library_reference	human	native_site	nterm_native	7	29	30	re-prediction-gated site before the predicted fold
+l1-p0826	GRM7	library_reference	human	native_site	nterm_native	7	34	38	re-prediction-gated site before the predicted fold
+l1-p0827	GRM8	library_reference	human	native_site	nterm_native	7	33	36	re-prediction-gated site before the predicted fold
+l1-p1084	LGR4	library_reference	human	native_site	nterm_native	7	24	26	re-prediction-gated site before the predicted fold
+l1-p1085	LGR5	library_reference	human	native_site	nterm_native	7	21	22	re-prediction-gated site before the predicted fold
+l1-p1086	LGR6	library_reference	human	native_site	nterm_native	7	24	30	re-prediction-gated site before the predicted fold
+l1-p1087	LHCGR	library_reference	human	native_site	nterm_native	7	24	27	re-prediction-gated site before the predicted fold
+l1-p1640	PGAP6	library_reference	human	native_site	nterm_native	7	34	36	re-prediction-gated site before the predicted fold
+l1-p1705	PTH1R	library_reference	human	native_site	nterm_native	7	26	27	re-prediction-gated site before the predicted fold
+l1-p1706	PTH2R	library_reference	human	native_site	nterm_native	7	24	30	re-prediction-gated site before the predicted fold
+l1-p1753	RXFP2	library_reference	human	native_site	nterm_native	7	36	38	re-prediction-gated site before the predicted fold
+l1-p1774	SCTR	library_reference	human	native_site	nterm_native	7	27	28	re-prediction-gated site before the predicted fold
+l1-p2055	SMO	library_reference	human	native_site	nterm_native	7	29	40	refold of native_site after 49 failed (lDDT within 15 of the site 0.691 < 0.7); next SignalP-passing form
+l1-p3108	SMO	ortholog	mouse	native_site	nterm_native	7	32	35	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p2098	TAS1R1	library_reference	human	native_site	nterm_native	7	22	23	re-prediction-gated site before the predicted fold
+l1-p2099	TAS1R2	library_reference	human	native_site	nterm_native	7	21	25	cleavage shifts to 24 but stays upstream of the cassette, which stays at the mature N-terminus
+l1-p2100	TAS1R3	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold
+l1-p2156	TM7SF3	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold
+l1-p3059	TM7SF3	ortholog	mouse	native_site	nterm_native	7	19	23	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p2173	TMEM145	library_reference	human	native_site	nterm_native	7	29	31	refold of native_site after 30 failed (6 epitope residues confidently packed on the native domain); next SignalP-passing form
+l1-p2200	TMEM67	library_reference	human	native_site	nterm_native	7	36	38	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (91)
+l1-p3297	TMEM67	ortholog	cyno	native_site	nterm_native	7	26	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p2324	VIPR1	library_reference	human	native_site	nterm_native	7	28	31	re-prediction-gated site before the predicted fold
+l1-p2325	VIPR2	library_reference	human	native_site	nterm_native	7	20	21	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)

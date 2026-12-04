@@ -36,6 +36,6 @@
   },
   "genes": 132,
   "already_in_cohort": 57,
-  "refilled_after_draw": 6,
-  "record": "isoform_panel_redraw_2026-11-22.tsv as applied (apply_panel_redraw_2026_11_22.py) plus panel_refill_2026-11-22_changes.tsv; written by write_panels_of_record.py"
+  "refilled_after_draw": 7,
+  "record": "isoform_panel_redraw_2026-11-22.tsv as applied (apply_panel_redraw_2026_11_22.py) plus panel_refill_2026-11-22_changes.tsv plus 2026-12-02 TMEM222->FAP:ENST00000856822 seeded RNG refill (l1-p3342)"
 }

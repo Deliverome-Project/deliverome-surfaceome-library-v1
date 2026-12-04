@@ -100,13 +100,13 @@ def test_cassette_window_finds_the_cassette_and_stops_at_the_barcode():
 
 def test_assembly_puts_the_insert_in_the_slot_and_keeps_the_backbone():
     bb, feats = pool.backbone()
-    assert {"EFS_v1", "PuroR", "WPRE"} <= set(feats)
+    assert {"EF1a_v1", "IRES2_v1", "PuroR", "WPRE"} <= set(feats)
+    slot = qc.backbone_slot_start(bb)
+    assert slot == qc.P0076_SLOT_START
     ins, _ = pool.load_inserts()
     one = ins[0]
     vec = pool.assemble(bb, one["insert"])
-    assert (
-        vec[qc.BACKBONE_SLOT_START : qc.BACKBONE_SLOT_START + len(one["insert"])] == one["insert"]
-    )
+    assert vec[slot : slot + len(one["insert"])] == one["insert"]
     spec = qc.Spec(plasmid="x", designed_insert=one["insert"], backbone=bb, backbone_features=feats)
     assert qc.check_backbone(vec, spec).ok
     assert qc.check_backbone_features(vec, spec).ok
@@ -134,6 +134,8 @@ def test_an_arm_without_an_issued_encoding_fails_both_linker_checks():
 )
 def test_the_whole_pool_passes_plasmid_qc():
     rows, summary = pool.run()
+    assert summary["backbone"] == "p0076_EF1a_IRES_puro_backbone.gb"
+    assert "EF1a_v1" in summary["backbone_features_checked"]
     assert summary["failing_checks"] == [], {
         c: summary["checks"][c] for c in summary["failing_checks"] if c in summary["checks"]
     } or summary["pool_checks"]

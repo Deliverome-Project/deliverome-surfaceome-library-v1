@@ -87,7 +87,7 @@ RUNGS = {
     "type3": "constructs_l1_type3",
     "internal": "constructs_l1_internal",
 }
-BACKBONE_GB = HERE / "p0039_EFS_IRES_puro_backbone.gb"
+BACKBONE_GB = HERE / "p0076_EF1a_IRES_puro_backbone.gb"
 ARM_ENCODINGS = HERE / "l1_arm_cassette_encodings.tsv"
 CTERM_ENCODINGS = HERE / "l1_cassette_encodings.tsv"
 COMPLETENESS = HERE / "l1_completeness.tsv"
@@ -242,18 +242,19 @@ def issued_encodings() -> tuple[dict[str, str], dict[str, str], str]:
 
 
 def backbone() -> tuple[str, dict[str, str]]:
-    """The empty p0039 and the features that occur exactly once in it."""
+    """The empty p0076 (EF1a) backbone and the features that occur exactly once in it."""
     from Bio import SeqIO
 
     rec = SeqIO.read(str(BACKBONE_GB), "genbank")
     bb = str(rec.seq).upper()
+    slot_start = qc.backbone_slot_start(bb)
     feats: dict[str, str] = {}
     for f in rec.features:
         label = (f.qualifiers.get("label") or [""])[0]
         if f.type not in FEATURE_TYPES or not label or label in feats:
             continue
         lo, hi = int(f.location.start), int(f.location.end)
-        if lo < qc.BACKBONE_SLOT_START + qc.BACKBONE_SLOT_LEN and hi > qc.BACKBONE_SLOT_START:
+        if lo < slot_start + qc.BACKBONE_SLOT_LEN and hi > slot_start:
             continue  # the MCS + stuffer the insert replaces
         s = str(f.extract(rec.seq)).upper()
         if len(s) < MIN_FEATURE_NT:
@@ -570,6 +571,7 @@ def run(order: Path | None = None) -> tuple[list[dict], dict]:
             "over_swap_gate_other_gene": counts["cassette_region_tract"][WARN],
             "window": f"cassette ± {WINDOW_FLANK} nt, cut at the barcode slot",
         },
+        "backbone": BACKBONE_GB.name,
         "backbone_features_checked": sorted(feats),
         "runtime_s": {"total": round(time.time() - t0, 1), "tract": round(tract_s, 1)},
         "decided_by": 'Becca, 2026-11-21 ("we want the plasmid qc to run on the pool")',

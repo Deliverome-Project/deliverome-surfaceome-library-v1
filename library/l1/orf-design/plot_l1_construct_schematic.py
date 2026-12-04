@@ -75,6 +75,7 @@ C = {
 TAG = {"N": COLORS["accent"], "internal": COLORS["secondary"], "C": COLORS["quaternary"]}
 #: the library-layout row, full color; the alternative row is all grey
 ROW = {
+    "EF1\u03b1": (SEQUENTIAL_PALETTES["lavender"][4], INK),
     "EFS": (SEQUENTIAL_PALETTES["lavender"][4], INK),
     "insert": (COLORS["primary"], "white"),
     "IRES2": (SEQUENTIAL_PALETTES["teal"][5], INK),
@@ -182,8 +183,8 @@ def tag_counts() -> tuple[int, int, int, int]:
     return n_nterm, n_int, n_cterm, n_all
 
 
-def draw_vectors(ax, a, b, ins_a, zx0, zx1, y) -> None:
-    """The two vectors to scale under the insert, and the zoom connector up to it."""
+def draw_vectors(ax, a, ins_a, zx0, zx1, y) -> None:
+    """The library vector to scale under the insert, and the zoom connector up to it."""
     start = span(a, "cPPT/CTS")[0]
     end_a = span(a, "3' LTR (Delta-U3)")[1]
     sx0, sx1 = zx0, zx1
@@ -192,53 +193,39 @@ def draw_vectors(ax, a, b, ins_a, zx0, zx1, y) -> None:
     def X(bp):
         return sx0 + (bp - start) * k
 
+    prom_label, prom_text = (
+        ("EF1a_v1", "EF1\u03b1")
+        if any(f.qualifiers.get("label", [""])[0] == "EF1a_v1" for f in a.features)
+        else ("EFS_v1", "EFS")
+    )
     rh = 3.0
-    rows = [
-        (
-            a,
-            25.0,
-            True,
-            "Library layout (chosen): EFS \N{EN DASH} ORF \N{EN DASH} IRES2 \N{EN DASH} PuroR, one transcript",
-        ),
-        (b, 12.0, False, "Alternative, not used: PuroR from its own SV40 promoter, no IRES"),
+    ry = 25.0
+    name = f"Library layout (chosen): {prom_text} \N{EN DASH} ORF \N{EN DASH} IRES2 \N{EN DASH} PuroR, one transcript"
+    ax.plot([X(start), X(end_a)], [ry + rh / 2] * 2, color=INK, lw=0.8, zorder=0)
+    ax.text(sx0, ry - 1.1, name, ha="left", va="top", fontsize=14,
+            color=INK, fontweight="bold")  # fmt: skip
+    feats = [
+        ("cPPT/CTS", ""),
+        (prom_label, prom_text),
+        ("IRES2_v1", "IRES2"),
+        ("PuroR", "PuroR"),
+        ("WPRE", "WPRE"),
+        ("3' LTR (Delta-U3)", ""),
     ]
-    for rec, ry, chosen, name in rows:
-        line = INK if chosen else GREY
-        end = span(rec, "3' LTR (Delta-U3)")[1]
-        ax.plot([X(start), X(end)], [ry + rh / 2] * 2, color=line, lw=0.8, zorder=0)
-        ax.text(sx0, ry - 0.9, name, ha="left", va="top", fontsize=14 if chosen else 13,
-                color=line, fontweight="bold" if chosen else "normal")  # fmt: skip
-        feats = [("cPPT/CTS", ""), ("EFS_v1", "EFS")]
-        if chosen:
-            feats += [("IRES2_v1", "IRES2")]
-        else:
-            feats += [("SV40 enhancer", "SV40")]
-        feats += [("PuroR", "PuroR"), ("WPRE", "WPRE"), ("3' LTR (Delta-U3)", "")]
-        for label, text in feats:
-            s, e = span(rec, label)
-            if label == "IRES2_v1":  # annotated as three adjacent pieces; draw as one
-                e = span(rec, label, 2)[1]
-            if label == "SV40 enhancer":  # the enhancer and promoter are one block here
-                e = span(rec, "SV40 promoter")[1]
-            fc, tc = ROW[text if text in ROW else ""] if chosen else (COLORS["light"], GREY)
-            box(ax, X(s - 1), X(e), ry, rh, fc, text, tc=tc, fs=13, ec=line, lw=0.6)
-            if label == "SV40 enhancer":
-                promoter_arrow(ax, X(s - 1), ry + rh, line)
-        promoter_arrow(ax, X(span(rec, "EFS_v1")[0] - 1), ry + rh, line)
-        i0, i1 = ins_a
-        fc, tc = ROW["insert"] if chosen else (SEQUENTIAL_PALETTES["maroon"][5], GREY)
-        box(ax, X(i0 - 1), X(i1), ry, rh, fc, "insert", tc=tc, fs=13, ec=line, lw=0.6)
-
-    # what was seen with the alternative layout
-    ax.text(sx0, 12.0 - 4.2,
-            "Deliverome scientists saw TfR1 silencing in the SV40-puro TfR1 construct (P-0008):\n"
-            "puromycin-resistant cells with low TfR1 expression.",
-            ha="left", va="top", fontsize=13, color=INK, style="italic",
-            linespacing=1.2)  # fmt: skip
+    for label, text in feats:
+        s, e = span(a, label)
+        if label == "IRES2_v1":  # annotated as three adjacent pieces; draw as one
+            e = span(a, label, 2)[1]
+        fc, tc = ROW[text if text in ROW else ""]
+        box(ax, X(s - 1), X(e), ry, rh, fc, text, tc=tc, fs=13, ec=INK, lw=0.6)
+    promoter_arrow(ax, X(span(a, prom_label)[0] - 1), ry + rh, INK)
+    i0, i1 = ins_a
+    fc, tc = ROW["insert"]
+    box(ax, X(i0 - 1), X(i1), ry, rh, fc, "insert", tc=tc, fs=13, ec=INK, lw=0.6)
 
     # zoom connector from the insert in the library layout to its expansion
     i0, i1 = X(ins_a[0] - 1), X(ins_a[1])
-    ax.add_patch(Polygon([(i0, 25.0 + rh + 0.2), (i1, 25.0 + rh + 0.2), (zx1, y - 6.6), (zx0, y - 6.6)],
+    ax.add_patch(Polygon([(i0, ry + rh + 0.2), (i1, ry + rh + 0.2), (zx1, y - 6.6), (zx0, y - 6.6)],
                          closed=True, facecolor=COLORS["line"], edgecolor="none", alpha=0.45,
                          zorder=-1))  # fmt: skip
 
@@ -274,16 +261,25 @@ def main(argv=None) -> int:
     ap.add_argument("--out-dir", type=Path, default=HERE / "figures")
     args = ap.parse_args(argv)
 
-    recs = {name: load(constructs.map_key(m)) for name, m in MAPS.items()}
+    local_maps = {
+        "library": HERE / "l1_example_AXL_ires_puro.gb",
+        "alternative": HERE / "l1_example_AXL_sv40_puro.gb",
+    }
+    recs = {
+        name: SeqIO.read(local_maps[name], "genbank")
+        if local_maps[name].exists()
+        else load(constructs.map_key(m))
+        for name, m in MAPS.items()
+    }
     a, b = recs["library"], recs["alternative"]
     oh5, oh3, ins_a = check_maps(a, b)
     n_nterm, n_int, n_cterm, n_all = tag_counts()
 
     setup_plotting_style()
-    fig, ax = plt.subplots(figsize=(13, 6.4))
+    fig, ax = plt.subplots(figsize=(13, 4.9))
     fig.subplots_adjust(0, 0, 1, 1)
     ax.set_xlim(0, 100)
-    ax.set_ylim(3, 67)
+    ax.set_ylim(19, 67)
     ax.axis("off")
 
     # ---- the insert: the subject of the figure, schematic ----------------------------
@@ -347,8 +343,8 @@ def main(argv=None) -> int:
     ax.text((zx0 + zx1) / 2, by + 0.4, "barcoded ORF insert, released intact by Esp3I (BsmBI)",
             ha="center", va="bottom", fontsize=FS, color=INK)  # fmt: skip
 
-    # ---- the two vectors, to scale: the library layout first, the alternative grey ----
-    draw_vectors(ax, a, b, ins_a, zx0, zx1, y)
+    # ---- the library vector, to scale ------------------------------------------------
+    draw_vectors(ax, a, ins_a, zx0, zx1, y)
 
     # ---- overlay: the internal site, for the on-click build ---------------------------
     base_artists = list(ax.patches) + list(ax.texts) + list(ax.lines)

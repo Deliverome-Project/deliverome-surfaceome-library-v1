@@ -23,6 +23,7 @@ Implemented by Claude Code session l1-review-export-scope (fork), 2026-11-22.
 from __future__ import annotations
 
 import csv
+import gzip
 import shutil
 from collections import defaultdict
 from pathlib import Path
@@ -31,6 +32,18 @@ HERE = Path(__file__).resolve().parent
 S4E9 = HERE.parent
 OUT = HERE / "igk_lists"
 FIELDS = ["design_id", "gene_symbol", "candidate_set", "species", "group", "basis"]
+GPCR_SP_FIELDS = [
+    "design_id",
+    "gene_symbol",
+    "candidate_set",
+    "species",
+    "arm",
+    "group",
+    "n_tm",
+    "signal_peptide_aa",
+    "insert_after_residue",
+    "basis",
+]
 
 
 def _tsv(path: Path) -> list[dict[str, str]]:
@@ -79,6 +92,39 @@ def groups() -> dict[str, list[dict[str, str]]]:
     return out
 
 
+def gpcr_native_sp_rows() -> list[dict[str, str]]:
+    """Built 7-TM GPCRs on N-after-SP (native signal peptide vs. Igκ swap)."""
+    nterm_by_id = {r["design_id"]: r for r in _tsv(HERE / "nterm" / "nterm_decisions.tsv")}
+    with gzip.open(HERE / "l1_order_catalog.tsv.gz", "rt") as fh:
+        cat = list(csv.DictReader(fh, delimiter="\t"))
+    rows: list[dict[str, str]] = []
+    for c in cat:
+        if c.get("rung") != "nterm" or c.get("n_tm") != "7":
+            continue
+        nr = nterm_by_id.get(c["design_id"])
+        if not nr:
+            continue
+        g = nterm_group(nr)
+        group_name, basis = g if g else (nr["arm"], nr.get("reason", ""))
+        rows.append(
+            {
+                "design_id": c["design_id"],
+                "gene_symbol": c["gene_symbol"],
+                "candidate_set": c.get("candidate_set", ""),
+                "species": c.get("species", ""),
+                "arm": nr["arm"],
+                "group": group_name,
+                "n_tm": c["n_tm"],
+                "signal_peptide_aa": c.get("signal_peptide_aa", ""),
+                "insert_after_residue": c.get("insert_after_residue", ""),
+                "basis": " ".join(basis.split()),
+            }
+        )
+    return sorted(
+        rows, key=lambda r: (0 if r["arm"] == "igk_swap" else 1, r["gene_symbol"], r["design_id"])
+    )
+
+
 def main() -> int:
     data = groups()
     if OUT.exists():
@@ -101,6 +147,24 @@ def main() -> int:
             w.writerows(rows)
         lines.append(f"| [`{g}.tsv`]({g}.tsv) | {len(rows):,} |")
         print(f"{g}: {len(rows)}")
+    gpcr_rows = gpcr_native_sp_rows()
+    with (OUT / "gpcr_native_sp.tsv").open("w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=GPCR_SP_FIELDS, delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        w.writerows(gpcr_rows)
+    n_nat = sum(1 for r in gpcr_rows if r["arm"] == "native_site")
+    n_igk = sum(1 for r in gpcr_rows if r["arm"] == "igk_swap")
+    lines.extend(
+        [
+            "",
+            "## Dedicated subset",
+            "",
+            "| File | CDSs | Breakdown |",
+            "|---|---:|---|",
+            f"| [`gpcr_native_sp.tsv`](gpcr_native_sp.tsv) | {len(gpcr_rows):,} | 7-TM GPCRs on N-after-SP (`{n_nat}` keep native SP, `{n_igk}` swap to Igκ) |",
+        ]
+    )
+    print(f"gpcr_native_sp: {len(gpcr_rows)} ({n_nat} native_site, {n_igk} igk_swap)")
     (OUT / "README.md").write_text("\n".join(lines) + "\n")
     return 0
 
