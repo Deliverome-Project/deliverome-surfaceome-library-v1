@@ -1,23 +1,15 @@
 {
-  "cterm_members": 220,
-  "snorkel_members": 170,
-  "built": 388,
-  "held": [
-    {
-      "candidate_id": "l1-p3274",
-      "design_id": "l1-p3274",
-      "gene_symbol": "SLC1A6",
-      "flags": "cout_unconfirmed: C-terminal orientation unconfirmed: DeepTMHMM v2 puts the C-terminus in the cytoplasm and no independent source places it outside"
-    },
-    {
-      "candidate_id": "l1-p3320",
-      "design_id": "l1-p3320",
-      "gene_symbol": "TSPAN6",
-      "flags": "cout_unconfirmed: UniProt: Cytoplasmic 230-245 (ECO:0000255)"
-    }
-  ],
+  "cterm_members": 216,
+  "snorkel_members": 178,
+  "built": 394,
+  "held": [],
   "relocated": {
-    "l1-p0976": "ITM2B: cassette after residue 235 (before the furin site)"
+    "l1-p0465": "COL25A1: cassette after residue 80 (before the furin site)",
+    "l1-p0539": "EDA: cassette after residue 108 (before the furin site)",
+    "l1-p0976": "ITM2B: cassette after residue 235 (before the furin site)",
+    "l1-p2435": "EDA: cassette after residue 108 (before the furin site)",
+    "l1-p2986": "EDA: cassette after residue 106 (before the furin site)",
+    "l1-p3294": "TNFSF12: cassette after residue 68 (before the furin site)"
   },
   "refold_moves": {
     "l1-p0864": "HPN: cassette after stalk residue 43",
@@ -25,22 +17,22 @@
   },
   "by_set": {
     "library_reference": 322,
-    "isoform": 28,
-    "ortholog": 38
+    "isoform": 29,
+    "ortholog": 43
   },
   "junction_edits": {},
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
-  "inserts_with_cassette_features": 48,
+  "inserts_with_cassette_features": 49,
   "insert_nt_range": [
     623,
     4805
   ],
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)",
   "swap": {
-    "members_measured": 2745,
+    "members_measured": 2743,
     "cterm_median_nt": 56,
-    "cterm_max_nt": 56,
-    "cterm_over_preferred_80": 0,
-    "cterm_over_gate_100": 0
+    "cterm_max_nt": 293,
+    "cterm_over_preferred_80": 3,
+    "cterm_over_gate_100": 2
   }
 }

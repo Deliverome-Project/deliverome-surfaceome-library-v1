@@ -3169,7 +3169,7 @@ FPR1	P21462	pass	canonical	T2
 FPR2	P25090	pass	canonical	T2	
 FPR3	P25089	pass	canonical	T3	
 FREM2	Q5SZK8	pass	likely		
-FRMD3	A2A2Y4	pass	likely	T1	
+FRMD3	A2A2Y4	pass	likely	T1	yes
 FSHR	P23945	pass	likely	T2	
 FST	P19883	pass	likely		
 FSTL1	Q12841	pass	canonical		
@@ -3787,7 +3787,7 @@ LIPC	P11150	pass	likely
 LIPG	Q9Y5X9	pass	canonical		
 LMBR1L	Q6UX01	pass	canonical	T2	
 LMBRD2	Q68DH5	pass	canonical	T2	
-LMLN	Q96KR4	pass	likely	T1	
+LMLN	Q96KR4	pass	likely	T1	yes
 LMTK3	Q96Q04	pass	likely		
 LNPEP	Q9UIQ6	pass	likely		
 LOXL2	Q9Y4K0	pass	canonical		

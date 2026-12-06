@@ -655,7 +655,6 @@ FOLR2	core		gene filter
 FPR1	core		gene filter
 FPR2	core		gene filter
 FPR3	core		gene filter
-FRMD3	core		gene filter
 FSHR	core		gene filter
 FXYD5	core		gene filter
 FZD1	core		gene filter
@@ -1103,7 +1102,6 @@ LINGO3	core		gene filter
 LINGO4	little-studied UniProt tier		gene filter
 LMBR1L	core		gene filter
 LMBRD2	core		gene filter
-LMLN	core		gene filter
 LPAR1	core		gene filter
 LPAR2	core		gene filter
 LPAR3	core		gene filter

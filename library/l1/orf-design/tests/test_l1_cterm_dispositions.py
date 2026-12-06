@@ -193,8 +193,14 @@ def test_every_exception_to_the_stalk_rule_is_recorded_and_still_an_exception():
     couts = arms.cout_dispositions(review.values())
     differs = set()
     for d, r in review.items():
-        # a member with no verdict yet (added after the last refold batch) is refold_pending
-        if r["cterm_tag"] != "kept" or couts[d].action == arms.HOLD or d not in verdicts:
+        # a member with no verdict yet (added after the last refold batch) is refold_pending;
+        # a member in RELOCATED is placed before its furin cleavage site rather than at the C-term
+        if (
+            r["cterm_tag"] != "kept"
+            or d in arms.RELOCATED
+            or couts[d].action == arms.HOLD
+            or d not in verdicts
+        ):
             continue
         rule = arms.refold_disposition(r, verdicts[d], stalk.get(d), r["gene_symbol"] in released)
         if rule.action != dispo[d].action:

@@ -5,6 +5,8 @@
    "CATSPERH",
    "CATSPERQ",
    "CXorf66",
+   "FRMD3",
+   "LMLN",
    "MS4A5",
    "RELL2",
    "SMIM7",
@@ -23,7 +25,7 @@
    "TMEM86B",
    "TSPO2"
   ],
-  "active_root_genes": 2348,
+  "active_root_genes": 2346,
   "added": [
    "SLC67A1",
    "ITGA2B",
@@ -114,37 +116,39 @@
    "TMEM273",
    "TMEM86A",
    "TMEM86B",
-   "TSPO2"
+   "TSPO2",
+   "FRMD3",
+   "LMLN"
   ],
-  "library_genes": 2399
+  "library_genes": 2397
  },
  "reference": {
-  "genes": 2399,
+  "genes": 2397,
   "decision": {
-   "mane_appris_agree": 2198,
+   "mane_appris_agree": 2197,
    "unresolved_default_mane": 122,
    "weak_evidence_mane": 25,
-   "resolved_mane": 21,
+   "resolved_mane": 20,
    "appris_only": 15,
    "no_reference_uniprot_canonical": 9,
    "weak_evidence_appris": 8,
    "both_observed": 1
   },
-  "mane_appris_disagreements": 176,
+  "mane_appris_disagreements": 175,
   "final_source": {
-   "mane": 2347,
-   "named": 31,
+   "mane": 2346,
+   "named": 30,
    "appris": 12,
    "uniprot_canonical": 9
   },
   "decision_by_source": {
    "mane_appris_agree": {
-    "mane": 2192,
+    "mane": 2191,
     "named": 6
    },
    "resolved_mane": {
     "mane": 16,
-    "named": 5
+    "named": 4
    },
    "unresolved_default_mane": {
     "mane": 108,
@@ -187,7 +191,6 @@
    "DPP6",
    "KCNQ2",
    "KIR2DS4",
-   "LMLN",
    "LRRC37B",
    "LY6H",
    "MICA",
@@ -258,16 +261,16 @@
   }
  },
  "tranches": {
-  "l1_rows": 3157,
-  "l1_retired_duplicates": 412,
-  "l1_active": 2745,
+  "l1_rows": 3172,
+  "l1_retired_duplicates": 429,
+  "l1_active": 2743,
   "l1_active_by_set": {
-   "library_reference": 2395,
+   "library_reference": 2393,
    "ortholog": 200,
    "isoform": 150
   },
-  "l2_active": 3966,
-  "all_rows_with_orf": 7497,
+  "l2_active": 3957,
+  "all_rows_with_orf": 7512,
   "l1_active_orf_nt_median": 1419,
   "genes_without_reference_member": {
    "encoded_by_another_member": [
@@ -315,9 +318,9 @@
     "type III": 5
    },
    "genes": 132,
-   "already_in_cohort": 57,
-   "refilled_after_draw": 7,
-   "record": "isoform_panel_redraw_2026-11-22.tsv as applied (apply_panel_redraw_2026_11_22.py) plus panel_refill_2026-11-22_changes.tsv plus 2026-12-02 TMEM222->FAP:ENST00000856822 seeded RNG refill (l1-p3342)"
+   "already_in_cohort": 63,
+   "refilled_after_draw": 10,
+   "record": "isoform_panel_redraw_2026-11-22.tsv as applied (apply_panel_redraw_2026_11_22.py) plus panel_refill_2026-11-22_changes.tsv plus 2026-12-02 TMEM222->FAP:ENST00000856822 seeded RNG refill (l1-p3342) plus 2026-12-06 r3 swaps CD36->SERINC2:Q96SA4-2 (l1-p3359), NT5E->GFRA4:Q9GZZ7 (l1-p3360), PCDHA1->CRB3:Q9BUF7-2 (l1-p3361)"
   },
   "ortholog_panel": {
    "source": "ortholog_cds_final_panel_summary.json + ortholog_panel_adopted.tsv",
@@ -338,16 +341,16 @@
     "type II": 28,
     "type III": 9
    },
-   "replaced_by_review": 11
+   "replaced_by_review": 19
   }
  },
  "domestication": {
-  "members_with_edit_count": 2745,
+  "members_with_edit_count": 2743,
   "edits_median": 3,
   "edits_max": 20,
   "members_needing_no_edit": 317,
   "esp3i_sites_per_vector": {
-   "2": 2745
+   "2": 2743
   },
   "vector_bp_min_median_max": [
    7753,
@@ -357,14 +360,14 @@
   "untagged_draft_igk_leader_members": 0
  },
  "panel_pool": {
-  "library_genes": 2399,
+  "library_genes": 2397,
   "library_genes_in_april_set": 1818,
-  "mouse_eligible": 1894,
+  "mouse_eligible": 1892,
   "mouse_listed": 1487,
-  "mouse_never_queried": 407,
-  "cyno_eligible": 1873,
+  "mouse_never_queried": 405,
+  "cyno_eligible": 1871,
   "cyno_listed": 1466,
-  "cyno_never_queried": 407,
+  "cyno_never_queried": 405,
   "isoform_genes_not_in_cohort": 479,
   "isoform_genes_outside_april_set": 93,
   "recorded_pairs_checked": {
@@ -374,24 +377,24 @@
  },
  "tag_paths": {
   "tool": "deeptmhmm_v1",
-  "members": 2745,
+  "members": 2743,
   "placement": {
-   "N after SP": 1318,
-   "N at residue 1, multipass": 566,
+   "N after SP": 1312,
+   "N at residue 1, multipass": 559,
    "N at residue 1, single-pass (type III)": 41,
-   "C-terminal": 220,
-   "internal": 600
+   "C-terminal": 216,
+   "internal": 615
   },
   "placement_by_set": {
    "N after SP": {
-    "library_reference": 1133,
-    "isoform": 88,
-    "ortholog": 97
+    "library_reference": 1132,
+    "isoform": 87,
+    "ortholog": 93
    },
    "N at residue 1, multipass": {
-    "library_reference": 523,
+    "library_reference": 522,
     "isoform": 9,
-    "ortholog": 34
+    "ortholog": 28
    },
    "N at residue 1, single-pass (type III)": {
     "library_reference": 29,
@@ -399,25 +402,25 @@
     "ortholog": 8
    },
    "C-terminal": {
-    "library_reference": 168,
-    "isoform": 23,
-    "ortholog": 29
+    "library_reference": 166,
+    "isoform": 20,
+    "ortholog": 30
    },
    "internal": {
-    "library_reference": 542,
-    "isoform": 26,
-    "ortholog": 32
+    "library_reference": 544,
+    "isoform": 30,
+    "ortholog": 41
    }
   },
   "gpi_rerouted": [
    "BST2"
   ],
   "topology_version": {
-   "topo_2026_05_16": 2376,
-   "topo_2026_05_25": 197,
+   "topo_2026_05_16": 2377,
+   "topo_2026_05_25": 196,
    "topo_2026_10_14_l1_designed": 85,
    "topo_2026_11_22_isoform_redraw": 29,
-   "topo_2026_10_09_ortholog_repick": 19,
+   "topo_2026_10_09_ortholog_repick": 17,
    "topo_2026_11_05_l1_compara116": 16,
    "topo_2026_11_05_ortholog_cds_policy": 6,
    "topo_2026_11_22_mane_gtf": 5,
@@ -428,12 +431,12 @@
    "topo_2026_12_02_isoform_150_refill": 1
   },
   "topology_cohort": {
-   "human_canonical": 2220,
-   "human_isoforms": 233,
+   "human_canonical": 2219,
+   "human_isoforms": 232,
    "library_designed_orf": 95,
    "cyno_ortholog": 86,
-   "mouse_ortholog": 69,
-   "mouse_ortholog_repick": 27,
+   "mouse_ortholog": 71,
+   "mouse_ortholog_repick": 25,
    "cyno_ortholog_repick": 9,
    "mouse_ortholog_cds_policy": 4,
    "cyno_ortholog_cds_policy": 2
@@ -445,6 +448,7 @@
    "CDH3",
    "CDH5",
    "CXADR",
+   "EFNA1",
    "EFNA1",
    "ELFN1",
    "ENTPD2",
@@ -488,9 +492,9 @@
    "GML",
    "RAET1G"
   ],
-  "l1_gpi_members": 191,
+  "l1_gpi_members": 190,
   "l1_gpi_members_by_rung_before_reroute": {
-   "N after SP": 190,
+   "N after SP": 189,
    "C-terminal": 1
   },
   "l1_conflict_members": {
@@ -501,16 +505,16 @@
   }
  },
  "structure_match": {
-  "compared_rows": 2928,
+  "compared_rows": 2942,
   "verdict_all_rows": {
-   "identical": 2713,
+   "identical": 2727,
    "different": 188,
    "contained": 27
   },
   "verdict_active": {
-   "identical": 2398,
+   "identical": 2401,
    "different": 177,
-   "contained": 27
+   "contained": 26
   },
   "different_active_by_set": {
    "library_reference": 170,
@@ -519,92 +523,93 @@
   "different_same_length_active": 23
  },
  "refold": {
-  "inserts": 3368,
-  "fold_check_ok": 3368,
-  "ordered_igk_leader_inserts": 604,
+  "inserts": 3388,
+  "fold_check_ok": 3388,
+  "ordered_igk_leader_inserts": 597,
   "by_group": {
    "cterm: C-terminal": {
-    "pass": 210,
-    "fail": 5
+    "pass": 205,
+    "fail": 3
    },
    "cterm: internal, before furin site": {
+    "pass": 5,
     "fail": 1
    },
    "cterm: internal, stalk (refold)": {
     "pass": 2
    },
    "cterm: snorkel (TM module, then cassette)": {
-    "pass": 168,
+    "pass": 176,
     "fail": 2
    },
    "internal": {
-    "fail": 41,
-    "pass": 1015
+    "fail": 40,
+    "pass": 1042
    },
    "multipass": {
-    "fail": 63,
-    "pass": 503
+    "fail": 61,
+    "pass": 498
    },
    "nterm": {
-    "pass": 1289,
-    "fail": 28
+    "pass": 1282,
+    "fail": 30
    },
    "type3": {
-    "pass": 39,
-    "fail": 2
+    "pass": 38,
+    "fail": 3
    }
   },
-  "pass": 3226,
-  "fail": 142,
-  "pass_pct": 95.8
+  "pass": 3248,
+  "fail": 140,
+  "pass_pct": 95.9
  },
  "rungs": {
   "n_after_sp": {
    "source": "reviewer-package/nterm/nterm_decisions.tsv",
-   "decisions": 1320,
+   "decisions": 1315,
    "arm": {
-    "native_site": 1076,
-    "igk_swap": 241,
-    "routed_internal": 2,
-    "no_nterm_arm": 1
+    "native_site": 1069,
+    "igk_swap": 243,
+    "routed_internal": 3
    },
    "by_rule": {
-    "native: re-prediction-gated site before the predicted fold (rule 1, Becca 2026-11-11)": 502,
-    "native: only preserved sites lie inside the predicted fold (rule 2)": 326,
+    "native: re-prediction-gated site before the predicted fold (rule 1, Becca 2026-11-11)": 493,
+    "native: only preserved sites lie inside the predicted fold (rule 2)": 322,
     "native: cleavage shifts but stays upstream of the cassette (rule 3)": 42,
-    "native: ortholog SignalP release admitted (rule 5)": 48,
-    "native: round-2 SignalP on members with no prior call": 55,
+    "native: ortholog SignalP release admitted (rule 5)": 45,
+    "native: round-2 SignalP on members with no prior call": 53,
     "native: moved past a UniProt N-terminal pro-peptide": 49,
     "native: next SignalP-passing site after a failed refold": 23,
-    "igk: only DeepTMHMM v1 calls the signal peptide; a second source confirms it": 46,
-    "igk: only DeepTMHMM v1 calls it; a second source places the cleavage elsewhere": 11,
+    "igk: only DeepTMHMM v1 calls the signal peptide; a second source confirms it": 45,
+    "igk: only DeepTMHMM v1 calls it; a second source places the cleavage elsewhere": 10,
     "igk: only DeepTMHMM v1 calls it; a signal anchor, its rung move deferred": 0,
     "igk: native signal peptide fails at every site (rule 4)": 104,
     "igk: round-2 SignalP, Ig\u03ba form keeps the leader's cleavage": 20,
     "igk: moved past a UniProt N-terminal pro-peptide": 0,
     "igk: next SignalP-passing form after a failed refold": 3,
-    "no arm: refold fails and no other SignalP-passing form": 1,
+    "no arm: refold fails and no other SignalP-passing form": 0,
     "no arm: no tagged form keeps a SignalP cleavage site": 0,
     "no arm: the mature N-terminus after a pro-peptide has no passing form": 0,
     "no arm: only DeepTMHMM v1 calls a signal peptide and no second source confirms it": 0,
     "no arm: replacement arm's refold pending": 0,
     "routed to another rung: a signal anchor or first TM helix, not a signal peptide": 0,
-    "igk: weak predicted signal peptide (cleavage-site probability < 0.5; Becca 2026-11-14)": 47,
+    "igk: weak predicted signal peptide (cleavage-site probability < 0.5; Becca 2026-11-14)": 46,
     "igk: short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa; Becca 2026-11-30)": 9,
     "igk: class B1 pseudo-SP replaced with Ig\u03ba (CRHR2; Becca 2026-11-30)": 1,
     "native: refold fails at every SignalP-passing form; built and flagged (disposition rule)": 18,
     "routed to the residue-1 multipass rung": 0,
     "no arm: ortholog rule, no human member of the gene is built": 0,
-    "built and flagged: refold failed at every passing form (flag, never hold; Becca 2026-11-22)": 13,
-    "routed back to internal: no form keeps a cleavage site": 2
+    "built and flagged: refold failed at every passing form (flag, never hold; Becca 2026-11-22)": 12,
+    "routed back to internal: no form keeps a cleavage site": 3,
+    "native: r3 dossier review relocation or isoform swap (Becca 2026-12-06)": 12,
+    "igk: r3 dossier review Ig\u03ba swap (Becca 2026-12-06)": 5
    },
-   "built": 1317,
-   "built_inside_predicted_fold": 525,
-   "decided_by_becca_rule": 530,
+   "built": 1312,
+   "built_inside_predicted_fold": 523,
+   "decided_by_becca_rule": 538,
    "igk_confirmed_by_deeptmhmm_v2_only": [
     "ATRNL1 (library_reference)",
     "C5orf15 (library_reference)",
-    "CDH22 (library_reference)",
     "CNNM1 (library_reference)",
     "CNTN5 (library_reference)",
     "GABRR3 (ortholog)",
@@ -622,7 +627,6 @@
    ],
    "igk_reanchored_on_sequence_analysis": [
     "CACHD1",
-    "CACNA2D4",
     "CDH24",
     "DCBLD2",
     "GRM1",
@@ -633,8 +637,8 @@
   },
   "igk": {
    "n_after_sp": {
-    "igk_swap": 241,
-    "native_site": 1076
+    "igk_swap": 243,
+    "native_site": 1069
    },
    "type3": {
     "igk_tag": 38,
@@ -645,25 +649,26 @@
      "igk: native N-tail of 20 residues or fewer": 1,
      "igk: weak positive-inside drive (flank-charge difference <= 1)": 3,
      "igk: internal signal-like segment (KLB)": 2,
-     "igk: non-dual-topology type III moved to Ig\u03ba (Becca 2026-11-30)": 31,
+     "igk: non-dual-topology type III moved to Ig\u03ba (Becca 2026-11-30)": 29,
+     "igk: propeptide-trimmed igk_tag (Gla-domain propeptide; PRRG1/PRRG3, Becca 2026-12-06)": 2,
      "tag alone: obligate dual-topology dimer (MRAP/MRAP2)": 3
     }
    },
    "multipass": {
-    "igk_tag": 566,
+    "igk_tag": 559,
     "tag_alone": 0,
-    "gpcr": 505,
-    "non_gpcr": 61,
+    "gpcr": 500,
+    "non_gpcr": 59,
     "by_rule": {
-     "igk: GPCR default (Becca 2026-11-10)": 482,
+     "igk: GPCR default (Becca 2026-11-10)": 477,
      "igk: GPCR reference of a retired expression-rescue member": 23,
      "igk: non-GPCR, literature review verdict": 51,
      "igk: non-GPCR, built as its reviewed family": 5,
-     "igk: non-GPCR, lane checked and kept (SLC61A1, TSPO2)": 5,
+     "igk: non-GPCR, lane checked and kept (SLC61A1, TSPO2)": 3,
      "tag alone: CRHR2 pseudo signal peptide": 0
     }
    },
-   "ordered_inserts_folded_as_igk_mature_chain": 604,
+   "ordered_inserts_folded_as_igk_mature_chain": 597,
    "rule_comparison": {
     "repredicted_members": 1064,
     "preserved_cleavage_plus_1": 726,
@@ -676,38 +681,37 @@
     "below_0_5": 31,
     "below_0_5_with_a_preserved_candidate": 13
    },
-   "members_with_igk_leader": 845
+   "members_with_igk_leader": 840
   },
   "internal": {
    "source": "library/l1/tag-site-benchmarking/l1_internal_decisions.tsv",
-   "members": 566,
+   "members": 583,
    "decision": {
-    "internal_loop": 534,
-    "snorkel": 21,
-    "hold_no_passing_arm": 8,
+    "internal_loop": 557,
+    "snorkel": 20,
+    "hold_no_passing_arm": 3,
     "internal_loop_v8_ownref_rescued": 1,
     "internal_loop_orientation_unconfirmed": 1,
     "route_to_cterm_experimental_topology": 1
    },
    "loop_pick_rank": {
-    "1.0": 461,
-    "1": 52,
-    "2.0": 21
+    "1.0": 459,
+    "1": 78,
+    "2.0": 20
    },
    "loop_confidence": {
-    "medium": 413,
+    "medium": 410,
     "low": 105,
-    "high": 16
+    "high": 42
    },
    "loop_refold": {
-    "pass": 517,
+    "pass": 541,
     "fail: native-region lDDT 0.689 < 0.85; lDDT within 15 of the site 0.579 < 0.7": 1,
     "fail: native-region lDDT 0.717 < 0.85": 1,
     "fail: native-region lDDT 0.678 < 0.85; lDDT within 15 of the site 0.621 < 0.7": 1,
     "fail: native-region lDDT 0.762 < 0.85; lDDT within 15 of the site 0.694 < 0.7": 1,
     "fail: native-region lDDT 0.549 < 0.85; lDDT within 15 of the site 0.566 < 0.7": 1,
     "fail: native-region lDDT 0.625 < 0.85; lDDT within 15 of the site 0.547 < 0.7": 1,
-    "fail: native-region lDDT 0.606 < 0.85; lDDT within 15 of the site 0.555 < 0.7": 1,
     "fail: native-region lDDT 0.782 < 0.85; lDDT within 15 of the site 0.63 < 0.7": 1,
     "fail: native-region lDDT 0.639 < 0.85": 1,
     "fail: native-region lDDT 0.56 < 0.85; lDDT within 15 of the site 0.496 < 0.7": 1,
@@ -782,29 +786,28 @@
    }
   },
   "snorkel": {
-   "decided": 21,
+   "decided": 20,
    "trigger": {
-    "every designed internal site fails refold": 18,
+    "every designed internal site fails refold": 17,
     "every designed internal site sits on a ligand contact": 2,
-    "no N-after-SP form and the gate rejects every junction": 1,
-    "v1 exposure too small for a loop, gate rejects all of it": 0
+    "no N-after-SP form and the gate rejects every junction": 0,
+    "v1 exposure too small for a loop, gate rejects all of it": 1
    },
    "snorkel_refold": {
-    "pass": 168,
+    "pass": 176,
     "fail": 2
    },
    "snorkel_verdict_column": {
-    "pass": 21
+    "pass": 20
    },
-   "built_arms": 170,
-   "held_no_passing_arm": 8,
+   "built_arms": 178,
+   "held_no_passing_arm": 3,
    "held_snorkel_refold": {
-    "": 5,
     "fail": 3
    },
-   "snorkel_arms_refolded": 24,
+   "snorkel_arms_refolded": 23,
    "snorkel_arms_failing": 3,
-   "loops_flagged_snorkel_candidate": 68,
+   "loops_flagged_snorkel_candidate": 77,
    "snorkels_flagged_snorkel_candidate": 5,
    "spacer_test": {
     "change": "L1_GS 11 -> 30 residues ((GGGGS)x6); rest of the module unchanged",
@@ -817,71 +820,73 @@
    }
   },
   "cterm": {
-   "members": 220,
+   "members": 216,
    "built_arms_by_placement": {
-    "C-terminal": 215,
-    "snorkel (TM module, then cassette)": 170,
-    "internal, stalk (refold)": 2,
-    "internal, before furin site": 1
+    "C-terminal": 208,
+    "snorkel (TM module, then cassette)": 178,
+    "internal, before furin site": 6,
+    "internal, stalk (refold)": 2
    },
-   "inserts_ending_in_cassette": 385,
+   "inserts_ending_in_cassette": 386,
    "stalk_or_furin_sites": [
+    "COL25A1 (internal, before furin site)",
+    "EDA (internal, before furin site)",
+    "EDA (internal, before furin site)",
+    "EDA (internal, before furin site)",
     "HPN (internal, stalk (refold))",
     "ITM2B (internal, before furin site)",
-    "KLRF1 (internal, stalk (refold))"
+    "KLRF1 (internal, stalk (refold))",
+    "TNFSF12 (internal, before furin site)"
    ],
-   "held": [
-    "SLC1A6",
-    "TSPAN6"
-   ],
+   "held": [],
    "decision_questions": {
-    "terminus ends inside a confidently predicted fold": 39,
-    "UniProt records processing that cuts or releases the ectodomain": 29,
+    "terminus ends inside a confidently predicted fold": 38,
+    "UniProt records processing that cuts or releases the ectodomain": 27,
     "tagged refold failed": 11,
-    "weak C-out call (no_v2)": 11,
-    "weak C-out call (short_ecto_tail)": 7,
-    "UniProt records processing that cuts or releases the ectodomain (furin)": 5,
+    "weak C-out call (no_v2)": 10,
+    "weak C-out call (short_ecto_tail)": 6,
     "weak C-out call (v2_no_tm)": 3,
     "C-out call: UniProt annotates the C-terminus cytoplasmic; DeepTMHMM v1 and v2 both call it extracellular": 3,
+    "UniProt records processing that cuts or releases the ectodomain (furin)": 2,
     "moved to the stalk site on epitope packing alone": 1,
     "weak C-out call (v2_cterm_cytoplasmic)": 1,
     "weak C-out call (short_ecto_tail, no_v2)": 1,
-    "weak C-out call (short_ecto_tail, v2_cterm_cytoplasmic)": 1,
     "stop context TAAC (pad CC) or TAAG (pad GC)": 1
    },
    "gpi_rerouted_to_internal": [
     "BST2"
    ],
    "lane_overrides_to_cterm": [
-    "SLC68A1"
+    "SLC68A1",
+    "TSPAN6"
    ]
   },
   "refold_by_rung": {
    "cterm": {
-    "pass": 380,
-    "fail": 8
+    "pass": 388,
+    "fail": 6
    },
    "internal": {
-    "fail": 41,
-    "pass": 1015
+    "fail": 40,
+    "pass": 1042
    },
    "multipass": {
-    "fail": 63,
-    "pass": 503
+    "fail": 61,
+    "pass": 498
    },
    "nterm": {
-    "pass": 1289,
-    "fail": 28
+    "pass": 1282,
+    "fail": 30
    },
    "type3": {
-    "pass": 39,
-    "fail": 2
+    "pass": 38,
+    "fail": 3
    }
   }
  },
  "order_plan": {
-  "inserts": 3368,
-  "members": 2736,
+  "inserts": 3388,
+  "members": 2743,
   "plates_per_set": 36,
   "plate_sets": {
    "stock_ul": 20.0,
@@ -894,13 +899,13 @@
     "pooling_well_ug": 0.5,
     "stock_well_ug": 2.0,
     "delivered_ug": 3.0,
-    "pool_ug_total_per_pool_x3.5": 238.5
+    "pool_ug_total_per_pool_x3.5": 238.6
    },
    "75_ng_ul": {
     "pooling_well_ug": 0.375,
     "stock_well_ug": 1.5,
     "delivered_ug": 2.25,
-    "pool_ug_total_per_pool_x3.5": 178.9
+    "pool_ug_total_per_pool_x3.5": 179.0
    },
    "50_ng_ul": {
     "pooling_well_ug": 0.25,
@@ -932,37 +937,37 @@
   "weighting": {
    "x2.0": {
     "inserts_needing_extra": 102,
-    "extra_ug_assumed_total": 38.6,
+    "extra_ug_assumed_total": 37.9,
     "order_ug_max": 5.89,
     "pool_ul_shortest": 0.2512,
     "pool_ul_median": 0.6962,
     "pool_ul_longest": 12.0903,
-    "inserts_below_hand_pipetting": 984,
-    "pool_ug_total_per_pool": 401.2,
+    "inserts_below_hand_pipetting": 991,
+    "pool_ug_total_per_pool": 402.7,
     "longest_vs_shortest_pmol": 31.0,
     "longest_vs_median_pmol": 12.8
    },
    "x2.5": {
     "inserts_needing_extra": 102,
-    "extra_ug_assumed_total": 53.6,
+    "extra_ug_assumed_total": 52.6,
     "order_ug_max": 6.83,
     "pool_ul_shortest": 0.1075,
     "pool_ul_median": 0.3963,
     "pool_ul_longest": 15.6273,
-    "inserts_below_hand_pipetting": 2057,
-    "pool_ug_total_per_pool": 309.6,
+    "inserts_below_hand_pipetting": 2074,
+    "pool_ug_total_per_pool": 310.4,
     "longest_vs_shortest_pmol": 93.5,
     "longest_vs_median_pmol": 29.0
    },
    "x3.5": {
     "inserts_needing_extra": 102,
-    "extra_ug_assumed_total": 80.5,
+    "extra_ug_assumed_total": 78.9,
     "order_ug_max": 8.8,
     "pool_ul_shortest": 0.0299,
     "pool_ul_median": 0.1695,
     "pool_ul_longest": 23.0108,
-    "inserts_below_hand_pipetting": 2531,
-    "pool_ug_total_per_pool": 238.5,
+    "inserts_below_hand_pipetting": 2549,
+    "pool_ug_total_per_pool": 238.6,
     "longest_vs_shortest_pmol": 495.2,
     "longest_vs_median_pmol": 99.9
    }
@@ -971,135 +976,135 @@
    "x2.0": {
     "plate_dilution_plates": 34,
     "conc_ng_ul_range": [
-     6.362,
-     80.444
+     6.346,
+     76.794
     ],
-    "max_error_fold_plate_dilution": 1.27,
-    "max_error_fold_excluding_plate_1": 1.23,
-    "per_well_inserts": 104
+    "max_error_fold_plate_dilution": 1.26,
+    "max_error_fold_excluding_plate_1": 1.16,
+    "per_well_inserts": 124
    },
    "x2.5": {
     "plate_dilution_plates": 34,
     "conc_ng_ul_range": [
-     2.908,
-     75.554
+     2.898,
+     71.168
     ],
     "max_error_fold_plate_dilution": 1.35,
-    "max_error_fold_excluding_plate_1": 1.31,
-    "per_well_inserts": 104
+    "max_error_fold_excluding_plate_1": 1.21,
+    "per_well_inserts": 124
    },
    "x3.5": {
     "plate_dilution_plates": 34,
     "conc_ng_ul_range": [
-     0.892,
-     68.738
+     0.89,
+     63.454
     ],
     "max_error_fold_plate_dilution": 1.49,
-    "max_error_fold_excluding_plate_1": 1.43,
-    "per_well_inserts": 104
+    "max_error_fold_excluding_plate_1": 1.3,
+    "per_well_inserts": 124
    }
   },
   "subpool_strategies": {
    "k1_per_plate": {
     "x2.0": {
      "subpool_tubes": 36,
-     "worst_from_target_fold": 1.4,
+     "worst_from_target_fold": 1.29,
      "worst_plate": 35,
-     "total_max_min_skew_fold": 1.95,
+     "total_max_min_skew_fold": 1.66,
      "p95_from_target_fold": 1.1,
      "master_pool_ul_min": 27.87,
-     "master_pool_ul_max": 664.7,
+     "master_pool_ul_max": 557.2,
      "tubes_below_2ul": 0
     },
     "x2.5": {
      "subpool_tubes": 36,
-     "worst_from_target_fold": 1.54,
+     "worst_from_target_fold": 1.39,
      "worst_plate": 35,
-     "total_max_min_skew_fold": 2.37,
+     "total_max_min_skew_fold": 1.92,
      "p95_from_target_fold": 1.13,
      "master_pool_ul_min": 12.41,
-     "master_pool_ul_max": 730.6,
+     "master_pool_ul_max": 581.9,
      "tubes_below_2ul": 0
     },
     "x3.5": {
      "subpool_tubes": 36,
-     "worst_from_target_fold": 1.78,
+     "worst_from_target_fold": 1.55,
      "worst_plate": 35,
-     "total_max_min_skew_fold": 3.18,
-     "p95_from_target_fold": 1.17,
+     "total_max_min_skew_fold": 2.4,
+     "p95_from_target_fold": 1.18,
      "master_pool_ul_min": 3.67,
-     "master_pool_ul_max": 842.7,
+     "master_pool_ul_max": 621.2,
      "tubes_below_2ul": 0
     }
    },
    "k2_per_plate": {
     "x2.0": {
      "subpool_tubes": 72,
-     "worst_from_target_fold": 1.22,
-     "worst_plate": 35,
-     "total_max_min_skew_fold": 1.49,
-     "p95_from_target_fold": 1.05,
-     "master_pool_ul_min": 13.57,
-     "master_pool_ul_max": 380.0,
+     "worst_from_target_fold": 1.18,
+     "worst_plate": 36,
+     "total_max_min_skew_fold": 1.4,
+     "p95_from_target_fold": 1.04,
+     "master_pool_ul_min": 13.54,
+     "master_pool_ul_max": 313.5,
      "tubes_below_2ul": 0
     },
     "x2.5": {
      "subpool_tubes": 72,
-     "worst_from_target_fold": 1.3,
-     "worst_plate": 35,
-     "total_max_min_skew_fold": 1.68,
+     "worst_from_target_fold": 1.24,
+     "worst_plate": 36,
+     "total_max_min_skew_fold": 1.54,
      "p95_from_target_fold": 1.06,
-     "master_pool_ul_min": 6.0,
-     "master_pool_ul_max": 434.3,
+     "master_pool_ul_min": 5.98,
+     "master_pool_ul_max": 338.8,
      "tubes_below_2ul": 0
     },
     "x3.5": {
      "subpool_tubes": 72,
-     "worst_from_target_fold": 1.41,
-     "worst_plate": 35,
-     "total_max_min_skew_fold": 2.0,
-     "p95_from_target_fold": 1.09,
+     "worst_from_target_fold": 1.34,
+     "worst_plate": 36,
+     "total_max_min_skew_fold": 1.79,
+     "p95_from_target_fold": 1.08,
      "master_pool_ul_min": 1.75,
-     "master_pool_ul_max": 531.1,
+     "master_pool_ul_max": 380.8,
      "tubes_below_2ul": 1
     }
    },
    "k4_per_plate": {
     "x2.0": {
      "subpool_tubes": 144,
-     "worst_from_target_fold": 1.14,
-     "worst_plate": 35,
-     "total_max_min_skew_fold": 1.3,
+     "worst_from_target_fold": 1.11,
+     "worst_plate": 36,
+     "total_max_min_skew_fold": 1.24,
      "p95_from_target_fold": 1.02,
-     "master_pool_ul_min": 6.58,
-     "master_pool_ul_max": 203.4,
+     "master_pool_ul_min": 6.54,
+     "master_pool_ul_max": 168.0,
      "tubes_below_2ul": 0
     },
     "x2.5": {
      "subpool_tubes": 144,
-     "worst_from_target_fold": 1.19,
-     "worst_plate": 35,
-     "total_max_min_skew_fold": 1.41,
+     "worst_from_target_fold": 1.15,
+     "worst_plate": 36,
+     "total_max_min_skew_fold": 1.31,
      "p95_from_target_fold": 1.03,
-     "master_pool_ul_min": 2.88,
-     "master_pool_ul_max": 237.1,
+     "master_pool_ul_min": 2.87,
+     "master_pool_ul_max": 185.2,
      "tubes_below_2ul": 0
     },
     "x3.5": {
      "subpool_tubes": 144,
-     "worst_from_target_fold": 1.26,
-     "worst_plate": 35,
-     "total_max_min_skew_fold": 1.58,
+     "worst_from_target_fold": 1.2,
+     "worst_plate": 36,
+     "total_max_min_skew_fold": 1.44,
      "p95_from_target_fold": 1.04,
-     "master_pool_ul_min": 0.83,
-     "master_pool_ul_max": 298.7,
+     "master_pool_ul_min": 0.82,
+     "master_pool_ul_max": 214.6,
      "tubes_below_2ul": 26
     }
    }
   },
-  "cds_with_construct": 2736,
-  "cds_with_2_or_3_constructs": 407,
-  "constructs_of_cds_with_2_or_3": 1039
+  "cds_with_construct": 2743,
+  "cds_with_2_or_3_constructs": 422,
+  "constructs_of_cds_with_2_or_3": 1067
  },
  "proteoform_audit": {
   "flagged_major": 55,
@@ -1132,22 +1137,22 @@
   "canonical_strong_ours_none": 18
  },
  "swap_pool": {
-  "pool_share_1_over": 11906,
+  "pool_share_1_over": 11917,
   "pool_weighting": "x3.5",
-  "sibling_tract_median_nt": 275,
+  "sibling_tract_median_nt": 273,
   "sibling_rate_median_pct": 12.6,
   "tail_mislabel_pct": 2.2,
-  "shared_tag_chimera_pct": 3.1,
+  "shared_tag_chimera_pct": 3.2,
   "specific_pct": 0.3,
-  "specific_chimera_pct": 0.18,
+  "specific_chimera_pct": 0.19,
   "specific_mislabel_pct": 0.09,
   "specific_median_per_barcode_pct": 0.12,
-  "total_pct": 5.6,
+  "total_pct": 5.7,
   "by_length": {
    "longest_quarter_specific_median_pct": 0.15,
-   "shortest_quarter_specific_median_pct": 0.11,
+   "shortest_quarter_specific_median_pct": 0.12,
    "spearman_length_vs_specific": 0.26,
-   "barcodes_over_1pct": 8,
+   "barcodes_over_1pct": 13,
    "max_specific_pct": 2.5
   }
  },
@@ -1221,33 +1226,33 @@
   "region_label_window_proteins": 16
  },
  "swap_risk": {
-  "members": 2745,
+  "members": 2743,
   "gate_bp": 100,
   "schemes": {
    "shared": {
     "worst_partner_tract_median": 50.0,
-    "members_over_gate_100": 666,
-    "cterm_members": 425,
+    "members_over_gate_100": 670,
+    "cterm_members": 430,
     "cterm_worst_partner_median": 365.0,
     "cterm_worst_partner_max": 2549
    },
    "whole_cassette_widened": {
     "worst_partner_tract_median": 50.0,
-    "members_over_gate_100": 241,
-    "cterm_members": 425,
+    "members_over_gate_100": 240,
+    "cterm_members": 430,
     "cterm_worst_partner_median": 56.0,
     "cterm_worst_partner_max": 56
    },
    "linkers_only": {
     "worst_partner_tract_median": 50.0,
-    "members_over_gate_100": 241,
-    "cterm_members": 425,
+    "members_over_gate_100": 240,
+    "cterm_members": 430,
     "cterm_worst_partner_median": 56.0,
     "cterm_worst_partner_max": 56
    }
   },
-  "whole_cassette_9nt_rule": "FAILED after 28 of 425 C-terminal members",
-  "issued_linker_only_encodings": 520,
+  "whole_cassette_9nt_rule": "FAILED after 28 of 430 C-terminal members",
+  "issued_linker_only_encodings": 525,
   "issue_batches": [
    "1",
    "10",
@@ -1259,6 +1264,7 @@
    "16",
    "17",
    "18",
+   "19",
    "2",
    "3",
    "4",
@@ -1274,7 +1280,7 @@
   "size": 150,
   "genes": 132,
   "replaced": 27,
-  "refilled_after_draw": 7,
+  "refilled_after_draw": 10,
   "by_class": {
    "type I": 61,
    "multipass N-in": 32,
@@ -1359,16 +1365,16 @@
   }
  },
  "review_fingerprint": {
-  "n_tag_paths": 2745,
+  "n_tag_paths": 2743,
   "placements": {
-   "C-terminal": 220,
-   "N after SP": 1318,
-   "N at residue 1, multipass": 566,
+   "C-terminal": 216,
+   "N after SP": 1312,
+   "N at residue 1, multipass": 559,
    "N at residue 1, single-pass (type III)": 41,
-   "internal": 600
+   "internal": 615
   },
-  "n_members_fingerprinted": 2745,
-  "library_sha256": "d65a5ac2326c7649ce1b0e160cd6883f4ff6228b1c0fe7801ed49a5730daf577",
+  "n_members_fingerprinted": 2743,
+  "library_sha256": "d529cdc9d97a2cc98789c1e0b827ba5de4444be6e2b1cec805e20fe3e7139826",
   "members": {
    "l1-p0001": "6f50dde06d89b0a5",
    "l1-p0002": "ad9da82089a61285",
@@ -1379,11 +1385,11 @@
    "l1-p0007": "1c66d5cb57baa44b",
    "l1-p0008": "6782a332cfa6e4b0",
    "l1-p0009": "62f535d27fde7e80",
-   "l1-p0010": "2f6c9a66c24150d3",
+   "l1-p0010": "65343b8539f22aed",
    "l1-p0011": "cb71dd60c89daa5e",
    "l1-p0012": "ca9edd08e2f6882a",
-   "l1-p0013": "fb178e99f6c58729",
-   "l1-p0014": "2806d937a65bb7a2",
+   "l1-p0013": "dcf866bb577b2087",
+   "l1-p0014": "5cc469f886c97557",
    "l1-p0015": "ea61422c54010fac",
    "l1-p0016": "5568f123a373f330",
    "l1-p0017": "122c8e0ecea5ec69",
@@ -1412,8 +1418,8 @@
    "l1-p0040": "fdd293f219502eb3",
    "l1-p0041": "76322fc26e931f1f",
    "l1-p0042": "6bd6cd57056a6a7b",
-   "l1-p0043": "0de593f58d672895",
-   "l1-p0044": "ba2b83c48d0889ac",
+   "l1-p0043": "91a1bff879742371",
+   "l1-p0044": "8a25e77bbcba3f21",
    "l1-p0045": "5d44db7b1cf4b8a1",
    "l1-p0046": "74153690492cdb57",
    "l1-p0047": "80c732a2235f5a10",
@@ -1521,7 +1527,7 @@
    "l1-p0149": "7a5e6a49285be534",
    "l1-p0150": "940cc6e15a78366b",
    "l1-p0151": "7f557df8e4681bbe",
-   "l1-p0152": "f8a8bc9e7bda3de2",
+   "l1-p0152": "e222f12998332ed5",
    "l1-p0153": "151213ada1a8bed1",
    "l1-p0154": "3553e2205f611083",
    "l1-p0155": "1eef675234a2901e",
@@ -1587,7 +1593,7 @@
    "l1-p0215": "196cc5731fc8dadd",
    "l1-p0216": "9996a5590bc7f7f8",
    "l1-p0217": "db779653d53b0504",
-   "l1-p0218": "e312917381093a17",
+   "l1-p0218": "1e78773ed9f3a6bd",
    "l1-p0219": "2b08713c0ceff212",
    "l1-p0220": "900be8ee1099908d",
    "l1-p0221": "1d9b3660572056db",
@@ -1674,7 +1680,7 @@
    "l1-p0304": "1929d377932d8057",
    "l1-p0305": "679ad0fe8323afc2",
    "l1-p0306": "83504c94901c910f",
-   "l1-p0307": "6971a174e0169b09",
+   "l1-p0307": "18780f9bd503052a",
    "l1-p0308": "e465c2141595d1ca",
    "l1-p0309": "18b98fcb521f6cc0",
    "l1-p0310": "3e6926cccdb020b5",
@@ -1711,12 +1717,12 @@
    "l1-p0341": "85e342b31667bedc",
    "l1-p0342": "41bae3ae910ee5e8",
    "l1-p0343": "3e5e06340ee0a691",
-   "l1-p0344": "f64b49d32a4f6820",
+   "l1-p0344": "4d5299a94e9df104",
    "l1-p0345": "94e53bb52e442367",
-   "l1-p0346": "a44de1472f9b20bc",
+   "l1-p0346": "7da80a792c225869",
    "l1-p0347": "209cda5ed433c4eb",
    "l1-p0348": "6be7ef63dbeb2539",
-   "l1-p0349": "63d9257f3be54e9b",
+   "l1-p0349": "7f0cac825588491c",
    "l1-p0350": "24e7e566c8e7aae5",
    "l1-p0351": "6f99e38fec7fa431",
    "l1-p0352": "2351773a1ca73474",
@@ -1832,7 +1838,7 @@
    "l1-p0462": "4ef065cde5d862fb",
    "l1-p0463": "82cb01a92d913d5d",
    "l1-p0464": "64d0da254c85abb1",
-   "l1-p0465": "ebe25ae295df0140",
+   "l1-p0465": "5d818be1a4a33898",
    "l1-p0466": "72eeddc4f554e74b",
    "l1-p0467": "758961ca3fd05c58",
    "l1-p0468": "bf98aecf6c3ba66a",
@@ -1878,7 +1884,7 @@
    "l1-p0509": "7919873c4246643b",
    "l1-p0510": "320b6b227bbb12f3",
    "l1-p0511": "4d320a2e00f014b9",
-   "l1-p0512": "1ffe9e2d168f25ed",
+   "l1-p0512": "43a1430892b9e96a",
    "l1-p0513": "abb2afc95cf3dd7a",
    "l1-p0514": "4c395f0a6d7113f8",
    "l1-p0515": "4711be1585ff72d4",
@@ -1905,7 +1911,7 @@
    "l1-p0536": "192a5d650187bb71",
    "l1-p0537": "45878d504375d296",
    "l1-p0538": "4178671c80f9977e",
-   "l1-p0539": "3684c15ac0b0ae96",
+   "l1-p0539": "5944bb21f95ea902",
    "l1-p0540": "8179b758e94fee76",
    "l1-p0541": "438603daff413239",
    "l1-p0542": "9badca269cd9ef08",
@@ -1933,7 +1939,7 @@
    "l1-p0564": "1b898cfcc0e4fe59",
    "l1-p0565": "02ffba489684460a",
    "l1-p0566": "e9e15d3c284ae99d",
-   "l1-p0567": "03f81859563911fe",
+   "l1-p0567": "2917a62f16068494",
    "l1-p0568": "d7eedce45e6d297b",
    "l1-p0569": "088c4d3f164045fc",
    "l1-p0570": "e638370c41552482",
@@ -2025,7 +2031,6 @@
    "l1-p0656": "265f66731ad10a89",
    "l1-p0657": "82a322490296150e",
    "l1-p0658": "df159e8ab2148629",
-   "l1-p0659": "5f30ec522d6447c6",
    "l1-p0660": "d3a31d6fb23144f1",
    "l1-p0661": "849228e8b89864ec",
    "l1-p0662": "08b929fa0f844cd6",
@@ -2070,20 +2075,20 @@
    "l1-p0701": "518ef4ecae70f676",
    "l1-p0702": "79f6b47593d029bc",
    "l1-p0703": "c207d51a7d8b2781",
-   "l1-p0704": "b4d6a89e381057cb",
-   "l1-p0705": "2684133d027043e8",
+   "l1-p0704": "5215de84e5fda16d",
+   "l1-p0705": "6f3f831a8594cec7",
    "l1-p0706": "5efb49e174963b0d",
    "l1-p0707": "d33d6dfa50a4a1a4",
    "l1-p0708": "b11558f907879f4b",
-   "l1-p0709": "6ba6bd2556e1e3c4",
+   "l1-p0709": "c0c6dc1549fa7658",
    "l1-p0710": "0a55c120afc9ed7a",
    "l1-p0711": "139e153e9893db49",
    "l1-p0712": "72924cc68db9194a",
    "l1-p0713": "924757e242b83553",
-   "l1-p0714": "20caedd90d8e93cb",
+   "l1-p0714": "01dc506d67af9a4c",
    "l1-p0715": "b7de70296b328b18",
    "l1-p0716": "6ff81fd468e046d6",
-   "l1-p0717": "d6d38f6121084f9b",
+   "l1-p0717": "13fc437337ddcff7",
    "l1-p0718": "60434c4a6d4e844c",
    "l1-p0719": "b712eec55fd52ede",
    "l1-p0720": "fd20ea6b2e5a5b68",
@@ -2214,7 +2219,7 @@
    "l1-p0845": "9cc264986d5c7b69",
    "l1-p0846": "74893e077a39b91b",
    "l1-p0847": "773d8fd9adc3c4e5",
-   "l1-p0848": "64f4e1e6b9f8ab4f",
+   "l1-p0848": "f6c2c3860e575c80",
    "l1-p0849": "7c346109d7ad4db7",
    "l1-p0850": "d8afe54705e9d701",
    "l1-p0851": "57ddeebd497cb4f2",
@@ -2257,7 +2262,7 @@
    "l1-p0888": "0cc6c792afd9d68f",
    "l1-p0889": "ed8456eb0f476497",
    "l1-p0890": "8347e726a6199911",
-   "l1-p0891": "657eac490096f587",
+   "l1-p0891": "6e19c198cac517ce",
    "l1-p0892": "51f1f064ec9f0173",
    "l1-p0893": "91645d155c638b0b",
    "l1-p0894": "8a4703daf7aae8b5",
@@ -2282,7 +2287,7 @@
    "l1-p0913": "12cb8038a5401fa9",
    "l1-p0914": "7d6ef80363bc2d42",
    "l1-p0915": "4011a8a7207c5844",
-   "l1-p0916": "ac2c2d388b6d68fa",
+   "l1-p0916": "266a0a9dbfd93d3d",
    "l1-p0917": "70af70420419df2f",
    "l1-p0918": "34c0831fb82bbbb6",
    "l1-p0919": "ed5228695ee1034a",
@@ -2388,8 +2393,8 @@
    "l1-p1019": "0fee007464d5eae5",
    "l1-p1020": "26270ba7aa4dc464",
    "l1-p1021": "207aded04f078587",
-   "l1-p1022": "11072b18d40568c4",
-   "l1-p1023": "1c4e932a40958a9c",
+   "l1-p1022": "7f019547b1f6c033",
+   "l1-p1023": "14141b0e1112faff",
    "l1-p1024": "85828f67f53e86dd",
    "l1-p1025": "f988fa3b7641920e",
    "l1-p1026": "a629662e36d42f65",
@@ -2472,7 +2477,6 @@
    "l1-p1103": "b22536cc9f3ac639",
    "l1-p1104": "9f7fe90c361063de",
    "l1-p1105": "7accfd9525392e31",
-   "l1-p1106": "302860b1dd807d90",
    "l1-p1107": "6bed25789eeb87ae",
    "l1-p1108": "6704bac7d18b28fd",
    "l1-p1109": "06c34d923a7ee58d",
@@ -2522,7 +2526,7 @@
    "l1-p1153": "a044850bf6c9ab1a",
    "l1-p1154": "d3907c5d35ace309",
    "l1-p1155": "4d512fefd9b676d4",
-   "l1-p1156": "9221119f7b33d484",
+   "l1-p1156": "2db7e6b6a3225c95",
    "l1-p1157": "78c80665e0449483",
    "l1-p1158": "bce770112c937127",
    "l1-p1159": "eb5429c51520026c",
@@ -2619,12 +2623,12 @@
    "l1-p1250": "fe3295948aabf043",
    "l1-p1251": "0344562eca865843",
    "l1-p1252": "82a383a33068d4f9",
-   "l1-p1253": "20b5cabd8fffdea9",
+   "l1-p1253": "07874df7fbcf2ea5",
    "l1-p1254": "6b1877f71ce0b8d7",
-   "l1-p1255": "6d6fd873f5279a98",
+   "l1-p1255": "a7448adfb1f4a5e6",
    "l1-p1257": "bdaab2bd9c25e8f6",
    "l1-p1258": "c37add5cdb4b8d00",
-   "l1-p1259": "b305a9c9f113432f",
+   "l1-p1259": "be06602df27f2192",
    "l1-p1260": "ee833acb54eff978",
    "l1-p1261": "65fec1bc7ad1ed6f",
    "l1-p1262": "77a6bb33b9a05cf9",
@@ -2675,7 +2679,7 @@
    "l1-p1307": "05068fb2b13e8105",
    "l1-p1308": "539910c8a8497b0d",
    "l1-p1309": "dd2d34552bbe3622",
-   "l1-p1310": "88ba9455c01e7502",
+   "l1-p1310": "87b8d5d6e142d4cd",
    "l1-p1311": "7380ea0fa94c70a3",
    "l1-p1312": "360b15094c20b192",
    "l1-p1313": "aa05c2eceda61aeb",
@@ -2686,7 +2690,7 @@
    "l1-p1318": "4dedcc0c9b82fa2e",
    "l1-p1319": "150a63c98fdba148",
    "l1-p1320": "6984742915410bf9",
-   "l1-p1321": "d587ef9587cee493",
+   "l1-p1321": "0b7922ee50cc2a68",
    "l1-p1322": "3c441503429645d0",
    "l1-p1323": "13315252f64bd1f8",
    "l1-p1324": "11f31e6961d5a3db",
@@ -2913,9 +2917,9 @@
    "l1-p1548": "2849bd30f7e9f070",
    "l1-p1549": "6c7424246b4a8533",
    "l1-p1550": "164252efa21cf949",
-   "l1-p1551": "2a41baf587883e64",
-   "l1-p1552": "a69185eab4d76f23",
-   "l1-p1553": "9af57fcc7f7022b4",
+   "l1-p1551": "df6e68da2b352c9a",
+   "l1-p1552": "6fc6bb225bd9db99",
+   "l1-p1553": "c3b32f8c55b2f4a3",
    "l1-p1554": "c50342f7798917cd",
    "l1-p1555": "8cd7d89cfb83f156",
    "l1-p1556": "8eb940028bc0c0f9",
@@ -3018,10 +3022,10 @@
    "l1-p1653": "21383e5e99132e08",
    "l1-p1654": "409e5a893bf75b5a",
    "l1-p1655": "56ce0b30bd49f25e",
-   "l1-p1656": "792267a9504b2035",
+   "l1-p1656": "3f34b8e71e480dfd",
    "l1-p1657": "a842cc38663f8ac1",
    "l1-p1658": "9a1127af96dc4426",
-   "l1-p1659": "74dcdba169dc9970",
+   "l1-p1659": "3d233c7d72c063e6",
    "l1-p1660": "2d47f92f70737da7",
    "l1-p1661": "c64c9174ae6e7694",
    "l1-p1662": "3474dc0e652634df",
@@ -3044,9 +3048,9 @@
    "l1-p1679": "1699791a07819b40",
    "l1-p1680": "893150c85741c1f7",
    "l1-p1681": "9d85cea85696cd81",
-   "l1-p1682": "8c713605f1a6bc2a",
+   "l1-p1682": "872d09485e82d3a2",
    "l1-p1683": "cfb580adf99505ba",
-   "l1-p1684": "385be97cb34ff9e0",
+   "l1-p1684": "0f0544d2b4417823",
    "l1-p1685": "934182c7994974e4",
    "l1-p1686": "532126c641e65fe8",
    "l1-p1687": "0ccb91dc5fd87dc8",
@@ -3055,7 +3059,7 @@
    "l1-p1690": "1258b237a112d401",
    "l1-p1691": "599a5f0861fa41df",
    "l1-p1692": "a3a4c2239e3a5cfa",
-   "l1-p1693": "8dc6b92689962dcc",
+   "l1-p1693": "c4b38a04409148ca",
    "l1-p1694": "cfc82aec5bbfe980",
    "l1-p1695": "7769271d837c5024",
    "l1-p1696": "85eeda74a2df3e13",
@@ -3065,7 +3069,7 @@
    "l1-p1700": "9222e2a38979abee",
    "l1-p1701": "ee5eb6db5abe7259",
    "l1-p1702": "63f36b5689f6fca3",
-   "l1-p1703": "ebf61ec3ec70c75b",
+   "l1-p1703": "5e98ca6272d99aa8",
    "l1-p1704": "8c11849ea64ad755",
    "l1-p1705": "8c1795b033d9aea6",
    "l1-p1706": "7f3a8ff4adbf2d6b",
@@ -3160,7 +3164,7 @@
    "l1-p1796": "20d1cceb538a1dba",
    "l1-p1797": "204a212748c733b9",
    "l1-p1798": "0f67c219f0888383",
-   "l1-p1799": "7c13dc7b5c84e628",
+   "l1-p1799": "87f0eefea488e24a",
    "l1-p1800": "07c6c73e50908ff0",
    "l1-p1801": "b04279ff6abc9f3b",
    "l1-p1802": "c16d0dee7e3b7e42",
@@ -3197,7 +3201,7 @@
    "l1-p1833": "5875d01c3cdd4277",
    "l1-p1834": "9814ebdf42c80853",
    "l1-p1835": "adcb61d7a2f9e3ce",
-   "l1-p1836": "d7af33e7e88d25b9",
+   "l1-p1836": "ee7f8b6dd7b28bfe",
    "l1-p1837": "346baa8b401e3bb0",
    "l1-p1838": "727037751b02bdf3",
    "l1-p1839": "2b5a662872f7b456",
@@ -3214,7 +3218,7 @@
    "l1-p1850": "41b39e96c356f681",
    "l1-p1851": "dbee44c803d0ae72",
    "l1-p1852": "70ccf379d7377438",
-   "l1-p1853": "9918dc82b2bb545d",
+   "l1-p1853": "5c0ed28c6f30ccd5",
    "l1-p1854": "fe084a82094e4e21",
    "l1-p1855": "20b5d44b821ab8f6",
    "l1-p1856": "f0ebce235f5673c0",
@@ -3283,7 +3287,7 @@
    "l1-p1919": "f7855f1502593ce9",
    "l1-p1920": "1849455ecb082d21",
    "l1-p1921": "d56be7ba8f45d863",
-   "l1-p1922": "37cbeec31a5c2257",
+   "l1-p1922": "66836c038090794c",
    "l1-p1923": "3e03e8d0590ab1c9",
    "l1-p1924": "3537216a02eefd0e",
    "l1-p1925": "34521542a85b3109",
@@ -3313,7 +3317,7 @@
    "l1-p1949": "92c24f858cddbe52",
    "l1-p1950": "b3cc28d35ae1d7e2",
    "l1-p1951": "1b623c898d871825",
-   "l1-p1952": "2a0b19ecf3dd45af",
+   "l1-p1952": "0276ee3b74226d2c",
    "l1-p1953": "2b844446e730b4ca",
    "l1-p1954": "a89f50fb0a3d5e2b",
    "l1-p1955": "764862c4c4b832d8",
@@ -3332,7 +3336,7 @@
    "l1-p1968": "7c29062ff2a93218",
    "l1-p1969": "8f1197dd9217cb49",
    "l1-p1970": "83bd9b62733c15c7",
-   "l1-p1971": "0074f2297554ad8b",
+   "l1-p1971": "4fd510f9df3ec521",
    "l1-p1972": "14858f824bab6e64",
    "l1-p1973": "cc126071a0a05c4b",
    "l1-p1974": "80d448231873cb27",
@@ -3355,7 +3359,7 @@
    "l1-p1991": "6d1175575f4dbca0",
    "l1-p1992": "b14bbe029fc267d7",
    "l1-p1993": "163e5e82776c3ba0",
-   "l1-p1994": "44971a6de8376126",
+   "l1-p1994": "072c573a261780cd",
    "l1-p1995": "6141fe61176129e2",
    "l1-p1996": "677752161c2b1f0a",
    "l1-p1997": "1bb1a90f48ba966b",
@@ -3371,7 +3375,7 @@
    "l1-p2007": "cb030e66e19d2d16",
    "l1-p2008": "15482434aec5837f",
    "l1-p2009": "68118329e35fb387",
-   "l1-p2010": "ad6db53f8f0a7d7c",
+   "l1-p2010": "268b596ef3ef3205",
    "l1-p2011": "4e43ddb52685268b",
    "l1-p2012": "93463b30235b45de",
    "l1-p2013": "9e87caec56687ee9",
@@ -3404,7 +3408,7 @@
    "l1-p2040": "9bce9fc3a804de19",
    "l1-p2041": "562de3a2154becb0",
    "l1-p2042": "5fa3f5fba8777269",
-   "l1-p2043": "02f0a2a49d50a9d8",
+   "l1-p2043": "adbdd25e31156f1e",
    "l1-p2044": "28ce5afc644140f2",
    "l1-p2045": "56dc26ea52a169c2",
    "l1-p2046": "05406f2b62ad2cc1",
@@ -3418,8 +3422,8 @@
    "l1-p2055": "abe74546150604bc",
    "l1-p2056": "efa658fa09bd7153",
    "l1-p2057": "776d7fbabc3266b6",
-   "l1-p2058": "22d519303e4bf4db",
-   "l1-p2059": "6b0de8350f72992c",
+   "l1-p2058": "0f209af989378d73",
+   "l1-p2059": "a26bfdf11a40e4d7",
    "l1-p2060": "04645acedab2b7a8",
    "l1-p2061": "4118dbd3396f10e0",
    "l1-p2062": "9c22af5e2b58247c",
@@ -3439,7 +3443,7 @@
    "l1-p2076": "5541b31c743ad1d9",
    "l1-p2077": "cd977d5a1ba500fa",
    "l1-p2078": "0f649c36850ac4e1",
-   "l1-p2079": "32d20558fcad8737",
+   "l1-p2079": "cbc53685817dafc5",
    "l1-p2080": "6f7c5979516e47a8",
    "l1-p2081": "8d7f18e7649a7478",
    "l1-p2082": "8beb77a7bed5b49d",
@@ -3617,13 +3621,13 @@
    "l1-p2267": "c4131c5a13d25621",
    "l1-p2268": "44e4bb906a7b82e3",
    "l1-p2269": "5ba697eec97d70fe",
-   "l1-p2270": "9a4f6f6cba381322",
+   "l1-p2270": "49320db965c09385",
    "l1-p2271": "1c3515fc19cc6ecf",
-   "l1-p2272": "cd009455d77a12a1",
+   "l1-p2272": "970d5156dce29ae2",
    "l1-p2273": "498d0055172a5739",
    "l1-p2274": "d7ee9e64903205e3",
    "l1-p2275": "787d7bbd5c2ccd37",
-   "l1-p2276": "e670423e160f03ed",
+   "l1-p2276": "4ce9d57aed05a8f9",
    "l1-p2277": "4202ba8cd8f08828",
    "l1-p2278": "9ead7c26b30e60eb",
    "l1-p2279": "67c567ef7b473c97",
@@ -3637,10 +3641,10 @@
    "l1-p2287": "fbf01ece52ad0238",
    "l1-p2288": "ab3412705bca94e8",
    "l1-p2289": "7d63b27d8337ab01",
-   "l1-p2290": "3266f30e07a9ac3a",
+   "l1-p2290": "4eda1bd827f89cac",
    "l1-p2291": "2b9eb1aa6849aec8",
    "l1-p2292": "1a6debde227078dc",
-   "l1-p2293": "a0bc21fdeb5302c0",
+   "l1-p2293": "7b24fea87e4991d5",
    "l1-p2294": "6065dddf566925ed",
    "l1-p2295": "67a1af51c3efbf5e",
    "l1-p2296": "2de56c0e5c3a6253",
@@ -3696,10 +3700,10 @@
    "l1-p2348": "4e7d9491f4ca46c3",
    "l1-p2349": "cf8b9b47e24f8dbb",
    "l1-p2350": "f989f2910b226156",
-   "l1-p2351": "041120e12a6856fa",
+   "l1-p2351": "5f9f436ccbcec257",
    "l1-p2352": "1e1896f65e37fa4b",
    "l1-p2353": "863cf65988e1d5f7",
-   "l1-p2354": "66f50cf0fb9d68ec",
+   "l1-p2354": "b0ca84b25614a148",
    "l1-p2355": "4bf355b0085810a1",
    "l1-p2356": "5a34669bb16368e0",
    "l1-p2357": "85dc139d30d443b2",
@@ -3729,7 +3733,7 @@
    "l1-p2432": "a9a1ca6d5f12d416",
    "l1-p2433": "dd367ef5ec856e31",
    "l1-p2434": "cf39029e39ef9a4e",
-   "l1-p2435": "7d09188018b671a7",
+   "l1-p2435": "47806ee20f4753e2",
    "l1-p2436": "95b729adb6d5e9fb",
    "l1-p2437": "28be95e409e8c011",
    "l1-p2438": "2b07f54961dec763",
@@ -3749,7 +3753,7 @@
    "l1-p2464": "c285ec6f1c8138b5",
    "l1-p2465": "07ff1236772ac3aa",
    "l1-p2467": "9a2ff4713126812d",
-   "l1-p2468": "a788fb8095248d49",
+   "l1-p2468": "1770662d3bc2b356",
    "l1-p2471": "7d7836b4f83ad08b",
    "l1-p2472": "d9149aca241d7003",
    "l1-p2474": "9431194669bb061f",
@@ -3787,7 +3791,6 @@
    "l1-p2740": "f6c93f6d31a88752",
    "l1-p2741": "900491bd644682ce",
    "l1-p2742": "16eb6ad061fe6ddf",
-   "l1-p2932": "4489c496e79e914f",
    "l1-p2933": "3ac5c91a6b3de41a",
    "l1-p2934": "9140842e3963ffa3",
    "l1-p2935": "88240235f8f3dea4",
@@ -3813,7 +3816,6 @@
    "l1-p2956": "10a0ddce1a2536e6",
    "l1-p2957": "912680f667e8cca0",
    "l1-p2958": "3f5c242739cfa8ce",
-   "l1-p2959": "7daab7b5be592fc2",
    "l1-p2960": "8ddf2ca937374d97",
    "l1-p2961": "a51d47a29e4f3793",
    "l1-p2962": "b02043750d65f5cc",
@@ -3824,7 +3826,6 @@
    "l1-p2967": "2884a5b835051782",
    "l1-p2968": "bb99df02671666f2",
    "l1-p2969": "6e373f6541ce72ab",
-   "l1-p2970": "1610b9f4753fb10f",
    "l1-p2971": "ca04353956cc7dce",
    "l1-p2972": "d942017d135874b6",
    "l1-p2974": "12a3991ef8fec1c5",
@@ -3832,21 +3833,18 @@
    "l1-p2976": "8ba98b0c5b0751f1",
    "l1-p2977": "efdf74b21f39f473",
    "l1-p2978": "a832d3c65e343a19",
-   "l1-p2979": "74d58a036277c40f",
    "l1-p2980": "641549515d2915da",
    "l1-p2981": "bdac107af9c889c5",
-   "l1-p2982": "a12bfcb4b86e2afc",
    "l1-p2983": "a72a71af9f176dbe",
    "l1-p2984": "9d6a7822de5bd53e",
    "l1-p2985": "d91131fde6fbcbf2",
-   "l1-p2986": "b9545ee86ef5da82",
-   "l1-p2987": "396e586121240613",
+   "l1-p2986": "8790024876c27ff0",
+   "l1-p2987": "c43732db0f762a10",
    "l1-p2988": "240404c151ec2006",
    "l1-p2989": "30f50830af7e46ac",
    "l1-p2990": "089295b8354865ad",
    "l1-p2991": "a553b1973b0ab7d7",
    "l1-p2992": "db505b2e960a4628",
-   "l1-p2993": "6b03574875accd7b",
    "l1-p2994": "908b8d836bdad43e",
    "l1-p2995": "af08a36bd0a9b86a",
    "l1-p2996": "1235d168f527a843",
@@ -3902,7 +3900,7 @@
    "l1-p3048": "8a08b094057c7337",
    "l1-p3049": "bebbc5cd6ea864ae",
    "l1-p3050": "938fc5f2f6454f50",
-   "l1-p3051": "b42232318ca33f08",
+   "l1-p3051": "f66143b413b3b80f",
    "l1-p3052": "c2f0275e3146af42",
    "l1-p3053": "9ee2506215c34f57",
    "l1-p3054": "eae0cd399a75eb92",
@@ -3914,12 +3912,10 @@
    "l1-p3063": "f37c9f5755e58e43",
    "l1-p3064": "38e1927526dff93d",
    "l1-p3065": "9a9d83f7de8697d2",
-   "l1-p3066": "e403065d52c333ba",
    "l1-p3067": "bc4c33b546b99544",
    "l1-p3068": "ed4d1bb90959fc64",
    "l1-p3069": "4d21a4a359363234",
    "l1-p3070": "6148d06ad13b8112",
-   "l1-p3071": "7edc4defbfc61393",
    "l1-p3072": "3dbb324a88121148",
    "l1-p3073": "1f1a7740554f630e",
    "l1-p3074": "58797a3e09f6c0db",
@@ -3928,7 +3924,6 @@
    "l1-p3077": "4f125761a76f2ba8",
    "l1-p3078": "95b3d5e6702a3fbd",
    "l1-p3079": "8073e30a893aac7d",
-   "l1-p3080": "05e3fd96c75816bd",
    "l1-p3081": "7efb26287658d5d2",
    "l1-p3082": "7bc6e2c331f4d70e",
    "l1-p3083": "a841b2be4d5f0e9f",
@@ -3948,15 +3943,13 @@
    "l1-p3097": "d69d42c9175459c9",
    "l1-p3098": "15dc93675fc801dd",
    "l1-p3099": "7ff53c2d54a5a1cd",
-   "l1-p3100": "ccd4b77865a6bff7",
+   "l1-p3100": "f1184edbc0dff13f",
    "l1-p3101": "c3426a40b835549a",
    "l1-p3102": "15777a296dd620bd",
    "l1-p3103": "3bec82a7dd80cf2e",
    "l1-p3104": "a2cb3677e95bdeda",
-   "l1-p3105": "e32378e5b1633d0f",
    "l1-p3106": "44595c6ea986d154",
    "l1-p3107": "2c71514f1b3c928f",
-   "l1-p3108": "3d6caf1291706508",
    "l1-p3109": "99ebf2a0d4e00cfb",
    "l1-p3110": "3d3d5e5cad9313a1",
    "l1-p3111": "afdc0f3865815e0f",
@@ -4027,38 +4020,36 @@
    "l1-p3228": "b4280c907f08312c",
    "l1-p3229": "32a386912dd0c6bc",
    "l1-p3230": "0a5746b48dd14a79",
-   "l1-p3232": "77e33e976c30e6cf",
    "l1-p3235": "35ae3ff53246b510",
    "l1-p3236": "6de612b4ee18b920",
    "l1-p3237": "e47a25926c304d79",
-   "l1-p3238": "90a2fd52e0ffe552",
+   "l1-p3238": "b0cee6f44786a104",
    "l1-p3239": "9527daf96945f062",
    "l1-p3241": "581b7c6e4cae89cb",
    "l1-p3243": "05a79768f34908ea",
    "l1-p3244": "11e2b652cf1cf1e2",
    "l1-p3246": "63fad435c80f39de",
    "l1-p3247": "88116885186a7170",
-   "l1-p3249": "fecbf243d591745b",
+   "l1-p3249": "c2f20682defebe8c",
    "l1-p3250": "ef412267f898ccce",
-   "l1-p3251": "9ee4938d7e17500b",
+   "l1-p3251": "1a47ebd6313b65ae",
    "l1-p3252": "3ca64eac0027ad7e",
    "l1-p3253": "e96e3e633af74e62",
    "l1-p3255": "1173a18b9fd45ffe",
    "l1-p3259": "e6a648c579c3b057",
-   "l1-p3260": "b367a599a5d8d6c6",
    "l1-p3261": "1b9b8c0d7b122d49",
    "l1-p3262": "7c977a45f04422f1",
    "l1-p3264": "f28698b0d30298da",
    "l1-p3267": "ff27555e3d42f1f3",
-   "l1-p3268": "3f18da4d4b07f379",
+   "l1-p3268": "fce94912d02f72ac",
    "l1-p3269": "8d9fef42a655b82f",
    "l1-p3270": "7360687395c7df77",
    "l1-p3273": "e3971a965c4e1c61",
-   "l1-p3274": "dc0eac2f13ec1ac8",
+   "l1-p3274": "8e38d01fbdc52315",
    "l1-p3275": "a294935b4993f8d1",
    "l1-p3276": "d82e2d526519e191",
-   "l1-p3277": "87e1f47ddcec8537",
-   "l1-p3279": "f9aaf56be15fd4ab",
+   "l1-p3277": "431a6964cfb5d666",
+   "l1-p3279": "b5c0e37976f5b6cc",
    "l1-p3281": "1696c04d1dd0a375",
    "l1-p3282": "d4d483f1138d7795",
    "l1-p3283": "47d94abe4211a24e",
@@ -4068,7 +4059,7 @@
    "l1-p3290": "ed76dbc0e3af9d5e",
    "l1-p3291": "f74fe0897f75f19e",
    "l1-p3293": "48a4286b48b756f2",
-   "l1-p3294": "3b55776223e76ce3",
+   "l1-p3294": "a45bb96631a55446",
    "l1-p3295": "35b1055bae3a683e",
    "l1-p3296": "d6c10a4a2f09e03e",
    "l1-p3297": "4b133023c9a03ee7",
@@ -4088,7 +4079,7 @@
    "l1-p3317": "d4c484d80c7b0963",
    "l1-p3318": "212614b9f49da884",
    "l1-p3319": "67bcbf6d65f95ea9",
-   "l1-p3320": "f91698de47ee69d3",
+   "l1-p3320": "9da7dffd10e416df",
    "l1-p3321": "89be86fd97313d51",
    "l1-p3322": "36448fb1efbb7b58",
    "l1-p3323": "d32c7f0dda332bd6",
@@ -4098,7 +4089,6 @@
    "l1-p3327": "bb6cc97e8f52b7fd",
    "l1-p3328": "c3c7121033056dd3",
    "l1-p3329": "0dde1911a1a6730e",
-   "l1-p3330": "ae94b39fcaa6f7c0",
    "l1-p3331": "50b6eb4edbba7480",
    "l1-p3332": "ef873efe222cfffa",
    "l1-p3333": "2fca1546622db0da",
@@ -4112,9 +4102,23 @@
    "l1-p3341": "ca60ccbd480953c9",
    "l1-p3342": "b3a55a7266cfc68d",
    "l1-p3343": "a77fc0fe8fbb472b",
-   "l1-p3344": "0e14bff301c73008",
    "l1-p3345": "130475b747659133",
-   "l1-p3346": "a034836d70a83267"
+   "l1-p3346": "a034836d70a83267",
+   "l1-p3347": "42c036c85a4a595a",
+   "l1-p3348": "43e9b6085062bfcd",
+   "l1-p3349": "6ab0e1b84e1b9767",
+   "l1-p3350": "3f78a9d56c5f79f7",
+   "l1-p3351": "0957d7b49b21dc71",
+   "l1-p3352": "341bfcd032efc326",
+   "l1-p3353": "a289d83d91dfec86",
+   "l1-p3354": "32759020001c442b",
+   "l1-p3355": "011131a9430e42e1",
+   "l1-p3356": "b320714225cd9e80",
+   "l1-p3357": "e56675369e84ca93",
+   "l1-p3358": "6fd1a6b5d8d51382",
+   "l1-p3359": "937351611adf81d6",
+   "l1-p3360": "b05c541b80b15547",
+   "l1-p3361": "4e468d59781b533d"
   }
  }
 }

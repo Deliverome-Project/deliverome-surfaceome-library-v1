@@ -772,7 +772,7 @@ FOLR2	P14207	pass	surface_dominant	T1
 FPR1	P21462	pass	surface_dominant	T2	
 FPR2	P25090	pass	mixed	T2	
 FPR3	P25089	pass	mixed	T3	
-FRMD3	A2A2Y4	pass	mixed	T1	
+FRMD3	A2A2Y4	pass	mixed	T1	yes
 FSHR	P23945	pass	surface_dominant	T2	
 FST	P19883	pass	mixed		
 FSTL1	Q12841	pass	mixed		
@@ -1318,7 +1318,7 @@ LIPC	P11150	pass	mixed
 LIPG	Q9Y5X9	pass	mixed		
 LMBR1L	Q6UX01	pass	mixed	T2	
 LMBRD2	Q68DH5	pass	mixed	T2	
-LMLN	Q96KR4	pass	surface_dominant	T1	
+LMLN	Q96KR4	pass	surface_dominant	T1	yes
 LOXL2	Q9Y4K0	pass	mixed		
 LOXL4	Q96JB6	pass	mixed		
 LPAR1	Q92633	pass	mixed	T2	

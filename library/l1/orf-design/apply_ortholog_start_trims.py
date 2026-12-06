@@ -127,14 +127,19 @@ def reproduce(work: Path) -> dict:
         reader = csv.DictReader(fh, delimiter="\t")
         cols, rows = list(reader.fieldnames or []), to_design_space(list(reader))
     excl = lp.exclusions()
-    refill_keys = {f"ort:{r['form_id']}" for r in lp._ortholog_refills_2026_12_02()}
+    refill_keys = {f"ort:{r['form_id']}" for r in lp._ortholog_refills_2026_12_02()} | {
+        f"ort:{lp._SUPERSEDED_REFILL_2026_12_02[0]}"
+    }
+    rebal_dropped, rebal_added = lp._ortholog_rebalance_2026_12_05()
+    rebal_added_keys = {r["key"] for r in rebal_added}
+    rebal_dropped_ids = {r["candidate_id"] for r in rebal_dropped}
 
     def _adopted_member(r: dict) -> bool:
         if r["library"] != ld.LIBRARY_L1 or r["set"] != "ortholog":
             return False
-        if r["key"] in refill_keys:
-            # 2026-12-02 panel refill replacing the 4 <30 aa parent-dropped slots;
-            # those 4 retired original slots are counted below to keep the 200-member
+        if r["key"] in refill_keys or r["key"] in rebal_added_keys:
+            # Post-2026-11-12 panel refills/rebalance additions (2026-12-02 and 2026-12-05);
+            # the original pre-refill slots are counted below to keep the 200-member
             # pre-refill adopted panel intact.
             return False
         if ld.is_active(r):
@@ -143,6 +148,11 @@ def reproduce(work: Path) -> dict:
         if ret.startswith("parent_gene_dropped_ectodomain_below_30aa:"):
             gene = ret.split(":", 1)[1].split(" ", 1)[0]
             assert gene in excl, f"{r['candidate_id']}: unexpected parent-gene retirement ({gene})"
+            return True
+        if (
+            ret == "dropped_from_panel:ortholog_6class_rebalance_2026-12-05"
+            and r["candidate_id"] in rebal_dropped_ids
+        ):
             return True
         return False
 
@@ -157,7 +167,14 @@ def reproduce(work: Path) -> dict:
         key = row["key"]
         assert (
             key in active
-            and ld.is_active(active[key])
+            and (
+                ld.is_active(active[key])
+                or (
+                    active[key].get(ld.RETIRED_COLUMN)
+                    == "dropped_from_panel:ortholog_6class_rebalance_2026-12-05"
+                    and active[key]["candidate_id"] in rebal_dropped_ids
+                )
+            )
             and active[key]["candidate_id"] == row["design_id"]
         ), key
         e = restarted(prev_cds[key], row)  # every row is checked, applied or held

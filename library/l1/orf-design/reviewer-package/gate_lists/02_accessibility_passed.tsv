@@ -872,7 +872,7 @@ FPR1	P21462	pass	high	T2
 FPR2	P25090	pass	high	T2	
 FPR3	P25089	pass	high	T3	
 FREM2	Q5SZK8	pass	moderate		
-FRMD3	A2A2Y4	pass	moderate	T1	
+FRMD3	A2A2Y4	pass	moderate	T1	yes
 FSHR	P23945	pass	high	T2	
 FST	P19883	pass	moderate		
 FSTL1	Q12841	pass	moderate		
@@ -1490,7 +1490,7 @@ LIPC	P11150	pass	moderate
 LIPG	Q9Y5X9	pass	moderate		
 LMBR1L	Q6UX01	pass	moderate	T2	
 LMBRD2	Q68DH5	pass	moderate	T2	
-LMLN	Q96KR4	pass	moderate	T1	
+LMLN	Q96KR4	pass	moderate	T1	yes
 LMTK3	Q96Q04	pass	moderate		
 LNPEP	Q9UIQ6	pass	moderate		
 LOXL2	Q9Y4K0	pass	moderate		

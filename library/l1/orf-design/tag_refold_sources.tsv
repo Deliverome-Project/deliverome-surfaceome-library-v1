@@ -7060,3 +7060,121 @@ fd76c7a4ff4ee16a76ee4cc126dde877bf50fb5ac4744938e277472cdc95cbe3	internal	l1-p22
 fc9efcf9fd5386a50ad87912f8e0c248ade244b73fbb66986e5a70ad3e7b946c	internal	l1-p2281@397	l1-p2281	TRPV6	1	homomer veto shift from [407, 588] (d=9.9A)						2026-12-02-homomer-upgrade
 f64631b517e8143f31d2d0df288dee202e58399debf9083fa6ce9c2c92b5e4fe	cterm	l1-p2281:snorkel	l1-p2281	TRPV6	1	Clause 3 homomer-constrained backup (all pre-upgrade loops <=5A; best_run=7aa, best_s_abs=0.740)						2026-12-02-homomer-upgrade
 5606275ade62dec289ddf7628b56312bb9dced4071de914726e864c83abd7744	internal	l1-p2321@210	l1-p2321	VANGL2	1	homomer veto shift from [208] (d=6.0A)						2026-12-02-homomer-upgrade
+5b49fb483246e7831569956067183012e18becbe4363ced44aec11230af9aa87	internal	l1-p1552@305	l1-p1552	P2RX5	1	loop @305						2026-12-05-pre-freeze-i4-wave1
+5daffb9e148367d5fb9499c1f28aa85a865d9dfe9a270b4befa1b16913499e82	internal	l1-p1552@157	l1-p1552	P2RX5	1	loop @157						2026-12-05-pre-freeze-i4-wave1
+426534523623621741f2acb948d47613bec312ce82bd5b6a7b7d3bf582050366	cterm	l1-p1552:snorkel	l1-p1552	P2RX5	1	snorkel @422						2026-12-05-pre-freeze-i4-wave1
+e91cdbed91bb1e9afe7cee66bc3e37be18f16456d5b7caf728ce9cd0da8d4036	internal	l1-p1321@395	l1-p1321	NRG2	1	loop @395						2026-12-05-pre-freeze-i4-wave1
+8546262c14e2d1c35f2b6558fee06054c6d51d2e48c0a9570a6b11852aa6ed61	internal	l1-p3238@137	l1-p3238	EFNA1	1	loop @137						2026-12-05-pre-freeze-i4-wave1
+ad5cc8649a239b190d9319d7f026894dfcc1c54c491e4384162a5a2529023b38	internal	l1-p3238@144	l1-p3238	EFNA1	1	loop @144						2026-12-05-pre-freeze-i4-wave1
+b38abbdd644f678d430fc84c3fb79f63bd3365072a5d5fe18450a6a5026e5c67	internal	l1-p3277@61	l1-p3277	SLC22A9	1	loop @61						2026-12-05-pre-freeze-i4-wave1
+eba82bdb61625ce2581ceab59e5465693430992ddc3b56d0f7d82e67fdd79b8f	internal	l1-p3277@110	l1-p3277	SLC22A9	1	loop @110						2026-12-05-pre-freeze-i4-wave1
+6b12f7a06237af2dc32930b7f155958c5cf6a85ad998379d41af705130ad032d	cterm	l1-p3277:snorkel	l1-p3277	SLC22A9	1	snorkel @552						2026-12-05-pre-freeze-i4-wave1
+c8988383204108f29c2a6dee5ca93e4be9367ee4fc0fe89ff511ed61a532c2c7	internal	l1-p3274@221	l1-p3274	SLC1A6	1	loop @221						2026-12-05-pre-freeze-i4-wave1
+8e40b0998eb6e54f71b5151a6e864fff84d597ed355e335a5841f8e30cb3503d	internal	l1-p3274@252	l1-p3274	SLC1A6	1	loop @252						2026-12-05-pre-freeze-i4-wave1
+7f4774befdddc3b87d194b82458a3e08a30a608a68f1e6939754758cbdd5db5a	cterm	l1-p3274:snorkel	l1-p3274	SLC1A6	1	snorkel @312						2026-12-05-pre-freeze-i4-wave1
+e6efc6ab8e46f5aae93dceb2006835f9b66b841e78600fdc962700f0287b3897	internal	l1-p0010@758	l1-p0010	ABCC4	1	loop @758						2026-12-05-pre-freeze-i4-wave1
+819db4ed0fb1d03817ae342538dd8ee5ffedfe6a269385d96176365651133072	internal	l1-p0010@132	l1-p0010	ABCC4	1	loop @132						2026-12-05-pre-freeze-i4-wave1
+e8d1cb86b1377f7d3b5dd98fc78c0672bb5a6c8a28bf15b778a714631294f1fb	internal	l1-p1836@388	l1-p1836	SLC12A6	1	loop @388						2026-12-05-pre-freeze-i4-wave1
+f7282e5b551e59c8c4e3f012ccc47b5c66c50b5115d8c21ea1dcd3cab451ef56	cterm	l1-p1836:snorkel	l1-p1836	SLC12A6	1	snorkel @1150						2026-12-05-pre-freeze-i4-wave1
+d18b099d5da0722cc392077fd413c8c254bae4fe56da84243e5ff2e0e8418bc7	internal	l1-p3347@122	l1-p3347	ATP1A1	1	loop @122 (primary)						2026-12-05-pre-freeze-i4-wave2
+9142544b4a0ec1806c45aa9f782d5a06f9224d566a6ebda8a0429daeb9b78993	internal	l1-p3347@976	l1-p3347	ATP1A1	1	loop @976 (secondary)						2026-12-05-pre-freeze-i4-wave2
+f39363c95b2edcce6bf69836129a983cc9556d0fea22c15ae25beae47b1e899b	cterm	l1-p3347:snorkel	l1-p3347	ATP1A1	1	snorkel @1023						2026-12-05-pre-freeze-i4-wave2
+181d6b97aef5265219b8fe62f3b8d70c3f458578e274a88ca1c78f77279e09ac	internal	l1-p3348@180	l1-p3348	GJA4	1	loop @180 (primary)						2026-12-05-pre-freeze-i4-wave2
+312b3ef5edcab6a097a2a314850b4dfa6e15a95d2342bf754f83ac33ac5732f1	internal	l1-p3348@43	l1-p3348	GJA4	1	loop @43 (secondary)						2026-12-05-pre-freeze-i4-wave2
+f9b3d63975f0d7c8b211d99ce83f3568a6d2b49884af317ffbf0bddad4f714f3	cterm	l1-p3348:snorkel	l1-p3348	GJA4	1	snorkel @333						2026-12-05-pre-freeze-i4-wave2
+da56f04bf6dc8e4365e52f86c3bd1f7028254e0dbc2cb0b85d4700d21f80597b	internal	l1-p3350@154	l1-p3350	CLDN14	1	loop @154 (primary)						2026-12-05-pre-freeze-i4-wave2
+3f6626779d0eddd221f20139530779a28029637a961d37f562267750488124a5	internal	l1-p3350@70	l1-p3350	CLDN14	1	loop @70 (secondary)						2026-12-05-pre-freeze-i4-wave2
+a67be533587fc0927234f73903edd8703093187b17455ac9d8c8bee897fbcdab	internal	l1-p3350@41	l1-p3350	CLDN14	1	loop @41 (tertiary)						2026-12-05-pre-freeze-i4-wave2
+f0a5615803b5d0e8a356e0e0c911f44ad523172c353cec590b4b57e7ae61cc64	internal	l1-p3351@53	l1-p3351	SLC17A2	1	loop @53 (primary)						2026-12-05-pre-freeze-i4-wave2
+98bff1bb1b6f3adacd4d674f6eb6667e7fe7495ffd60c73dfe7584ff22598bc4	internal	l1-p3351@78	l1-p3351	SLC17A2	1	loop @78 (backup)						2026-12-05-pre-freeze-i4-wave2
+83a36cfd698e50db8890dac2b3fcb471bc2e0c2f428c4fb141629e48cea5b933	internal	l1-p3353@211	l1-p3353	PAQR5	1	loop @211 (primary)						2026-12-05-pre-freeze-i4-wave2
+dcfc8a87f06371a79ae95beb797c1bfc6a1f9f26d66658037165d17287b6daa7	internal	l1-p3353@287	l1-p3353	PAQR5	1	loop @287 (s8e1_rescue)						2026-12-05-pre-freeze-i4-wave2
+c13dd4cd0e31d5dc2412d11c8c2a0354cc66e2444d53231f598163468ede21ab	cterm	l1-p3353:snorkel	l1-p3353	PAQR5	1	snorkel @330						2026-12-05-pre-freeze-i4-wave2
+1683ef2f8dee2650f256bdb3ac6b3a4da27505b5f196bbdfc8f1edb412b30bb9	internal	l1-p3354@824	l1-p3354	ADCY8	1	loop @824 (primary)						2026-12-05-pre-freeze-i4-wave2
+8784b2b4b1fc19717efd8d95469029c701f8b9eb1960573e95ddbe41991169f8	internal	l1-p3354@890	l1-p3354	ADCY8	1	loop @890 (secondary)						2026-12-05-pre-freeze-i4-wave2
+74149f39d7e884638c7a3633383acad52ae3ae0b485f95efe612afbfc47240f6	internal	l1-p3355@758	l1-p3355	ABCC4	1	loop @758 (primary)						2026-12-05-pre-freeze-i4-wave2
+8dca5e8e7ff55f722b012ab4eeaa871af053a4cd545b670df2e61ba80a3f5f99	internal	l1-p3355@132	l1-p3355	ABCC4	1	loop @132 (secondary)						2026-12-05-pre-freeze-i4-wave2
+9b740e13c08f35b2e401acd6ac86b9dd9a4d2fd9c5ba2bd3a592869d0ef64586	cterm	l1-p3355:snorkel	l1-p3355	ABCC4	1	snorkel @1325						2026-12-05-pre-freeze-i4-wave2
+062d370e3674794a35d2083bbf933336a48e99bcd2df35f6bd42255e9abf7d18	internal	l1-p3356@444	l1-p3356	GDPD2	1	loop @444 (primary)						2026-12-05-pre-freeze-i4-wave2
+d13b2d9c1fdc989a7eed3905af985f01efa1474066bb1489b54e0a0bcd3a229a	internal	l1-p3356@351	l1-p3356	GDPD2	1	loop @351 (backup)						2026-12-05-pre-freeze-i4-wave2
+6b92d1ac17512d7124c32c4eb6ef763d36042536b6be8849bc2b0de3051529c3	internal	l1-p3357@221	l1-p3357	DCST1	1	loop @221 (primary)						2026-12-05-pre-freeze-i4-wave2
+024eb8065ca8775295ef907de9bc78c68e69da887a0e102fa20f2454bd2bf0af	internal	l1-p3357@344	l1-p3357	DCST1	1	loop @344 (backup)						2026-12-05-pre-freeze-i4-wave2
+5b491a9d3ec1a287adf4cf6d87427244d8a60a0ef7fca100781b8b67f324e51d	internal	l1-p3358@293	l1-p3358	BEST4	1	loop @293 (primary)						2026-12-05-pre-freeze-i4-wave2
+c3823e783867b70cea07485d24fb156057e4654fae9a111db886914dbef0ac4d	cterm	l1-p3349	l1-p3349	SLC38A12	1	cterm @496 (C-out 11-TM)						2026-12-05-pre-freeze-i4-wave2
+6c7c8805fb9ea69dfc7764875b4f8c48d822b4be4bce0e7ea6870630d9ad28db	multipass	l1-p3352:igk_tag	l1-p3352	AVPR1B	1	multipass igk_tag mature (DM+CASSETTE+native[1:])						2026-12-05-pre-freeze-i4-wave2
+1b50a82fffee6c7cff72acaca96989ded6ef31422772df12977df88d53636081	internal	l1-p3238@148	l1-p3238	EFNA1	1	loop @148 (stalk D148|P149, pLDDT_w5=57.1, RSA_w5=0.59, prot14=163, 12 aa upstream of GPI S160)						2026-12-05-pre-freeze-i4-wave2
+07d7bf6f1b53a0b519d2f5559a20f95aa640e18638d2db96936ba115e3dcaef8	internal	l1-p3238@57	l1-p3238	EFNA1	1	loop @57 (exposed domain loop H57|S58, RSA=0.81, RSA_w5=0.57, prot14=131, clear of C51-C92/C80/EphA2 GH-loop)						2026-12-05-pre-freeze-i4-wave2
+7a835961506e5ba515624a9d619f020fcfbf9adc05e00c253a31611615438f34	internal	l1-p3238@34	l1-p3238	EFNA1	1	loop @34 (exposed A-B turn N34|E35, pLDDT=79.3, RSA=0.60, prot14=183, 6 aa clear of N26-S28 sequon)						2026-12-05-pre-freeze-i4-wave2
+fed429bc927237d710c6237e385e193438db3b25a6bda84775e34a4e02a5fddf	internal	l1-p0013-r3-621	l1-p0013	ABCG2	1	r3 Bucket 1A: ABCG2 @599->@621 outside C592-C608 disulfide span						2026-12-06-pre-freeze-i5-r3
+930d4befee8f13714ab1a006777ed9c2644f97f938bb838e2a2d9e560de95dbe	internal	l1-p0014-r3-588	l1-p0014	ABCG4	1	r3 Bucket 1A: ABCG4 @593->@588 outside C592-C597 disulfide						2026-12-06-pre-freeze-i5-r3
+4f7f8bca8d8de6e11b70a936966a0a03712f353e3214d97b1e56b8d9aa8f052d	internal	l1-p0307-r3-154	l1-p0307	CD53	1	r3 Bucket 1A: CD53 @162->@154 away from C161 disulfide						2026-12-06-pre-freeze-i5-r3
+8ab24ebe89855f823870a25ae428353153fdff34bde049804d61e22828ad8f4b	internal	l1-p0349-r3-351	l1-p0349	CDH5	1	r3 Bucket 1A: CDH5 @586->@351 EC3 away from EC5 C582 disulfide						2026-12-06-pre-freeze-i5-r3
+9a8daed834054e66e82eeea5d019937b037ef905366f7225493c340adfeb9ec9	internal	l1-p0704-r3-184	l1-p0704	GJA10	1	r3 Bucket 1A: GJA10-a5 @188->@184 away from C189						2026-12-06-pre-freeze-i5-r3
+b1172920d60f9bd69c6f9bbb6efe5171be4e48ce75c33bf8d09caca8e426afe7	internal	l1-p0704-r3-47	l1-p0704	GJA10	1	r3 Bucket 1A: GJA10-a6 @53->@47 away from C54						2026-12-06-pre-freeze-i5-r3
+06b09444c91e4419692aaff53d04a1a64fc7070ef8c5cc08a186aa70c8cd5484	internal	l1-p0705-r3-46	l1-p0705	GJA3	1	r3 Bucket 1A: GJA3-a5 @57->@46 upstream of E1 cysteines						2026-12-06-pre-freeze-i5-r3
+75879381a900679668e56318feb1b9e5d4deee9d71c041fc0d7841976a4b2c8f	internal	l1-p0709-r3-46	l1-p0709	GJA9	1	r3 Bucket 1A: GJA9-a6 @189->@46 upstream of E1 cysteines						2026-12-06-pre-freeze-i5-r3
+883d83823c3ae1908b8e0ecd3b12a34de447a680bf8003cb7a8ec0da80b5b32e	internal	l1-p0714-r3-162	l1-p0714	GJB6	1	r3 Bucket 1A: GJB6-a6 @177->@162 away from C169/C180						2026-12-06-pre-freeze-i5-r3
+d576a3ce4f2d3d67005b5154e4d743e8a1f5129e3a3d8f41dc5b908b55ef6de2	internal	l1-p0717-r3-163	l1-p0717	GJC3	1	r3 Bucket 1A: GJC3-a4 @171->@163 away from C169/C174						2026-12-06-pre-freeze-i5-r3
+0c1d47fa147559a4de11b7abce6d32dfcd6aff33d6dead810798a731ca5b46fc	internal	l1-p0717-r3-45	l1-p0717	GJC3	1	r3 Bucket 1A: GJC3-a6 @52->@45 away from C53						2026-12-06-pre-freeze-i5-r3
+c0691e9d7b2c43067c17eca598133d4e2980708b9fa80960d80921ba4623dd6b	internal	l1-p3251-r3-212	l1-p3251	KCNN1	1	r3 Bucket 1A: KCNN1-a5 @216->@212 upstream of TYA motif						2026-12-06-pre-freeze-i5-r3
+57c5788d548099662e222c5023efecfffe254d3cf94b9479efa46f1475ed7e4e	internal	l1-p1255-r3-169	l1-p1255	MS4A4A	1	r3 Bucket 1A: MS4A4A-a2 @164->@169 centered between C165-C174						2026-12-06-pre-freeze-i5-r3
+ee6ae935c7fe3e3316b2e052233f4825cad368317bbb98b226108303d9921d2f	internal	l1-p1551-r3-251	l1-p1551	P2RX3	1	r3 Bucket 1A: P2RX3-a4 @208->@251 primary outside C203-C213						2026-12-06-pre-freeze-i5-r3
+7f6b65cd37b961779848334a3479d37f7ea75181f52bcdcd826c486f3404cc68	internal	l1-p1551-r3-230	l1-p1551	P2RX3	1	r3 Bucket 1A: P2RX3-a4 @208->@230 clean backup outside C247-C256						2026-12-06-pre-freeze-i5-r3
+a8964bca215454a58dd95e4ee2aecbd41fa57ebb9747c6c1d456b1d914139b91	internal	l1-p1656-r3-135	l1-p1656	PLPP4	1	r3 Bucket 1A: PLPP4-a1 @125->@135 outside C116-C128 & away from H146						2026-12-06-pre-freeze-i5-r3
+4441b48d879375d573f1a71fbfb0778d8c8ca43f78df095969bf4642387b0d03	internal	l1-p1659-r3-195	l1-p1659	PLPPR3	1	r3 Bucket 1A: PLPPR3-a4 @176->@195 away from C177/C188						2026-12-06-pre-freeze-i5-r3
+656818b6f0f6935550cee55af10a98306e1d0ac8a1b9bcefab0432ae2f974cd8	internal	l1-p1693-r3-870	l1-p1693	PTCH1	1	r3 Bucket 1A: PTCH1-a4 @962->@870 clear of SHH Ca2+ interface						2026-12-06-pre-freeze-i5-r3
+55047a49ee0e7a3b8f31e636e83e404a089cddd0a2a30cbb7263299c0bb69e3c	internal	l1-p3100-r3-856	l1-p3100	PTCH1	1	r3 Bucket 1A: mouse:PTCH1-a4 @948->@856 clear of SHH contacts						2026-12-06-pre-freeze-i5-r3
+92ea97f5b5b71fe36417c0175c58c2beb917695bc59401759a0394f86e86dad7	internal	l1-p3268-r3-76	l1-p3268	SERINC1	1	r3 Bucket 1A: SERINC1-a4 @79->@76 outside 0-2aa C81 disulfide zone						2026-12-06-pre-freeze-i5-r3
+42cf1b746e4e0f29c7467a501f0cab4def8a8e9c0b919ecdc55bec5391cf6f57	internal	l1-p1836-r3-307	l1-p1836	SLC12A6	1	r3 Bucket 1A: SLC12A6-a5 @388->@307 EL2 clear of C390 disulfide						2026-12-06-pre-freeze-i5-r3
+9e59456829d87e2e26ff9597c73df4ae8d830d0a80c23989095fe42c5b91ce91	internal	l1-p1836-r3-469	l1-p1836	SLC12A6	1	r3 Bucket 1A: SLC12A6-a5 @388->@469 top v8 backup clear of C390						2026-12-06-pre-freeze-i5-r3
+45c3593840d1ef503f2ab612f92291b1ef06f537b7871965118bb3bdae0ded71	internal	l1-p1853-r3-259	l1-p1853	SLC16A3	1	r3 Bucket 1A: SLC16A3-a5 @382->@259 away from functional H382						2026-12-06-pre-freeze-i5-r3
+dd815b78e29b01fa39bcf6e768abac76cdfc455aef0411958c49cb46db583af4	internal	l1-p1971-r3-797	l1-p1971	SLC4A10	1	r3 Bucket 1A: SLC4A10-a7 @717->@797 EL4 clear of EL3 C715 disulfide						2026-12-06-pre-freeze-i5-r3
+de8fadb33dcee902411e28420765695a9cd96322ff087a5ec42645d8cfc793e4	internal	l1-p2010-r3-206	l1-p2010	SLC6A8	1	r3 Bucket 1A: SLC6A8-a2 @190->@206 clear of N192 glycan & C172-C181						2026-12-06-pre-freeze-i5-r3
+20f78427d33c3ae95cf54f48675cffc678a9e11e72efa8b79f6713924c702e68	internal	l1-p2043-r3-202	l1-p2043	SLCO4A1	1	r3 Bucket 1A: SLCO4A1-a4 @216->@202 clear of C208/C216 disulfide						2026-12-06-pre-freeze-i5-r3
+e26d5f730ec8ef507692db4690a5b484f0556b8813bc1d2b0780831f5398d87c	internal	l1-p2272-r3-608	l1-p2272	TRPC7	1	r3 Bucket 1A: TRPC7-a5 @421->@608 extracellular S5-pore turret						2026-12-06-pre-freeze-i5-r3
+c13be5171b9ee6986ae4826c9101dd2e7952ae022637f1ded7971a1dc81c75cb	internal	l1-p2276-r3-923	l1-p2276	TRPM8	1	r3 Bucket 1A: TRPM8-a4 @931->@923 clear of C929 disulfide						2026-12-06-pre-freeze-i5-r3
+fb6697019e6d316ea3c4f6d34d0f5f46336155cffd9a68523cd7222f08eafc2e	internal	l1-p2290-r3-215	l1-p2290	TSPAN16	1	r3 Bucket 1A: TSPAN16-a5 @188->@215 post-Cys LEL linker						2026-12-06-pre-freeze-i5-r3
+ed78c077f3d7d123262391cc07f9cfbbc6cb03afb808bd13f9d1bc23c2e50c82	internal	l1-p3051-r3-138	l1-p3051	SLC34A2	1	r3 Bucket 5: mouse:SLC34A2 @135->@138 extracellular by both v1 & v2						2026-12-06-pre-freeze-i5-r3
+32047ec61cd1b53d97e5024acc926bda5be2b67c69e5665f780dbcb46cb53f5a	internal	l1-p0043-r3-646	l1-p0043	ADAM8	1	r3 Bucket 2: ADAM8 juxtamembrane stalk @646 (past prodomain & MP cleavage)						2026-12-06-pre-freeze-i5-r3
+2bbb07b1578f91e9f182867837f6709338bcf6a3e241d730e55a84b05c4dd5c2	nterm	l1-p0043-r3-200	l1-p0043	ADAM8	1	r3 Bucket 2: ADAM8 post-prodomain @200 alternative						2026-12-06-pre-freeze-i5-r3
+6bc388df4611591304e4c3301e87aa613a1e7f6b9d19aae7b8f34e58cf3da39e	internal	l1-p0044-r3-684	l1-p0044	ADAM9	1	r3 Bucket 2: ADAM9 juxtamembrane stalk @684 (12aa past C672, 14aa before TM)						2026-12-06-pre-freeze-i5-r3
+3269f7f153debda8f4598ff00b28fbda4a5820b0fcb6acb5f3eae6fe55570abf	nterm	l1-p0044-r3-206	l1-p0044	ADAM9	1	r3 Bucket 2: ADAM9 immediately after furin R205|A206						2026-12-06-pre-freeze-i5-r3
+c73901f29696493dfa974831ca0afd58321038d6240b523008a31920bd87627a	nterm	l1-p0344-r3-62	l1-p0344	CDH22	1	r3 Bucket 2: CDH22 after furin RVKR @62						2026-12-06-pre-freeze-i5-r3
+4189a3adfc9cff6b0c21ea9df3676105e7e97ed60ff3e3fa9b8bd949c9e7cae3	nterm	l1-p0346-r3-54	l1-p0346	CDH26	1	r3 Bucket 2: CDH26 after furin RSKR @54						2026-12-06-pre-freeze-i5-r3
+3ede181dff1900a4e38f5014a45c198fedd25433ea4faa252566405321589166	nterm	l1-p0891-r3-27	l1-p0891	IFNAR1	1	r3 Bucket 2: IFNAR1 @23->@27 past SP 1-27 cleavage						2026-12-06-pre-freeze-i5-r3
+88b9c525337c247d03c9b43f908bd80d6138a8c4e65464c85ea3807a3a35b4d0	nterm	l1-p1259-r3-296	l1-p1259	MSLN	1	r3 Bucket 2: MSLN ref @42->@296 immediately after furin R295 into mature GPI-MSLN						2026-12-06-pre-freeze-i5-r3
+8797713be8cc394ccd0cf79d11a2a31103c9cd046eb829af33dd85066611a309	nterm	l1-p2468-r3-296	l1-p2468	MSLN	1	r3 Bucket 2: MSLN iso @42->@296 immediately after furin R295 into mature GPI-MSLN						2026-12-06-pre-freeze-i5-r3
+b217d7bce16071b598af12d6df05e31598aa1629a40da500e8170fc68ab9d44c	nterm	l1-p1952-r3-232	l1-p1952	SLC39A6	1	r3 Bucket 2: SLC39A6 @42->@232 downstream of PEST cleavage 210-223						2026-12-06-pre-freeze-i5-r3
+d0b8f89f3609d372f23bdeb238838c3c4742bd1c2b3624cd6efac9d2e8e7db64	nterm	l1-p2058-r3-112	l1-p2058	SORCS1	1	r3 Bucket 2: SORCS1 @49->@112 downstream of furin RRRR 107-110						2026-12-06-pre-freeze-i5-r3
+809dcff8b146d8d5e137334ad754355f441f420020abc30cd692f1e37ff48a69	nterm	l1-p2059-r3-120	l1-p2059	SORCS2	1	r3 Bucket 2: SORCS2 @68->@120 downstream of propeptide furin sites 66-119						2026-12-06-pre-freeze-i5-r3
+69731b24890542490e9ed18f0355fdf010c1e901d65e9cc1efa30ca2415720f2	nterm	l1-p1310-r3-23	l1-p1310	NPR2	1	r3 Bucket 5: NPR2 @20->@23 past UniProt SP 1-22						2026-12-06-pre-freeze-i5-r3
+2ddf58ef20fe9a8ffc1f657dd9cbc28e4b7ea9d186320519cf186e3c6b2f64a5	nterm	l1-p1156-r3-igktrim27	l1-p1156	LRTM1	1	r3 Bucket 2: LRTM1 Igk-swap trimming SP 1-27 before D28						2026-12-06-pre-freeze-i5-r3
+896f19b5edba3ee7b645be5e664baac602c9dc852c696592ba3f4a4295531e8c	nterm	l1-p1156-r3-igktrim18	l1-p1156	LRTM1	1	r3 Bucket 2: LRTM1 Igk-swap alt trimming 1-18 keeping LRRNT Cys cap						2026-12-06-pre-freeze-i5-r3
+081792b9911ef6564152640ae946acbd2ae0182ded6bf6cdf74b35956c5010a5	type3	l1-p1682-r3-igktrim20	l1-p1682	PRRG1	1	r3 Bucket 2: PRRG1 Igk-tag-mature(21-218) past Gla propeptide 1-20						2026-12-06-pre-freeze-i5-r3
+1cf3b3aac328bf420f5b782585c6409010537647a8959a455a82c2a2f81b1e58	type3	l1-p1684-r3-igktrim19	l1-p1684	PRRG3	1	r3 Bucket 2: PRRG3 Igk-tag-mature(20-231) past Gla propeptide 1-19						2026-12-06-pre-freeze-i5-r3
+c59d5485efd7a0d26801ebb74f37df86a34e0eec8272a81ed81946c7de20ab95	nterm	l1-p0218-r3-igktrim64	l1-p0218	CACNA2D4	1	r3 Bucket 5: CACNA2D4 Igk-swap trimming full SP 1-64 before Q65						2026-12-06-pre-freeze-i5-r3
+dbae2821d514d3e931a44393b254fcfcac94fb6909a2a34577ef3dfb1ffaf814	nterm	l1-p0344-r3-igktrim62	l1-p0344	CDH22	1	r3 Bucket 2: CDH22 Igk-swap trimming SP+propeptide 1-62 before G63						2026-12-06-pre-freeze-i5-r3
+56ab222bc35307ad6c160cb090a77b823cea1f8f9b4ddfafeaa0c57cc8c652ee	nterm	l1-p0346-r3-igktrim54	l1-p0346	CDH26	1	r3 Bucket 2: CDH26 Igk-swap trimming SP+propeptide 1-54 before R55						2026-12-06-pre-freeze-i5-r3
+685587c9ca0064439c77ccf6e9d22f005c5ce02865f7cf6be11e1e83a5c997fb	nterm	l1-p2058-r3-igktrim110	l1-p2058	SORCS1	1	r3 Bucket 2: SORCS1 Igk-swap trimming SP+propeptide 1-110 before S111						2026-12-06-pre-freeze-i5-r3
+886d245fd0c1ce8101e9a81278349e6d1a5d54fd0d63d7e24686aa1cb6093b6f	cterm	l1-p0465-r3-80	l1-p0465	COL25A1	1	r3 Bucket 3: COL25A1 retained stalk @80 (26aa past TM54, 32aa before furin 112)						2026-12-06-pre-freeze-i5-r3
+31e16c573255c92bf5caf0700ed2e03a942ab8c14a5b279d41c968853b13552b	cterm	l1-p0539-r3-108	l1-p0539	EDA	1	r3 Bucket 3: EDA ref retained stalk @108 (49aa past TM59, 45aa before furin RVRR 153)						2026-12-06-pre-freeze-i5-r3
+2dcfc3d091147cc19b50852f123a862bc6d153dcdded19edb4d6e2da8e02c295	cterm	l1-p2435-r3-108	l1-p2435	EDA	1	r3 Bucket 3: EDA iso retained stalk @108 (49aa past TM59, 45aa before furin RVRR 153)						2026-12-06-pre-freeze-i5-r3
+6d8a100949c49ce989f2cf9268279ad944ec42a49e750763f8d287a65da21529	cterm	l1-p2986-r3-106	l1-p2986	EDA	1	r3 Bucket 3: cyno:EDA retained stalk @106 (46aa past TM60, 45aa before furin RVRR 151)						2026-12-06-pre-freeze-i5-r3
+242469cdaa60cd621a51bc45415b29427296b55e37859e06fff25266ab5ff039	cterm	l1-p3294-r3-68	l1-p3294	TNFSF12	1	r3 Bucket 3: TNFSF12 iso retained stalk @68 (26aa past TM42, 22aa before furin RPRR 90)						2026-12-06-pre-freeze-i5-r3
+977705dc983281fe7edf40f58ee5cc936e134aafa4aadb6384154ac185986217	internal	l1-p3279-r3-64	l1-p3279	SLC2A11	1	r3 Bucket 4: SLC2A11 iso reroute C-term->EC1 @64 (10aa past N54, 10aa before TM2)						2026-12-06-pre-freeze-i5-r3
+b6dc06549333a5f3af04a9877c1b11620a3f5cfbba7c6172e63562a8592a9cd8	internal	l1-p2079-r3-202	l1-p2079	STEAP1B	1	r3 Bucket 4: STEAP1B reroute C-term->EC2 @202 (mid 31-aa EC2 loop, 0 Cys/sequons)						2026-12-06-pre-freeze-i5-r3
+7c3255c61c93acb2f2ef10e7e6f22b242d98245f9164fc5ec0a2c9e96ef9dc16	internal	l1-p2079-r3-104	l1-p2079	STEAP1B	1	r3 Bucket 4: STEAP1B reroute C-term->EC1 @104 backup (mid 25-aa EC1 loop)						2026-12-06-pre-freeze-i5-r3
+ea09b238c392901eca9fd0b9ee28bb6ac9d1e2619a2abb908524b1f1152c2a35	internal	l1-p3359-r3-84	l1-p3359	SERINC2	1	Replacement isoform SERINC2:Q96SA4-2 EC1 @84 (homologous to ref @80)						2026-12-06-pre-freeze-i5-r3-b2
+354bf98a601c38e0f576457f30e44c161124103598cfe91bb7f657900dc5393d	internal	l1-p3359-r3-314	l1-p3359	SERINC2	1	Replacement isoform SERINC2:Q96SA4-2 EC4 @314 (homologous to ref @310)						2026-12-06-pre-freeze-i5-r3-b2
+88ac640a200e1ed82c47974d746fd3053588ac0dc5514814549eca3cd18d0dfb	nterm	l1-p3360-r3-21	l1-p3360	GFRA4	1	Replacement isoform GFRA4:Q9GZZ7 N after SP @21 (matches ref @21)						2026-12-06-pre-freeze-i5-r3-b2
+89e62843e96dcc6679badf056e4793e94e79b9bf39baa43df272d112718dd706	nterm	l1-p3361-r3-46	l1-p3361	CRB3	1	Replacement isoform CRB3:Q9BUF7-2 N after SP @46 (matches ref @46)						2026-12-06-pre-freeze-i5-r3-b2
+5de0853992d1e3ac427dc85d4c78a26a848c603ce8e57b636e7e70332a5a535b	nterm	l1-p3361-r3-27	l1-p3361	CRB3	1	Replacement isoform CRB3:Q9BUF7-2 N after SP @27 (immediate post-SP)						2026-12-06-pre-freeze-i5-r3-b2
+8751f23aacbb5e7c88c433d027323657d611fb252cd230555a49456383ae6240	internal	l1-p1994-r3-70	l1-p1994	SLC61A1	1	r3 Bucket 4 rescue: SLC61A1 EC1 @70 (consensus v1 & v2 EC1 65-76)						2026-12-06-pre-freeze-i5-r3-b2
+1ae9474297dcc5d51f506b46b154718fe32da3c6ccee686283af858a5b833a8a	cterm	l1-p1994-r3-snorkel	l1-p1994	SLC61A1	1	r3 Bucket 4 rescue: SLC61A1 C-terminal snorkel (N-in/C-in)						2026-12-06-pre-freeze-i5-r3-b2
+34c12eecd134f74d525579a7e0e5ede1fd779a12b243d56db1ae7dc40175485c	internal	l1-p2270-r3-460	l1-p2270	TRPC5	1	r3 Pass 2 bonus: TRPC5 @548->@460 published DogTag ECL2 site (460|461)						2026-12-06-pre-freeze-i5-r3-b2
+01c4d4e9b998abae162497e5abc8e8b7c1d81ebc60ecc3de168eb2068bf7799f	internal	l1-p1799-r3-290	l1-p1799	SERINC5	1	r3 Pass 2 bonus: SERINC5 @307->@290 published HA/FLAG ECL4 site (E290|H291)						2026-12-06-pre-freeze-i5-r3-b2
+a28f78bd8a02731ade65e0b1cf2694fa7490d44fab6d4ab947ad756b599be476	internal	l1-p3249-r3-112	l1-p3249	KCNJ1	1	r3 Pass 2 bonus: KCNJ1 @115->@112 published HA-validated site (F112|H113)						2026-12-06-pre-freeze-i5-r3-b2
+9f5bfad51d7ffebb86b82ca01ad65c6c3c67a3d2fbd8c09d158cb1ea35569bdf	nterm	l1-p0916-r3-26	l1-p0916	IL13RA2	1	r3 Pass 2 bonus: IL13RA2 @23->@26 (+3 aa clearing dual SP cleavage call)						2026-12-06-pre-freeze-i5-r3-b2
+bd00ff04d4a093a25f9f0ee02befaa0920b338cc130e1295e62cd5a9ab00bfc0	nterm	l1-p1703-r3-26	l1-p1703	PTGFRN	1	r3 Pass 2 bonus: PTGFRN @23->@26 (+3 aa clearing dual SP cleavage call)						2026-12-06-pre-freeze-i5-r3-b2
+b566790e63b61046875d0f30bed7500d219f0e184722f8b27099818e3f92eab5	internal	l1-p1922-r3-311	l1-p1922	SLC2A5	1	r3 Pass 2 bonus: SLC2A5 @301->@311 functional-site clearance						2026-12-06-pre-freeze-i5-r3-b2
+f15e1a1505cb496d01d0e762c3b35592e29de60c4d57107ce642bae94343136a	internal	l1-p0512-r3-869	l1-p0512	DISP1	1	r3 Pass 2 bonus: DISP1 @283->@869 functional-site clearance						2026-12-06-pre-freeze-i5-r3-b2

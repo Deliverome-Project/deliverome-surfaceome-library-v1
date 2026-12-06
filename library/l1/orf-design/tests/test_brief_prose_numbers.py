@@ -15,6 +15,7 @@ prose numbers against tables"); implemented by the Claude Code session l1-review
 from __future__ import annotations
 
 import json
+from collections.abc import Callable
 from pathlib import Path
 
 import pytest
@@ -23,28 +24,45 @@ RP = Path(__file__).resolve().parents[1] / "reviewer-package"
 BRIEF = (RP / "BRIEF.md").read_text()
 NUMBERS = json.loads((RP / "brief_numbers.json").read_text())
 
-#: (fragment with {} placeholders, paths into brief_numbers.json, one per placeholder)
+
+def _ordered_extra_ug(slope: str) -> Callable[[dict], str]:
+    def _calc(n: dict) -> str:
+        delivered = n["order_plan"]["weighting"][slope]["extra_ug_assumed_total"]
+        yield_frac = n["order_plan"]["assumed_ug"] / n["order_plan"]["ordered_ug"]
+        return f"{delivered / yield_frac:.1f}"
+
+    return _calc
+
+
+#: (fragment with {} placeholders, paths/callables into brief_numbers.json, one per placeholder)
 CLAIMS = [
     # section 7 placements
     (
-        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 186 of 191 GPI CDSs) | After SP cleavage, verified by SignalP 6: native SP (`{}`) or Igκ swap (`{}`) | **{}** ({} / 1) |",
+        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 184 of {} GPI CDSs; the other 6 route to internal loops) | Between SP cleavage and fold onset ([metapredict](https://pubmed.ncbi.nlm.nih.gov/34480923/), [NetSurfP-3.0](https://pubmed.ncbi.nlm.nih.gov/35648435/), [AlphaFold pLDDT](https://pubmed.ncbi.nlm.nih.gov/34293799/)), re-verified by SignalP 6 with tag in place: native SP (`{}`) or Igκ swap (`{}`) | **{}** |",
         [
+            "gpi.l1_gpi_members",
             "rungs.n_after_sp.arm.native_site",
             "rungs.n_after_sp.arm.igk_swap",
-            "tag_paths.placement.N after SP",
             "rungs.n_after_sp.built",
         ],
     ),
     (
-        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Cassette at native C-terminus (`{}`), or moved to stalk/pre-furin site (`3`) | **{}** (218 / 2) |",
+        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus (`{}`), or moved to a passing stalk site after failing C-terminal structure refold ([`HPN`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [`KLRF1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070)) (`{}`) or upstream of a C-terminal furin cleavage ([`ITM2B`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), `COL25A1`, `EDA` ×3, `TNFSF12`) (`{}`; `{}` relocated) | **{}** |",
         [
             "rungs.cterm.built_arms_by_placement.C-terminal",
-            "tag_paths.placement.C-terminal",
+            "rungs.cterm.built_arms_by_placement.internal, stalk (refold)",
+            "rungs.cterm.built_arms_by_placement.internal, before furin site",
+            lambda n: (
+                n["rungs"]["cterm"]["built_arms_by_placement"]["internal, stalk (refold)"]
+                + n["rungs"]["cterm"]["built_arms_by_placement"]["internal, before furin site"]
+            ),
+            "rungs.cterm.members",
         ],
     ),
     (
-        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI `BST2`, or terminal fallback) | 1–3 ranked extracellular loop sites (`1,056` loop constructs) + C-terminal snorkel companions (`{}`; capped at `≤ 3` constructs/protein) | **{}** (594 / 6) |",
+        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI [`BST2`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0188), or terminal fallback) | 1–3 ranked extracellular loop sites (`{}` loop constructs) + C-terminal snorkel companions (`{}`; capped at `≤ 3` constructs/protein) | **{}** |",
         [
+            lambda n: sum(n["refold"]["by_group"]["internal"].values()),
             "rungs.snorkel.built_arms",
             "tag_paths.placement.internal",
         ],
@@ -53,33 +71,34 @@ CLAIMS = [
         # Reworded 2026-11-22: the brief now counts the decisions, not the built ones; built is
         # pinned by the tag-path table claim below (rungs.n_after_sp.built).
         "Of the {} CDSs decided here, {} keep their own signal\npeptide, {} have it replaced by "
-        "the Igκ leader, {} gets no N-terminal construct",
+        "the Igκ leader, {} get no N-terminal construct, and {} route to internal sites",
         [
             "rungs.n_after_sp.decisions",
             "rungs.n_after_sp.arm.native_site",
             "rungs.n_after_sp.arm.igk_swap",
-            "rungs.n_after_sp.arm.no_nterm_arm",
+            lambda n: n["rungs"]["n_after_sp"]["arm"].get("no_nterm_arm", 0),
+            "rungs.n_after_sp.arm.routed_internal",
         ],
     ),
     ("| N after SP | {} | {} |", ["tag_paths.placement.N after SP", "rungs.n_after_sp.built"]),
     ("and never otherwise, and {} CDSs carry it:", ["rungs.igk.members_with_igk_leader"]),
     (
-        "Across the {} human reference CDSs\nwith a native SignalP 6 call tested across candidate sites, {} have no",
+        "Among {} human references with a native SignalP 6 call, **{}** lose cleavage at *every* candidate",
         [
             "rungs.igk.rule_comparison.repredicted_members",
             "rungs.igk.native_confidence.no_candidate_preserved",
         ],
     ),
     (
-        "candidate that keeps cleavage, and {} of those",
+        "candidate — **{}** despite native `p ≥ 0.9`",
         ["rungs.igk.native_confidence.no_candidate_preserved_native_ge_0_9"],
     ),
     (
-        "keeps cleavage for {} CDSs, the most\ndisordered residue in the first 20 for {}, and the re-prediction-gated choice for {}.",
+        "preserves cleavage for **{} / 1,064** CDSs, versus `{}` at `cleavage + 1` and `{}` at the most disordered site within 20 aa",
         [
+            "rungs.igk.rule_comparison.preserved_reprediction_gated",
             "rungs.igk.rule_comparison.preserved_cleavage_plus_1",
             "rungs.igk.rule_comparison.preserved_disorder_anchored",
-            "rungs.igk.rule_comparison.preserved_reprediction_gated",
         ],
     ),
     # internal and snorkel
@@ -99,7 +118,7 @@ CLAIMS = [
         ["refold.fold_check_ok", "refold.ordered_igk_leader_inserts"],
     ),
     (
-        "The **{}** built CDSs fill\n**{}** plates",
+        "across **{}** built CDSs fill **{}** plates",
         ["order_plan.members", "order_plan.plates_per_set"],
     ),
     # swap risk
@@ -120,7 +139,8 @@ CLAIMS = [
     ("That gives {} GPI genes with {} L1 CDSs.", ["gpi.gpi_set_genes", "gpi.l1_gpi_members"]),
     # swap impurity by construct length (section 3)
     (
-        "the median is {}% of a barcode's cells in the longest\nquarter of constructs and {}% in the shortest (Spearman {} against insert length). The {}\nbarcodes above 1%",
+        "Impurity rises mildly with insert length ({}% longest quarter vs. {}% shortest; Spearman {}); "
+        "the {} barcodes > 1%",
         [
             "swap_pool.by_length.longest_quarter_specific_median_pct",
             "swap_pool.by_length.shortest_quarter_specific_median_pct",
@@ -128,7 +148,7 @@ CLAIMS = [
             "swap_pool.by_length.barcodes_over_1pct",
         ],
     ),
-    ("highest\nis {}%)", ["swap_pool.by_length.max_specific_pct"]),
+    ("(max {}%,", ["swap_pool.by_length.max_specific_pct"]),
     # proteoform audit and canonical proteins with no Ensembl transcript (section 5)
     (
         "(including {} genes where no Ensembl 115 transcript encodes the UniProt canonical\n  protein — {} same-length allele differences and {} length differences;",
@@ -220,24 +240,27 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "Diversifying the four `GGGGS` linkers, as planned, lowers\nthat to {}%",
+        "**{}%** in the planned L1 design with diversified `GGGGS` linkers",
         ["swap_pool.total_pct"],
     ),
     (
-        "| the tag cassette (wrong-protein fusions) | every pair | 4.6% | {}% (the two tags only) |",
+        "| the tag (wrong-protein fusions) | every pair | 4.6% | {}% (the two tags only) |",
         ["swap_pool.shared_tag_chimera_pct"],
     ),
     (
-        "the median is {}% of a barcode's cells and\n0.27% of the library ({}% chimeras, {}% mislabels)",
+        "{}% library-wide ({}% chimeras, {}% mislabels) and {}% median per barcode",
         [
-            "swap_pool.specific_median_per_barcode_pct",
+            lambda n: (
+                f"{n['swap_pool']['specific_chimera_pct'] + n['swap_pool']['specific_mislabel_pct']:.2f}"
+            ),
             "swap_pool.specific_chimera_pct",
             "swap_pool.specific_mislabel_pct",
+            "swap_pool.specific_median_per_barcode_pct",
         ],
     ),
     # section 9 cassette uniqueness and snorkel count
     (
-        "all **{} cassettes are unique**",
+        "all **{} tag sequences are unique**",
         ["order_plan.inserts"],
     ),
     (
@@ -246,7 +269,7 @@ CLAIMS = [
     ),
     # section 10 order plan & pooling
     (
-        "(at 3.5×/kb: **{} µg** per pool at 100 ng/µL, **{} µg** at 75 ng/µL,\n**{} µg** at 50 ng/µL)",
+        "(at 3.5×/kb: **{} µg** per pool at 100 ng/µL, **{} µg** at 75 ng/µL, **{} µg** at 50 ng/µL)",
         [
             ("order_plan", "concentration_scenarios", "100_ng_ul", "pool_ug_total_per_pool_x3.5"),
             ("order_plan", "concentration_scenarios", "75_ng_ul", "pool_ug_total_per_pool_x3.5"),
@@ -254,30 +277,41 @@ CLAIMS = [
         ],
     ),
     (
-        "Only the **{}** constructs over 4.3 kb exceed a\n  single 5-µL pooling well",
+        "only the **{}** constructs over 4.3 kb exceed a single 5-µL pooling well",
         ["order_plan.inserts_over_threshold"],
     ),
     (
-        "| 2.0× | 13× / 17× | 31× / 48× | {} µg / 51.5 µg |",
-        [("order_plan", "weighting", "x2.0", "extra_ug_assumed_total")],
+        "| 2.0× | 13× / 17× | 31× / 48× | {} µg / {} µg |",
+        [
+            ("order_plan", "weighting", "x2.0", "extra_ug_assumed_total"),
+            _ordered_extra_ug("x2.0"),
+        ],
     ),
     (
-        "| 2.5× | 29× / 40× | 94× / 145× | {} µg / 71.5 µg |",
-        [("order_plan", "weighting", "x2.5", "extra_ug_assumed_total")],
+        "| 2.5× | 29× / 40× | 94× / 145× | {} µg / {} µg |",
+        [
+            ("order_plan", "weighting", "x2.5", "extra_ug_assumed_total"),
+            _ordered_extra_ug("x2.5"),
+        ],
     ),
     (
-        "| 3.5× | 100× / 136× | 495× / 769× | {} µg / 107.3 µg |",
-        [("order_plan", "weighting", "x3.5", "extra_ug_assumed_total")],
+        "| 3.5× | 100× / 136× | 495× / 769× | {} µg / {} µg |",
+        [
+            ("order_plan", "weighting", "x3.5", "extra_ug_assumed_total"),
+            _ordered_extra_ug("x3.5"),
+        ],
     ),
     # section 11 reproducibility order count
     (
-        "**Order of record (`2026-12-02-pre-freeze-i3`).** **{}** constructs across **{}** built CDSs",
+        "holds all **{}** constructs across **{}** built CDSs",
         ["order_plan.inserts", "order_plan.members"],
     ),
 ]
 
 
-def get(path: str | tuple[str, ...]):
+def get(path: str | tuple[str, ...] | Callable[[dict], object]):
+    if callable(path):
+        return path(NUMBERS)
     parts = path.split(".") if isinstance(path, str) else path
     node = NUMBERS
     for part in parts:

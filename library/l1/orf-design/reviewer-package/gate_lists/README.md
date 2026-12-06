@@ -31,5 +31,5 @@ UniProt canonical sequence, as recorded in the release.
 | [`12_tier_screen_validated_gpcr.tsv`](12_tier_screen_validated_gpcr.tsv) | screen-validated GPCR tier (Tedman et al., 2026) | 85 |
 | [`13_tier_overexpression_surface.tsv`](13_tier_overexpression_surface.tsv) | overexpression-surface tier | 12 |
 
-The filter passes 2,350 genes (core 2,134 plus the three tiers); 1 removed afterwards ([`gene_list_exclusions.tsv`](../../gene_list_exclusions.tsv): EPPIN) leaves 2,349, the library's gene count. Cohort: 5,332 genes.
-[`14_library_genes.tsv`](14_library_genes.tsv) lists all 2,399 library genes: the 2,349 above and 50 dated additions ([`gene_list_additions.tsv`](../../gene_list_additions.tsv)).
+The filter passes 2,350 genes (core 2,134 plus the three tiers); 3 removed afterwards ([`gene_list_exclusions.tsv`](../../gene_list_exclusions.tsv): EPPIN, FRMD3, LMLN) leaves 2,347, the library's gene count. Cohort: 5,332 genes.
+[`14_library_genes.tsv`](14_library_genes.tsv) lists all 2,397 library genes: the 2,347 above and 50 dated additions ([`gene_list_additions.tsv`](../../gene_list_additions.tsv)).

@@ -1,5 +1,39 @@
 {
   "bundles": {
+    "821e6be075ce243ee3815d8f92fa0966ea90d056": {
+      "made": "order of record 2026-12-06-pre-freeze-i5 (cut in its PR)",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/821e6be0/rung_builds.tar",
+      "sha256": "e958a05e5337540ae8d323126dcad386a87db8aa20186a7b8d830d6772e10034",
+      "files": {
+        "constructs_l1_cterm.fasta": "653cd2b8bbe4bfff308a3ffe929b5e68ea398d040a21bc9147da4fcf8ae58811",
+        "constructs_l1_cterm.tsv": "85197df7cc05348c31e244235afdc3826ddab0560acf175b13238932b1997495",
+        "constructs_l1_internal.fasta": "33e92388dfc101c8ca43db56729bcc899f481687756249af8fd6d218931250f1",
+        "constructs_l1_internal.tsv": "01921617676c529692022b0ba056d23fa78beafe9bc90bb8680f4ee56ecaed5d",
+        "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
+        "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
+        "constructs_l1_nterm.fasta": "29060a97963ab8eb5e835653485238ab006e9918d549dcc428ac8489a8734097",
+        "constructs_l1_nterm.tsv": "e339ba2343266ab08fc730efc3f707c1e83ebf6081adc38bb0c0bcaa41bb27d3",
+        "constructs_l1_type3.fasta": "69ea919888e8114c24afda812804018e2bec5ff0cafdb6e2933dbc00ad92a50c",
+        "constructs_l1_type3.tsv": "b5048fb92a60ec7de7a489e933a810f95c00c6d30bd74305b4356505e87eb433"
+      }
+    },
+    "303d82d3526f6f316823def3e36390a7a9246a44": {
+      "made": "order of record 2026-12-05-pre-freeze-i4 (cut in its PR)",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/303d82d3/rung_builds.tar",
+      "sha256": "35b00ebbd58a1fedf66ade70bf927af44eb569b351c512714146bfb5c235d116",
+      "files": {
+        "constructs_l1_cterm.fasta": "008da457876ef7761fe2cf32758a457598152c027eafc4086bf8362f4d9192b4",
+        "constructs_l1_cterm.tsv": "01a68f1a90dff29c870f3515aa3d0ba6ed77349960cdc6acf2ac46fab9d870f2",
+        "constructs_l1_internal.fasta": "79d04cd611471ed36f038a2fd79befb738823664f95b6f6a3aeb7632229e9d3d",
+        "constructs_l1_internal.tsv": "b390fe8f68c68527a6368ea1a3b9fec6237663031fb4d1095192a200d81fc217",
+        "constructs_l1_multipass.fasta": "48fee5adbabcaeedf6fd10f2de66da2ab44631d533633dabb0b996a5f31d5333",
+        "constructs_l1_multipass.tsv": "b92c74f2577eab76e81ea8b1712361c7009141b7944c12d6ee2a87a60751d27a",
+        "constructs_l1_nterm.fasta": "860bd7bbebcbf3ba3e192abba7fb3726041e0e085f0265f50d0c42cfc3087b29",
+        "constructs_l1_nterm.tsv": "8df6223d2b391c8d553507a19fee4949738ca818f1706288a0ded5e2cd7f52c7",
+        "constructs_l1_type3.fasta": "d985981e6f7d23f1cfeb9f19540500b32467e6135570760c2e42aba2e88952ce",
+        "constructs_l1_type3.tsv": "de4ff3c69540cbcb0755cf4d5d4a76e092516aacc0818efeb7867180db570f07"
+      }
+    },
     "7954d3b73beb753bf48220474a6ca2a45e20b527": {
       "made": "order of record 2026-12-02-pre-freeze-i2 (systemic PDB-primary/Schweke-secondary homomer veto, >=25 aa physical-loop spacing, Clause-3 snorkels, 76 Modal refolds)",
       "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/7954d3b7/rung_builds.tar",

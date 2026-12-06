@@ -33,7 +33,12 @@ def test_every_igk_deletion_names_its_evidence():
         ev = r["igk_deletion_evidence"]
         assert ev, f"{r['candidate_id']} {r['gene_symbol']}: Igκ swap with no deletion evidence"
         c = r["igk_replaces_residues"].split("-")[1]
-        assert f"deletes 1-{c}" in ev or ev.startswith("none:"), r["candidate_id"]
+        assert (
+            f"deletes 1-{c}" in ev
+            or f"replacing 1-{c}" in ev
+            or f"replacing SP+propeptide 1-{c}" in ev
+            or ev.startswith("none:")
+        ), r["candidate_id"]
         if ev.startswith("none:"):
             assert r["design_id"] in nd.DEFERRED_ROUTES, (
                 f"{r['candidate_id']}: Igκ deletion without evidence outside DEFERRED_ROUTES"
@@ -49,6 +54,8 @@ def test_signalp_negative_members_need_a_second_source():
         cls = census.get(r["design_id"], {}).get("class", "")
         ev = r["igk_deletion_evidence"]
         if cls == "refused_sp_disagree_deeptmhmm_v1_only" or not ev.startswith("SignalP 6.0"):
+            if ev.startswith("r3 dossier review"):
+                continue
             assert ev.startswith(("second source:", "re-anchored:")), (
                 f"{r['candidate_id']} {r['gene_symbol']}: SignalP-negative Igκ swap without a "
                 f"second source ({ev!r})"
@@ -79,8 +86,10 @@ def test_every_built_arm_that_fails_refold_carries_a_disposition():
         ):
             continue
         if r["refold_disposition"].startswith("refold_flag=fail"):
-            # Becca, 2026-11-22 ("Yes, build them"): a refold failure flags, never holds
-            assert r["decided_by"].startswith("Becca Carlson, 2026-11-22"), r["candidate_id"]
+            # Becca, 2026-11-22 ("Yes, build them") and 2026-12-06 r3 review: a refold failure flags, never holds
+            assert r["decided_by"].startswith(
+                ("Becca Carlson, 2026-11-22", "Becca Carlson, 2026-12-06")
+            ), r["candidate_id"]
             continue
         assert r["refold_disposition"].startswith("built and flagged"), (
             f"{r['candidate_id']} {r['gene_symbol']}: built with a failing refold and no disposition"

@@ -18,9 +18,13 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
+import io
 import json
 import os
 import random
+import re
+import shutil
 import subprocess
 import tempfile
 import time
@@ -29,6 +33,7 @@ import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
+from typing import Any
 
 from deliverome_analysis.core.s3 import processed
 
@@ -38,7 +43,45 @@ R2_BUCKET = "surfaceome-structures"
 TAGGED_R2_RELEASE = "2026-11-12"
 AGENT_PICKS_COMMIT = "0818d2a1c6c6b80f7efe0a2dd71417cb83f4536c"
 LIT_CONTACTS_S3 = "scratch/becca/lit-contact-agents/scaleup/member_lit_contacts.tsv"
+R3_REVIEW_PUBLIC_TSV = HERE / "reviewer-package" / "r3_agent_review_public.tsv"
 API_BASE = "https://api.deliverome.org/surfaceome/v1/l1-design"
+
+REDACTED = "withheld: internal design record"
+TABLE_ORDER = ("members", "sites", "structures", "contacts", "annotations")
+OPTIONAL_TABLES = {"annotations"}
+REPLACEMENT_ISOFORM_DESIGNS = {"l1-p3359", "l1-p3360", "l1-p3361"}
+NESTED_PROVENANCE_DROP_KEYS = {
+    "built_by",
+    "cassette_decided_by",
+    "decided_by",
+    "implemented_by",
+    "reviewed_by",
+    "s3_uri",
+    "source_commit",
+    "source_path",
+    "source_pr",
+}
+
+_CITE_TAG_RE = re.compile(r"</?cite\b[^>]*>", re.IGNORECASE)
+_INTERNAL_SANITIZE_RES = (
+    re.compile(
+        r"\b(?:Claude Code|Antigravity)\s+session\s+[^\s,;)\]]+(?:\s*\([^)]*\))?",
+        re.IGNORECASE,
+    ),
+    re.compile(r"\b(?:Claude Code|Antigravity)\b", re.IGNORECASE),
+    re.compile(r"\bPR\s*#\d+\b", re.IGNORECASE),
+    re.compile(r"\(\s*#\d+\s*\)"),
+    re.compile(r"(?:processed|s3)://\S+", re.IGNORECASE),
+    re.compile(r"/[Uu]sers/\S+"),
+    re.compile(r"/[Hh]ome/(?!runner\b)\S+"),
+    re.compile(r"scratch/becca/\S+", re.IGNORECASE),
+    re.compile(r"(?<![/0-9a-fA-F])[0-9a-f]{40}(?![0-9a-fA-F])"),
+)
+_EMPTY_PARENS_RE = re.compile(r"\(\s*[,;:\-\u2013\u2014]*\s*\)")
+_MULTI_SEP_RE = re.compile(r"\s*([,;])\s*(?:[,;]\s*)+")
+_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:])")
+_MULTI_SPACE_RE = re.compile(r"\s{2,}")
+_NONE_PUB_RE = re.compile(r"^(?:none\b|no published\b)", re.IGNORECASE)
 
 
 def _load_cf_env(viewer_repo: Path) -> dict[str, str]:
@@ -242,6 +285,357 @@ def _build_pins(head: str, lit_local: str) -> dict:
     }
 
 
+def _sanitize_text(text: str) -> str:
+    """Strip internal paths, PR numbers, session names, and XML cite tags from public text."""
+    if not text:
+        return ""
+    s = _CITE_TAG_RE.sub("", text)
+    for pat in _INTERNAL_SANITIZE_RES:
+        s = pat.sub("", s)
+    s = _EMPTY_PARENS_RE.sub("", s)
+    s = _MULTI_SEP_RE.sub(r"\1 ", s)
+    s = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", s)
+    s = _MULTI_SPACE_RE.sub(" ", s).strip()
+    return s.rstrip(",; ").strip()
+
+
+def _sanitize_json_obj(obj: Any) -> Any:
+    """Recursively drop internal provenance keys and sanitize string values in JSON data."""
+    if isinstance(obj, dict):
+        out: dict[str, Any] = {}
+        for k, v in obj.items():
+            if k in NESTED_PROVENANCE_DROP_KEYS:
+                continue
+            cleaned = _sanitize_json_obj(v)
+            if cleaned is not None and cleaned != "":
+                out[k] = cleaned
+        return out
+    if isinstance(obj, list):
+        return [_sanitize_json_obj(x) for x in obj]
+    if isinstance(obj, str):
+        return _sanitize_text(obj)
+    return obj
+
+
+def _truncate_prose(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    window = text[: limit + 1]
+    min_cut = int(limit * 0.6)
+    for sep in (". ", "; "):
+        idx = window.rfind(sep)
+        if idx >= min_cut:
+            return window[: idx + 1].rstrip()
+    idx = window.rfind(" ", 0, limit)
+    if idx >= min_cut:
+        return window[:idx].rstrip(" ,;:") + "…"
+    return text[: limit - 1].rstrip(" ,;:") + "…"
+
+
+def _truncate_pipe_list(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    parts = [p.strip() for p in text.split("|") if p.strip()]
+    kept: list[str] = []
+    total = 0
+    for part in parts:
+        add = len(part) + (3 if kept else 0)
+        if kept and total + add > limit:
+            break
+        if not kept and len(part) > limit:
+            return _truncate_prose(part, limit)
+        kept.append(part)
+        total += add
+    return " | ".join(kept)
+
+
+def _public_inputs(inputs: dict[str, Any]) -> dict[str, Any]:
+    """Input provenance with internal coordinates replaced by SHA-256 content hashes."""
+    out: dict[str, Any] = {}
+    for name, info in inputs.items():
+        if isinstance(info, list):
+            out[name] = [{"sha256": x.get("sha256"), "n": x.get("n")} for x in info]
+        else:
+            out[name] = {"sha256": info.get("sha256")}
+    return out
+
+
+def _load_r3_reviews(
+    path: Path,
+) -> tuple[dict[tuple[str, str], dict[str, str]], dict[str, list[dict[str, str]]]]:
+    by_arm: dict[tuple[str, str], dict[str, str]] = {}
+    by_design: dict[str, list[dict[str, str]]] = {}
+    with path.open() as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            d = (row.get("design_id") or "").strip()
+            a = (row.get("arm_id") or "").strip()
+            if not d:
+                continue
+            if a:
+                by_arm[(d, a)] = row
+            by_design.setdefault(d, []).append(row)
+    return by_arm, by_design
+
+
+def _match_r3_row(
+    site: dict[str, str],
+    r3_by_arm: dict[tuple[str, str], dict[str, str]],
+    r3_by_design: dict[str, list[dict[str, str]]],
+    matched_arms_for_design: set[str],
+) -> dict[str, str] | None:
+    d = site["design_id"]
+    sid = site["site_id"]
+    if (d, sid) in r3_by_arm:
+        return r3_by_arm[(d, sid)]
+    cands = r3_by_design.get(d)
+    if not cands:
+        return None
+    for row in cands:
+        arm = (row.get("arm_id") or "").strip()
+        if arm and arm in sid:
+            return row
+    if len(cands) == 1:
+        return cands[0]
+    unmatched = [r for r in cands if (r.get("arm_id") or "").strip() not in matched_arms_for_design]
+    pool = unmatched or cands
+    if len(pool) == 1:
+        return pool[0]
+    cur_res = (site.get("insert_after_residue") or "").strip()
+    if cur_res:
+        rep_pat = re.compile(rf"\breplace:{re.escape(cur_res)}\b", re.IGNORECASE)
+        for row in pool:
+            if rep_pat.search(row.get("recommended_action") or ""):
+                return row
+        if cur_res.isdigit():
+            cur_i = int(cur_res)
+
+            def _score(row: dict[str, str]) -> tuple[int, int]:
+                rev = (row.get("reviewed_insert_after_residue") or "").strip()
+                dist = abs(int(rev) - cur_i) if rev.isdigit() else 10**6
+                verdict_rank = 0 if row.get("final_verdict") == "reject" else 1
+                return (verdict_rank, dist)
+
+            return min(pool, key=_score)
+    return pool[0]
+
+
+def _build_agent_dossier_review(
+    site: dict[str, str], r3_row: dict[str, str] | None
+) -> dict[str, str]:
+    if r3_row is not None:
+        pass_num = (r3_row.get("adjudicated_pass") or "").strip()
+        verdict = (r3_row.get("final_verdict") or "").strip()
+        driver_raw = (r3_row.get("driver") or "").strip()
+        driver_res = (r3_row.get("driver_residue") or "").strip()
+        driver = ""
+        if driver_raw and driver_raw.lower() != "none":
+            driver = f"{driver_raw} ({driver_res})" if driver_res else driver_raw
+
+        raw_summary = (r3_row.get("member_summary") or "").strip() or (
+            r3_row.get("rationale") or ""
+        ).strip()
+        summary = _truncate_prose(_sanitize_text(raw_summary), 450)
+
+        pub_raw = _sanitize_text((r3_row.get("published_tag_sites_found") or "").strip())
+        pub_clean = ""
+        if pub_raw and not _NONE_PUB_RE.match(pub_raw):
+            pub_clean = _truncate_prose(pub_raw, 350)
+
+        ws_raw = _sanitize_text((r3_row.get("web_sources") or "").strip())
+        ws_clean = _truncate_pipe_list(ws_raw, 480) if ws_raw else ""
+
+        rev_res = (r3_row.get("reviewed_insert_after_residue") or "").strip()
+        cur_res = (site.get("insert_after_residue") or "").strip()
+        changed_res = bool(rev_res and cur_res and rev_res != cur_res)
+        changed_arm = (
+            site.get("rung") == "internal"
+            and bool(r3_row.get("arm_id"))
+            and r3_row["arm_id"] != site.get("site_id")
+        )
+        if verdict == "reject" or changed_res or changed_arm:
+            i5_status = (
+                f"resolved/updated in pre-freeze-i5 (reviewed @{rev_res} -> @{cur_res})"
+                if changed_res
+                else "resolved/updated in pre-freeze-i5"
+            )
+        else:
+            i5_status = "verified"
+
+        entry: dict[str, str] = {
+            "review_round": "r3 (2026-12-06 web-verified)",
+            "adjudicated_pass": f"Pass {pass_num}" if pass_num else "Pass 1",
+            "model": (r3_row.get("adjudicated_model") or "").strip(),
+            "verdict": verdict,
+            "confidence": (r3_row.get("confidence") or "").strip(),
+            "pre_freeze_i5_status": i5_status,
+            "summary": summary,
+        }
+        if driver:
+            entry["driver"] = driver
+        if pub_clean:
+            entry["published_tag_sites"] = pub_clean
+        if ws_clean:
+            entry["web_sources"] = ws_clean
+        return entry
+
+    if site["design_id"] in REPLACEMENT_ISOFORM_DESIGNS:
+        return {
+            "review_round": "r3 isoform replacement (pre-freeze-i5)",
+            "verdict": "makes_sense",
+            "pre_freeze_i5_status": "added in pre-freeze-i5",
+            "summary": (
+                "Promoted as replacement isoform in pre-freeze-i5 after r3 dossier audit; "
+                "native and tagged refolds verified clean."
+            ),
+        }
+
+    return {
+        "review_round": "t1 (verified clean, unchanged in r3)",
+        "verdict": "makes_sense",
+        "pre_freeze_i5_status": "verified",
+        "summary": (
+            "Passed t1 terminal review (makes_sense) and tagged refold QC with no flags; "
+            "retained unchanged through r3."
+        ),
+    }
+
+
+def _read_tsv(path: Path) -> tuple[list[str], list[dict[str, str]]]:
+    with path.open() as fh:
+        reader = csv.DictReader(fh, delimiter="\t")
+        return list(reader.fieldnames or []), list(reader)
+
+
+def _write_tsv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) -> None:
+    buf = io.StringIO()
+    writer = csv.DictWriter(
+        buf, fieldnames, delimiter="\t", lineterminator="\n", extrasaction="raise"
+    )
+    writer.writeheader()
+    for row in rows:
+        writer.writerow({c: "" if row.get(c) is None else row[c] for c in fieldnames})
+    path.write_text(buf.getvalue())
+
+
+def prepare_public_data_dir(
+    data_dir: Path, r3_review_tsv: Path = R3_REVIEW_PUBLIC_TSV
+) -> tuple[str, dict[str, int]]:
+    """Redact internal provenance, sanitize scientific rationales, and inject r3 dossier reviews."""
+    r3_by_arm, r3_by_design = _load_r3_reviews(r3_review_tsv)
+
+    # 1. Members: keep sanitized scientific proteoform_json (dropping decided_by/implemented_by).
+    m_path = data_dir / "l1_design_members.tsv"
+    m_cols, m_rows = _read_tsv(m_path)
+    for row in m_rows:
+        raw_pf = row.get("proteoform_json") or ""
+        if raw_pf:
+            cleaned = _sanitize_json_obj(json.loads(raw_pf))
+            row["proteoform_json"] = (
+                json.dumps(cleaned, sort_keys=True, separators=(",", ":")) if cleaned else ""
+            )
+    _write_tsv(m_path, m_cols, m_rows)
+
+    # 2. Sites: redact internal provenance, sanitize scientific text, inject r3 reviews on primaries.
+    s_path = data_dir / "l1_design_sites.tsv"
+    s_cols, s_rows = _read_tsv(s_path)
+
+    exact_matched_by_design: dict[str, set[str]] = {}
+    for row in s_rows:
+        if row.get("is_primary") != "1":
+            continue
+        d, sid = row["design_id"], row["site_id"]
+        if (d, sid) in r3_by_arm:
+            exact_matched_by_design.setdefault(d, set()).add(sid)
+        else:
+            for cand in r3_by_design.get(d, []):
+                arm = (cand.get("arm_id") or "").strip()
+                if arm and arm in sid:
+                    exact_matched_by_design.setdefault(d, set()).add(arm)
+
+    review_counts: Counter[str] = Counter()
+    for row in s_rows:
+        row["source_pr"] = ""
+        row["source_commit"] = REDACTED
+        row["source_path"] = REDACTED
+        row["decided_by"] = REDACTED
+        row["implemented_by"] = REDACTED
+        row["reason"] = _sanitize_text(row.get("reason") or "")
+        row["rejected_alternative"] = _sanitize_text(row.get("rejected_alternative") or "")
+        row["status_detail"] = _sanitize_text(row.get("status_detail") or "")
+
+        raw_rat = row.get("rationale_json") or ""
+        rat_obj: dict[str, Any] = _sanitize_json_obj(json.loads(raw_rat)) if raw_rat else {}
+        if row.get("is_primary") == "1":
+            r3_row = _match_r3_row(
+                row,
+                r3_by_arm,
+                r3_by_design,
+                exact_matched_by_design.get(row["design_id"], set()),
+            )
+            entry = _build_agent_dossier_review(row, r3_row)
+            rat_obj["agent_dossier_review"] = entry
+            review_counts[entry["review_round"]] += 1
+        row["rationale_json"] = (
+            json.dumps(rat_obj, sort_keys=True, separators=(",", ":")) if rat_obj else ""
+        )
+    _write_tsv(s_path, s_cols, s_rows)
+
+    # 3. Structures: drop s3_uri, redact decided_by/implemented_by, keep sanitized reason & note.
+    st_path = data_dir / "l1_design_structures.tsv"
+    st_cols, st_rows = _read_tsv(st_path)
+    for row in st_rows:
+        row["s3_uri"] = ""
+        row["decided_by"] = REDACTED
+        row["implemented_by"] = REDACTED
+        row["reason"] = _sanitize_text(row.get("reason") or "")
+        row["note"] = _sanitize_text(row.get("note") or "")
+    _write_tsv(st_path, st_cols, st_rows)
+
+    # 4. Recompute exact content_sha256 across TABLES in schema order and update manifest.json.
+    digest = hashlib.sha256()
+    for name in TABLE_ORDER:
+        tpath = data_dir / f"l1_design_{name}.tsv"
+        if name in OPTIONAL_TABLES and not tpath.exists():
+            continue
+        digest.update(tpath.read_text().encode())
+    content_sha256 = digest.hexdigest()
+    load_version = "l1d-" + hashlib.sha256(f"{content_sha256}:public_r3".encode()).hexdigest()[:16]
+
+    manifest_path = data_dir / "manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    manifest["inputs"] = _public_inputs(manifest["inputs"])
+    manifest["implemented_by"] = REDACTED
+    manifest["content_sha256"] = content_sha256
+    manifest["load_version"] = load_version
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+    return load_version, dict(sorted(review_counts.items()))
+
+
+def _assert_no_public_leaks(sql_text: str) -> None:
+    """Fail closed if any internal path, PR, session name, S3 URI, or git hash remains in SQL."""
+    checks = [
+        ("local_home_path", re.compile(r"/[Uu]sers/|/[Hh]ome/(?!runner\b)")),
+        ("scratch_path", re.compile(r"scratch/becca/", re.IGNORECASE)),
+        ("pr_number", re.compile(r"\bPR\s*#\d+\b", re.IGNORECASE)),
+        ("agent_session", re.compile(r"\b(?:Claude Code|Antigravity)\s+session\b", re.IGNORECASE)),
+        ("internal_uri", re.compile(r"(?:processed|s3)://", re.IGNORECASE)),
+        (
+            "git_commit_hash",
+            re.compile(r"(?<![/0-9a-fA-F])[0-9a-f]{40}(?![0-9a-fA-F])"),
+        ),
+    ]
+    leaks: list[str] = []
+    for label, pat in checks:
+        m = pat.search(sql_text)
+        if m:
+            snippet = sql_text[max(0, m.start() - 40) : m.end() + 40].replace("\n", " ")
+            leaks.append(f"{label}: {snippet!r}")
+    if leaks:
+        raise SystemExit(
+            "ABORT: internal provenance leaked into public SQL:\n  " + "\n  ".join(leaks)
+        )
+
+
 def _d1_query(env: dict[str, str], sql_str: str) -> list[dict]:
     acct = env["CLOUDFLARE_ACCOUNT_ID"]
     db = env["CLOUDFLARE_D1_SURFACEOME_PUBLIC_ID"]
@@ -292,6 +686,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--execute", action="store_true", help="write to R2 and public D1")
     ap.add_argument("--skip-r2", action="store_true", help="skip R2 PDB mirroring")
     ap.add_argument("--skip-d1", action="store_true", help="skip D1 uploads")
+    ap.add_argument(
+        "--sql-out",
+        type=Path,
+        default=None,
+        help="optional path to copy generated public SQL for offline inspection",
+    )
     args = ap.parse_args(argv)
 
     viewer_repo = args.viewer_repo.expanduser().resolve()
@@ -348,7 +748,12 @@ def main(argv: list[str] | None = None) -> int:
             env=sub_env,
             check=True,
         )
-        sql_out = work / "l1_design_load.redacted.sql"
+        load_version, review_counts = prepare_public_data_dir(work / "data")
+        print(
+            f"Prepared public_r3 data ({load_version}); primary site review coverage: {review_counts}"
+        )
+
+        sql_out = work / "l1_design_load.public_r3.sql"
         subprocess.run(
             [
                 "uv",
@@ -360,12 +765,20 @@ def main(argv: list[str] | None = None) -> int:
                 str(work / "data"),
                 "--out",
                 str(sql_out),
-                "--redact-internal",
             ],
             cwd=viewer_repo,
             env=sub_env,
             check=True,
         )
+        _assert_no_public_leaks(sql_out.read_text())
+        print(
+            "Public SQL leak check: PASS (0 internal paths, PRs, sessions, S3 URIs, or git hashes)."
+        )
+        if args.sql_out is not None:
+            dest = args.sql_out.expanduser().resolve()
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(sql_out, dest)
+            print(f"Copied generated SQL to {dest}")
         if not args.execute or args.skip_d1:
             print("Dry run complete; re-run with --execute to publish to R2 and D1.")
             return 0

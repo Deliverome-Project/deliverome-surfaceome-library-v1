@@ -26,7 +26,6 @@ l1-p0973	ITGB6	library_reference		nterm_igk_weak_signal_peptide	weak predicted S
 l1-p1058	KIR3DL2	library_reference		nterm_igk_weak_signal_peptide	weak predicted SP; cut calls: SignalP 25 (p=0.5429), DeepTMHMM v1 21; c is the later call; swapped to Igκ
 l1-p1075	L1CAM	library_reference		nterm_igk_weak_signal_peptide	weak predicted SP; cut calls: SignalP 19 (p=0.9513), DeepTMHMM v1 19; c is the later call; swapped to Igκ
 l1-p3327	L1CAM	isoform		nterm_igk_weak_signal_peptide	weak_sp_late_addition_swapped
-l1-p1106	LMLN	library_reference		nterm_igk_weak_signal_peptide	weak predicted SP; cut calls: SignalP 43 (p=0.7854), DeepTMHMM v1 43; c is the later call; swapped to Igκ
 l1-p1177	LYPD1	library_reference		nterm_igk_weak_signal_peptide	weak predicted SP; cut calls: SignalP 20 (p=0.9754), DeepTMHMM v1 20; c is the later call; swapped to Igκ
 l1-p1186	LYVE1	library_reference		nterm_igk_weak_signal_peptide	weak predicted SP; cut calls: SignalP 27 (p=0.3734), DeepTMHMM v1 23; c is the later call; swapped to Igκ
 l1-p1227	MMP24	library_reference		nterm_igk_weak_signal_peptide	weak predicted SP; cut calls: SignalP 52 (p=0.4339), DeepTMHMM v1 52; c is the later call; swapped to Igκ

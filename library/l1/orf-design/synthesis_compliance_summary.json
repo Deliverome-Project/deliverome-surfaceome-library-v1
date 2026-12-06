@@ -1,24 +1,24 @@
 {
   "input_refs": {
-    "nterm": "7954d3b73beb753bf48220474a6ca2a45e20b527",
-    "multipass": "7954d3b73beb753bf48220474a6ca2a45e20b527",
-    "type3": "7954d3b73beb753bf48220474a6ca2a45e20b527",
-    "internal": "7954d3b73beb753bf48220474a6ca2a45e20b527",
-    "cterm": "7954d3b73beb753bf48220474a6ca2a45e20b527"
+    "nterm": "821e6be075ce243ee3815d8f92fa0966ea90d056",
+    "multipass": "821e6be075ce243ee3815d8f92fa0966ea90d056",
+    "type3": "821e6be075ce243ee3815d8f92fa0966ea90d056",
+    "internal": "821e6be075ce243ee3815d8f92fa0966ea90d056",
+    "cterm": "821e6be075ce243ee3815d8f92fa0966ea90d056"
   },
   "input_sha256": {
-    "constructs_l1_nterm.fasta": "86315991bbf15939f34de4fbe2af9363bf4d0a5e4d85e39086ecd7b6e167a0b0",
-    "constructs_l1_nterm.tsv": "9400fadd3c35015ef291ca0b1061de1339f89cc2c639556e128431a7e582ab02",
-    "constructs_l1_multipass.fasta": "f66aa5f0cbfff224df740b3b209c82eb89935edf14df75ac481faae715c376a8",
-    "constructs_l1_multipass.tsv": "15ae79481c64ba89be19734fae31ca7c775f107a5bb4985b627da1cb90d099fc",
-    "constructs_l1_type3.fasta": "d985981e6f7d23f1cfeb9f19540500b32467e6135570760c2e42aba2e88952ce",
-    "constructs_l1_type3.tsv": "de4ff3c69540cbcb0755cf4d5d4a76e092516aacc0818efeb7867180db570f07",
-    "constructs_l1_internal.fasta": "db333eab500e4664011a43d164012c8c71defafd77f4f8d0546eabd6fd32e503",
-    "constructs_l1_internal.tsv": "5e4a345eb401bce4be7ec382bfd32664e439596a9b1560f1a76ac64b015fe1ce",
-    "constructs_l1_cterm.fasta": "1bd34a5e594e36106ec58d9e21e07c542d1447245e02e6d75d50c089423ad82c",
-    "constructs_l1_cterm.tsv": "1e11fff8a335294d9f35d6b027e7d5714d9b50d043f8b1930b8620f0b56b92c8"
+    "constructs_l1_nterm.fasta": "29060a97963ab8eb5e835653485238ab006e9918d549dcc428ac8489a8734097",
+    "constructs_l1_nterm.tsv": "e339ba2343266ab08fc730efc3f707c1e83ebf6081adc38bb0c0bcaa41bb27d3",
+    "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
+    "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
+    "constructs_l1_type3.fasta": "69ea919888e8114c24afda812804018e2bec5ff0cafdb6e2933dbc00ad92a50c",
+    "constructs_l1_type3.tsv": "b5048fb92a60ec7de7a489e933a810f95c00c6d30bd74305b4356505e87eb433",
+    "constructs_l1_internal.fasta": "33e92388dfc101c8ca43db56729bcc899f481687756249af8fd6d218931250f1",
+    "constructs_l1_internal.tsv": "01921617676c529692022b0ba056d23fa78beafe9bc90bb8680f4ee56ecaed5d",
+    "constructs_l1_cterm.fasta": "653cd2b8bbe4bfff308a3ffe929b5e68ea398d040a21bc9147da4fcf8ae58811",
+    "constructs_l1_cterm.tsv": "85197df7cc05348c31e244235afdc3826ddab0560acf175b13238932b1997495"
   },
-  "inserts": 3368,
+  "inserts": 3388,
   "rules": {
     "gc50_max": 0.8,
     "cassette_end_gc50_margin": 0.75,
@@ -30,32 +30,32 @@
     "min_codon_usage": 0.1
   },
   "status": {
-    "pass": 3129,
-    "fixed": 215,
+    "pass": 3147,
+    "fixed": 217,
     "not_fully_fixable": 24
   },
   "category_before": {
-    "Low": 2417,
-    "Medium": 729,
-    "High": 177,
+    "Low": 2429,
+    "Medium": 735,
+    "High": 179,
     "Not Accepted": 45
   },
   "category_after": {
-    "Low": 2430,
-    "Medium": 914,
+    "Low": 2442,
+    "Medium": 922,
     "High": 24
   },
   "cassette_end_windows_over_margin": {
-    "before": 205,
-    "after": 205
+    "before": 202,
+    "after": 202
   },
-  "codons_recoded": 805,
-  "inserts_recoded": 222,
-  "members_recoded": 181,
-  "members": 2736,
+  "codons_recoded": 818,
+  "inserts_recoded": 224,
+  "members_recoded": 183,
+  "members": 2743,
   "recodes_by_reason": {
     "domestication_early_atg": 4,
-    "gc50_high": 535,
+    "gc50_high": 548,
     "domestication_polya": 4,
     "direct_repeat": 239,
     "domestication_splice_donor": 10,
@@ -63,7 +63,7 @@
   },
   "provisional_barcodes_checked": 3644,
   "provisional_barcodes_inside_an_insert": 0,
-  "recode_log_sha256": "caec9cd9e0abd99a63adf9739ee4460f3dc96ef4931abfc416312c3fed4db1db",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-02-pre-freeze-i3/l1_order_inserts_recoded.fasta",
-  "recoded_fasta_sha256": "2de97febf6c1600006a6dc0e47af8268e642756ea7944b3930740db5846a890d"
+  "recode_log_sha256": "ec6f50bc432202df5b00d83949e678a0f9befa418af1284bacf15e871c3532c6",
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-06-pre-freeze-i5/l1_order_inserts_recoded.fasta",
+  "recoded_fasta_sha256": "5fb68f181e244e5896e8a8b71da8a3e57d64e92a8388966b3c38d140c8e4243c"
 }

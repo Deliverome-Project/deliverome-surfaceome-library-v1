@@ -130,7 +130,9 @@ def prepare(sha: str, tag: str, in_pr: bool = False) -> int:
     key = fasta_key(tag)
     set_const("synthesis_compliance.py", r'^INPUT_REF = "([0-9a-f]{40})"', sha)
     set_const("synthesis_compliance.py", r'FASTA_KEY = \(?\s*"(sprint4/[^"]+)"', key)
-    set_const("reviewer-package/fold_order_check.py", r'^REFOLD_COMMIT = "([0-9a-f]+)"', sha[:8])
+    set_const(
+        "reviewer-package/fold_order_check.py", r'^REFOLD_COMMIT = \(?\s*"([0-9a-f]+)"', sha[:8]
+    )
     set_const("reviewer-package/fold_order_check.py", r'FASTA_KEY = \(?\s*"(sprint4/[^"]+)"', key)
     set_const("audit_domestication_barcodes.py", r'^INTEGRATION_REF = "([0-9a-f]{40})"', sha)
     set_const("audit_domestication_barcodes.py", r'RECODED_KEY = \(?\s*"(sprint4/[^"]+)"', key)

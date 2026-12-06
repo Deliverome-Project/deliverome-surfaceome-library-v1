@@ -107,7 +107,28 @@ def default_metadata(version: str, *, access_right: str = "closed") -> dict[str,
                 "SHA-256-pinned input bundle, optional frozen OCI container image, and "
                 "checksum manifest."
             ),
-            "creators": [{"name": "Deliverome Project"}],
+            "creators": [
+                {
+                    "name": "Carlson, Rebecca J.",
+                    "affiliation": "Deliverome Bio, Inc.",
+                    "orcid": "0000-0002-5423-9717",
+                },
+                {
+                    "name": "Remick, Brenna C.",
+                    "affiliation": "Deliverome Bio, Inc.",
+                    "orcid": "0000-0001-5333-6657",
+                },
+                {
+                    "name": "ter Weele, Maria A.",
+                    "affiliation": "Deliverome Bio, Inc.",
+                    "orcid": "0000-0002-4747-2166",
+                },
+                {
+                    "name": "Hollingsworth, L. Robert",
+                    "affiliation": "Deliverome Bio, Inc.",
+                    "orcid": "0000-0002-4130-3580",
+                },
+            ],
             "access_right": access_right,
             "keywords": ["surfaceome", "ORF library", "functional genomics", "reproducibility"],
         }

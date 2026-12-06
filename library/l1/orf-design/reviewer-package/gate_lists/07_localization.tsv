@@ -672,7 +672,7 @@ FOLR2	P14207	pass	gpi_anchored	T1
 FPR1	P21462	pass	classical_surface_receptor	T2	
 FPR2	P25090	pass	classical_surface_receptor	T2	
 FPR3	P25089	pass	cell_state_induced	T3	
-FRMD3	A2A2Y4	pass	tissue_restricted_surface	T1	
+FRMD3	A2A2Y4	pass	tissue_restricted_surface	T1	yes
 FSHR	P23945	pass	tissue_restricted_surface	T2	
 FXYD2	P54710	pass	tissue_restricted_surface		
 FXYD3	Q14802	pass	cell_state_induced		
@@ -1124,7 +1124,7 @@ LINGO2	Q7L985	pass	classical_surface_receptor	T1
 LINGO3	P0C6S8	pass	classical_surface_receptor	T1	
 LMBR1L	Q6UX01	pass	dual_localization	T2	
 LMBRD2	Q68DH5	pass	multipass_with_exposed_loops	T2	
-LMLN	Q96KR4	pass	gpi_anchored	T1	
+LMLN	Q96KR4	pass	gpi_anchored	T1	yes
 LPAR1	Q92633	pass	classical_surface_receptor	T2	
 LPAR2	Q9HBW0	pass	classical_surface_receptor	T2	
 LPAR3	Q9UBY5	pass	classical_surface_receptor	T2	

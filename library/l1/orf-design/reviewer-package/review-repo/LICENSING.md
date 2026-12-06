@@ -4,7 +4,7 @@ This repository (`deliverome-surfaceome-library-v1`) publishes the Deliverome v1
 
 Every input file has one declared home in [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv), checked by automated tests:
 
-- **Public Cloudflare R2 bucket** (`https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev/`): unmodified files from public releases whose upstream terms explicitly permit redistribution (2,949 bundle files + UCSC Xena Toil RSEM, 4.86 GB total, including Pfam-A and UCSC Xena uploaded via S3 multipart).
+- **Public Cloudflare R2 bucket** (`https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev/`): unmodified files from public releases whose upstream terms explicitly permit redistribution (2,959 bundle files + UCSC Xena Toil RSEM, 4.86 GB total, including Pfam-A and UCSC Xena uploaded via S3 multipart).
 - **This repository** (`data/`): small tabular tables (≤ 5 MB) and derived library-design artifacts.
 - **Private release tarballs** (`private_release`): internal predictions/records and third-party datasets whose redistribution terms are non-commercial, restricted, or not independently verified for public R2 mirroring.
 

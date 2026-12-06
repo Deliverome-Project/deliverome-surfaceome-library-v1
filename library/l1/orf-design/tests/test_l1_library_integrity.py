@@ -268,8 +268,12 @@ def test_snorkel_lists_are_committed_at_their_pinned_hashes():
     # 37 on 2026-11-30: PANX1 (l1-p1567) rescued back into L1 via matched own_ref ColabFold scoring;
     # 52 on 2026-12-02: S8E1 union snorkel rule moved 16 excess snorkels + C-out GABRA2 to decision=hold
     # (keeping their issued encodings reserved) while re-enabling 2 previously reserved snorkels;
-    # 48 on 2026-12-02: Clause-3 homomer-constrained snorkel backup re-enabled 4 previously reserved snorkels.
-    assert len(l1_snorkel.reserved_designs()) == 48
+    # 48 on 2026-12-02: Clause-3 homomer-constrained snorkel backup re-enabled 4 previously reserved snorkels;
+    # 46 on 2026-12-05 (pre-freeze-i4): held rescues promoted 2 previously reserved snorkels (l1-p1321 NRG2,
+    # l1-p1552 P2RX5) back to built snorkels;
+    # 47 on 2026-12-06 (pre-freeze-i5): r3 dossier review held redundant ATP1A1 snorkel l1-p0152-a5
+    # (keeps passing loop a4 @316; issued snorkel encoding stays reserved).
+    assert len(l1_snorkel.reserved_designs()) == 47
 
 
 @pytest.mark.skipif(not _credentials(), reason="needs S3 for the pinned snorkel lists")
@@ -344,7 +348,9 @@ def test_every_c_terminal_member_has_one_arm_and_relocations_are_the_held_ones()
     built = {c for c, r in review.items() if r["cterm_tag"] == "kept"}
     assert {c for c, r in table.items() if r["placement"] == "C-terminal"} <= built
     relocated = {c for c, r in table.items() if r["placement"] == "internal, before furin site"}
-    assert relocated <= {c for c, r in review.items() if r["cterm_tag"] == "removed"}
+    import build_l1_cterm_arms as cterm_arms
+
+    assert relocated <= set(cterm_arms.RELOCATED)
     # A refold move (build_l1_cterm_arms.REFOLD_MOVES) puts the cassette at the member's stalk
     # site; every one carries its attribution.
     for c, r in table.items():

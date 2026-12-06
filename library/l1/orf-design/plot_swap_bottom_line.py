@@ -145,11 +145,12 @@ def main() -> int:
         handlelength=1.2,
         columnspacing=1.2,
     )
+    order_tag = json.loads((HERE / "final_cut_state.json").read_text())["tag"]
     ax.text(
         0.0,
         -0.3,
         "Upper bounds: every virion is assumed to carry two different constructs. "
-        "All bars: order of record 2026-11-30-pre-freeze-g, same model and tail.",
+        f"All bars: order of record {order_tag}, same model and tail.",
         ha="left",
         va="top",
         fontsize=8.5,

@@ -169,6 +169,13 @@ NTERM_RULES = {
     "routed back to internal: no form keeps a cleavage site": lambda r: (
         r["arm"] == "routed_internal" and not r["reason"].startswith(V1_ONLY)
     ),
+    "native: r3 dossier review relocation or isoform swap (Becca 2026-12-06)": lambda r: (
+        r["arm"] == "native_site"
+        and r["reason"].startswith(("r3 dossier review", "r3 isoform panel swap"))
+    ),
+    "igk: r3 dossier review Igκ swap (Becca 2026-12-06)": lambda r: (
+        r["arm"] == "igk_swap" and r["reason"].startswith("r3 dossier review")
+    ),
 }
 
 #: A flagged build keeps the reason its rule wrote and appends the flag, so it would also match
@@ -236,6 +243,9 @@ TYPE3_RULES = {
     "igk: non-dual-topology type III moved to Igκ (Becca 2026-11-30)": lambda r: (
         r["design"] == "igk_tag"
         and r["reason"].startswith(("moved from tag_alone to igk_tag", "type III ("))
+    ),
+    "igk: propeptide-trimmed igk_tag (Gla-domain propeptide; PRRG1/PRRG3, Becca 2026-12-06)": lambda r: (
+        r["design"] == "igk_tag" and r["reason"].startswith("propeptide-trimmed igk_tag")
     ),
     "tag alone: obligate dual-topology dimer (MRAP/MRAP2)": lambda r: r["design"] == "tag_alone",
 }

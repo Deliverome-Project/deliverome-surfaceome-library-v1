@@ -73,13 +73,18 @@ def test_inserts_carry_no_unlogged_native_change():
         for r in _tsv("constructs_l1_internal.tsv")
         if "seam domesticated" in r.get("reason", "")
     }
+    propeptide_trimmed_t3 = {
+        r["design_id"]
+        for r in _tsv("constructs_l1_type3.tsv")
+        if "propeptide-trimmed igk_tag" in r.get("reason", "")
+    }
     for r in _tsv("l1_insert_audit.tsv"):
         off = r["native_nt_not_verbatim"]
         if off in ("", "0"):
             continue
         assert off != "-1", f"{r['id']}: leader arm is not leader + domesticated ORF"
         d = r["design_id"]
-        if r["arm_id"] in seam:
+        if r["arm_id"] in seam or d in propeptide_trimmed_t3:
             continue
         assert d in cterm and cterm[d]["junction_edit"], f"{r['id']} ({d}): unlogged change"
 

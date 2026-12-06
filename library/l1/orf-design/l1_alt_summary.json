@@ -7,13 +7,13 @@
   "diversification_scheme": "fixed_alfa1_fixed_p003_alfa2_diversified_linkers",
   "alfa1_nt": "CCTTCAAGATTGGAGGAGGAATTGCGCAGACGGTTGACCGAACCA",
   "alfa2_nt_p003": "CCCAGTCGCCTCGAAGAAGAGCTCAGGCGGAGACTGACAGAGCCT",
-  "unique_cassette_encodings": 3368,
-  "unique_mid_linkers": 3368,
-  "mid_linker_shared_20mers": 23750,
+  "unique_cassette_encodings": 3388,
+  "unique_mid_linkers": 3388,
+  "mid_linker_shared_20mers": 24074,
   "gggs_clean_pool_size": 216,
-  "base_order_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-02-pre-freeze-i3/l1_order_inserts_recoded.fasta",
-  "base_order_fasta_sha256": "2de97febf6c1600006a6dc0e47af8268e642756ea7944b3930740db5846a890d",
-  "inserts": 3368,
+  "base_order_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-06-pre-freeze-i5/l1_order_inserts_recoded.fasta",
+  "base_order_fasta_sha256": "5fb68f181e244e5896e8a8b71da8a3e57d64e92a8388966b3c38d140c8e4243c",
+  "inserts": 3388,
   "igk_swaps_rescued_for_2xalfa": 62,
   "seam_edits": 0,
   "insert_nt_range": [
@@ -25,11 +25,11 @@
     13900
   ],
   "synthesis_category": {
-    "Low": 2441,
-    "Medium": 906,
+    "Low": 2455,
+    "Medium": 912,
     "High": 21
   },
   "not_accepted": 0,
   "fasta_s3_uri": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-11-30-l1-alt-2xalfa/l1_alt_order_inserts_recoded.fasta",
-  "fasta_sha256": "eab0e0346a88334707f6c75d3d075d1d1ce8dc002377c2d6abd6b8b214f2e0c6"
+  "fasta_sha256": "91f2ea72c2bfb61ca9112e54472ba82d779e739044a2b69e09bf867b208ae4a8"
 }

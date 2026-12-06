@@ -118,19 +118,19 @@ PREFIX = "sprint4/s4e9-orf-design-fg-panel/"
 # (l1-p0696) fetched again, the two C-terminal members whose reference moved to the GTF MANE Select
 # protein on 2026-11-22 (--fetch-new --refetch l1-p0537,l1-p0696).
 PREVIOUS_UNIPROT_KEY = (
-    PREFIX + "library-design/cterm-review/2026-11-23-pre-freeze/uniprot_entries.json.gz"
+    PREFIX + "library-design/cterm-review/2026-12-02-iso150/uniprot_entries.json.gz"
 )
 #: Where ``--fetch`` / ``--fetch-new`` write a new snapshot (processed, the only bucket a fetch
 #: may write). It is then copied to the append-only external bucket by
 #: ``publish_upstream_copies.py`` (mapping in ``upstream_copies.tsv``).
 UNIPROT_PROCESSED_KEY = (
-    PREFIX + "library-design/cterm-review/2026-12-02-iso150/uniprot_entries.json.gz"
+    PREFIX + "library-design/cterm-review/2026-12-05-ortho-6class/uniprot_entries.json.gz"
 )
 #: The snapshot the review reads: the append-only external copy of UNIPROT_PROCESSED_KEY, pinned
 #: by SHA-256 (byte-identical to the processed object, checked 2026-11-14), so nothing can change
 #: under the review. Move the key and the hash together after a new fetch has been copied.
-UNIPROT_KEY = "uniprot/rest-2026-12-02/cterm-review-iso150/uniprot_entries.json.gz"
-UNIPROT_SHA256 = "deab605a87579d17b9cc2127aebed8f2b48f1e37908e7cd8221210afc76e04cf"
+UNIPROT_KEY = "uniprot/rest-2026-12-05/cterm-review-ortho-6class/uniprot_entries.json.gz"
+UNIPROT_SHA256 = "33d8eab1120b34887576a1f7957a522381d55a68c8d2ed80a69f71fa58e70b7d"
 COLABFOLD = PREFIX + "predicted-structures/colabfold/"
 COLABFOLD_RUNS = ("2026-10-14-mismatched", "2026-10-14", "2026-11-02")
 #: candidate_id (l1-mNNNN, plate order) <-> design_id (l1-pNNNN, permanent). The UniProt

@@ -170,7 +170,6 @@ l2-p0412	l2	isoform	human	COL13A1	C-terminal	C-terminal	0		1	0	717	0	656	62	c_te
 l2-p0413	l2	isoform	human	COL13A1	C-terminal	C-terminal	0		1	0	645	0	584	62	c_terminal	moderate	strong	human_isoforms	topo_2026_05_25	f6d44475da5ccbfebae0edd6b7440dfa2db263b307a3e3eab67679c7b12b2753
 l2-p0414	l2	isoform	human	COL13A1	C-terminal	C-terminal	0		1	0	695	0	634	62	c_terminal	moderate	strong	human_isoforms	topo_2026_05_25	58aa83b178e7e7b876158d21db2a2337b96e2eac5eb3681e578e5faf59e04605
 l2-p0418	l2	isoform	human	CR2	N after SP	N after SP	0		1	20	1033	0	955	21	n_terminal	moderate	moderate	human_canonical	topo_2026_05_16	8b918d84682153ef3faebd92ffd5994b79e701d7f7b58c41a5c496ff733f320e
-l2-p0419	l2	isoform	human	CRB3	N after SP	N after SP	0		1	26	123	0	33	27	n_terminal			human_isoforms	topo_2026_05_25	a081aa20e7d88df0367a5eb4c123fc440e369de1bacc2ff09a901ccdcaeb4dae
 l2-p0420	l2	isoform	human	CRHR2	N at residue 1, multipass	N at residue 1	0		7	0	410	16	113	1	n_terminal			human_isoforms	topo_2026_05_25	8ce1af2ed9e4f40b98e6525cb99da6b9962174ac26277e03fa5645a1cca27b35
 l2-p0426	l2	isoform	human	CSF2RA	N after SP	N after SP	0		1	19	434	0	343	20	n_terminal			human_isoforms	topo_2026_05_25	0e9eea74567bed4ad21f8199e5785a7d56bd53e9f496ab60a83cf2b2a6284922
 l2-p0427	l2	isoform	human	CSF2RB	N after SP	N after SP	0		1	22	903	0	428	23	n_terminal			human_isoforms	topo_2026_05_25	e5a709873dc6168a09a1c4506a675e7211fc08b9da16a0c6c58d1076f073661e
@@ -225,7 +224,6 @@ l2-p0567	l2	isoform	human	FZD6	N at residue 1, multipass	N at residue 1	0		7	0	6
 l2-p0569	l2	isoform	human	GABRR1	N at residue 1, multipass	N at residue 1	0		4	0	392	11	194	1	n_terminal			human_isoforms	topo_2026_05_25	129c01473ba05a8cf3fa251704cf2ba2727a80dbb3bd6df8252110c71976dfa3
 l2-p0579	l2	isoform	human	GDPD5	N at residue 1, multipass	N at residue 1	0		3	0	467	291	291	69	inter_tm			human_isoforms	topo_2026_05_25	30aba7c3843d359187e7d3a30edce55b666b85b73680c2b84b891d9e92b5cf26
 l2-p0580	l2	isoform	human	GFRA1	N after SP	N after SP	0		0	23	460	0	437	24	no_tm	moderate	moderate	human_isoforms	topo_2026_05_25	3a0926d056318a132127752f8c7ad4ea34cf9efa05a720ef02530f7dc7af64a2
-l2-p0581	l2	isoform	human	GFRA4	N after SP	N after SP	0		0	20	299	0	279	21	no_tm			human_canonical	topo_2026_05_16	821492842e2f6e6620172dbdf8aed4672de020076c7afe6490f758be5f0e7cee
 l2-p0583	l2	isoform	human	GGT5	C-terminal	C-terminal	0		1	0	587	0	558	30	c_terminal			human_isoforms	topo_2026_05_25	9eda4e39cac87eee724b4e24fd7e5d7831c7b265c542b04acf7b662bf74a24d7
 l2-p0584	l2	isoform	human	GGT6	C-terminal	C-terminal	0		1	0	493	0	418	76	c_terminal			human_canonical	topo_2026_05_16	1cf3efb416ba68902eb927ad6e0740c66bae382a31c872c7526d3a450b8d97ce
 l2-p0588	l2	isoform	human	GHR	N after SP	N after SP	0		1	18	616	0	226	19	n_terminal			human_isoforms	topo_2026_05_25	e7f12e9eabe7e73d1505480de23a99344d141b53226c2907b51522a549e0ade2
@@ -475,7 +473,6 @@ l2-p1275	l2	isoform	human	SEMA6D	N after SP	N after SP	0		1	20	998	0	567	21	n_te
 l2-p1276	l2	isoform	human	SEMA6D	N after SP	N after SP	0		1	20	1017	0	586	21	n_terminal			human_isoforms	topo_2026_05_25	c95da9b468ce91330b991a4337da2e6ca291adaf94e00b8ef78ba8cc4dff6305
 l2-p1277	l2	isoform	human	SEMA6D	N after SP	N after SP	0		1	20	1030	0	599	21	n_terminal			human_isoforms	topo_2026_05_25	e28f1f1772648e99481f0e8b81ca98d0ff9f6b27571068d5bbd8eecc551604da
 l2-p1278	l2	isoform	human	SEMA6D	N after SP	N after SP	0		1	20	1054	0	623	21	n_terminal			human_isoforms	topo_2026_05_25	06a6d6ef268827c22aca387d180aeea1bc4236bfc6d37aa56820eb847135723c
-l2-p1286	l2	isoform	human	SERINC2	internal	internal	0		10	0	459	34	34	66	inter_tm			human_isoforms	topo_2026_05_25	58af545004426c8e5a9238256e2baa1be143be04f617b88063e0e22012212815
 l2-p1287	l2	isoform	human	SERINC2	internal	internal	0		10	0	464	34	34	71	inter_tm			human_isoforms	topo_2026_05_25	beab3e04e1ff491bd481a868b245d5ac07e759b6f4ca7403e2a099b20c5e0473
 l2-p1292	l2	isoform	human	SERINC5	C-terminal	C-terminal	0		9	0	420	32	32	58	inter_tm			human_isoforms	topo_2026_05_25	2b0abefac58e25e21ad8fe6ddf44b8d15911330027b9719ef2e29ba3ab1a869c
 l2-p1293	l2	isoform	human	SEZ6	N after SP	N after SP	0		1	19	993	0	906	20	n_terminal	high	strong	human_isoforms	topo_2026_05_25	df03f52fc5e3f5e4752c74506dda59c00eb1fce8a5ee621768d8240a6768de95
@@ -607,7 +604,6 @@ l2-p1699	l2	ortholog	cyno	ABCC10	N at residue 1, multipass	N at residue 1	0		17	
 l2-p1700	l2	ortholog	cyno	ABCC11	internal	internal	0		12	0	1382	44	44	823	inter_tm			cyno_ortholog	topo_2026_05_16	62a818b63ed89b76e8c8a44c2a4140b4859eebfd2535b4696b2870267d2cb81b
 l2-p1701	l2	ortholog	cyno	ABCC2	N at residue 1, multipass	N at residue 1	0		17	0	1545	31	31	997	inter_tm			cyno_ortholog	topo_2026_05_16	c8cad0fb2dd742d489feb86c77c08734077a214726fa5e871c37bfc553db8526
 l2-p1702	l2	ortholog	cyno	ABCC3	N at residue 1, multipass	N at residue 1	0		17	0	1612	36	120	1	n_terminal			cyno_ortholog	topo_2026_05_16	4cc8edc527a3ccb237ba8dc2c019d6d5f879075b3e31f74bfa4a8b2bd0ee6ed1
-l2-p1703	l2	ortholog	cyno	ABCC4	internal	internal	0		12	0	1325	41	41	732	inter_tm			cyno_ortholog	topo_2026_05_16	fcd9fbcc7cfcc1a4bd1743086fa073d0be97b9adb49ee75af852403357a7c958
 l2-p1705	l2	ortholog	cyno	ACE2	N after SP	N after SP	0		1	17	805	0	726	18	n_terminal	moderate	strong	cyno_ortholog	topo_2026_05_16	465fa434bbf6cc5692770664a25035647fd8a183ef48f90782deb3a35957ad6a
 l2-p1706	l2	ortholog	cyno	ACE	N after SP	N after SP	0		1	30	1307	0	1230	31	n_terminal	high	strong	cyno_ortholog	topo_2026_05_16	fec8419a3a8c3a0627ab5cff4cc8aad77e41e3b4bcf98589868ed19d963e6a10
 l2-p1707	l2	ortholog	cyno	ACKR2	N at residue 1, multipass	N at residue 1	0		7	0	407	26	69	1	n_terminal			cyno_ortholog	topo_2026_05_16	13584fe7c95b62494d1638680f4986f1d1563a8096b8eea7ee39fa648dad5a8a
@@ -708,7 +704,6 @@ l2-p1812	l2	ortholog	cyno	BACE1	N after SP	N after SP	0		1	21	501	0	435	22	n_ter
 l2-p1813	l2	ortholog	cyno	BACE2	N at residue 1, single-pass (type III)	N at residue 1	0		1	0	439	0	390	1	n_terminal			cyno_ortholog	topo_2026_05_16	25e67397819fe995d3a7ed5174213e0326121ea25d3113938f9b2b946f438915
 l2-p1814	l2	ortholog	cyno	BCAM	N after SP	N after SP	0		1	31	628	0	517	32	n_terminal	moderate	strong	cyno_ortholog_repick	topo_2026_11_05_l1_compara116	f7bc926ca6529813f6a8f408bc850f2fd01f9712ba2d5c54947f76685b83cc5b
 l2-p1815	l2	ortholog	cyno	BDKRB2	N at residue 1, multipass	N at residue 1	0		7	0	391	24	61	1	n_terminal			cyno_ortholog	topo_2026_05_16	13c0a09c206afa5635a6e38408a377165fdb972fed26f35a6c482394cf231192
-l2-p1816	l2	ortholog	cyno	BEST4	internal	internal	0		4	0	482	30	30	277	inter_tm			cyno_ortholog	topo_2026_05_16	bdcbc6f80995e285425f9aa835e488d3097d2466d9afeddae683319d398ffef2
 l2-p1817	l2	ortholog	cyno	BMPR1A	N after SP	N after SP	0		1	23	532	0	130	24	n_terminal			cyno_ortholog	topo_2026_05_16	0828330e397c83cc475c48c5f9ab9c4dc1037ffa78834540d87058a4166c8a51
 l2-p1818	l2	ortholog	cyno	BMPR2	N after SP	N after SP	0		1	26	1038	0	124	27	n_terminal			cyno_ortholog	topo_2026_05_16	db502deefca933242e2a99eade1b66e531bde5b4409007711a66f96f32278472
 l2-p1819	l2	ortholog	cyno	BOC	N after SP	N after SP	0		1	30	1116	0	826	31	n_terminal			cyno_ortholog	topo_2026_05_16	f494780724708cbb470867e33ea381d9cc6811b265254af48f652bc17db85d73
@@ -1000,7 +995,6 @@ l2-p2132	l2	ortholog	cyno	GABRP	N after SP	N after SP	0		4	23	440	12	219	24	n_te
 l2-p2133	l2	ortholog	cyno	GABRR2	N after SP	N after SP	0		4	45	490	11	241	46	n_terminal			cyno_ortholog	topo_2026_05_16	fbbfc9c063e7d107cb08bf969bdf504a21a6de80cac866dcd2d2c1afda2a4260
 l2-p2134	l2	ortholog	cyno	GALR1	N at residue 1, multipass	N at residue 1	0		7	0	335	26	33	1	n_terminal			cyno_ortholog	topo_2026_05_16	a2055d3155722a3b357092c373c022385acc9207f73be9228c2859eea21e0c33
 l2-p2135	l2	ortholog	cyno	GALR2	N at residue 1, multipass	N at residue 1	0		7	0	387	27	27	162	inter_tm			cyno_ortholog	topo_2026_05_16	22b8a55cffbb8c48a49cf8f6c32becb373a9f82a191468e340b91d10932efda8
-l2-p2136	l2	ortholog	cyno	GDPD2	internal	internal	0		6	0	569	281	281	240	inter_tm			cyno_ortholog_repick	topo_2026_11_05_l1_compara116	ff82697868cd20c419d4671c70f6ae4efab16b94fde8d7fcf3c8f8dc3c6454b1
 l2-p2137	l2	ortholog	cyno	GDPD5	internal	internal	0		6	0	605	284	284	214	inter_tm			cyno_ortholog	topo_2026_05_16	7e85429c760a182ec14e0041bbc63b2087dbb2b59772bf9d4738d0f901512856
 l2-p2138	l2	ortholog	cyno	GFRA1	N after SP	N after SP	0		0	23	467	0	444	24	no_tm	moderate	moderate	cyno_ortholog	topo_2026_05_16	a67e0d22d13ad412c4a591150bdc2fd21905da55485f8f208bfdaf450efab676
 l2-p2139	l2	ortholog	cyno	GFRA2	N after SP	N after SP	0		0	21	464	0	443	22	no_tm			cyno_ortholog	topo_2026_05_16	75ef6df7a9a668da1502afcccf7166a02a28e230ba992a186bce19651e84bb9d
@@ -1891,7 +1885,6 @@ l2-p3095	l2	ortholog	mouse	ART4	N after SP	N after SP	0		0	23	300	0	277	24	no_tm
 l2-p3097	l2	ortholog	mouse	ASGR2	C-terminal	C-terminal	0		1	0	301	0	225	77	c_terminal			mouse_ortholog	topo_2026_05_16	fdfded30f7da7f3c98535b7c9d95cbcd55029e5a2474cee36b2a61aa208ab73e
 l2-p3098	l2	ortholog	mouse	ASIC1	internal	internal	0		2	0	526	373	373	63	inter_tm			mouse_ortholog	topo_2026_05_16	1a307fe9aa7a46b68ce1738c5f41128d0025942191707ddb9af79ce808654c94
 l2-p3099	l2	ortholog	mouse	ASTN1	N after SP	N after SP	0		2	21	1294	0	897	398	c_terminal	low	moderate	mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	1d1d10ff9238caf0c4eba16e2f115962204762df142a62d146e097e1a28e532a
-l2-p3100	l2	ortholog	mouse	ATP1A1	internal	internal	0		10	0	1023	46	46	874	inter_tm			mouse_ortholog	topo_2026_05_16	d690411c958fb092dca10038420c09d5b6c02447259bb77fa32bc177baf5d8f9
 l2-p3101	l2	ortholog	mouse	ATP1A2	internal	internal	0		10	0	1020	46	46	871	inter_tm			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	5524b2a5fcdb83e15a279e3de6e51ac0a8cec0349a8726fb263f1ff776c3d4af
 l2-p3102	l2	ortholog	mouse	ATP1A3	internal	internal	0		10	0	1026	46	46	877	inter_tm			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	7c5b7eb41d22b0ad5c66b15ca46e15ac125da404f53a7c0c1546184404750616
 l2-p3103	l2	ortholog	mouse	ATP1A4	internal	internal	0		10	0	1032	45	45	883	inter_tm			mouse_ortholog	topo_2026_05_16	8ead2d36eea23bbf1cdfefc628bad00a71e51cbd1bbfbea13670ab08f3983551
@@ -2211,7 +2204,6 @@ l2-p3439	l2	ortholog	mouse	GHSR	N at residue 1, multipass	N at residue 1	0		7	0	
 l2-p3440	l2	ortholog	mouse	GIPR	N after SP	N after SP	0		7	18	460	29	114	19	n_terminal			mouse_ortholog	topo_2026_05_16	e41d4f8528a8ae2a9546e09728e2a96105a1320fd39a8b734f7f778b3ce9bead
 l2-p3441	l2	ortholog	mouse	GJA1	internal	internal	0		4	0	382	31	31	177	inter_tm			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	e1f8ead8f26e932205e9ebac5912590fd1645ed1cbac920d9063e9653e41979f
 l2-p3442	l2	ortholog	mouse	GJA3	internal	internal	0		4	0	417	29	29	43	inter_tm			mouse_ortholog	topo_2026_05_16	eb149166fd38f7ab7a2c5f938e72d4ee11ecbc617fe7fe9dc1bbb6b0d1153084
-l2-p3443	l2	ortholog	mouse	GJA4	internal	internal	0		4	0	333	31	31	177	inter_tm			mouse_ortholog	topo_2026_05_16	b9eed57a329a1811dc9c216943bab7a180d0da686ee95552e6421a81feee6e51
 l2-p3444	l2	ortholog	mouse	GJB1	internal	internal	0		4	0	283	32	32	157	inter_tm			mouse_ortholog	topo_2026_05_16	cd90d2244f1a4f85471afdac8a36e746e395f73179ea919319f7b002b32e6ce0
 l2-p3445	l2	ortholog	mouse	GJB2	internal	internal	0		4	0	226	31	31	159	inter_tm			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	cc544b6720e1455de363001a04b03019f70983ffd70ff6bea7f7e26f78f7f862
 l2-p3446	l2	ortholog	mouse	GJB3	internal	internal	0		4	0	270	33	33	153	inter_tm			mouse_ortholog	topo_2026_05_16	5c481a7054f076472e2b68c3dd829e6ece47ab2e0cef94acfc4d9e1fb7740d70
@@ -2825,7 +2817,6 @@ l2-p4090	l2	ortholog	mouse	SLC34A1	internal	internal	0		10	0	637	109	109	238	int
 l2-p4092	l2	ortholog	mouse	SLC34A3	internal	internal	0		10	0	601	117	117	207	inter_tm			mouse_ortholog	topo_2026_05_16	c2c21c83c3d3ad22b43f168e350e48d60b0ac75490a32be2f26c6e0ac505e263
 l2-p4093	l2	ortholog	mouse	SLC36A1	C-terminal	C-terminal	0		11	0	475	28	28	162	inter_tm			mouse_ortholog	topo_2026_05_16	8df1915e8888f90803f4ff6b21c0c7d172dee6251ab14f091e42b3b1e1580517
 l2-p4094	l2	ortholog	mouse	SLC36A2	C-terminal	C-terminal	0		11	0	478	33	33	165	inter_tm			mouse_ortholog	topo_2026_05_16	d4291785f7ae6e030281c4cd88dcb371a7d8ca717c9576da30e11ee53370d240
-l2-p4095	l2	ortholog	mouse	SLC38A12	C-terminal	C-terminal	0		11	0	496	37	37	168	inter_tm			mouse_ortholog	topo_2026_05_16	e42a750d0e886557889d216cdaf054b9f5339dca33f21b1c31e2756e1cc87526
 l2-p4096	l2	ortholog	mouse	SLC38A1	C-terminal	C-terminal	0		11	0	485	34	34	239	inter_tm			mouse_ortholog	topo_2026_05_16	fe82675bea45d0522bb86a28ddc84810dfa5c76aaf24cd3fb92768a7f9edcabd
 l2-p4097	l2	ortholog	mouse	SLC38A2	C-terminal	C-terminal	0		11	0	504	49	49	239	inter_tm			mouse_ortholog	topo_2026_05_16	d8a4cc998dad588dcf402c4418b6728f2ac488ced4a6c6c1b0694fefbffdfa68
 l2-p4098	l2	ortholog	mouse	SLC38A5	C-terminal	C-terminal	0		11	0	471	40	40	217	inter_tm			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	7ef18d756b220c40c5c634cd7fb0c9057cf47530fd7753857b8649eb23fb2846

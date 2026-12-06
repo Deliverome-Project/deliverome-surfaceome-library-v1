@@ -241,3 +241,4 @@ l1-p3335	COL17A1	13a8f126228e53afdeec75e0733a355fe9fa84edd3d0a61c6b1b434c58b1610
 l1-p3336	ECE1	f77322ba56e758e48edad8f88a760f7cbfa24d78a99c09c4c7ad2e38bda784e1	pass		0.994	1.0	0.998	0.39	30.6	0.697	0.73	0	own untagged refold n.3027c0d932f3d3a4.pdb
 l1-p3339	ATP1B3	c8921246d0cc7e5e13edae2dd236fe5dfb4c89b3a6f38d13c06b062e790414ad	pass		0.999	0.995	0.989	0.63	38.9	0.722	0.645	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-11-23-natives/native.54b41c61efdd.pdb
 l1-p3342	FAP	df58b8253cb6cdcb284c9a30bdfe4f0394c2b91cc997395784a896047083ff29	pass		1.0	0.991	1.0	0.19	25.4	0.772	0.331	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-12-02-natives/l1-p3342.native.pdb
+l1-p3349	SLC38A12	c3823e783867b70cea07485d24fb156057e4654fae9a111db886914dbef0ac4d	pass		0.985	0.952	0.996	0.44	33.5	0.663	0.708	0	AFDB AF-Q3TB48-F1-model_v6

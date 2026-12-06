@@ -420,17 +420,22 @@ def test_l1_internal_arm_decisions_hygiene_and_audit_flags():
         "l1-p0188-a2",
         "l1-p2278-a3",
         "l1-p0846-a4",
-        "l1-p2354-a5",
+        # l1-p2354-a5 (XPR1 @426) was restored on 2026-12-05 (pre-freeze-i4) to replace TM-boundary
+        # l1-p2354-a4 (@434, now decision=hold) after cryo-EM reconciliation.
         "l1-p0131-a4",
         "l1-p2015-a3",
     ):
         assert dropped_or_replaced not in rows, dropped_or_replaced
+    assert rows["l1-p2354-a4"]["decision"] == "hold"
+    assert rows["l1-p2354-a5"]["decision"] == "build"
+    assert rows["l1-p2354-a5"]["refold_verdict"] == "pass"
 
     # Replacement arms are built with passing refolds
+    # (l1-p0349-a1 CDH5 @586 was superseded by l1-p0349-a3 @351 EC3 in 2026-12-06 r3 dossier review)
     for replacement in (
         "l1-p0163-a1",
         "l1-p0347-a4",
-        "l1-p0349-a1",
+        "l1-p0349-a3",
         "l1-p1204-a2",
         "l1-p0188-a3",
         "l1-p1675-a3",

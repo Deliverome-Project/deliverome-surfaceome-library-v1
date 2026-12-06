@@ -183,7 +183,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`plot_rescue_selection.py`](plot_rescue_selection.py) | called | Why these three GPCRs, and what moving the two loop sites bought. | — |
 | [`plot_selection_cassettes.py`](plot_selection_cassettes.py) | called | Selection cassettes side by side, for the promoter/selection slide of the 2026-11 SAB deck. | — |
 | [`plot_slc9a3_junction_sweep.py`](plot_slc9a3_junction_sweep.py) | one-off | Where to put SLC9A3's cassette: the built junction is the worst position tested. | — |
-| [`plot_snorkel_schematic.py`](plot_snorkel_schematic.py) | documented | Schematic of a loop construct and a snorkel construct (reviewer brief, "Snorkels"). | — |
+| [`plot_snorkel_schematic.py`](plot_snorkel_schematic.py) | one-off | Schematic of a loop construct and a snorkel construct (reviewer brief, "Snorkels"). | — |
 | [`plot_swap_bottom_line.py`](plot_swap_bottom_line.py) | documented | The bottom line of barcode swapping in L1, with and without codon diversification. | — |
 | [`plot_swap_risk.py`](plot_swap_risk.py) | called | Every construct pair in the order, against Walton's barcode-swap curve. | — |
 | [`plot_vector_maps.py`](plot_vector_maps.py) | called | Linear comparative map of the miR-L vector series, drawn over the integrating region. | — |
@@ -226,6 +226,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`review_priority_cds_forms.py`](review_priority_cds_forms.py) | called | Read-only, evidence-bound recommendations for seven priority L1 forms. | — |
 | [`reviewer-package/brief_numbers.py`](reviewer-package/brief_numbers.py) | called | Every number in the L1 design brief, measured from the library's tables, plus its figures. | `brief_numbers.json` |
 | [`reviewer-package/build_l1_order_catalog.py`](reviewer-package/build_l1_order_catalog.py) | documented | Build a single flat reviewer construct catalog for the L1 order of record. | — |
+| [`reviewer-package/build_r3_public_review.py`](reviewer-package/build_r3_public_review.py) | one-off | Export sanitized public r3 web-verified dossier review tables for the review repo and viewer. | `r3_agent_review_public.tsv` |
 | [`reviewer-package/bundle.py`](reviewer-package/bundle.py) | called | Build the frozen input bundle that ``run_review.py`` replays. Lab-side: needs S3 credentials. | — |
 | [`reviewer-package/check_brief_links.py`](reviewer-package/check_brief_links.py) | one-off | Verify that every hyperlink in BRIEF.md or a live Google Doc resolves cleanly. | — |
 | [`reviewer-package/compute_l1_order_refold_covariates.py`](reviewer-package/compute_l1_order_refold_covariates.py) | documented | Compute pre-registered continuous ColabFold refold & steric-clash covariates for all 3,352 L1 constructs. | — |
@@ -327,4 +328,4 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`write_panels_of_record.py`](write_panels_of_record.py) | called | Write the L1 panel tables of record from the panels as applied on 2026-11-22. | — |
 | [`write_structure_baseline.py`](write_structure_baseline.py) | documented | Regenerate the structure-coverage baseline the repo tests assert against. | `structure_coverage_baseline.json` |
 
-Totals: called 185, documented 33, one-off 29, stage 30, test 6
+Totals: called 185, documented 32, one-off 31, stage 30, test 6

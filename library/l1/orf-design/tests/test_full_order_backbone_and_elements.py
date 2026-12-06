@@ -1,6 +1,6 @@
 """End-to-end offline CI verification of the full L1 order, p0076 (EF1a) backbone, and all elements.
 
-Independently checks every one of the 3,368 synthesis-recoded ordered constructs in
+Independently checks every one of the 3,400 synthesis-recoded ordered constructs in
 ``reviewer-package/l1_order_catalog.tsv.gz`` and their full circular assembly into
 ``p0076_EF1a_IRES_puro_backbone.gb``:
 
@@ -12,10 +12,10 @@ Independently checks every one of the 3,368 synthesis-recoded ordered constructs
 3. Every ordered insert: exact 5' Esp3I+Kozak+ATG, exact 3' stop+pad+T7+JT-832+20-N+T9A+CS1+Esp3I
    readout block, exact SHA-256 and length, exact translation to ``tagged_protein_aa`` with 0
    premature stops, and exact 2 Esp3I / 0 BbsI / 0 BsaI.
-4. Every element: exact Igκ leader DNA + ``+1 Asp`` on all 845 Igκ CDSs (and absent on all 1,891
-   non-Igκ CDSs), exact 51-aa SpyTag003-ALFA cassette with p003 tag codons and 3,368 unique linker
-   encodings, and 170 snorkels.
-5. Full circular Golden Gate assembly of all 3,368 recoded inserts into ``p0076``: exact
+4. Every element: exact Igκ leader DNA + ``+1 Asp`` on all 839 Igκ CDSs (and absent on all 1,906
+   non-Igκ CDSs), exact 51-aa SpyTag003-ALFA cassette with p003 tag codons and 3,400 unique linker
+   encodings, and 179 snorkels.
+5. Full circular Golden Gate assembly of all 3,400 recoded inserts into ``p0076``: exact
    ``vector_bp`` parity with catalog and order plan, zero spurious junction Type IIS sites, and
    single-copy preservation of every required backbone feature.
 6. Committed ``l1_pool_qc_summary.json`` freshness on ``p0076`` and Kazusa >= 10% codon usage on
@@ -132,9 +132,9 @@ def test_zero_provisional_barcodes_in_p0076_ef1a_backbone() -> None:
     assert not hits, f"Barcodes found inside p0076 (EF1a) backbone: {hits[:5]}"
 
 
-def test_all_3368_order_inserts_wrappers_kozak_readout_and_translation() -> None:
+def test_all_3388_order_inserts_wrappers_kozak_readout_and_translation() -> None:
     rows = _catalog()
-    assert len(rows) == 3368
+    assert len(rows) == 3388
     prefix = qc.ESP3I_5 + qc.KOZAK
     suffix = qc.l1_readout(qc.BARCODE_SLOT)[len(qc.STOP) :] + qc.ESP3I_3
     valid_stops = {"TAA", "TAG", "TGA"}
@@ -171,10 +171,10 @@ def test_all_3368_order_inserts_wrappers_kozak_readout_and_translation() -> None
     assert not bad_sites, f"Unexpected Type IIS sites ({len(bad_sites)}): {bad_sites[:5]}"
 
 
-def test_all_3368_order_inserts_igk_cassette_and_snorkel_elements() -> None:
+def test_all_3388_order_inserts_igk_cassette_and_snorkel_elements() -> None:
     rows = _catalog()
     igk_ids = _igk_design_ids()
-    assert len(igk_ids) == 845
+    assert len(igk_ids) == 840
 
     prefix = qc.ESP3I_5 + qc.KOZAK
     suffix = qc.l1_readout(qc.BARCODE_SLOT)[len(qc.STOP) :] + qc.ESP3I_3
@@ -193,7 +193,7 @@ def test_all_3368_order_inserts_igk_cassette_and_snorkel_elements() -> None:
         coding = dna[len(prefix) : len(dna) - len(suffix)]
         prot = r["tagged_protein_aa"]
 
-        # Igκ leader presence/absence must match igk_lists/ exactly across all 2,736 built CDSs.
+        # Igκ leader presence/absence must match igk_lists/ exactly across all 2,743 built CDSs.
         has_igk_dna = coding.startswith(igk_expected_nt)
         has_igk_aa = prot.startswith(igk_expected_aa)
         if did in igk_ids:
@@ -221,16 +221,16 @@ def test_all_3368_order_inserts_igk_cassette_and_snorkel_elements() -> None:
 
     assert not igk_bad, f"Igκ leader mismatches ({len(igk_bad)}): {igk_bad[:5]}"
     assert not cassette_bad, f"Cassette element failures ({len(cassette_bad)}): {cassette_bad[:5]}"
-    assert len(seen_cassettes) == len(rows) == 3368, "Duplicate cassette DNA across pool"
-    assert snorkel_count == 170
+    assert len(seen_cassettes) == len(rows) == 3388, "Duplicate cassette DNA across pool"
+    assert snorkel_count == 178
 
 
-def test_all_3368_assembled_p0076_plasmids_golden_gate_lengths_and_features() -> None:
+def test_all_3388_assembled_p0076_plasmids_golden_gate_lengths_and_features() -> None:
     bb, feats = _p0076()
     rows = _catalog()
     with ORDER_PLAN_TSV.open() as fh:
         plan_by_arm = {r["arm_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
-    assert len(plan_by_arm) == len(rows) == 3368
+    assert len(plan_by_arm) == len(rows) == 3388
 
     # Core backbone features that must appear once on every assembled circular plasmid.
     key_feats = {
@@ -292,9 +292,9 @@ def test_recoding_compliance_and_p0076_pool_qc_summary_freshness() -> None:
     ]
     assert not rare, f"Rare codons (< 10% Kazusa usage) in recodes: {rare[:5]}"
 
-    # Committed pool QC summary matches p0076 and the current 3,368-insert order with 0 failures.
+    # Committed pool QC summary matches p0076 and the current 3,388-insert order with 0 failures.
     summary = json.loads(POOL_QC_JSON.read_text())
     assert summary["backbone"] == "p0076_EF1a_IRES_puro_backbone.gb"
     assert "EF1a_v1" in summary["backbone_features_checked"]
-    assert summary["inserts"] == 3368
+    assert summary["inserts"] == 3388
     assert summary["failing_checks"] == []

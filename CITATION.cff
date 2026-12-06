@@ -14,6 +14,21 @@ authors:
     affiliation: Deliverome Bio, Inc.
     email: becca@deliverome.org
     orcid: 'https://orcid.org/0000-0002-5423-9717'
+  - given-names: Brenna C.
+    family-names: Remick
+    affiliation: Deliverome Bio, Inc.
+    email: brenna@deliverome.org
+    orcid: 'https://orcid.org/0000-0001-5333-6657'
+  - given-names: Maria A.
+    family-names: ter Weele
+    affiliation: Deliverome Bio, Inc.
+    email: maria@deliverome.org
+    orcid: 'https://orcid.org/0000-0002-4747-2166'
+  - given-names: L. Robert
+    family-names: Hollingsworth
+    affiliation: Deliverome Bio, Inc.
+    email: bobby@deliverome.org
+    orcid: 'https://orcid.org/0000-0002-4130-3580'
 repository-code: >-
   https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1
 url: 'https://surfaceome.deliverome.org/v1-review/'
@@ -25,13 +40,14 @@ identifiers:
 abstract: >-
   Design pipeline, construct tables, verification tests, and external
   review brief for the Deliverome v1 pooled, barcoded lentiviral
-  surface-protein ORF library (L1 in code). The library covers 2,399
-  genes and 2,740 active cell-surface protein CDSs (2,395 human
-  reference proteins, 149 human isoforms, and 196 mouse and cynomolgus
-  orthologs; 2,731 built CDSs and 3,357 ordered constructs across 35
-  plates), each carrying a 51-aa extracellular SpyTag003 and ALFA
-  dual-epitope tag cassette and a 20-nt barcode compatible with FACS,
-  optical pooled screening, and 10x Genomics Feature Barcoding.
+  surface-protein ORF library (L1 in code). The library covers 2,397
+  genes and 2,743 active cell-surface protein CDSs (2,393 human
+  reference proteins, 150 human isoforms, and 200 mouse and cynomolgus
+  orthologs stratified across all six membrane classes; 2,743 built CDSs
+  and 3,388 ordered constructs across 36 plates, 0 held), each carrying
+  a 51-aa extracellular SpyTag003 and ALFA dual-epitope tag cassette and
+  a 20-nt barcode compatible with FACS, optical pooled screening, and
+  10x Genomics Feature Barcoding.
 keywords:
   - surfaceome
   - cell surface proteins
@@ -42,8 +58,8 @@ keywords:
   - protein tagging
   - bioinformatics
 license: MIT
-version: 1.0.2-review
-date-released: '2026-11-30'
+version: 1.0.4-review
+date-released: '2026-12-06'
 references:
   - type: article
     title: The accessible human surfaceome

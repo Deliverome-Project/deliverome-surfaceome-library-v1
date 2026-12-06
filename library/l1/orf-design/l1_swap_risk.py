@@ -365,11 +365,31 @@ def summarize(members: list[dict], upstream: list[str]) -> tuple[dict, np.ndarra
 #:    2026-11-22 redraw had left ``l1_member_renumbering.tsv``, so the issuer passed their native
 #:    ORF flank rather than ``l1_snorkel.PREFIX_DNA`` into ``pair5`` for batches 14..15; likewise
 #:    ``l1-p3278`` (retired in the 2026-11-23 redraw) before batch 15 (d187d271).
+#: 3. ``l1-p3274`` (SLC1A6 isoform) was issued in batch 13 as a plain C-terminal member on its
+#:    native ORF flank, then moved via ``lane_overrides.tsv`` to an internal+snorkel arm in
+#:    2026-12-05-pre-freeze-i4 (snorkel batch 6, right before cassette batch 19). Replaying
+#:    batches 1..18 therefore strips ``l1_snorkel.PREFIX_DNA`` from its body.
+#: 4. ``l1-p2079`` (STEAP1B, issued in batch 1) and ``l1-p3279`` (SLC2A11 isoform, issued in
+#:    batch 13) moved off the C-terminal rung onto the internal rung via ``lane_overrides.tsv`` in
+#:    ``2026-12-06-pre-freeze-i5`` (after batch 19), so their encodings were removed from
+#:    ``l1_cassette_encodings.tsv``. Include them when replaying batches 1..19.
 _DROPPED_BATCH1_HOLDER: dict[str, tuple[str, int]] = {
     "l1-p2190": (
         "GGAGGTGGAGGTAGCAGAGGCGTGCCACACATCGTGATGGTGGATGCCTACAAGAGATACAAGGGTGGTGGAGGGTCT"
         "GGCGGAGGAGGATCTCCCAGTCGCCTCGAAGAAGAGCTCAGGCGGAGACTGACAGAGCCTGGCGGCGGTGGGTCC",
         1,
+    ),
+}
+_DROPPED_POST_BATCH19_HOLDERS: dict[str, tuple[str, int]] = {
+    "l1-p2079": (
+        "GGAGGCGGCGGGAGCAGAGGCGTGCCACACATCGTGATGGTGGATGCCTACAAGAGATACAAGGGCGGCGGCGGCTCT"
+        "GGTGGAGGCGGAAGTCCCAGTCGCCTCGAAGAAGAGCTCAGGCGGAGACTGACAGAGCCTGGTGGCGGAGGCAGC",
+        1,
+    ),
+    "l1-p3279": (
+        "GGCGGAGGCGGTTCCAGAGGCGTGCCACACATCGTGATGGTGGATGCCTACAAGAGATACAAGGGCGGTGGTGGTAGT"
+        "GGAGGTGGAGGTTCTCCCAGTCGCCTCGAAGAAGAGCTCAGGCGGAGACTGACAGAGCCTGGAGGCGGTGGAAGC",
+        13,
     ),
 }
 _PRE_BATCH14_RETIRED_SNORKELS = frozenset(
@@ -386,6 +406,7 @@ _PRE_BATCH14_RETIRED_SNORKELS = frozenset(
     }
 )
 _PRE_BATCH15_RETIRED_SNORKELS = _PRE_BATCH14_RETIRED_SNORKELS | {"l1-p3278"}
+_PRE_BATCH19_NON_SNORKELS = frozenset({"l1-p3274"})
 
 
 def verify_issuance() -> str:
@@ -401,10 +422,12 @@ def verify_issuance() -> str:
     )
     assert not missing, f"C-terminal members with no issued encoding: {missing[:5]}"
 
-    # Include the dropped batch-1 retired holder (l1-p2190) for replaying batches 1..14.
+    # Include dropped holders (l1-p2190 for batches 1..14; l1-p2079/l1-p3279 for batches 1..19).
     replay_members = list(members)
     have_ids = {m["id"] for m in replay_members}
-    extra_batches = {k: v for k, v in _DROPPED_BATCH1_HOLDER.items() if k not in batches}
+    extra_pre15 = {k: v for k, v in _DROPPED_BATCH1_HOLDER.items() if k not in batches}
+    extra_pre20 = {k: v for k, v in _DROPPED_POST_BATCH19_HOLDERS.items() if k not in batches}
+    extra_batches = {**extra_pre15, **extra_pre20}
     if extra_batches:
         record = ld.load_designed_cds()
         manifest_rows = [
@@ -434,18 +457,27 @@ def verify_issuance() -> str:
         replay_members.sort(key=lambda m: pos[m["id"]])
 
     all_batches = {**batches, **extra_batches}
+    batches_15_19 = {**batches, **extra_pre20}
     prefix_dna = l1_snorkel.PREFIX_DNA
     for k in sorted({b for _, b in all_batches.values()}):
-        cur_batches = batches if k >= 15 else all_batches
+        cur_batches = batches if k >= 20 else (batches_15_19 if k >= 15 else all_batches)
         strip_snorkels = (
             _PRE_BATCH15_RETIRED_SNORKELS
             if k == 15
             else (_PRE_BATCH14_RETIRED_SNORKELS if k == 14 else frozenset())
         )
+        if k < 19:
+            strip_snorkels = strip_snorkels | _PRE_BATCH19_NON_SNORKELS
         upto = {cid for cid, (_, b) in cur_batches.items() if b <= k}
         pins = {cid: nt for cid, (nt, b) in cur_batches.items() if b < k}
         drawn = []
         for m in replay_members:
+            if m["id"] in extra_pre20 and k < 20 and not m["cterm"]:
+                body = (
+                    m["body"][: -len(prefix_dna)] if m["body"].endswith(prefix_dna) else m["body"]
+                )
+                body, _ = domesticate_junction(body)
+                m = {**m, "cterm": True, "body": body}
             if m["cterm"] and m["id"] not in upto:
                 continue
             if m["id"] in strip_snorkels and m["body"].endswith(prefix_dna):

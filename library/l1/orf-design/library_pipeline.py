@@ -48,7 +48,8 @@ PREFIX = "sprint4/s4e9-orf-design-fg-panel/"
 #: unchanged, and the 2026-11-12 record stays at its key.
 #: 2026-11-25-pre-freeze-e: minus the 20 <30 aa LL-tier exclusions, plus LNPEP and PCDH11X
 #: (2,399 library genes; every shared gene's row unchanged from 2026-11-23-pre-freeze).
-REFERENCE_RECORD = "library-design/reference-selection/2026-11-25-pre-freeze-e/"
+#: 2026-12-06-pre-freeze-i5: minus FRMD3 and LMLN (2,397 library genes; r3 dossier review).
+REFERENCE_RECORD = "library-design/reference-selection/2026-12-06-pre-freeze-i5/"
 
 
 def sha256(path: Path) -> str:
@@ -846,8 +847,29 @@ def verify_universe_coverage(work: Path) -> str:
     )
 
 
+#: 2026-12-02 ortholog refill that was subsequently swapped out in the 2026-12-05 6-class
+#: multipass rebalance (mouse:TMEM86B:Q497J1 -> mouse:GDPD4:Q3TT99 [l1-p3344] ->
+#: mouse:AVPR1B:Q9WU02 [l1-p3352], all in mouse / diverged / multipass).
+_SUPERSEDED_REFILL_2026_12_02 = ("mouse:GDPD4:Q3TT99", "mouse:TMEM86B:Q497J1")
+
+
+def _ortholog_rebalance_2026_12_05() -> tuple[list[dict[str, str]], list[dict[str, str]]]:
+    """The 12 documented 2026-12-05 ortholog 6-class multipass rebalance swaps."""
+    import csv
+
+    path = HERE / "ortholog_6class_rebalance_2026-12-05_changes.tsv"
+    with path.open() as fh:
+        rows = list(csv.DictReader(fh, delimiter="\t"))
+    dropped = [r for r in rows if r["change"] == "dropped"]
+    added = [r for r in rows if r["change"] == "added"]
+    assert len(dropped) == len(added) == 12, (
+        f"expected 12 dropped and 12 added rows in {path.name}, found {len(dropped)}/{len(added)}"
+    )
+    return dropped, added
+
+
 def _ortholog_refills_2026_12_02() -> list[dict[str, str]]:
-    """The 4 documented 2026-12-02 ortholog panel refills replacing <30 aa parent-dropped slots."""
+    """The active 2026-12-02 ortholog panel refills replacing <30 aa parent-dropped slots."""
     import csv
 
     excl = exclusions()
@@ -867,8 +889,9 @@ def _ortholog_refills_2026_12_02() -> list[dict[str, str]]:
 
 def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
     """Undo post-2026-11-10 ortholog manifest updates (the 4 documented 2026-11-22 narrower-feature
-    restorations, the 4 <30 aa parent-gene retirements, and their 4 2026-12-02 refills) so the
-    pre-2026-11-22 ortholog adoption rows can be compared byte-for-byte."""
+    restorations, the 4 <30 aa parent-gene retirements and their 4 2026-12-02 refills, and the 12
+    2026-12-05 6-class multipass rebalance swaps) so the pre-2026-11-22 ortholog adoption rows can
+    be compared byte-for-byte."""
     import csv
 
     rule_path = HERE / "ortholog_rule_2026-11-22.tsv"
@@ -881,7 +904,12 @@ def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
     restored_ids = {r["restored_form_design_id"] for r in restored}
     retired_repl = {r["replacement_design_id"] for r in restored}
 
-    refill_keys = {f"ort:{r['form_id']}" for r in _ortholog_refills_2026_12_02()}
+    rebal_dropped, rebal_added = _ortholog_rebalance_2026_12_05()
+    rebal_dropped_ids = {r["candidate_id"] for r in rebal_dropped}
+    rebal_added_ids = {r["candidate_id"] for r in rebal_added}
+
+    superseded_refill_key = f"ort:{_SUPERSEDED_REFILL_2026_12_02[0]}"
+    active_refill_keys = {f"ort:{r['form_id']}" for r in _ortholog_refills_2026_12_02()}
 
     lines = manifest_tsv.splitlines(keepends=True)
     header = lines[0].rstrip("\r\n").split("\t")
@@ -893,23 +921,36 @@ def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
     refill_ids: set[str] = set()
     for line in lines[1:]:
         fields = line.rstrip("\r\n").split("\t")
-        if fields[lib_col] == "l1" and not fields[ret_col] and fields[key_col] in refill_keys:
+        if fields[lib_col] != "l1":
+            continue
+        if not fields[ret_col] and fields[key_col] in active_refill_keys:
             refill_ids.add(fields[cid_col])
-    assert len(refill_ids) == len(refill_keys), (
-        f"expected {len(refill_keys)} active L1 ortholog refills in manifest, found {len(refill_ids)}"
+        elif (
+            fields[key_col] == superseded_refill_key
+            and fields[ret_col] == "dropped_from_panel:ortholog_6class_rebalance_2026-12-05"
+        ):
+            refill_ids.add(fields[cid_col])
+    assert len(refill_ids) == len(active_refill_keys) + 1 == 4, (
+        f"expected 4 2026-12-02 L1 ortholog refills in manifest, found {len(refill_ids)}"
     )
 
-    moved_reasons = {f"moved_to:{did}" for did in restored_ids | refill_ids}
+    moved_reasons = {f"moved_to:{did}" for did in restored_ids | refill_ids | rebal_added_ids}
     out = [lines[0]]
     excl = exclusions()
     for line in lines[1:]:
         fields = line.rstrip("\r\n").split("\t")
         cid = fields[cid_col]
-        if cid in restored_ids or cid in refill_ids:
+        if cid in restored_ids or cid in refill_ids or cid in rebal_added_ids:
             continue
         if (
             cid in retired_repl
             and fields[ret_col] == "replaced_by_original:ortholog_rule_2026-11-22"
+        ):
+            fields[ret_col] = ""
+            line = "\t".join(fields) + "\n"
+        elif (
+            cid in rebal_dropped_ids
+            and fields[ret_col] == "dropped_from_panel:ortholog_6class_rebalance_2026-12-05"
         ):
             fields[ret_col] = ""
             line = "\t".join(fields) + "\n"
@@ -929,8 +970,8 @@ def _strip_ortholog_rule_2026_11_22(manifest_tsv: str) -> str:
 
 def verify_ortholog_adoption(work: Path) -> str:
     """The L1 ortholog panel: the Compara 116 CDS-eligible draw (final-v2), the correspondence
-    swaps, the members, the 2026-11-22 narrower-feature-rule restorations, and the 2026-12-02
-    refills for the 4 <30 aa parent-dropped slots."""
+    swaps, the members, the 2026-11-22 narrower-feature-rule restorations, the 2026-12-02 refills
+    for the 4 <30 aa parent-dropped slots, and the 2026-12-05 6-class multipass rebalance."""
     import csv
 
     import adopt_ortholog_cds_policy as adopt
@@ -959,8 +1000,9 @@ def verify_ortholog_adoption(work: Path) -> str:
     ):
         got = Path(processed.download(adopt.RECORDS + name, work / f"rec_{name}")).read_bytes()
         assert got == data, f"processed://{adopt.RECORDS}{name} does not reproduce"
-    # Verify ortholog_panel_adopted.tsv: the 2026-11-10 adoption + 4 restorations, with the 4
-    # <30 aa parent-dropped slots refilled on 2026-12-02 from pinned final-v2 eligible_proteins.
+    # Verify ortholog_panel_adopted.tsv: the 2026-11-10 adoption + 4 restorations, plus the 4
+    # 2026-12-02 <30 aa parent-drop refills (1 subsequently replaced in the rebalance) and the 12
+    # 2026-12-05 6-class multipass rebalance swaps, all from pinned final-v2 eligible_proteins.
     base_ort = wpr.ortholog_panel()
     cur_ort = wpr.read(wpr.ORT_ADOPTED)
     assert len(cur_ort) == len(base_ort) == 200, "ortholog_panel_adopted.tsv must hold 200 rows"
@@ -970,33 +1012,72 @@ def verify_ortholog_adoption(work: Path) -> str:
         f"{p['species']}:{p['gene']}:{p['picked_acc']}": p
         for p in adopt.read_tsv(work / "adopt/inputs/ortholog_provisional_picks.tsv")
     }
+    base_by_id = {row["form_id"]: row for row in base_ort}
+    cur_by_id = {row["form_id"]: row for row in cur_ort}
+    for fid in sorted(set(base_by_id) & set(cur_by_id)):
+        assert base_by_id[fid] == cur_by_id[fid], f"{fid}: unchanged ortholog row differs"
+    only_base = set(base_by_id) - set(cur_by_id)
+    only_cur = set(cur_by_id) - set(base_by_id)
+    rebal_dropped, rebal_added = _ortholog_rebalance_2026_12_05()
+    rebal_dropped_by_cid = {row["candidate_id"]: row["form_id"] for row in rebal_dropped}
+    rebal_added_by_form = {row["form_id"]: row for row in rebal_added}
+    superseded_refill_form, superseded_base_form = _SUPERSEDED_REFILL_2026_12_02
+
     n_refills = 0
-    for base_row, cur_row in zip(base_ort, cur_ort, strict=True):
-        if base_row == cur_row:
-            continue
-        assert cur_row["replaces"] == base_row["form_id"], (
-            f"unexpected ortholog_panel_adopted.tsv change: {base_row['form_id']} -> {cur_row['form_id']}"
-        )
-        assert base_row["human_symbol"] in excl, (
-            f"ortholog_panel_adopted.tsv replaced non-excluded parent gene {base_row['human_symbol']}"
-        )
+    n_rebalance = 0
+    replaced_base: set[str] = set()
+    for fid in sorted(only_cur):
+        cur_row = cur_by_id[fid]
+        decided = cur_row.get("decided_by") or ""
+        if "2026-12-02" in decided:
+            base_fid = cur_row["replaces"]
+            assert base_fid in only_base, f"{fid}: unexpected refill target {base_fid}"
+            base_row = base_by_id[base_fid]
+            assert base_row["human_symbol"] in excl, (
+                f"{fid}: replaced non-excluded parent gene {base_row['human_symbol']}"
+            )
+            n_refills += 1
+        elif "2026-12-05" in decided:
+            assert fid in rebal_added_by_form, f"{fid}: not recorded in rebalance ledger"
+            expected_rep = rebal_dropped_by_cid[rebal_added_by_form[fid]["replaces"]]
+            assert cur_row["replaces"] == expected_rep, (
+                f"{fid}: replaces {cur_row['replaces']} != ledger {expected_rep}"
+            )
+            if cur_row["replaces"] == superseded_refill_form:
+                base_fid = superseded_base_form
+                assert base_by_id[base_fid]["human_symbol"] in excl, (
+                    f"{fid}: chained refill parent {base_fid} not in exclusions"
+                )
+            else:
+                base_fid = cur_row["replaces"]
+            assert base_fid in only_base, f"{fid}: unexpected rebalance target {base_fid}"
+            base_row = base_by_id[base_fid]
+            n_rebalance += 1
+        else:
+            raise AssertionError(f"unexpected ortholog_panel_adopted.tsv addition: {fid}")
+        replaced_base.add(base_fid)
         assert (cur_row["species"], cur_row["band"], cur_row["topology_class"]) == (
             base_row["species"],
             base_row["band"],
             base_row["topology_class"],
-        ), f"{cur_row['form_id']}: refill stratum differs from {base_row['form_id']}"
-        p = picks[cur_row["form_id"]]
+        ), f"{fid}: replacement stratum differs from {base_fid}"
+        p = picks[fid]
         enc = eligible[cur_row["species"]][cur_row["sequence_sha256"]]["by_gene"][
             p["ortholog_ensembl_gene"]
         ]
-        assert enc["eligibility_status"] == "eligible", f"{cur_row['form_id']}: not eligible"
+        assert enc["eligibility_status"] == "eligible", f"{fid}: not eligible"
         assert (
             enc["cds_sha256"] == cur_row["selected_cds_sha256"] == p["picked_cds_sha256"]
             and enc["transcript"] == cur_row["cds_transcript"] == p["picked_cds_transcript"]
             and p["picked_sequence_sha256"] == cur_row["sequence_sha256"]
-        ), f"{cur_row['form_id']}: refill CDS/sequence differs from pinned final-v2 record"
-        n_refills += 1
-    assert n_refills == 4, f"expected 4 2026-12-02 ortholog refills, found {n_refills}"
+        ), f"{fid}: replacement CDS/sequence differs from pinned final-v2 record"
+    assert replaced_base == only_base, (
+        f"unmatched base ortholog panel replacements: {sorted(only_base - replaced_base)}"
+    )
+    assert n_refills == 3 and n_rebalance == 12, (
+        f"expected 3 active 2026-12-02 refills and 12 2026-12-05 rebalance swaps, "
+        f"found {n_refills} / {n_rebalance}"
+    )
     # Also assert 1:1 agreement with the 200 active L1 ortholog members in the manifest.
     with (HERE / "candidate_manifest_tranches.tsv").open() as fh:
         active_ort = [
@@ -1014,8 +1095,9 @@ def verify_ortholog_adoption(work: Path) -> str:
     return (
         f"final-v2 draw over {len(rows)} sampleable forms reproduces the panel; "
         f"{s['panel_forms']} adopted forms ({len(s['replacements'])} replaced by review) "
-        f"reproduce plus 4 narrower-feature-rule restorations and {n_refills} <30 aa parent-drop "
-        "refills in ortholog_panel_adopted.tsv (200 active L1 orthologs 1:1)"
+        f"reproduce plus 4 narrower-feature-rule restorations, {n_refills} active <30 aa "
+        f"parent-drop refills, and {n_rebalance} 2026-12-05 6-class multipass rebalance swaps "
+        "in ortholog_panel_adopted.tsv (200 active L1 orthologs 1:1)"
     )
 
 

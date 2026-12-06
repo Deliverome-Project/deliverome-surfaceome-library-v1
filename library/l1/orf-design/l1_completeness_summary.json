@@ -1,27 +1,23 @@
 {
- "active_members": 2745,
+ "active_members": 2743,
  "status": {
-  "built": 2736,
-  "held": 9
+  "built": 2743
  },
  "by_placement": {
   "C-terminal": {
-   "built": 218,
-   "held": 2
+   "built": 216
   },
   "N after SP": {
-   "built": 1317,
-   "held": 1
+   "built": 1312
   },
   "N at residue 1, multipass": {
-   "built": 566
+   "built": 559
   },
   "N at residue 1, single-pass (type III)": {
    "built": 41
   },
   "internal": {
-   "built": 594,
-   "held": 6
+   "built": 615
   }
  },
  "stale_member_id": 0,
@@ -32,8 +28,9 @@
  "orthologs_without_built_human": [],
  "refold_verdicts_by_placement": {
   "C-terminal": {
-   "fail": 9,
-   "pass": 207
+   "fail": 7,
+   "pass": 202,
+   "pass (#301)": 5
   },
   "N after SP": {
    "fail: 10 epitope residues confidently packed on the native domain": 1,
@@ -41,7 +38,7 @@
    "fail: 5 epitope residues confidently packed on the native domain": 8,
    "fail: 6 epitope residues confidently packed on the native domain": 1,
    "fail: 7 epitope residues confidently packed on the native domain": 6,
-   "fail: 8 epitope residues confidently packed on the native domain": 3,
+   "fail: 8 epitope residues confidently packed on the native domain": 4,
    "fail: 9 epitope residues confidently packed on the native domain": 2,
    "fail: SpyTag003 buried (RSA 0.175); 10 epitope residues confidently packed on the native domain": 1,
    "fail: SpyTag003 buried (RSA 0.195)": 1,
@@ -53,25 +50,25 @@
    "fail: native-region lDDT 0.744 < 0.85": 1,
    "fail: native-region lDDT 0.756 < 0.85": 1,
    "fail: native-region lDDT 0.775 < 0.85": 1,
-   "fail: native-region lDDT 0.783 < 0.85": 1,
+   "fail: native-region lDDT 0.782 < 0.85": 1,
    "fail: native-region lDDT 0.799 < 0.85": 2,
    "fail: native-region lDDT 0.825 < 0.85": 1,
    "fail: native-region lDDT 0.83 < 0.85": 1,
-   "pass": 1280
+   "pass": 1274
   },
   "N at residue 1, multipass": {
-   "fail (kept as built)": 70,
-   "pass": 496
+   "fail (kept as built)": 68,
+   "pass": 491
   },
   "N at residue 1, single-pass (type III)": {
-   "fail": 2,
-   "pass": 39
+   "fail": 3,
+   "pass": 38
   },
   "internal": {
-   "fail": 41,
+   "fail": 40,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 1015,
-   "pass (#301)": 168
+   "pass": 1042,
+   "pass (#301)": 176
   }
  },
  "arm_tables_missing": [],

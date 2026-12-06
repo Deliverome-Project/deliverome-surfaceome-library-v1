@@ -18,7 +18,6 @@ l1-p0053	ADCYAP1R1	library_reference	human	native_site	nterm_native	7	20	22	re-p
 l1-p0055	ADGRA2	library_reference	human	native_site	nterm_native	7	33	35	re-prediction-gated site before the predicted fold
 l1-p0056	ADGRA3	library_reference	human	native_site	nterm_native	7	30	54	refold of native_site after 43 failed (lDDT within 15 of the site 0.338 < 0.7); next SignalP-passing form
 l1-p0057	ADGRB1	library_reference	human	native_site	nterm_native	7	30	38	re-prediction-gated site before the predicted fold
-l1-p3066	ADGRB1	ortholog	mouse	native_site	nterm_native	7	30	46	ortholog SignalP release admitted; gated site
 l1-p0058	ADGRB2	library_reference	human	native_site	nterm_native	7	32	38	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0059	ADGRB3	library_reference	human	native_site	nterm_native	7	25	27	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (74)
 l1-p0061	ADGRD2	library_reference	human	native_site	nterm_native	7	18	33	re-prediction-gated site before the predicted fold
@@ -89,7 +88,6 @@ l1-p1706	PTH2R	library_reference	human	native_site	nterm_native	7	24	30	re-predi
 l1-p1753	RXFP2	library_reference	human	native_site	nterm_native	7	36	38	re-prediction-gated site before the predicted fold
 l1-p1774	SCTR	library_reference	human	native_site	nterm_native	7	27	28	re-prediction-gated site before the predicted fold
 l1-p2055	SMO	library_reference	human	native_site	nterm_native	7	29	40	refold of native_site after 49 failed (lDDT within 15 of the site 0.691 < 0.7); next SignalP-passing form
-l1-p3108	SMO	ortholog	mouse	native_site	nterm_native	7	32	35	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p2098	TAS1R1	library_reference	human	native_site	nterm_native	7	22	23	re-prediction-gated site before the predicted fold
 l1-p2099	TAS1R2	library_reference	human	native_site	nterm_native	7	21	25	cleavage shifts to 24 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p2100	TAS1R3	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold

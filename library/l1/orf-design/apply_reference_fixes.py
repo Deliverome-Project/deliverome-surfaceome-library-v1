@@ -280,6 +280,21 @@ def _run_historical_reference(work: Path) -> Path:
     )
 
 
+def _l1_refs_at_fix_date(rows: list[dict]) -> dict[str, dict]:
+    excl = lp.exclusions()
+    out: dict[str, dict] = {}
+    for r in rows:
+        if r["library"] != ld.LIBRARY_L1:
+            continue
+        if ld.is_active(r) or (
+            ":" in r.get(ld.RETIRED_COLUMN, "")
+            and r["key"].startswith("lib:")
+            and r["key"].split(":", 1)[1] in excl
+        ):
+            out[r["key"]] = r
+    return out
+
+
 def reproduce(work: Path) -> dict:
     from deliverome_analysis.core.s3 import processed
 
@@ -324,7 +339,7 @@ def reproduce(work: Path) -> dict:
     with MANIFEST.open() as fh:
         reader = csv.DictReader(fh, delimiter="\t")
         cols, rows = list(reader.fieldnames or []), to_design_space(list(reader))
-    active_l1 = {r["key"]: r for r in rows if r["library"] == ld.LIBRARY_L1 and ld.is_active(r)}
+    active_l1 = _l1_refs_at_fix_date(rows)
     for key, dec in sorted(approved_starts().items()):
         if key not in active_l1:
             continue

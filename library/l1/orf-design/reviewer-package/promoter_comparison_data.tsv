@@ -48,12 +48,15 @@ B	post_selection_pct_SpyCatcher_pos_37C	Nalm-6	P-0003	EFS	IRES2_v1	all_live	repe
 B	post_selection_pct_SpyCatcher_pos_37C	HEK293T	P-0008	EFS	SV40_PuroR	all_live	repeat_run	60	percent	Uncoupled SV40-PuroR silencing control
 B	post_selection_pct_SpyCatcher_pos_37C	K562	P-0008	EFS	SV40_PuroR	all_live	repeat_run	45	percent	Uncoupled SV40-PuroR silencing control
 B	post_selection_pct_SpyCatcher_pos_37C	Nalm-6	P-0008	EFS	SV40_PuroR	all_live	repeat_run	27	percent	Uncoupled SV40-PuroR silencing control
-C	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	34	percent	Bulk EF1a = 34%
-C	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	32	percent	Top expression quintile
-C	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	44	percent	15 uL virus dose (bulk 45%; 4 uL dose bulk = 50%)
-C	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	46	percent	Top expression quintile
-C	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	22	percent	Bulk EF1a = 23%
-C	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	22	percent	Top expression quintile
+C	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	all_Spy_pos	repeat_run	34	percent	Bulk EF1a plotted in Panel C
+C	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	all_Spy_pos	repeat_run	45	percent	15 uL lentivirus bulk EF1a plotted in Panel C (4 uL dose bulk = 50%)
+C	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	all_Spy_pos	repeat_run	23	percent	Bulk EF1a plotted in Panel C
+text	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	34	percent	Bottom 80% expression bin (cited in Section 1 text)
+text	post_selection_pct_internalized_37C	HEK293T	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	32	percent	Top 20% expression bin (cited in Section 1 text)
+text	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	44	percent	15 uL lentivirus bottom 80% expression bin (cited in Section 1 text)
+text	post_selection_pct_internalized_37C	K562	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	46	percent	Top 20% expression bin (cited in Section 1 text)
+text	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	Q1_Q4	repeat_run	22	percent	Bottom 80% expression bin (cited in Section 1 text)
+text	post_selection_pct_internalized_37C	Nalm-6	P-0011	EF1a	IRES2_v1	Q5_top_quintile	repeat_run	22	percent	Top 20% expression bin (cited in Section 1 text)
 C	post_selection_pct_internalized_37C	HEK293T	P-0003	EFS	IRES2_v1	all_Spy_pos	repeat_run	41	percent	
 C	post_selection_pct_internalized_37C	K562	L-0019	EFS	IRES2_v1	all_Spy_pos	repeat_run	53	percent	Stable line L-0019
 C	post_selection_pct_internalized_37C	Nalm-6	P-0003	EFS	IRES2_v1	all_Spy_pos	repeat_run	36	percent	

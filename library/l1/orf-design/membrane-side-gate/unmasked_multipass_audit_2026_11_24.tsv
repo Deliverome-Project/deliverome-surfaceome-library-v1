@@ -79,3 +79,13 @@ l1-p1028	KCNK2	l1-p1028-a7	93	27.81	97.3	pass	True	tmdet	4
 l1-p1971	SLC4A10	l1-p1971-a7	717	29.86	63.9	pass	True	tmdet	14
 l1-p1971	SLC4A10	l1-p1971-a8	691	49.46	72.5	pass	True	tmdet	14
 l1-p3207	SV2A	l1-p3207-a6	520	38.14	83.2	pass	True	tmdet	12
+l1-p1971	SLC4A10	l1-p1971-a4	797	30.36	67.4	pass	True	tmdet	14
+l1-p1994	SLC61A1	l1-p1994-a1	70	18.9	95.0	pass	True	tmdet	13
+l1-p2079	STEAP1B	l1-p2079-a1	104	23.84	89.7	pass	True	helix_axis	5
+l1-p2079	STEAP1B	l1-p2079-a2	202	40.08	94.8	pass	True	helix_axis	5
+l1-p3249	KCNJ1	l1-p3249-a6	112	24.97	89.1	pass	True	tmdet	2
+l1-p3251	KCNN1	l1-p3251-a7	212	21.43	69.5	pass	True	helix_axis	6
+l1-p3268	SERINC1	l1-p3268-a5	76	34.37	43.1	pass	True	helix_axis	10
+l1-p3279	SLC2A11	l1-p3279-a1	64	28.22	85.5	pass	True	helix_axis	11
+l1-p3359	SERINC2	l1-p3359-a1	84	43.23	33.5	pass	True	helix_axis	10
+l1-p3359	SERINC2	l1-p3359-a2	314	35.42	28.5	pass	True	helix_axis	10

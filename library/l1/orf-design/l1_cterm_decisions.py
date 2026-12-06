@@ -117,6 +117,8 @@ def structured_outcome(d) -> str:
         return f"superseded: stalk residue {d.site}, pending that design's refold"
     if d.clause in ("exception", "fold_fail_no_stalk"):
         return "superseded: held (not built); see its 'tagged refold failed' row"
+    if d.clause == "decided_site":
+        return f"superseded: cassette after residue {d.site} (Becca's site)"
     if d.action == "hold":
         return "superseded: held (not built); see its C-out call row"
     return (

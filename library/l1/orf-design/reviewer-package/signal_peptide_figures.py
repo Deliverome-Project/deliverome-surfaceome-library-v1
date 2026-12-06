@@ -143,6 +143,28 @@ def _v1_only_node(get) -> dict:
     )
 
 
+def _yes_review_leaves(get) -> list[dict]:
+    return [
+        leaf(
+            "Short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa): Igκ leader",
+            "igk",
+            get(
+                "igk: short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa; Becca 2026-11-30)"
+            ),
+        ),
+        leaf(
+            "Dossier review relocation (pro-peptide/SP clearance) or isoform swap",
+            "native",
+            get("native: r3 dossier review relocation or isoform swap (Becca 2026-12-06)"),
+        ),
+        leaf(
+            "Dossier review Igκ swap (pro-peptide or hydrophobic SP replaced)",
+            "igk",
+            get("igk: r3 dossier review Igκ swap (Becca 2026-12-06)"),
+        ),
+    ]
+
+
 def build_tree(by_rule: dict[str, list[dict]]) -> dict:
     def get(name: str) -> list[dict]:
         return by_rule[name]
@@ -212,13 +234,7 @@ def build_tree(by_rule: dict[str, list[dict]]) -> dict:
                     "igk: weak predicted signal peptide (cleavage-site probability < 0.5; Becca 2026-11-14)"
                 ),
             ),
-            leaf(
-                "Short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa): Igκ leader",
-                "igk",
-                get(
-                    "igk: short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa; Becca 2026-11-30)"
-                ),
-            ),
+            *_yes_review_leaves(get),
             node(
                 "The tagged model fails the refold check at the chosen site",
                 [

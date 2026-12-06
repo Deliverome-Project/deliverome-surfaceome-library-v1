@@ -104,6 +104,21 @@ REFOLD_DISPOSITIONS["l1-p0906"] = (
     "IGSF5 refold flag 'native TM1 not a single helix (longest helical run 9)': the TM1 sequence VGLGLAGTMLLTPTCTLTI carries a mid-helix Pro and is Gly/Thr-rich (Kyte-Doolittle 1.45, the weakest on the rung), the drop in confidence follows that sequence, the cassette sits 266 residues upstream, the native domain matches its model (lDDT 0.98), and DeepTMHMM v1 calls the TM in both native and tagged forms; the flag reflects the native TM in a one-model, three-recycle fold. IGSF5's N-terminus (no signal peptide by SignalP 6 or v1, a 38-aa SP by v2, a Met-led hydrophobic stretch near residue 70) is referred to the proteoform audit",
     "Igk + tag: rejected, the leader does not change the TM sequence; dropping the member: rejected, no evidence the TM fails in cells",
 )
+REFOLD_DISPOSITIONS["l1-p1684"] = (
+    "keep design",
+    "PRRG3 propeptide-trimmed igk_tag (trim 1-19; r3 dossier review 2026-12-06) refold flag 'native-region lDDT 0.704 < 0.85' under refold_flag_never_hold: 0 epitope contacts, SpyTag003/ALFA RSA 0.630/0.613, trims N-terminal carboxylation propeptide so tag survives cleavage on the mature Gla domain",
+    "untrimmed igk_tag: rejected, tag ahead of the cleaved propeptide would be lost during maturation",
+)
+
+#: N-terminal propeptide trims on igk_tag Type III members (r3 dossier review, Becca Carlson 2026-12-06):
+#: Igk leader + Asp + cassette replaces native residues 1..trim so the tag sits at the mature N-terminus.
+PROPEPTIDE_TRIM = {
+    "l1-p1682": 20,  # PRRG1: trim 1-20 propeptide (refold r3.081792b9911ef656 pass)
+    "l1-p1684": 19,  # PRRG3: trim 1-19 propeptide (refold r3.1cf3b3aac328bf42 flagged, 0 contacts, RSA 0.63/0.61)
+}
+PROPEPTIDE_TRIM_DECIDED = (
+    "Becca Carlson, 2026-12-06 (r3 dossier review: propeptide trim on Type III Gla-domain proteins)"
+)
 
 #: Refold verdicts from session l1-tag-refold (AF2 model_1_ptm, 3 recycles, no relax; tag_alone
 #: folds the precursor, igk_tag the mature chain), keyed by design_id. Read when present.
@@ -221,6 +236,13 @@ def design_for(row: dict) -> tuple[str, str, str]:
     # Decisions are keyed by design_id, which survives member renumbering (candidate_id is
     # plate order and was renumbered by PR #272 and again by PR #283).
     cid, sub = row["design_id"], row["subgroup"]
+    if cid in PROPEPTIDE_TRIM:
+        trim = PROPEPTIDE_TRIM[cid]
+        return (
+            "igk_tag",
+            PROPEPTIDE_TRIM_DECIDED,
+            f"propeptide-trimmed igk_tag (trim native 1..{trim}): Igk leader + Asp + cassette replaces cleaved Gla-domain propeptide so tag survives on the mature N-terminus",
+        )
     if cid in REVIEW:
         design, reason = REVIEW[cid]
         if design == "tag_alone" and sub != "dual_topology":
@@ -351,12 +373,19 @@ def build() -> list[dict]:
             orf = constructs[manifest[cid]["key"]]["construct"]
             assert seqtools.translate(orf) == native + "*", f"{cid}: ORF does not encode protein"
             assert orf[:3] == "ATG", f"{cid}: ORF does not start with ATG"
-            head = (LEADER + PLUS1) if design == "igk_tag" else ""
-            coding = head + orf[:3] + arm_cassette(cid) + orf[3:]
-            mature = native[0] + CASSETTE_AA + native[1:]
-            if design == "igk_tag":
-                mature = PLUS1_AA + mature
-            protein = (LEADER_AA if design == "igk_tag" else "") + mature
+            trim = PROPEPTIDE_TRIM.get(cid, 0)
+            if trim:
+                assert design == "igk_tag", f"{cid}: propeptide trim requires igk_tag"
+                coding = LEADER + PLUS1 + arm_cassette(cid) + orf[3 * trim :]
+                mature = PLUS1_AA + CASSETTE_AA + native[trim:]
+                protein = LEADER_AA + mature
+            else:
+                head = (LEADER + PLUS1) if design == "igk_tag" else ""
+                coding = head + orf[:3] + arm_cassette(cid) + orf[3:]
+                mature = native[0] + CASSETTE_AA + native[1:]
+                if design == "igk_tag":
+                    mature = PLUS1_AA + mature
+                protein = (LEADER_AA if design == "igk_tag" else "") + mature
             got = seqtools.translate(coding)
             assert got == protein + "*" and got.count("*") == 1, f"{cid}: protein mismatch"
             insert = qc.wrap_insert(coding)
@@ -423,10 +452,13 @@ def render_proteins(rows: list[dict]) -> tuple[str, str]:
     for r in rows:
         if r["design"] == "held":
             continue
+        trim = PROPEPTIDE_TRIM.get(r["design_id"], 0)
         lead = len(LEADER_AA) + len(PLUS1_AA) if r["design"] == "igk_tag" else 0
-        cas0 = lead + 1  # Met1, then the cassette
+        cas0 = (
+            lead if trim else lead + 1
+        )  # trimmed: Igk+D then cassette; untrimmed: [Igk+D]+Met1 then cassette
         tm = r["_tm1"]
-        shift = lead + len(CASSETTE_AA)
+        shift = lead + len(CASSETTE_AA) - trim
         out.append(
             {
                 "candidate_id": r["candidate_id"],
@@ -437,7 +469,7 @@ def render_proteins(rows: list[dict]) -> tuple[str, str]:
                 "leader_span": f"1-{len(LEADER_AA)} (cleaved; +1 Asp)" if lead else "",
                 "cassette_span": f"{cas0 + 1}-{cas0 + len(CASSETTE_AA)}",
                 "native_tm1_span": f"{tm[0] + shift}-{tm[1] + shift}" if tm else "",
-                "inserted_after_native_residue": 1,
+                "inserted_after_native_residue": trim if trim else 1,
                 "precursor_sha256": hashlib.sha256(r["_protein"].encode()).hexdigest(),
                 "native_sha256": topology_sha(r["_native"]),
                 "precursor": r["_protein"],

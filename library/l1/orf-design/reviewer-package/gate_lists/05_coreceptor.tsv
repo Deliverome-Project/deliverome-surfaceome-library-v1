@@ -828,7 +828,7 @@ FOLR2	P14207	pass	none				T1
 FPR1	P21462	pass	none				T2	
 FPR2	P25090	pass	none				T2	
 FPR3	P25089	pass	none				T3	
-FRMD3	A2A2Y4	pass	none				T1	
+FRMD3	A2A2Y4	pass	none				T1	yes
 FSHR	P23945	pass	none				T2	
 FXYD1	O00168	pass	required	ATP1A1 | ATP1B1	ATP1A1=216.30 | ATP1B1=55.85			
 FXYD2	P54710	pass	none					
@@ -1287,7 +1287,7 @@ LINGO2	Q7L985	pass	none				T1
 LINGO3	P0C6S8	pass	none				T1	
 LMBR1L	Q6UX01	pass	none				T2	
 LMBRD2	Q68DH5	pass	none				T2	
-LMLN	Q96KR4	pass	unknown				T1	
+LMLN	Q96KR4	pass	unknown				T1	yes
 LPAR1	Q92633	pass	none				T2	
 LPAR2	Q9HBW0	pass	none				T2	
 LPAR3	Q9UBY5	pass	none				T2	

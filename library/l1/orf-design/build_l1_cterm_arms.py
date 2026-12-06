@@ -139,11 +139,16 @@ COORDINATOR = (
 IMPLEMENTED_FOLLOWUP = "coordinator subagent, branch claude/l1-cterm-audit-followups-2, 2026-11-14"
 
 
-def attribution(at_cterm: bool, junction_edit: str, refold: str = "") -> dict[str, str]:
+def attribution(
+    at_cterm: bool, junction_edit: str, refold: str = "", design_id: str = ""
+) -> dict[str, str]:
     """decided_by / implemented_by / reason for a row; blank only when nothing was adjusted."""
     if refold:
         return {"decided_by": DELEGATED_BY, "implemented_by": IMPLEMENTED_BY, "reason": refold}
     if not at_cterm:
+        if design_id in RELOCATED_META:
+            by, impl, reason = RELOCATED_META[design_id]
+            return {"decided_by": by, "implemented_by": impl, "reason": reason}
         return {"decided_by": DECIDED_BY, "implemented_by": IMPLEMENTED_BY, "reason": ITM2B_REASON}
     if junction_edit:
         return {
@@ -154,10 +159,47 @@ def attribution(at_cterm: bool, junction_edit: str, refold: str = "") -> dict[st
     return {"decided_by": "", "implemented_by": "", "reason": ""}
 
 
+R3_DECIDED_BY = "Becca Carlson, 2026-12-06 (r3 dossier review)"
+R3_IMPLEMENTED_BY = "Antigravity session, 2026-12-06"
+
 RELOCATED = {
     # design_id (permanent, survives renumbering): (insert after residue, residues that follow)
     "l1-p0976": (235, "TIKGIQKR"),  # ITM2B human
     "l1-p2672": (235, "TIRGIQKR"),  # ITM2B mouse
+    "l1-p0465": (80, "TLDHLKTM"),  # COL25A1 human (r3 furin stalk before R112 furin cleavage)
+    "l1-p0539": (108, "PSPKQQPL"),  # EDA human ref (r3 furin stalk before R159 furin cleavage)
+    "l1-p2435": (108, "PSPKQQPL"),  # EDA human iso (r3 furin stalk before R159 furin cleavage)
+    "l1-p2986": (106, "PSPQQQPL"),  # EDA cyno (r3 furin stalk before furin cleavage)
+    "l1-p3294": (68, "SELNPQTE"),  # TNFSF12 human iso (r3 furin stalk before R93 furin cleavage)
+}
+RELOCATED_META = {
+    "l1-p0976": (DECIDED_BY, IMPLEMENTED_BY, ITM2B_REASON),
+    "l1-p2672": (DECIDED_BY, IMPLEMENTED_BY, ITM2B_REASON),
+    "l1-p0465": (
+        R3_DECIDED_BY,
+        R3_IMPLEMENTED_BY,
+        "r3 dossier review (Bucket 3 Type II furin stalk): furin cuts COL25A1 at 112-113 releasing the C-terminal ectodomain; cassette placed in the membrane-proximal stalk after D80 so tag stays on the membrane form (ColabFold r3.886d245fd0c1ce81 pass, lDDT 0.920, site 0.942)",
+    ),
+    "l1-p0539": (
+        R3_DECIDED_BY,
+        R3_IMPLEMENTED_BY,
+        "r3 dossier review (Bucket 3 Type II furin stalk): furin cuts EDA at 159-160 releasing the soluble TNF ectodomain; cassette placed in the membrane-proximal stalk after Q108 so tag stays on the membrane form (ColabFold r3.31e16c573255c92b pass, lDDT 0.909, 0 epitope contacts)",
+    ),
+    "l1-p2435": (
+        R3_DECIDED_BY,
+        R3_IMPLEMENTED_BY,
+        "r3 dossier review (Bucket 3 Type II furin stalk): furin cuts EDA isoform at 159-160 releasing the soluble TNF ectodomain; cassette placed in the membrane-proximal stalk after Q108 matching ref EDA (ColabFold r3.2dcfc3d091147cc1 pass, lDDT 0.944, 0 epitope contacts)",
+    ),
+    "l1-p2986": (
+        R3_DECIDED_BY,
+        R3_IMPLEMENTED_BY,
+        "r3 dossier review (Bucket 3 Type II furin stalk): furin cuts cyno EDA homologous to human 159-160; cassette placed in the membrane-proximal stalk after Q106 matching human EDA (ColabFold r3.6d8a100949c49ce9 pass, lDDT 0.917, 0 epitope contacts)",
+    ),
+    "l1-p3294": (
+        R3_DECIDED_BY,
+        R3_IMPLEMENTED_BY,
+        "r3 dossier review (Bucket 3 Type II furin stalk): furin cuts TNFSF12 isoform at 93-94 releasing the soluble TWEAK ectodomain; cassette placed in the membrane-proximal stalk after P68 so tag stays on the membrane form (ColabFold r3.242469cdaa60cd62 pass, lDDT 0.998, 0 epitope contacts)",
+    ),
 }
 
 # --- Where a C-terminal member's cassette goes: one rule, read from the verdict tables --------
@@ -456,12 +498,11 @@ def dispositions(
         assert r["cterm_tag"] in ("kept", "removed"), (
             f"{d}: unexpected cterm_tag {r['cterm_tag']!r}"
         )
+        if d in RELOCATED:
+            out[d] = Disposition(RELOCATE, "decided_site", RELOCATED[d][0], RELOCATED_META[d][2])
+            continue
         if r["cterm_tag"] == "removed":
-            out[d] = (
-                Disposition(RELOCATE, "decided_site", RELOCATED[d][0], ITM2B_REASON)
-                if d in RELOCATED
-                else Disposition(HOLD, "cterm_removed", reason=r["flags"])
-            )
+            out[d] = Disposition(HOLD, "cterm_removed", reason=r["flags"])
             continue
         cout = couts[d]
         if cout.action == HOLD:
@@ -617,7 +658,9 @@ def build_one(
         # native sequence after the cassette (stalk sites, ITM2B): the brief counts these apart.
         "cassette_ends_orf": "no" if rest else "yes",
         # Blank on rule-built rows: only a manual override carries an attribution.
-        **attribution(after == len(protein), edit, member.get("refold_reason", "")),
+        **attribution(
+            after == len(protein), edit, member.get("refold_reason", ""), member["design_id"]
+        ),
         "cassette_start_nt": lo + 1,
         "junction_edit": edit,
         "type_iis_sites": "Esp3I x2 (wrapper)",

@@ -2,25 +2,22 @@
   "tranche": "l1",
   "rung": "N after SP",
   "decisions": {
-    "igk_swap": 241,
-    "native_site": 1076,
-    "no_nterm_arm": 1,
-    "routed_internal": 2
+    "igk_swap": 243,
+    "native_site": 1069,
+    "routed_internal": 3
   },
-  "built": 1317,
+  "built": 1312,
   "built_by_arm": {
-    "igk_swap": 241,
-    "native_site": 1076
+    "igk_swap": 243,
+    "native_site": 1069
   },
-  "built_inside_predicted_fold": 525,
+  "built_inside_predicted_fold": 523,
   "seam_failures": [],
-  "no_nterm_arm": [
-    "l1-p3238 EFNA1"
-  ],
+  "no_nterm_arm": [],
   "by_set": {
     "isoform": 87,
-    "library_reference": 1133,
-    "ortholog": 97
+    "library_reference": 1132,
+    "ortholog": 93
   },
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
   "insert_nt_range": [
