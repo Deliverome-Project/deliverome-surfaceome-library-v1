@@ -69,7 +69,6 @@ l1-p0232	l1	library_reference	human	CALHM2	Q9HA72	human_canonical	topo_2026_05_1
 l1-p0233	l1	library_reference	human	CALHM3	Q86XJ0	human_canonical	topo_2026_05_16	57f2d4dd18ece5e6e1785d057e9841f73b3e3a79dc6ed4d7ff4af0e1678d3389	344	4	58	58	120	inter_tm	internal	0	
 l1-p0234	l1	library_reference	human	CALHM4	Q5JW98	human_canonical	topo_2026_05_16	e9a086e6217efd783f737b5c709bb8ab593395494186a6a5a24d4576bd390d48	314	4	62	62	125	inter_tm	internal	0	
 l1-p0235	l1	library_reference	human	CALHM5	Q8N5C1	human_canonical	topo_2026_05_16	88b6b75b06865fe016db0d86ff8cde46d2501ca9809e9340e69298192a16c4fa	309	4	60	60	121	inter_tm	internal	0	
-l1-p0240	l1	library_reference	human	CATSPERQ	Q2WGJ8	human_canonical	topo_2026_05_16	e247c162a24e5efd4a36390d35df50d9456875214c510cf49608fd7d8e0fc0dc	235	2	10	10	79	inter_tm	internal	0	
 l1-p0257	l1	library_reference	human	CD151	P48509	human_canonical	topo_2026_05_16	30195cf3be5f2cc16cca69a2f71c9974cbe307255e5e0be5e9ba6d76a5f1172d	253	4	108	108	114	inter_tm	internal	0	
 l1-p0295	l1	library_reference	human	CD36	P16671	human_canonical	topo_2026_05_16	66e3b9306ad5ea0252b31788b4136b7f3e3aa6ab0557d1409611893909962f19	472	2	409	409	31	inter_tm	internal	0	
 l1-p0296	l1	library_reference	human	CD37	P11049	human_canonical	topo_2026_05_16	ff2bb9bfe0b98b8869b131f1ff394d20b56126e37849e5fb8d233dbb8c92a276	281	4	132	132	110	inter_tm	internal	0	
@@ -167,6 +166,11 @@ l1-p0845	l1	library_reference	human	HCN1	O60741	human_canonical	topo_2026_05_16	
 l1-p0846	l1	library_reference	human	HCN2	Q9UL51	human_canonical	topo_2026_05_16	2023395306af2d362568904bceaf683ef6e6cb1b6631a8d0e49b74f4639f99ed	889	6	63	63	378	inter_tm	internal	0	
 l1-p0847	l1	library_reference	human	HCN3	Q9P1Z3	human_canonical	topo_2026_05_16	3e0e83c7902bf8cbd224300ce72096e57936fc139dce4db075ed4453bd73a534	774	6	63	63	262	inter_tm	internal	0	
 l1-p0848	l1	library_reference	human	HCN4	Q9Y3Q4	human_canonical	topo_2026_05_16	9c3188b073b9e98d1564288ad72c38251639f58ffa45500df86cfcc08355c99f	1203	6	63	63	429	inter_tm	internal	0	
+l1-p0859	l1	library_reference	human	HLA-A	P04439	human_canonical	topo_2026_05_16	7b02f3d954c7c3f2e4745b0e62dbcfaf734b97c45b3e54edc23b1a72d30ca8ad	365	1	0	283	25	n_terminal	internal	0	moderate
+l1-p0860	l1	library_reference	human	HLA-B	P01889	human_canonical	topo_2026_05_16	5de81f208e7148a6c5163dc26042423d3e3fdd21b2eb3c95625b3a80f58583fb	362	1	0	286	25	n_terminal	internal	0	moderate
+l1-p0861	l1	library_reference	human	HLA-C	P10321	human_canonical	topo_2026_05_16	6d5608f642bd514d853549aaae9e2264053c13b9e2b23e01e86373d1a0f79fdd	366	1	0	283	25	n_terminal	internal	0	moderate
+l1-p0862	l1	library_reference	human	HLA-E	P13747	human_canonical	topo_2026_05_16	c44ad4cd8d5338b0dfd0c9e1bf242e7a650b209b7af90aaf304e9f8a95f43903	358	1	0	286	22	n_terminal	internal	0	moderate
+l1-p0863	l1	library_reference	human	HLA-G	P17693	human_canonical	topo_2026_05_16	6b8aad0b39597106296fc76a3dc0767ce77b6d18534747baf6d7f6e6ef8f07f3	338	1	0	283	25	n_terminal	internal	0	
 l1-p0913	l1	library_reference	human	IL12RB1	P42701	human_canonical	topo_2026_05_16	6cb4fce3c432635cc7725fd87b04cd18ba4ee71d37a570845f75206fce1abb7b	662	1	0	523	24	n_terminal	internal	0	moderate
 l1-p0971	l1	library_reference	human	ITGB3	P05106	human_canonical	topo_2026_05_16	dd1f27b57d8ba531160f0b9e03b9ae50533fbe1b3205765e545b0daa3c82bb52	788	1	0	692	27	n_terminal	internal	0	
 l1-p0985	l1	library_reference	human	KCNA1	Q09470	human_canonical	topo_2026_05_16	cbc2a6bf3f8b46c7661c52357530b5801310b5871ee5e87dbc4b8e77356c5ce5	495	6	36	36	348	inter_tm	internal	0	
@@ -244,6 +248,7 @@ l1-p1214	l1	library_reference	human	MFSD2B	A6NFX1	human_canonical	topo_2026_05_1
 l1-p1215	l1	library_reference	human	MFSD6	Q6ZSS7	human_canonical	topo_2026_05_16	7ba155b16e0575d29f49d06fa77420f6158d5dfa385922404f9be46d2a9900e8	791	12	134	134	153	inter_tm	internal	0	
 l1-p1219	l1	library_reference	human	MIP	P30301	human_canonical	topo_2026_05_16	ac3902340d201c154d446a8f136d7463cce6581deca2a90f92acb4233af59b93	263	6	24	24	179	inter_tm	internal	0	
 l1-p1230	l1	library_reference	human	MOSMO	Q8NHV5	human_canonical	topo_2026_05_16	884cea710a08deab1e980f38a0121555c0ddcf3824eaecd35a9927b5725413ea	167	4	44	44	25	inter_tm	internal	0	
+l1-p1237	l1	library_reference	human	MR1	Q95460	human_canonical	topo_2026_05_16	7d1347b2cb44b73cadfdb52f2b01340d08ba1d9c6419c2813c816091a6297449	341	1	0	278	23	n_terminal	internal	0	
 l1-p1249	l1	library_reference	human	MS4A1	P11836	human_canonical	topo_2026_05_16	598b359b42a9d8847fe4b23997baf6bb693974cb3bcc69581c465c39010f500a	297	4	47	47	142	inter_tm	internal	0	
 l1-p1250	l1	library_reference	human	MS4A10	Q96PG2	human_canonical	topo_2026_05_16	fbf421839da76c7669a9d36fcb1915e27eebfaaf95bd50b06da6d0a82aa7d8fe	267	4	29	29	143	inter_tm	internal	0	
 l1-p1251	l1	library_reference	human	MS4A12	Q9NXJ0	human_canonical	topo_2026_05_16	85a45055513dc55a0de80a27478053bfde615956efe36acd9c8d7b8de993af49	267	4	17	17	184	inter_tm	internal	0	
@@ -251,7 +256,6 @@ l1-p1252	l1	library_reference	human	MS4A13	Q5J8X5	human_canonical	topo_2026_05_1
 l1-p1253	l1	library_reference	human	MS4A2	Q01362	human_canonical	topo_2026_05_16	7e09059ee236bb36fc2fc420cc3278186b68df6a3052cc872a5d964dc3d5e4b9	244	4	31	31	151	inter_tm	internal	0	
 l1-p1254	l1	library_reference	human	MS4A3	Q96HJ5	human_canonical	topo_2026_05_16	8c16193a08b6a6e2681089fec7d2907595b48a6b0685363caf5615fd1f543d76	214	4	23	23	146	inter_tm	internal	0	
 l1-p1255	l1	library_reference	human	MS4A4A	Q96JQ5	human_canonical	topo_2026_05_16	20e7247f3c0dcefd34567de122c82731cac60b79b92a2776d7b710a50098b789	239	4	30	30	156	inter_tm	internal	0	
-l1-p1256	l1	library_reference	human	MS4A5	Q9H3V2	human_canonical	topo_2026_05_16	2e066bdd29fe4cc2ae2a758a3d3d172b49a90cd326e26c197340b79ca10fbad2	200	4	20	20	142	inter_tm	internal	0	
 l1-p1257	l1	library_reference	human	MS4A6A	Q9H2W1	human_canonical	topo_2026_05_16	0c1f395526fdc3412ded9a2e4e360148b03097b8c86b6c8783244d8b338931f9	248	4	48	48	138	inter_tm	internal	0	
 l1-p1258	l1	library_reference	human	MS4A7	Q9GZW8	human_canonical	topo_2026_05_16	cfd9f49eb935b5ced11987042d8a3bca4b98f5a586be85ff7309d0ce6cf19e32	240	4	47	47	137	inter_tm	internal	0	
 l1-p1270	l1	library_reference	human	MYADM	Q96S97	human_canonical	topo_2026_05_16	cab2686aa9266d6480b78dbca6270fe8de796ddc0f4861812590c6e8b4529599	322	8	33	33	261	inter_tm	internal	0	
@@ -270,7 +274,7 @@ l1-p1545	l1	library_reference	human	OTOP3	Q7RTS5-2	human_isoforms	topo_2026_05_2
 l1-p1549	l1	library_reference	human	P2RX1	P51575	human_canonical	topo_2026_05_16	47a7ae3585219f3b9f76da1259215e95b57cffa881962fce3ee2f6364da7dd2a	399	2	288	288	51	inter_tm	internal	0	
 l1-p1550	l1	library_reference	human	P2RX2	Q9UBL9	human_canonical	topo_2026_05_16	8d81dcbb879116c8dfccbb9c94c87a9128f3d562eedb3b7b7e58a9b30f4056ac	471	2	279	279	63	inter_tm	internal	0	
 l1-p1551	l1	library_reference	human	P2RX3	P56373	human_canonical	topo_2026_05_16	0ade5cb5055eb17bde6b4f539f3f72f19246f20d8d5ee17be1f1cfac3fba4f44	397	2	284	284	45	inter_tm	internal	0	
-l1-p1552	l1	library_reference	human	P2RX5	Q93086-3	human_isoforms	topo_2026_05_25	2e5a6c4b4c57c18d0b1b805db7681c2556559d65938c5ce7b8a7f868bc1b3231	422	2	278	278	51	inter_tm	internal	0	
+l1-p1552	l1	library_reference	human	P2RX5	Q93086	human_canonical	topo_2026_05_16	78fe5994545a017480cb25a3e30c01dc84af32748c0764b7a4cbcfbc1ccddbed	444	2	293	293	51	inter_tm	internal	0	
 l1-p1553	l1	library_reference	human	P2RX6	O15547	human_canonical	topo_2026_05_16	4f3b14a96fd410f26344def88390a0e417ec8ebc4d79affe93114a13dd3a2a7b	441	2	285	285	60	inter_tm	internal	0	
 l1-p1554	l1	library_reference	human	P2RX7	Q99572	human_canonical	topo_2026_05_16	155a223fdcfff03dcbafe49e96681986d306ca27fba7bd88c55e1480c0f59316	595	2	281	281	49	inter_tm	internal	0	
 l1-p1565	l1	library_reference	human	PACC1	Q9H813	human_canonical	topo_2026_05_16	72d31cdc13f4466a5b8c59f96936d113a766abf021139dde167f2f653f254fb0	350	2	216	216	86	inter_tm	internal	0	
@@ -362,7 +366,7 @@ l1-p1886	l1	library_reference	human	SLC22A3	O75751	human_canonical	topo_2026_05_
 l1-p1887	l1	library_reference	human	SLC22A4	Q9H015	human_canonical	topo_2026_05_16	390b09d23c13a3bd3b1667e00bb0907808c87cb3a19a31b033602e415498cfa9	551	12	103	103	41	inter_tm	internal	0	
 l1-p1888	l1	library_reference	human	SLC22A5	O76082	human_canonical	topo_2026_05_16	19c4cb3ffa0e7141f36512afdf38699f8c51bb78525315d77f05427d77c6325f	557	12	105	105	39	inter_tm	internal	0	
 l1-p1889	l1	library_reference	human	SLC22A6	Q4U2R8-2	human_isoforms	topo_2026_05_25	dba6581ac623ba6a5b97195fe132e198a2a25786e75737f3e81f6f53fd3482a5	550	12	99	99	37	inter_tm	internal	0	
-l1-p1890	l1	library_reference	human	SLC22A7	Q9Y694	human_canonical	topo_2026_05_16	aa881f39b14fd3a3cf6923f5e93fce3346587a5c678d1daecffe0dce2920505a	548	12	105	105	41	inter_tm	internal	0	
+l1-p1890	l1	library_reference	human	SLC22A7	Q9Y694-2	human_isoforms	topo_2026_05_25	7fdb5748a4980344c2aa2b9b6069af8a4f9094bff5064e121513c75c7d25a03c	546	12	103	103	41	inter_tm	internal	0	
 l1-p1891	l1	library_reference	human	SLC22A8	Q8TCC7	human_canonical	topo_2026_05_16	2d18ac9566390f8e8a70ccbb95841c3aa5c4e4c5fd088d59fd7e1ac28d693c44	542	12	83	83	41	inter_tm	internal	0	
 l1-p1892	l1	library_reference	human	SLC22A9	Q8IVM8	human_canonical	topo_2026_05_16	ef29530fd164e88da84b681bf2a7b502320fb481aa515d240a5130c264b4a77d	553	12	109	109	38	inter_tm	internal	0	
 l1-p1893	l1	library_reference	human	SLC23A1	Q9UHI7	human_canonical	topo_2026_05_16	09fc272e7ed19017cbd61bae3b215ecf0c1f72226d84861d5838dd08562f78b3	598	14	46	46	275	inter_tm	internal	0	
@@ -416,6 +420,7 @@ l1-p1976	l1	library_reference	human	SLC4A7	Q9Y6M7-6	human_isoforms	topo_2026_05_
 l1-p1977	l1	library_reference	human	SLC4A8	Q2Y0W8	human_canonical	topo_2026_05_16	3fa0c9a3763ef7afc9a87ecafa13a46b920d26450a8dc652f0ab14a259638e79	1093	14	83	83	611	inter_tm	internal	0	
 l1-p1978	l1	library_reference	human	SLC4A9	Q96Q91-3	human_isoforms	topo_2026_05_25	288f3b5701a4709459843b2ee8aed23a4d89a0ed3016bc8b9d064d37ec388b49	959	12	73	73	527	inter_tm	internal	0	
 l1-p1993	l1	library_reference	human	SLC60A2	Q5TF39	human_canonical	topo_2026_05_16	1f7cbe8d7e6a332d255e2753fb2eb57e357605faa1a82d6daa0a34442e4c94b8	518	12	43	43	140	inter_tm	internal	0	
+l1-p1994	l1	library_reference	human	SLC61A1	Q6N075	human_canonical	topo_2026_05_16	870e5772cd4d3ec87ba08df1db91027eb384fc62af0a59a1cb0398e9b0c7a198	450	13	12	12	65	inter_tm	internal	0	
 l1-p1996	l1	library_reference	human	SLC6A1	P30531	human_canonical	topo_2026_05_16	9061011260b9d045e365e5402f4e150b7e1bc166a21b6dcd06b0d24f3294833e	599	12	57	57	153	inter_tm	internal	0	
 l1-p1997	l1	library_reference	human	SLC6A11	P48066	human_canonical	topo_2026_05_16	f3ee91c3843a425ee8ea461ea1ea865733a8ed92360a57b53472c389afbb0991	632	12	65	65	159	inter_tm	internal	0	
 l1-p1998	l1	library_reference	human	SLC6A12	P48065	human_canonical	topo_2026_05_16	aed290ea6ab2079e4716c02a8e496f4f160951f4d061a70098a3adf47d041e57	614	12	63	63	146	inter_tm	internal	0	
@@ -459,6 +464,7 @@ l1-p2045	l1	library_reference	human	SLCO5A1	Q9H2Y9	human_canonical	topo_2026_05_
 l1-p2046	l1	library_reference	human	SLCO6A1	Q86UG4	human_canonical	topo_2026_05_16	1481ef5ead9d55a09e97cfaf9362b2a4b58b12f11b98d4942f6e62d434b9062e	719	12	105	105	475	inter_tm	internal	0	
 l1-p2069	l1	library_reference	human	SPNS2	Q8IVW8	human_canonical	topo_2026_05_16	f62debd6263d06fc25b509421113b778337d6786dd5cf1aa096dbe266a2e58bd	549	12	27	27	337	inter_tm	internal	0	
 l1-p2078	l1	library_reference	human	STEAP1	Q9UHE8	human_canonical	topo_2026_05_16	8ee3771c7db2a90ddb8011a4ab73db7674589c1baa690ecfab915aac2db8f1c9	339	6	35	35	183	inter_tm	internal	0	
+l1-p2079	l1	library_reference	human	STEAP1B	l1-p2079	library_designed_orf	topo_2026_10_14_l1_designed	9e62e377a72a34ddea48ab8629463fb4f34b5c6cc7a6829f30cdaacd7bb87797	264	5	31	31	185	inter_tm	internal	0	
 l1-p2080	l1	library_reference	human	STEAP2	Q8NFT2	human_canonical	topo_2026_05_16	49e63be22d808e83934edb469b0be103a23b700c4b7787a85a8230b9a8ab4912	490	6	31	31	326	inter_tm	internal	0	
 l1-p2081	l1	library_reference	human	STEAP3	Q658P3-2	human_isoforms	topo_2026_05_25	9f8890b73641f64c5805190eb3a00d04e261f77979ea6dd351616620ea6e1e4c	498	6	31	31	336	inter_tm	internal	0	
 l1-p2082	l1	library_reference	human	STEAP4	Q687X5	human_canonical	topo_2026_05_16	0331f76a837610fb95d1477d0c0026a12ecb1d59557ea19271245330335df031	459	6	33	33	314	inter_tm	internal	0	
@@ -469,25 +475,16 @@ l1-p2155	l1	library_reference	human	TM4SF5	O14894	human_canonical	topo_2026_05_1
 l1-p2158	l1	library_reference	human	TMC2	Q8TDI7	human_canonical	topo_2026_05_16	2ef42bbe8449a3a5f4e0bf49e2e458fe51f348272d71c612b82581de26b94e7f	906	8	118	118	526	inter_tm	internal	0	
 l1-p2159	l1	library_reference	human	TMC4	l1-p2159	library_designed_orf	topo_2026_10_14_l1_designed	09b1587b4ec8a57c8d24f92f755208d408492bffcac2e7026bf2679e31b30acc	706	10	65	65	181	inter_tm	internal	0	
 l1-p2164	l1	library_reference	human	TMEM114	B3SHH9	human_canonical	topo_2026_05_16	82ba540a7e93de51a2a4d2b018848c3f430d35f0257ada8266bba10277d7f112	223	4	75	75	30	inter_tm	internal	0	
-l1-p2171	l1	library_reference	human	TMEM134	Q9H6X4	human_canonical	topo_2026_05_16	22c5fd0a9a388320357b24d85cb9ec95c4556d72b907be4a9d92a25d2bed482d	195	2	10	10	145	inter_tm	internal	0	
-l1-p2172	l1	library_reference	human	TMEM139	Q8IV31	human_canonical	topo_2026_05_16	18cf09274c97afcd14f1fccd2c11263d5e049e4e437875bba81aca1ceb69c0b9	216	2	6	6	32	inter_tm	internal	0	
 l1-p2174	l1	library_reference	human	TMEM150A	Q86TG1	human_canonical	topo_2026_05_16	46048cb22a513da3b3d0949356f2e28b001df52132b081de68a0592f885128a1	271	6	52	52	26	inter_tm	internal	0	
 l1-p2175	l1	library_reference	human	TMEM150C	B9EJG8	human_canonical	topo_2026_05_16	2309ba1c51e1388c923da063531b4f3eb50d989baebf5dffd19e71ecfe6fe5a8	249	6	37	37	30	inter_tm	internal	0	
-l1-p2178	l1	library_reference	human	TMEM169	Q96HH4	human_canonical	topo_2026_05_16	280d66924e0b469f74d1e0fd82aad60339dc684d5dd0fefea649c9b4c5486d07	297	4	1	1	175	inter_tm	internal	0	
-l1-p2180	l1	library_reference	human	TMEM174	Q8WUU8	human_canonical	topo_2026_05_16	0df90dcf320c31dddb0f34856a198d56665fcd5d96f574bb5e705191a799e151	243	2	12	12	61	inter_tm	internal	0	
 l1-p2181	l1	library_reference	human	TMEM181	Q9P2C4	human_canonical	topo_2026_05_16	fad933f576820b668419c3e1b73f5c1ea6ccb00627fe0fe14b38da765096047c	475	8	138	138	37	inter_tm	internal	0	
 l1-p2182	l1	library_reference	human	TMEM182	Q6ZP80	human_canonical	topo_2026_05_16	3635f4f9bd5d798808bac3e3e5ebc4bf3968e394584ab5b82fa12abed4f3be3b	229	4	87	87	28	inter_tm	internal	0	
 l1-p2186	l1	library_reference	human	TMEM204	Q9BSN7	human_canonical	topo_2026_05_16	0843823fc68f8f908e3edd99a2899ff64066e240bde3cf50bab8a125104d2711	226	4	74	74	27	inter_tm	internal	0	
 l1-p2189	l1	library_reference	human	TMEM219	Q86XT9	human_canonical	topo_2026_05_16	ab5104865c330bee51751996dcdfab39e9e566360e0dfe51c89f1bedd4941ebe	240	2	161	161	44	inter_tm	internal	0	
 l1-p2191	l1	library_reference	human	TMEM225	Q6GV28	human_canonical	topo_2026_05_16	3f3d4a5d393dbcc47cbe6c93945bcf8583a7615991e10f0e706348a5b08a6dfa	225	4	37	37	31	inter_tm	internal	0	
 l1-p2192	l1	library_reference	human	TMEM229B	Q8NBD8	human_canonical	topo_2026_05_16	e8ac3a5c1599fa365629febf2066b1e0e0639eb982f2f070526f4873131441aa	167	4	19	19	96	inter_tm	internal	0	
-l1-p2193	l1	library_reference	human	TMEM238	C9JI98	human_canonical	topo_2026_05_16	aa7aa17e085978a50159a405b665dbc0e61bdaefcb8826563ed447a54311970e	176	2	10	10	59	inter_tm	internal	0	
 l1-p2194	l1	library_reference	human	TMEM26	Q6ZUK4	human_canonical	topo_2026_05_16	36590174d31b1fb6c667146de28101aa9f66080aee08ecf4e71d1c3398021d44	368	8	57	57	86	inter_tm	internal	0	
-l1-p2195	l1	library_reference	human	TMEM266	Q2M3C6	human_canonical	topo_2026_05_16	8aad9ad9b62dbb6bc95e103f9cd324d6f693253252542d990ea7ab8df212646a	523	4	13	13	116	inter_tm	internal	0	
-l1-p2196	l1	library_reference	human	TMEM268	Q5VZI3	human_canonical	topo_2026_05_16	fb4f91b1f9cd603830d29c965e3e92cf0a49dcc926a48b91e32d6e0932912c1d	342	2	7	7	125	inter_tm	internal	0	
 l1-p2198	l1	library_reference	human	TMEM47	Q9BQJ4	human_canonical	topo_2026_05_16	987f0e4586cc05c3b18c093ade826704a206f7df82a032eb5a87f9d43f9c1885	181	4	38	38	41	inter_tm	internal	0	
-l1-p2202	l1	library_reference	human	TMEM86A	Q8N2M4	human_canonical	topo_2026_05_16	27fe27e94047b47aef93a7059dc0b5d4a44ef00758f29bf415101ca7b4687d2e	240	8	7	7	137	inter_tm	internal	0	
-l1-p2203	l1	library_reference	human	TMEM86B	Q8N661	human_canonical	topo_2026_05_16	192716e06ccf0980a0a6f57d2128b02f05c777d7255cdefb075b1e79d7782f53	226	8	7	7	141	inter_tm	internal	0	
 l1-p2205	l1	library_reference	human	TMEM8B	l1-p2205	library_designed_orf	topo_2026_11_22_mane_gtf	6964aa964e28428dab2ca8fab8fa2dac0fa22f99a106245e3141ed5142f707c1	924	8	515	515	167	inter_tm	internal	0	
 l1-p2206	l1	library_reference	human	TMEM95	Q3KNT9	human_canonical	topo_2026_05_16	9aaca7a9fb116e0b82d5d7ad4b51e1784f1aed82b902e9057f04e36b10fa9fd5	176	1	0	127	17	n_terminal	internal	0	
 l1-p2266	l1	library_reference	human	TRPA1	O75762	human_canonical	topo_2026_05_16	a93ba2d243a68358de9b9adec225e83c68e9ffc050c5d9a71ea6483fb92db338	1119	6	40	40	895	inter_tm	internal	0	
@@ -539,6 +536,7 @@ l1-p2350	l1	library_reference	human	XKR7	Q5GH72	human_canonical	topo_2026_05_16	
 l1-p2351	l1	library_reference	human	XKR8	Q9H6D3	human_canonical	topo_2026_05_16	372280bfcd1bc0221ad10cc5be8a26c0a0bb65e926bdc8d312396e1be4ed9c9f	395	10	12	12	247	inter_tm	internal	0	
 l1-p2352	l1	library_reference	human	XKR9	Q5GH70	human_canonical	topo_2026_05_16	d746330e22d989ab78db965e532eef655a5999876a9b9b2ddaa6b83908ab10ab	373	10	12	12	249	inter_tm	internal	0	
 l1-p2354	l1	library_reference	human	XPR1	Q9UBH6	human_canonical	topo_2026_05_16	66165518a985c67e73c6441d55f2639d91bc2649615b5075f63cd7d8042378de	696	10	31	31	415	inter_tm	internal	0	
+l1-p2447	l1	isoform	human	HLA-C	l1-p2447	library_designed_orf	topo_2026_10_14_l1_designed	07954317c344261d5ad6913572cd6a451ef1168334e62bf74024ea9178bd2bc8	372	1	0	286	25	n_terminal	internal	0	moderate
 l1-p2540	l1	ortholog	cyno	CACNG5	A0A2K5TXN9	cyno_ortholog	topo_2026_05_16	97dcb63e3ff5796cd78829120e7d55b813845556b531eb5721c56dbf0db3dc60	275	4	71	71	30	inter_tm	internal	0	
 l1-p2551	l1	ortholog	cyno	CLDND1	Q4R4Z3	cyno_ortholog_repick	topo_2026_10_09_ortholog_repick	e228cf1ff8ea53858cf53cf2eafcad7f199dfdeacbb049221d8cb011b4f6fe1c	253	4	109	109	30	inter_tm	internal	0	
 l1-p2628	l1	ortholog	cyno	VTCN1	A0A2K5U6P5	cyno_ortholog	topo_2026_05_16	e82265adf2cd29326c4be4688136684a2c206728b9c36d3cb35fce7cb2930dce	282	1	0	255	28	c_terminal	internal	0	moderate
@@ -564,8 +562,6 @@ l1-p3051	l1	ortholog	mouse	SLC34A2	Q9DBP0	mouse_ortholog	topo_2026_05_16	2bc7243
 l1-p3053	l1	ortholog	mouse	SLC43A1	Q8BSM7	mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	cb7dd2983c9dc7cd1cf6cf3392ea13137b44c4ce10cdb29ced6efa09f1c87860	564	12	44	44	34	inter_tm	internal	0	
 l1-p3054	l1	ortholog	mouse	SLC44A4	Q91VA1	mouse_ortholog	topo_2026_05_16	408430a844022c41846ae7b0bc24fdfd0c6eee73d0bb57256ea8a44c61d1e63e	707	10	172	172	56	inter_tm	internal	0	
 l1-p3055	l1	ortholog	mouse	SLC46A2	Q8CA03	mouse_ortholog	topo_2026_05_16	229093b855a8b88c0a93d0bec8ade8e988eb333cf115f0ebc9fbb11abd5e0dc2	479	12	39	39	42	inter_tm	internal	0	
-l1-p3060	l1	ortholog	mouse	TMEM139	E9PX92	mouse_ortholog	topo_2026_05_16	abb9aa7f6a8b080d8af5fad8c82a3c1b745eb06844e6b8f3949e84cc1ab16375	214	2	6	6	32	inter_tm	internal	0	
-l1-p3062	l1	ortholog	mouse	TMEM86B	Q497J1	mouse_ortholog	topo_2026_05_16	d50753b501ea914e54ab31459880de95f34bd6237cc15943f31a307040705fc7	226	8	7	7	141	inter_tm	internal	0	
 l1-p3088	l1	ortholog	mouse	LHFPL6	Q8BM86	mouse_ortholog	topo_2026_05_16	cf0d3b9dc190284a16993961851ef23ccfb3b021aad137d31d76de0760bd9e5d	200	4	55	55	29	inter_tm	internal	0	
 l1-p3093	l1	ortholog	mouse	NRG3	ENSMUSP00000129783	mouse_ortholog_repick	topo_2026_11_05_l1_compara116	2f3468cfc89813f14bd8b900dc4a128df1886801c411c7169d378fdc2bb16a8b	697	2	276	276	87	inter_tm	internal	0	moderate
 l1-p3100	l1	ortholog	mouse	PTCH1	Q61115	mouse_ortholog	topo_2026_05_16	8a782d3db08c855444bc0152b529fc9d7c78ba4d09c6c3cfc9c6f8d45f217ee2	1434	12	315	315	108	inter_tm	internal	0	moderate
@@ -574,18 +570,15 @@ l1-p3106	l1	ortholog	mouse	SLC6A11	P31650	mouse_ortholog	topo_2026_05_16	a506170
 l1-p3107	l1	ortholog	mouse	SLC6A13	P31649	mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	8d2a72b7e046b521e2fc716c0e501deca3f61e9b53615ae7a0d60e64e6a8c0f3	602	12	62	62	142	inter_tm	internal	0	
 l1-p3111	l1	ortholog	mouse	TMEM229B	Q8BFQ2	mouse_ortholog	topo_2026_05_16	969cd57ee0882504935a31126d3178b858a799614de31518c2b6f1efad3579c9	167	4	19	19	96	inter_tm	internal	0	
 l1-p3190	l1	library_reference	human	KCND2	Q9NZV8	human_canonical	topo_2026_05_16	7443b756c7b70f6c0c3a32d1af93451b9e956f57df61f131a4008e932c20f812	630	6	35	35	346	inter_tm	internal	0	
-l1-p3204	l1	library_reference	human	SLC22A23	A1A5C7	human_canonical	topo_2026_05_16	a84145288a7dcc82ad26075fc0ce06f7425af85a43bf80fa474c749ed2fcb1f8	686	12	115	115	116	inter_tm	internal	0	
 l1-p3205	l1	library_reference	human	SLC45A4	l1-p3205	library_designed_orf	topo_2026_11_22_mane_gtf	1ec98ad9c40a2087cec6ce8e4aabf5ce7e2e6e2c6820ef25d69c91c357631e0a	808	12	32	32	528	inter_tm	internal	0	
 l1-p3207	l1	library_reference	human	SV2A	Q7L0J3	human_canonical	topo_2026_05_16	c5d9213c34bf5df524998185d5e67ff22d9413864b0dbf5f6b446919ba2204e9	742	12	127	127	469	inter_tm	internal	0	
 l1-p3209	l1	library_reference	human	TMEM248	Q9NWD8	human_canonical	topo_2026_05_16	4e1d81fc8df08acb5f3a6afcdebb759c2d66e19549110583caa4aa5cb6858e7a	314	2	224	224	42	inter_tm	internal	0	
-l1-p3210	l1	library_reference	human	TMEM94	Q12767	human_canonical	topo_2026_05_16	da7cf2eef06369b44f4b2bbc5b92c9a165b89d249e82180c95a41fc58390aedb	1356	10	38	38	1190	inter_tm	internal	0	
 l1-p3224	l1	isoform	human	ATP11C	Q8NB49-3	human_isoforms	topo_2026_05_25	3e3ae0fb52488d6e855298cf6740f7d67c448182da6ef2e9dbdb059b05a8cb79	1119	10	35	35	312	inter_tm	internal	0	
 l1-p3225	l1	isoform	human	ATP12A	P54707-2	human_isoforms	topo_2026_05_25	f0de8928d116ed7cc1a07acd947047e24e1cb32d91275b91a524371cb0de5f7b	1045	10	47	47	892	inter_tm	internal	0	
-l1-p3226	l1	isoform	human	ATP1A1	P05023-4	human_isoforms	topo_2026_05_25	d80477d30ed383d790951e5538836a175d01123aa1c579855578ab91065abca2	1023	10	46	46	874	inter_tm	internal	0	
 l1-p3227	l1	isoform	human	ATP1A2	ATP1A2:ENST00000969831	human_isoforms	topo_2026_11_22_isoform_redraw	f8d579110b5010593e3c4fa61a970b151806b7e7d3221fb9ff55641f79b1adab	1019	10	53	53	864	inter_tm	internal	0	
 l1-p3235	l1	isoform	human	CLDND1	CLDND1:ENST00000394181	human_isoforms	topo_2026_11_22_isoform_redraw	c48d1bb0205c80fe23e3f7d32adfa75eb2eab1905562335794e218c57762e706	276	4	109	109	53	inter_tm	internal	0	
+l1-p3238	l1	isoform	human	EFNA1	P20827-2	human_isoforms	topo_2026_05_25	9a0c3570100cf9dddb3c5bf2c23037be1820b13185d46e43fb9d1ac154e27316	183	0	0	165	19	no_tm	internal	0	moderate
 l1-p3239	l1	isoform	human	ENTPD1	P49961-2	human_isoforms	topo_2026_05_25	5160add26a6bf8dd4a49d9b857e323b041746e7caf9bc97eb8f328dafe9f0c27	517	2	439	439	45	inter_tm	internal	0	moderate
-l1-p3245	l1	isoform	human	GPM6B	GPM6B:ENST00000493677	human_isoforms	topo_2026_11_22_isoform_redraw	78955de0937a02243c33b8a885e260a247f47898c90597d01c6863772f6784ca	302	4	62	62	176	inter_tm	internal	0	
 l1-p3247	l1	isoform	human	HCN1	HCN1:ENST00000634658	human_isoforms	topo_2026_11_22_isoform_redraw	1c6422f0f550b9efae77924d26b57bd413b783a518d16c43c7471483b878343b	295	4	16	16	240	inter_tm	internal	0	
 l1-p3249	l1	isoform	human	KCNJ1	P48048	human_canonical	topo_2026_05_16	177f175612408c3c8228b8bda7d59b8b02a9f044b776e0bb2b79700702cccac1	391	2	51	51	106	inter_tm	internal	0	
 l1-p3251	l1	isoform	human	KCNN1	KCNN1:ENST00000682421;ENST00000684725;ENST00000925809;ENST00000925810	human_isoforms	topo_2026_11_22_isoform_redraw	67e0e6317a2d4c3ceb68feb541668cac7a2143d022d3c2e2837b8503d0e89a00	540	6	43	43	302	inter_tm	internal	0	
@@ -595,14 +588,30 @@ l1-p3268	l1	isoform	human	SERINC1	SERINC1:ENST00000910728	human_isoforms	topo_20
 l1-p3269	l1	isoform	human	SERINC1	SERINC1:ENST00000910731	human_isoforms	topo_2026_11_22_isoform_redraw	484356b5c11d760495940aa9c3d0d5c93b53e03d7ebf87675c02867c6552ef08	448	10	30	30	59	inter_tm	internal	0	
 l1-p3270	l1	isoform	human	SERINC3	SERINC3:ENST00000885448	human_isoforms	topo_2026_11_22_isoform_redraw	4dab17d20b7c47f199cf045a517510bb25c09eaf01a98131052db3a1505877bf	481	10	47	47	58	inter_tm	internal	0	
 l1-p3273	l1	isoform	human	SLC16A7	SLC16A7:ENST00000958121;ENST00000958123	human_isoforms	topo_2026_11_22_isoform_redraw	de26f4b09d9606ea375211c4aef39ca68139a1f1cef4a8e8ff0b84dafa149e1f	476	12	23	23	37	inter_tm	internal	0	
+l1-p3274	l1	isoform	human	SLC1A6	P48664-2	human_isoforms	topo_2026_05_25	f781b0c9ba28ac168dc49c5d10687cb1133543dce57d80830ce62ea9e05dfa42	312	5	111	111	154	inter_tm	internal	0	
 l1-p3275	l1	isoform	human	SLC1A7	SLC1A7:ENST00000620347	human_isoforms	topo_2026_11_22_isoform_redraw	5649dc80b047c4b64014b52f82c08d63391c1c504ba723821aa106a3a4b063af	619	8	105	105	115	inter_tm	internal	0	
 l1-p3276	l1	isoform	human	SLC22A5	SLC22A5:ENST00000938827	human_isoforms	topo_2026_11_22_isoform_redraw	043543e293dc9cc441b0ef7fa8ccaf93faf2e4b13984c0d800bfaa90400a5d01	556	12	105	105	39	inter_tm	internal	0	
 l1-p3277	l1	isoform	human	SLC22A9	SLC22A9:ENST00000863026	human_isoforms	topo_2026_11_22_isoform_redraw	040125b14638cb9ab143f209ebf024a8043b80d3e552c25b0bd78dcbf71de0e0	552	12	109	109	38	inter_tm	internal	0	
-l1-p3278	l1	isoform	human	SLC26A9	Q7LBE3-2	human_isoforms	topo_2026_05_25	e223250c05c1e46be349e4544ef3fa6ff6ed9da39e4cda4f27389a125bdeb34f	887	14	35	35	137	inter_tm	internal	0	
+l1-p3279	l1	isoform	human	SLC2A11	SLC2A11:ENST00000611880;ENST00000618114	human_isoforms	topo_2026_11_22_isoform_redraw	eb2e963522ab8f02d25d2c996cde0f94472d73b41b6da363197e9fe5b717d530	535	11	32	105	431	c_terminal	internal	0	
 l1-p3281	l1	isoform	human	SLC44A1	Q8WWI5-2	human_isoforms	topo_2026_05_25	c5d8c125ae7733a9de8446c1df8855093f9ff0b77523ea763d7b6e10e664d2a9	654	10	162	162	51	inter_tm	internal	0	
 l1-p3282	l1	isoform	human	SLC4A2	P04920-2	human_isoforms	topo_2026_05_25	d36d0855bc3b76e02c818f740d17409cb2512e4360aa52bf153c123898227567	1227	14	58	58	828	inter_tm	internal	0	
 l1-p3283	l1	isoform	human	SLC6A9	P48067	human_canonical	topo_2026_05_16	c942a402c587890f8ae3ac39a033212f5b4b109d0b4b26170e7294dbac3b5553	706	12	77	77	209	inter_tm	internal	0	
 l1-p3285	l1	isoform	human	SPNS2	SPNS2:ENST00000947403	human_isoforms	topo_2026_11_22_isoform_redraw	2c4892707566a1cd0a74996234708b485a3a11ce6ea3c806b4d65a27a5ea1588	547	12	27	27	335	inter_tm	internal	0	
 l1-p3288	l1	isoform	human	TMEM181	Q9P2C4-1	human_isoforms	topo_2026_05_25	55d529a120a77e6d3db34e01cea90fa53394e1d8a841d5ce4ee6b470506066d6	516	8	138	138	78	inter_tm	internal	0	
-l1-p3304	l1	isoform	human	SLC12A2	P55011-3	human_isoforms	topo_2026_05_25	32be31a369ba7dea8872ba49a3c036f69a5afca071aaf4c47d0ef89b41024d52	1196	12	60	60	542	inter_tm	internal	0	
-l1-p3305	l1	isoform	human	SLC4A7	Q9Y6M7-2	human_isoforms	topo_2026_05_25	92ee02163390d9700bc3089561bdd4bc39fe641a50877acf5a4b1747f8ab90ee	1090	14	80	80	617	inter_tm	internal	0	
+l1-p3306	l1	library_reference	human	ANO9	A1A5B4	human_canonical	topo_2026_05_16	7d486267046bc46aff3155c2a872c8cff4aa053ac643881ed52e5796073c851b	782	8	100	100	444	inter_tm	internal	0	
+l1-p3311	l1	library_reference	human	TMEM117	Q9H0C3	human_canonical	topo_2026_05_16	489a52aaac75aee364f94b8248f90f96776beb85305726ec29798fcdbb37d377	514	8	74	74	320	inter_tm	internal	0	
+l1-p3314	l1	isoform	human	CLDN18	P56856-2	human_isoforms	topo_2026_05_25	5e9039f3250c579032b6c89bd690bf0d8349fc6a8591730515dcca25422981be	261	4	53	53	28	inter_tm	internal	0	
+l1-p3315	l1	isoform	human	KCNK2	O95069-3	human_isoforms	topo_2026_05_25	361f48edd5ccf166b7477021e5e424c1efd55fc2847b0b5df9c4e14919f47700	422	4	91	91	77	inter_tm	internal	0	
+l1-p3316	l1	isoform	human	SCNN1A	P37088-2	human_isoforms	topo_2026_05_25	4de4e8e131d45601891be8c54d17e0f1da7263c6f7accda67b20c2641e52fe2b	728	2	448	448	166	inter_tm	internal	0	low
+l1-p3347	l1	ortholog	mouse	ATP1A1	Q8VDN2	mouse_ortholog	topo_2026_05_16	d690411c958fb092dca10038420c09d5b6c02447259bb77fa32bc177baf5d8f9	1023	10	46	46	874	inter_tm	internal	0	
+l1-p3348	l1	ortholog	mouse	GJA4	P28235	mouse_ortholog	topo_2026_05_16	b9eed57a329a1811dc9c216943bab7a180d0da686ee95552e6421a81feee6e51	333	4	31	31	177	inter_tm	internal	0	
+l1-p3350	l1	ortholog	mouse	CLDN14	Q9Z0S3	mouse_ortholog	topo_2026_05_16	b29626fc12f4f14509639af68e7c345b0cf2fa4440b74ba6180a8f1c59341218	239	4	54	54	28	inter_tm	internal	0	
+l1-p3351	l1	ortholog	mouse	SLC17A2	Q5SZA1	mouse_ortholog	topo_2026_05_16	63be413ababac330b1ca19e2b6426edf0a1ac94a82e058fbc159b63861003a47	478	12	52	52	41	inter_tm	internal	0	
+l1-p3353	l1	ortholog	cyno	PAQR5	G7P902	cyno_ortholog	topo_2026_05_16	de4eab2b848b6cfe7930c0a32e58e6368d7bee172b0366521ece1d0c6cb7ba0a	330	8	21	21	274	inter_tm	internal	0	
+l1-p3354	l1	ortholog	cyno	ADCY8	A0A2K5TSZ5	cyno_ortholog	topo_2026_05_16	6977c3cd6990fc67e4d99287c3fb92e182b5a696722fb5e41e2a9140448ea8fb	1250	12	26	26	806	inter_tm	internal	0	
+l1-p3355	l1	ortholog	cyno	ABCC4	A0A2K5W0Z4	cyno_ortholog	topo_2026_05_16	fcd9fbcc7cfcc1a4bd1743086fa073d0be97b9adb49ee75af852403357a7c958	1325	12	41	41	732	inter_tm	internal	0	
+l1-p3356	l1	ortholog	cyno	GDPD2	ENSMFAP00000046245	cyno_ortholog_repick	topo_2026_11_05_l1_compara116	ff82697868cd20c419d4671c70f6ae4efab16b94fde8d7fcf3c8f8dc3c6454b1	569	6	281	281	240	inter_tm	internal	0	
+l1-p3357	l1	ortholog	cyno	DCST1	A0A2K5V0Q0	cyno_ortholog	topo_2026_05_16	b6f6915e252b1a7cd3625d31df30a68f97b7c993ebfa33119a9be8a2df90f236	706	6	243	243	137	inter_tm	internal	0	
+l1-p3358	l1	ortholog	cyno	BEST4	A0A2K5UJ64	cyno_ortholog	topo_2026_05_16	bdcbc6f80995e285425f9aa835e488d3097d2466d9afeddae683319d398ffef2	482	4	30	30	277	inter_tm	internal	0	
+l1-p3359	l1	isoform	human	SERINC2	Q96SA4-2	human_isoforms	topo_2026_05_25	58af545004426c8e5a9238256e2baa1be143be04f617b88063e0e22012212815	459	10	34	34	66	inter_tm	internal	0	
+l1-p3362	l1	isoform	human	SLC12A6	Q9UHW9-2	human_isoforms	topo_2026_05_25	eda615ee8d6be4e8af96d9fb128ef12763f10571f776e7c59e1a11ba14b71910	1099	12	109	109	320	inter_tm	internal	0	

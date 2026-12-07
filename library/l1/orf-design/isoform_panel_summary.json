@@ -35,7 +35,7 @@
     "type III": 5
   },
   "genes": 132,
-  "already_in_cohort": 63,
+  "already_in_cohort": 64,
   "refilled_after_draw": 10,
-  "record": "isoform_panel_redraw_2026-11-22.tsv as applied (apply_panel_redraw_2026_11_22.py) plus panel_refill_2026-11-22_changes.tsv plus 2026-12-02 TMEM222->FAP:ENST00000856822 seeded RNG refill (l1-p3342) plus 2026-12-06 r3 swaps CD36->SERINC2:Q96SA4-2 (l1-p3359), NT5E->GFRA4:Q9GZZ7 (l1-p3360), PCDHA1->CRB3:Q9BUF7-2 (l1-p3361)"
+  "record": "isoform_panel_redraw_2026-11-22.tsv as applied (apply_panel_redraw_2026_11_22.py) plus panel_refill_2026-11-22_changes.tsv plus 2026-12-02 TMEM222->FAP:ENST00000856822 seeded RNG refill (l1-p3342) plus 2026-12-06 r3 swaps CD36->SERINC2:Q96SA4-2 (l1-p3359), NT5E->GFRA4:Q9GZZ7 (l1-p3360), PCDHA1->CRB3:Q9BUF7-2 (l1-p3361) plus 2026-12-07 Opus 5 swaps TSPAN6->SLC12A6:Q9UHW9-2 (l1-p3362), PMEPA1->SUSD3:Q96L08-2 (l1-p3363)"
 }

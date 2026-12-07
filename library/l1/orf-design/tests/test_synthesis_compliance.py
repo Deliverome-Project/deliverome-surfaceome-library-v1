@@ -107,4 +107,4 @@ def test_recoder_rejects_new_polya_signal_and_committed_recodes_use_common_codon
     assert all(syn_map[r["to_codon"]] >= sc.MIN_USAGE for r in rows)
     reasons = [r["reason"] for r in rows]
     assert reasons.count("domestication_polya") == 4
-    assert reasons.count("domestication_splice_donor") == 10
+    assert reasons.count("domestication_splice_donor") == 7

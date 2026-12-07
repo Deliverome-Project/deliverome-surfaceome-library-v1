@@ -89,3 +89,6 @@ l1-p3268	SERINC1	l1-p3268-a5	76	34.37	43.1	pass	True	helix_axis	10
 l1-p3279	SLC2A11	l1-p3279-a1	64	28.22	85.5	pass	True	helix_axis	11
 l1-p3359	SERINC2	l1-p3359-a1	84	43.23	33.5	pass	True	helix_axis	10
 l1-p3359	SERINC2	l1-p3359-a2	314	35.42	28.5	pass	True	helix_axis	10
+l1-p1552	P2RX5	l1-p1552-a5	305	81.30	92.8	pass	True	helix_axis	2
+l1-p1890	SLC22A7	l1-p1890-a3	97	66.05	32.1	pass	True	helix_axis	12
+l1-p3362	SLC12A6	l1-p3362-a1	364	54.50	66.1	pass	True	helix_axis	12

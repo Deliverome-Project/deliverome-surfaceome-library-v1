@@ -115,6 +115,11 @@ REFOLD_DISPOSITIONS["l1-p1684"] = (
 PROPEPTIDE_TRIM = {
     "l1-p1682": 20,  # PRRG1: trim 1-20 propeptide (refold r3.081792b9911ef656 pass)
     "l1-p1684": 19,  # PRRG3: trim 1-19 propeptide (refold r3.1cf3b3aac328bf42 flagged, 0 contacts, RSA 0.63/0.61)
+    "l1-p1068": 52,  # KLB human: trim native SP 1-52 -> Igk-tag-F53 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
+    "l1-p3000": 52,  # KLB cyno: trim native SP 1-52 -> Igk-tag-F53 (Opus 5 Tier A, SignalP6 p=0.9998, ColabFold pass)
+    "l1-p1320": 19,  # NRG1 human ref: trim 1-19 -> Igk-tag-S20 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
+    "l1-p2472": 19,  # NRG1 human iso: trim 1-19 -> Igk-tag-S20 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
+    "l1-p2591": 19,  # NRG1 cyno: trim 1-19 -> Igk-tag-S20 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
 }
 PROPEPTIDE_TRIM_DECIDED = (
     "Becca Carlson, 2026-12-06 (r3 dossier review: propeptide trim on Type III Gla-domain proteins)"

@@ -1,28 +1,28 @@
 {
   "tranche": "l1",
   "rung": "internal",
-  "members_on_rung": 615,
-  "members_with_an_arm": 615,
-  "arms": 1082,
+  "members_on_rung": 616,
+  "members_with_an_arm": 616,
+  "arms": 1083,
   "arm_decisions": "l1_internal_arm_decisions.tsv",
   "members_by_arm_count": {
-    "1": 242,
+    "1": 243,
     "2": 279,
     "3": 94
   },
   "arms_by_decision": {
     "hold_no_passing_arm": 5,
-    "internal_loop": 1044,
+    "internal_loop": 1045,
     "internal_loop_orientation_unconfirmed": 1,
     "internal_loop_v8_ownref_rescued": 1,
     "snorkel": 31
   },
   "arms_by_confidence": {
-    "": 1082
+    "": 1083
   },
   "arms_by_refold_verdict": {
     "fail": 40,
-    "pass": 1042
+    "pass": 1043
   },
   "decided_no_arm_here": [],
   "held_at_build": [],
@@ -33,6 +33,6 @@
     5177
   ],
   "cassette": "p003 tandem, this arm's own linker encoding (l1_arm_cassette_encodings.tsv)",
-  "constructs_key": "sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-05-ortho-6class/candidate_constructs.json",
+  "constructs_key": "sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-07-opus5-final/candidate_constructs.json",
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)"
 }

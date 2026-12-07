@@ -209,7 +209,6 @@ constructs_l1_cterm	#283 (from #284)	l1-p3294	l1-p3294	TNFSF12	C-terminal	ok	ok	
 constructs_l1_cterm	#283 (from #284)	l1-p3307	l1-p3307	KLRG2	C-terminal	ok	ok	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p3317	l1-p3317	SLC13A3	C-terminal	ok	ok	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p3318	l1-p3318	SLC6A15	C-terminal	ok	ok	folded	pass		
-constructs_l1_cterm	#283 (from #284)	l1-p3320	l1-p3320	TSPAN6	C-terminal	ok	ok	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p3335	l1-p3335	COL17A1	C-terminal	ok	ok	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p3336	l1-p3336	ECE1	C-terminal	ok	ok	folded (same protein folded as l1-p3148)	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p3339	l1-p3339	ATP1B3	C-terminal	ok	ok	folded	pass		
@@ -298,7 +297,6 @@ constructs_l1_cterm	#283 (from #284)	l1-p1252-a4	l1-p1252	MS4A13	internal	ok	ok 
 constructs_l1_cterm	#283 (from #284)	l1-p1254-a2	l1-p1254	MS4A3	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1270-a6	l1-p1270	MYADM	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1321-a3	l1-p1321	NRG2	internal	ok	ok (snorkel: native leads)	folded	pass		
-constructs_l1_cterm	#283 (from #284)	l1-p1552-a4	l1-p1552	P2RX5	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1567-a4	l1-p1567	PANX1	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1569-a5	l1-p1569	PAQR5	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1571-a6	l1-p1571	PAQR7	internal	ok	ok (snorkel: native leads)	folded	pass		
@@ -327,8 +325,10 @@ constructs_l1_cterm	#283 (from #284)	l1-p1858-a3	l1-p1858	SLC16A8	internal	ok	ok
 constructs_l1_cterm	#283 (from #284)	l1-p1859-a5	l1-p1859	SLC16A9	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1864-a3	l1-p1864	SLC19A1	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1865-a3	l1-p1865	SLC19A2	internal	ok	ok (snorkel: native leads)	folded	pass		
+constructs_l1_cterm	#283 (from #284)	l1-p1876-a6	l1-p1876	SLC22A1	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1887-a6	l1-p1887	SLC22A4	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1888-a6	l1-p1888	SLC22A5	internal	ok	ok (snorkel: native leads)	folded	pass		
+constructs_l1_cterm	#283 (from #284)	l1-p1890-a4	l1-p1890	SLC22A7	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1900-a3	l1-p1900	SLC26A11	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1915-a6	l1-p1915	SLC2A1	internal	ok	ok (snorkel: native leads)	folded	pass		
 constructs_l1_cterm	#283 (from #284)	l1-p1916-a9	l1-p1916	SLC2A11	internal	ok	ok (snorkel: native leads)	folded	pass		
@@ -419,7 +419,7 @@ constructs_l1_nterm	#254	l1-p1324	l1-p1324	NRN1	N after SP	ok	ok	folded	fail	N a
 constructs_l1_nterm	#254	l1-p3006	l1-p3006	NRN1	N after SP	ok	ok	folded	fail	N after SP rule: built_and_flagged_refold_flag_never_hold	
 constructs_l1_nterm	#254	l1-p0834	l1-p0834	GYPA	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2071	l1-p2071	SPRN	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1672	l1-p1672	PRIMA1	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p1672	l1-p1672	PRIMA1	N after SP	ok	ok	folded	fail	N after SP rule: l1-tag-refold verdict	
 constructs_l1_nterm	#254	l1-p0571	l1-p0571	EPGN	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1718	l1-p1718	PTTG1IP2	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2448	l1-p2448	HLA-G	N after SP	ok	ok	folded	fail	N after SP rule: built_and_flagged_multipass_disposition_rule	
@@ -494,7 +494,7 @@ constructs_l1_nterm	#254	l1-p0291	l1-p0291	CD302	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p0623	l1-p0623	FCGR3B	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0384	l1-p0384	CIST1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0323	l1-p0323	CD8A	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0647	l1-p0647	FLT3LG	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0647	l1-p0647	FLT3LG	N after SP	ok	ok	folded	fail	N after SP rule: l1-tag-refold verdict	
 constructs_l1_nterm	#254	l1-p1236	l1-p1236	MPZL3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0596	l1-p0596	EVI2A	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2339	l1-p2339	VSTM1	N after SP	ok	ok	folded	pass		
@@ -578,7 +578,7 @@ constructs_l1_nterm	#254	l1-p0281	l1-p0281	CD274	N after SP	ok	ok (igk: native t
 constructs_l1_nterm	#254	l1-p0289	l1-p0289	CD300LF	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2136	l1-p2136	TGFBR3L	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0362	l1-p0362	CEACAM21	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1137	l1-p1137	LRRC38	N after SP	ok	ok	folded	fail	N after SP rule: built_and_flagged_multipass_disposition_rule	
+constructs_l1_nterm	#254	l1-p1137	l1-p1137	LRRC38	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2062	l1-p2062	SPACA1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0603	l1-p0603	F3	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1170	l1-p1170	LY6G6F	N after SP	ok	ok	folded	pass		
@@ -779,7 +779,7 @@ constructs_l1_nterm	#254	l1-p1290	l1-p1290	NGFR	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p3091	l1-p3091	NGFR	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0954	l1-p0954	ISLR	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0626	l1-p0626	FCRL1	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1728	l1-p1728	RELT	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p1728	l1-p1728	RELT	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0902	l1-p0902	IGSF11	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0631	l1-p0631	FCRL6	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1164	l1-p1164	LTBR	N after SP	ok	ok	folded	pass		
@@ -901,10 +901,10 @@ constructs_l1_nterm	#254	l1-p2330	l1-p2330	VNN1	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p2951	l1-p2951	IL9R	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0629	l1-p0629	FCRL4	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0892	l1-p0892	IFNAR2	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1153	l1-p1153	LRRTM2	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p1153	l1-p1153	LRRTM2	N after SP	ok	ok (igk: native tail intact)	folded	fail	N after SP rule: l1-tag-refold verdict	
 constructs_l1_nterm	#254	l1-p1280	l1-p1280	NECTIN1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2260	l1-p2260	TRABD2B	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0170	l1-p0170	BACE2	N after SP	ok	ok (igk: native tail intact)	folded	fail	N after SP rule: built_and_flagged_multipass_disposition_rule	
+constructs_l1_nterm	#254	l1-p0170	l1-p0170	BACE2	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2462	l1-p2462	LRRTM4	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0895	l1-p0895	IFNLR1	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2331	l1-p2331	VNN2	N after SP	ok	ok	folded	pass		
@@ -937,7 +937,7 @@ constructs_l1_nterm	#254	l1-p0666	l1-p0666	FZD4	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p3036	l1-p3036	ICAM1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0591	l1-p0591	ERVFRD-1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0594	l1-p0594	ERVW-1	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0934	l1-p0934	IL21R	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0934	l1-p0934	IL21R	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1281	l1-p1281	NECTIN2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1806	l1-p1806	SHISA7	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1334	l1-p1334	NTNG1	N after SP	ok	ok (igk: native tail intact)	folded	pass		
@@ -950,7 +950,7 @@ constructs_l1_nterm	#254	l1-p1311	l1-p1311	NPR3	N after SP	ok	ok (igk: native ta
 constructs_l1_nterm	#254	l1-p2427	l1-p2427	DGCR2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0949	l1-p0949	ILDR1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0886	l1-p0886	ICAM3	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0071	l1-p0071	ADGRG3	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0071	l1-p0071	ADGRG3	N after SP	ok	ok	folded	fail	N after SP rule: l1-tag-refold verdict	
 constructs_l1_nterm	#254	l1-p1282	l1-p1282	NECTIN3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0511	l1-p0511	DGCR2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1706	l1-p1706	PTH2R	N after SP	ok	ok	folded	pass		
@@ -997,7 +997,7 @@ constructs_l1_nterm	#254	l1-p0737	l1-p0737	GPC3	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p2452	l1-p2452	ILDR2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0663	l1-p0663	FZD10	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1130	l1-p1130	LRRC15	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1154	l1-p1154	LRRTM3	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p1154	l1-p1154	LRRTM3	N after SP	ok	ok	folded	fail	N after SP rule: l1-tag-refold verdict	
 constructs_l1_nterm	#254	l1-p2464	l1-p2464	LSR	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1223	l1-p1223	MMP14	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0098	l1-p0098	ALCAM	N after SP	ok	ok	folded	pass		
@@ -1021,7 +1021,7 @@ constructs_l1_nterm	#254	l1-p1207	l1-p1207	MEGF9	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1226	l1-p1226	MMP17	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3141	l1-p3141	GPC3	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1669	l1-p1669	PODXL2	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1101	l1-p1101	LINGO2	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p1101	l1-p1101	LINGO2	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2157	l1-p2157	TM9SF1	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1225	l1-p1225	MMP16	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1756	l1-p1756	RYK	N after SP	ok	ok	folded	pass		
@@ -1064,10 +1064,10 @@ constructs_l1_nterm	#254	l1-p1175	l1-p1175	LY9	N after SP	ok	ok (igk: native tai
 constructs_l1_nterm	#254	l1-p2238	l1-p2238	TNFRSF21	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2465	l1-p2465	LY9	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0559	l1-p0559	ENG	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0643	l1-p0643	FLRT2	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0643	l1-p0643	FLRT2	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1134	l1-p1134	LRRC32	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2450	l1-p2450	IL31RA	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p2947	l1-p2947	IL12RB1	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p2947	l1-p2947	IL12RB1	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0665	l1-p0665	FZD3	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1795	l1-p1795	SEMA7A	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2991	l1-p2991	FZD3	N after SP	ok	ok (igk: native tail intact)	folded	pass		
@@ -1241,7 +1241,7 @@ constructs_l1_nterm	#254	l1-p0483	l1-p0483	CSF3R	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1276	l1-p1276	NCAM2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1785	l1-p1785	SEMA4B	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2050	l1-p2050	SLITRK4	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p1337	l1-p1337	NTRK2	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p1337	l1-p1337	NTRK2	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2099	l1-p2099	TAS1R2	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p2149	l1-p2149	TLR4	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p2432	l1-p2432	DSC3	N after SP	ok	ok	folded	pass		
@@ -1566,7 +1566,7 @@ constructs_l1_nterm	#254	l1-p1744	l1-p1744	ROBO3	N after SP	ok	ok	folded	pass
 constructs_l1_nterm	#254	l1-p1211	l1-p1211	MET	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p1261	l1-p1261	MST1R	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p0075	l1-p0075	ADGRL2	N after SP	ok	ok	folded	pass		
-constructs_l1_nterm	#254	l1-p0471	l1-p0471	CRB1	N after SP	ok	ok	folded	pass		
+constructs_l1_nterm	#254	l1-p0471	l1-p0471	CRB1	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p1717	l1-p1717	PTPRU	N after SP	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_nterm	#254	l1-p0909	l1-p0909	IGSF9B	N after SP	ok	ok	folded	pass		
 constructs_l1_nterm	#254	l1-p3004	l1-p3004	MRC2	N after SP	ok	ok	folded	pass		
@@ -2304,7 +2304,7 @@ constructs_l1_type3	#282	l1-p3000	l1-p3000	KLB	N at residue 1, single-pass (type
 constructs_l1_type3	#282	l1-p3048	l1-p3048	SIGIRR	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p3087	l1-p3087	KCNE3	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_type3	#282	l1-p3228	l1-p3228	BMPR1B	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
-constructs_l1_type3	#282	l1-p3340	l1-p3340	PMEPA1	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
+constructs_l1_type3	#282	l1-p3363	l1-p3363	SUSD3	N at residue 1, single-pass (type III)	ok	ok (igk: native tail intact)	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0001-a3	l1-p0001	ABCA8	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0001-a4	l1-p0001	ABCA8	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0002-a1	l1-p0002	ABCB1	internal	ok	ok	folded	pass		
@@ -2435,7 +2435,7 @@ constructs_l1_internal	#299 (sites #245)	l1-p0325-a3	l1-p0325	CD9	internal	ok	ok
 constructs_l1_internal	#299 (sites #245)	l1-p0330-a4	l1-p0330	CDC50A	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0330-a5	l1-p0330	CDC50A	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0330-a6	l1-p0330	CDC50A	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p0347-a4	l1-p0347	CDH3	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p0347-a6	l1-p0347	CDH3	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0349-a3	l1-p0349	CDH5	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0371-a2	l1-p0371	CFTR	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p0387-a4	l1-p0387	CLCN1	internal	ok	ok	folded	pass		
@@ -2699,8 +2699,8 @@ constructs_l1_internal	#299 (sites #245)	l1-p1038-a3	l1-p1038	KCNN3	internal	ok	
 constructs_l1_internal	#299 (sites #245)	l1-p1038-a4	l1-p1038	KCNN3	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1039-a2	l1-p1039	KCNN4	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1040-a6	l1-p1040	KCNQ1	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1041-a4	l1-p1041	KCNQ2	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1041-a5	l1-p1041	KCNQ2	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1041-a6	l1-p1041	KCNQ2	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1042-a5	l1-p1042	KCNQ4	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1043-a4	l1-p1043	KCNQ5	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1043-a5	l1-p1043	KCNQ5	internal	ok	ok	folded	pass		
@@ -2721,7 +2721,7 @@ constructs_l1_internal	#299 (sites #245)	l1-p1143-a2	l1-p1143	LRRC8B	internal	ok
 constructs_l1_internal	#299 (sites #245)	l1-p1144-a2	l1-p1144	LRRC8C	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1145-a3	l1-p1145	LRRC8D	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1145-a4	l1-p1145	LRRC8D	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1146-a1	l1-p1146	LRRC8E	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1146-a3	l1-p1146	LRRC8E	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1181-a2	l1-p1181	LYPD6	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1181-a3	l1-p1181	LYPD6	internal	ok	ok	folded	fail	internal arm built with flag: refold fail: lDDT within 15 of the site 0.544 < 0.7 (built; flag, never hold, Be	
 constructs_l1_internal	#299 (sites #245)	l1-p1192-a2	l1-p1192	MARVELD3	internal	ok	ok	folded	pass		
@@ -2777,8 +2777,7 @@ constructs_l1_internal	#299 (sites #245)	l1-p1549-a5	l1-p1549	P2RX1	internal	ok	
 constructs_l1_internal	#299 (sites #245)	l1-p1550-a5	l1-p1550	P2RX2	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1551-a3	l1-p1551	P2RX3	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1551-a6	l1-p1551	P2RX3	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1552-a2	l1-p1552	P2RX5	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1552-a3	l1-p1552	P2RX5	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1552-a5	l1-p1552	P2RX5	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1553-a1	l1-p1553	P2RX6	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1553-a2	l1-p1553	P2RX6	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1554-a2	l1-p1554	P2RX7	internal	ok	ok	folded	pass		
@@ -2792,8 +2791,8 @@ constructs_l1_internal	#299 (sites #245)	l1-p1569-a6	l1-p1569	PAQR5	internal	ok	
 constructs_l1_internal	#299 (sites #245)	l1-p1570-a4	l1-p1570	PAQR6	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1570-a5	l1-p1570	PAQR6	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1570-a6	l1-p1570	PAQR6	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1571-a3	l1-p1571	PAQR7	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1571-a5	l1-p1571	PAQR7	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1571-a7	l1-p1571	PAQR7	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1571-a8	l1-p1571	PAQR7	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1572-a4	l1-p1572	PAQR8	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1572-a6	l1-p1572	PAQR8	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1573-a4	l1-p1573	PAQR9	internal	ok	ok	folded	pass		
@@ -2810,7 +2809,7 @@ constructs_l1_internal	#299 (sites #245)	l1-p1653-a4	l1-p1653	PLPP1	internal	ok	
 constructs_l1_internal	#299 (sites #245)	l1-p1653-a6	l1-p1653	PLPP1	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1654-a4	l1-p1654	PLPP2	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1654-a5	l1-p1654	PLPP2	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1655-a5	l1-p1655	PLPP3	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1655-a6	l1-p1655	PLPP3	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1656-a5	l1-p1656	PLPP4	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1656-a6	l1-p1656	PLPP4	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1657-a5	l1-p1657	PLPPR1	internal	ok	ok	folded	pass		
@@ -2922,7 +2921,7 @@ constructs_l1_internal	#299 (sites #245)	l1-p1871-a3	l1-p1871	SLC1A5	internal	ok
 constructs_l1_internal	#299 (sites #245)	l1-p1872-a2	l1-p1872	SLC1A6	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1873-a2	l1-p1873	SLC1A7	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1873-a3	l1-p1873	SLC1A7	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1876-a4	l1-p1876	SLC22A1	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1876-a5	l1-p1876	SLC22A1	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1877-a2	l1-p1877	SLC22A11	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1877-a3	l1-p1877	SLC22A11	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1877-a4	l1-p1877	SLC22A11	internal	ok	ok	folded	pass		
@@ -2946,7 +2945,7 @@ constructs_l1_internal	#299 (sites #245)	l1-p1887-a5	l1-p1887	SLC22A4	internal	o
 constructs_l1_internal	#299 (sites #245)	l1-p1888-a4	l1-p1888	SLC22A5	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1888-a5	l1-p1888	SLC22A5	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1889-a2	l1-p1889	SLC22A6	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p1890-a2	l1-p1890	SLC22A7	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p1890-a3	l1-p1890	SLC22A7	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1891-a2	l1-p1891	SLC22A8	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1892-a2	l1-p1892	SLC22A9	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1892-a3	l1-p1892	SLC22A9	internal	ok	ok	folded	pass		
@@ -3043,7 +3042,8 @@ constructs_l1_internal	#299 (sites #245)	l1-p1996-a7	l1-p1996	SLC6A1	internal	ok
 constructs_l1_internal	#299 (sites #245)	l1-p1997-a2	l1-p1997	SLC6A11	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1998-a2	l1-p1998	SLC6A12	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p1999-a2	l1-p1999	SLC6A13	internal	ok	ok	folded	pass		
-constructs_l1_internal	#299 (sites #245)	l1-p2000-a4	l1-p2000	SLC6A14	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p2000-a5	l1-p2000	SLC6A14	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p2000-a6	l1-p2000	SLC6A14	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p2001-a4	l1-p2001	SLC6A15	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p2001-a5	l1-p2001	SLC6A15	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p2001-a6	l1-p2001	SLC6A15	internal	ok	ok	folded	pass		
@@ -3387,3 +3387,4 @@ constructs_l1_internal	#299 (sites #245)	l1-p3357-a2	l1-p3357	DCST1	internal	ok	
 constructs_l1_internal	#299 (sites #245)	l1-p3358-a1	l1-p3358	BEST4	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p3359-a1	l1-p3359	SERINC2	internal	ok	ok	folded	pass		
 constructs_l1_internal	#299 (sites #245)	l1-p3359-a2	l1-p3359	SERINC2	internal	ok	ok	folded	pass		
+constructs_l1_internal	#299 (sites #245)	l1-p3362-a1	l1-p3362	SLC12A6	internal	ok	ok	folded	pass		

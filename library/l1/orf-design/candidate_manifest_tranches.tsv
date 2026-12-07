@@ -1550,7 +1550,7 @@ l1-p1548	l1-p1548	lib:OXTR	library_reference	human	ENST00000316793	named transcr
 l1-p1549	l1-p1549	lib:P2RX1	library_reference	human	ENST00000225538	named transcript	0	1200	8767	5	5	6	2	1290	False	deferred	not reserved	l1		l1-p1549		
 l1-p1550	l1-p1550	lib:P2RX2	library_reference	human	ENST00000643471	named transcript	0	1416	8983	2	2	6	2	1506	False	deferred	not reserved	l1		l1-p1550		
 l1-p1551	l1-p1551	lib:P2RX3	library_reference	human	ENST00000263314	named transcript	0	1194	8761	2	2	6	2	1284	False	deferred	not reserved	l1		l1-p1551		
-l1-p1552	l1-p1552	lib:P2RX5	library_reference	human	ENST00000225328	named transcript	0	1269	8836	4	4	6	2	1359	False	deferred	not reserved	l1		l1-p1552		
+l1-p1552	l1-p1552	lib:P2RX5	library_reference	human	ENST00000697413	named transcript	0	1335	8902	4	4	6	2	1425	False	deferred	not reserved	l1		l1-p1552		
 l1-p1553	l1-p1553	lib:P2RX6	library_reference	human	ENST00000413302	named transcript	0	1326	8893	1	1	6	2	1416	False	deferred	not reserved	l1		l1-p1553		
 l1-p1554	l1-p1554	lib:P2RX7	library_reference	human	ENST00000328963	named transcript	0	1788	9355	3	3	6	2	1878	False	deferred	not reserved	l1		l1-p1554		
 l1-p1555	l1-p1555	lib:P2RY1	library_reference	human	ENST00000305097	named transcript	0	1122	8689	3	4	6	2	1212	False	deferred	not reserved	l1		l1-p1555		
@@ -1888,7 +1888,7 @@ l1-p1886	l1-p1886	lib:SLC22A3	library_reference	human	ENST00000275300	named tran
 l1-p1887	l1-p1887	lib:SLC22A4	library_reference	human	ENST00000200652	named transcript	0	1656	9223	1	1	6	2	1746	False	deferred	not reserved	l1		l1-p1887		
 l1-p1888	l1-p1888	lib:SLC22A5	library_reference	human	ENST00000245407	named transcript	0	1674	9241	0	0	6	2	1764	False	deferred	not reserved	l1		l1-p1888		
 l1-p1889	l1-p1889	lib:SLC22A6	library_reference	human	ENST00000360421	named transcript	0	1653	9220	2	3	6	2	1743	False	deferred	not reserved	l1		l1-p1889		
-l1-p1890	l1-p1890	lib:SLC22A7	library_reference	human	ENST00000372585	named transcript	0	1647	9214	4	4	6	2	1737	False	deferred	not reserved	l1		l1-p1890		
+l1-p1890	l1-p1890	lib:SLC22A7	library_reference	human	ENST00000372589	named transcript	0	1641	9208	4	4	6	2	1731	False	deferred	not reserved	l1		l1-p1890		
 l1-p1891	l1-p1891	lib:SLC22A8	library_reference	human	ENST00000336232	named transcript	0	1629	9196	6	6	6	2	1719	False	deferred	not reserved	l1		l1-p1891		
 l1-p1892	l1-p1892	lib:SLC22A9	library_reference	human	ENST00000279178	named transcript	0	1662	9229	1	1	6	2	1752	False	deferred	not reserved	l1		l1-p1892		
 l1-p1893	l1-p1893	lib:SLC23A1	library_reference	human	ENST00000348729	named transcript	0	1797	9364	4	5	6	2	1887	False	deferred	not reserved	l1		l1-p1893		
@@ -4044,7 +4044,7 @@ l2-p1318	l2-p1318	iso:SLC12A3:P55017-2	isoform	human	ENST00000438926	named trans
 l2-p1319	l2-p1319	iso:SLC12A4:ENST00000858394	isoform	human	ENST00000858394	named transcript	0	3240	10807	3	4	6	2	3330	False	deferred	not reserved	l2		l1-p3796		
 l2-p1320	l2-p1320	iso:SLC12A4:Q9UP95-5	isoform	human	ENST00000541864	named transcript	0	3165	10732	3	4	6	2	3255	False	deferred	not reserved	l2		l1-p3798		
 l2-p1321	l2-p1321	iso:SLC12A5:Q9H2X9	isoform	human	ENST00000454036	named transcript	0	3420	10987	7	7	6	2	3510	False	deferred	not reserved	l2		l1-p3799		
-l2-p1322	l2-p1322	iso:SLC12A6:Q9UHW9-2	isoform	human	ENST00000290209	named transcript	0	3300	10867	7	9	6	2	3390	False	deferred	not reserved	l2		l1-p3800		
+l2-p1322	l2-p1322	iso:SLC12A6:Q9UHW9-2	isoform	human	ENST00000290209	named transcript	0	3300	10867	7	9	6	2	3390	False	deferred	not reserved	l2		l1-p3800	moved_to:l1-p3362	
 l2-p1323	l2-p1323	iso:SLC12A6:Q9UHW9-3	isoform	human	ENST00000397707	named transcript	0	3408	10975	7	9	6	2	3498	False	deferred	not reserved	l2		l1-p3801		
 l2-p1324	l2-p1324	iso:SLC12A6:Q9UHW9-4	isoform	human	ENST00000558589	named transcript	0	3426	10993	7	9	6	2	3516	False	deferred	not reserved	l2		l1-p3802		
 l2-p1325	l2-p1325	iso:SLC12A6:Q9UHW9-5	isoform	human	ENST00000397702	named transcript	0	3276	10843	7	9	6	2	3366	False	deferred	not reserved	l2		l1-p3803		
@@ -4090,7 +4090,7 @@ l2-p1364	l2-p1364	iso:SLC22A5:ENST00000938827	isoform	human	ENST00000938827	name
 l2-p1365	l2-p1365	iso:SLC22A5:O76082-3	isoform	human	ENST00000435065	named transcript	0	1746	9313	0	0	6	2	1836	False	deferred	not reserved	l2		l1-p3844		
 l2-p1366	l2-p1366	iso:SLC22A6:ENST00000856538	isoform	human	ENST00000856538	named transcript	0	1656	9223	2	3	6	2	1746	False	deferred	not reserved	l2		l1-p3845		
 l2-p1367	l2-p1367	iso:SLC22A7:ENST00000875170	isoform	human	ENST00000875170	named transcript	0	1650	9217	4	4	6	2	1740	False	deferred	not reserved	l2		l1-p3846		
-l2-p1368	l2-p1368	iso:SLC22A7:Q9Y694-2	isoform	human	ENST00000372589	named transcript	0	1641	9208	4	4	6	2	1731	False	deferred	not reserved	l2		l1-p3847		
+l2-p1368	l2-p1368	iso:SLC22A7:Q9Y694-2	isoform	human	ENST00000372589	named transcript	0	1641	9208	4	4	6	2	1731	False	deferred	not reserved	l2		l1-p3847	duplicate_of:l1-p1890 (isoform_is_reference)	
 l2-p1369	l2-p1369	iso:SLC22A9:ENST00000863024	isoform	human	ENST00000863024	named transcript	0	1659	9226	1	1	6	2	1749	False	deferred	not reserved	l2		l1-p3848		
 l2-p1370	l2-p1370	iso:SLC22A9:ENST00000863026	isoform	human	ENST00000863026	named transcript	0	1659	9226	1	1	6	2	1749	False	deferred	not reserved	l2		l1-p3849	moved_to:l1-p3277	
 l2-p1371	l2-p1371	iso:SLC23A1:Q9UHI7-2	isoform	human	ENST00000353963	named transcript	0	1809	9376	4	5	6	2	1899	False	deferred	not reserved	l2		l1-p3850		
@@ -4273,7 +4273,7 @@ l2-p1547	l2-p1547	iso:STRA6:Q9BX79-2	isoform	human	ENST00000432245	named transcr
 l2-p1548	l2-p1548	iso:STRA6:Q9BX79-4	isoform	human	ENST00000563965	named transcript	0	2121	9688	3	3	6	2	2211	False	deferred	not reserved	l2		l1-p4041		
 l2-p1549	l2-p1549	iso:STRA6:Q9BX79-5	isoform	human	ENST00000535552	named transcript	0	2115	9682	3	3	6	2	2205	False	deferred	not reserved	l2		l1-p4042		
 l2-p1550	l2-p1550	iso:SUSD3:ENST00000617293	isoform	human	ENST00000617293	named transcript	0	636	8203	3	5	6	2	726	False	deferred	not reserved	l2		l1-p4043	moved_to:l1-p2733	
-l2-p1551	l2-p1551	iso:SUSD3:Q96L08-2	isoform	human	ENST00000375469	named transcript	0	729	8296	3	5	6	2	819	False	deferred	not reserved	l2		l1-p4044	moved_to:l1-p3152	
+l2-p1551	l2-p1551	iso:SUSD3:Q96L08-2	isoform	human	ENST00000375469	named transcript	0	729	8296	3	5	6	2	819	False	deferred	not reserved	l2		l1-p4044	moved_to:l1-p3363	
 l2-p1552	l2-p1552	iso:SUSD4:ENST00000681285	isoform	human	ENST00000681285	named transcript	0	1689	9256	4	6	6	2	1779	False	deferred	not reserved	l2		l1-p4045		
 l2-p1553	l2-p1553	iso:SUSD6:Q92537	isoform	human	ENST00000342745	named transcript	0	912	8479	4	5	6	2	1002	False	deferred	not reserved	l2		l1-p4046	duplicate_of:l1-p2088 (isoform_is_reference)	
 l2-p1554	l2-p1554	iso:TAAR2:Q9P1P5-2	isoform	human	ENST00000275191	named transcript	0	921	8488	1	1	6	2	1011	False	deferred	not reserved	l2		l1-p4047		
@@ -7344,7 +7344,7 @@ l1-p3191	l1-p3191	lib:KLRC1	library_reference	human	ENST00000359151	named transc
 l1-p3192	l1-p3192	lib:KLRC2	library_reference	human	ENST00000381902	named transcript	0	696	8263	0	0	6	2	786	False	deferred	not reserved	l1		l1-p3192		
 l1-p3193	l1-p3193	lib:C1orf159	library_reference	human	ENST00000421241	named transcript	0	597	8164	0	0	6	2	687	False	deferred	not reserved	l1		l1-p3193		
 l1-p3194	l1-p3194	lib:CBARP	library_reference	human	ENST00000650044	named transcript	0	2118	9685	4	5	6	2	2208	False	deferred	not reserved	l1		l1-p3194	withdrawn_from_gene_list:CBARP (Becca 2026-11-23; replaced by PR #455 abundance-v8 proteomics set)	
-l1-p3195	l1-p3195	lib:CSF1	library_reference	human	ENST00000329608	named transcript	0	1665	9232	5	5	6	2	1755	False	deferred	not reserved	l1		l1-p3195		
+l1-p3195	l1-p3195	lib:CSF1	library_reference	human	ENST00000420111	named transcript	0	771	8338	2	2	6	2	861	False	deferred	not reserved	l1		l1-p3195		
 l1-p3196	l1-p3196	lib:FAM171B	library_reference	human	ENST00000304698	named transcript	0	2481	10048	4	5	6	2	2571	False	deferred	not reserved	l1		l1-p3196		
 l1-p3197	l1-p3197	lib:FAM234A	library_reference	human	ENST00000399932	named transcript	0	1659	9226	6	9	6	2	1749	False	deferred	not reserved	l1		l1-p3197		
 l1-p3198	l1-p3198	lib:FAM234B	library_reference	human	ENST00000197268	named transcript	0	1869	9436	6	8	6	2	1959	False	deferred	not reserved	l1		l1-p3198	withdrawn_from_gene_list:FAM234B (Becca 2026-11-23; replaced by PR #455 abundance-v8 proteomics set)	
@@ -7469,7 +7469,7 @@ l1-p3316	l1-p3316	iso:SCNN1A:P37088-2	isoform	human	ENST00000360168	named transc
 l1-p3317	l1-p3317	iso:SLC13A3:Q8WWT9-6	isoform	human	ENST00000290317	named transcript	0	1668	9235	1	3	6	2	1758	False	deferred	not reserved	l1	isoform_panel	l2-p1329		
 l1-p3318	l1-p3318	iso:SLC6A15:ENST00000679453	isoform	human	ENST00000679453	named transcript	0	828	8395	2	3	6	2	918	False	deferred	not reserved	l1	isoform_panel	l2-p1484		
 l1-p3319	l1-p3319	iso:TMEM182:ENST00000409173	isoform	human	ENST00000409173	named transcript	0	561	8128	0	0	6	2	651	False	deferred	not reserved	l1	isoform_panel	l2-p1593		
-l1-p3320	l1-p3320	iso:TSPAN6:ENST00000612152	isoform	human	ENST00000612152	named transcript	0	390	7957	0	0	6	2	480	False	deferred	not reserved	l1	isoform_panel	l2-p1649		
+l1-p3320	l1-p3320	iso:TSPAN6:ENST00000612152	isoform	human	ENST00000612152	named transcript	0	390	7957	0	0	6	2	480	False	deferred	not reserved	l1	isoform_panel	l2-p1649	opus5_truncated_2p5tm_non_surface:TSPAN6 (Becca 2026-12-07; replaced by l1-p3362)	
 l1-p3321	l1-p3321	iso:ADGRE5:P48960-2	isoform	human	ENST00000358600	named transcript	0	2229	9796	3	5	6	2	2319	False	deferred	not reserved	l1	isoform_panel	l2-p0077		
 l1-p3322	l1-p3322	iso:GPRC5D:Q9NZD1-2	isoform	human	ENST00000396333	named transcript	0	903	8470	1	2	6	2	993	False	deferred	not reserved	l1	isoform_panel	l2-p0616		
 l1-p3323	l1-p3323	iso:APP:P05067-10	isoform	human	ENST00000354192	named transcript	0	1920	9487	1	1	6	2	2010	False	deferred	not reserved	l1	isoform_panel	l2-p0164		
@@ -7489,7 +7489,7 @@ l1-p3336	l1-p3336	iso:ECE1:P42892-4	isoform	human	ENST00000264205	named transcri
 l1-p3337	l1-p3337	iso:SLC39A14:Q15043-3	isoform	human	ENST00000359741	named transcript	0	1479	9046	1	2	6	2	1569	False	deferred	not reserved	l1	isoform_panel	l2-p1423		
 l1-p3338	l1-p3338	iso:NRP2:O60462-4	isoform	human	ENST00000357118	named transcript	0	2706	10273	3	4	6	2	2796	False	deferred	not reserved	l1	isoform_panel	l2-p1033		
 l1-p3339	l1-p3339	iso:ATP1B3:ENST00000874841	isoform	human	ENST00000874841	named transcript	0	816	8383	1	1	6	2	906	False	deferred	not reserved	l1	isoform_panel	l2-p0202		
-l1-p3340	l1-p3340	iso:PMEPA1:Q969W9-3	isoform	human	ENST00000265626	named transcript	0	714	8281	0	0	6	2	804	False	deferred	not reserved	l1	isoform_panel	l2-p1162		
+l1-p3340	l1-p3340	iso:PMEPA1:Q969W9-3	isoform	human	ENST00000265626	named transcript	0	714	8281	0	0	6	2	804	False	deferred	not reserved	l1	isoform_panel	l2-p1162	opus5_short_c_isoform_endosomal_golgi:PMEPA1 (Becca 2026-12-07; replaced by l1-p3363)	
 l1-p3341	l1-p3341	lib:PCDH11X	library_reference	human	ENST00000682573	named transcript	0	4044	11611	1	1	6	2	4134	False	deferred	not reserved	l1		l1-p3341		
 l1-p3342	l1-p3342	iso:FAP:ENST00000856822	isoform	human	ENST00000856822	named transcript	0	2259	9826	5	5	6	2	2349	False	deferred	not reserved	l1	isoform_panel	l2-p0522		
 l1-p3343	l1-p3343	ort:mouse:GPR119:Q7TQP3	ortholog	mouse	ENSMUST00000053970	protein match	0	1008	8575	3	3	6	2	1098	False	deferred	not reserved	l1	ortholog_panel	l2-p3470		
@@ -7511,3 +7511,5 @@ l1-p3358	l1-p3358	ort:cyno:BEST4:A0A2K5UJ64	ortholog	cyno	ENSMFAT00000058254	pro
 l1-p3359	l1-p3359	iso:SERINC2:Q96SA4-2	isoform	human	ENST00000536384	named transcript	0	1380	8947	3	3	6	2	1470	False	deferred	not reserved	l1	isoform_panel	l2-p1286		
 l1-p3360	l1-p3360	iso:GFRA4:Q9GZZ7	isoform	human	ENST00000319242	named transcript	0	900	8467	3	4	6	2	990	False	deferred	not reserved	l1	isoform_panel	l2-p0581		
 l1-p3361	l1-p3361	iso:CRB3:Q9BUF7-2	isoform	human	ENST00000356762	named transcript	0	372	7939	2	2	6	2	462	False	deferred	not reserved	l1	isoform_panel	l2-p0419		
+l1-p3362	l1-p3362	iso:SLC12A6:Q9UHW9-2	isoform	human	ENST00000290209	named transcript	0	3300	10867	7	9	6	2	3390	False	deferred	not reserved	l1	isoform_panel	l2-p1322		
+l1-p3363	l1-p3363	iso:SUSD3:Q96L08-2	isoform	human	ENST00000375469	named transcript	0	729	8296	3	5	6	2	819	False	deferred	not reserved	l1	isoform_panel	l2-p1551		

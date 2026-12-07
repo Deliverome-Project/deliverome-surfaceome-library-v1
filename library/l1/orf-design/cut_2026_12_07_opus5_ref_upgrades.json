@@ -1,0 +1,44 @@
+{
+  "lib:CSF1": {
+    "cds_sha256": "d8c1907914f76bfcc986b363b7e98c19fd750b5a2c71d817207cd5906544c181",
+    "construct_sha256": "674d70ea00a352bb3074bbb19c5729eff349a6d8bf9509db2cb9d297f3811dbf",
+    "decided_by": "Becca Carlson, 2026-12-07 (Opus 5 finalization & N-term disulfide sweep)",
+    "design_id": "l1-p3195",
+    "edits": 2,
+    "gene": "CSF1",
+    "new_length_aa": 256,
+    "new_transcript": "ENST00000420111",
+    "previous_length_aa": 554,
+    "previous_transcript": "ENST00000329608",
+    "protein_sha256": "f10184cc3d51c7a5f25f796325b05e8babeb60e44c0c2192b37cf409756d9f13",
+    "sites_before": 2
+  },
+  "lib:P2RX5": {
+    "cds_sha256": "8874320be82bec81f2afcff72647f8d50f52630efc916bb94730aae72e023b14",
+    "construct_sha256": "475cbc455ba15d6f7bb76cda677e2f83429685774c2c458f5eb03e91b1e23ce8",
+    "decided_by": "Becca Carlson, 2026-12-07 (Opus 5 finalization & N-term disulfide sweep)",
+    "design_id": "l1-p1552",
+    "edits": 4,
+    "gene": "P2RX5",
+    "new_length_aa": 444,
+    "new_transcript": "ENST00000697413",
+    "previous_length_aa": 422,
+    "previous_transcript": "ENST00000225328",
+    "protein_sha256": "78fe5994545a017480cb25a3e30c01dc84af32748c0764b7a4cbcfbc1ccddbed",
+    "sites_before": 4
+  },
+  "lib:SLC22A7": {
+    "cds_sha256": "0b1e9c247cb71e7bed4ae6a40ec55121dc2bb8f613e430ce8b1fda28c05845b6",
+    "construct_sha256": "4e541ee8bf78511dcb61c47bc57d12d7c7a3c0441ec95f16991c29646b4b29da",
+    "decided_by": "Becca Carlson, 2026-12-07 (Opus 5 finalization & N-term disulfide sweep)",
+    "design_id": "l1-p1890",
+    "edits": 4,
+    "gene": "SLC22A7",
+    "new_length_aa": 546,
+    "new_transcript": "ENST00000372589",
+    "previous_length_aa": 548,
+    "previous_transcript": "ENST00000372585",
+    "protein_sha256": "7fdb5748a4980344c2aa2b9b6069af8a4f9094bff5064e121513c75c7d25a03c",
+    "sites_before": 4
+  }
+}

@@ -5,7 +5,7 @@
  },
  "by_placement": {
   "C-terminal": {
-   "built": 216
+   "built": 215
   },
   "N after SP": {
    "built": 1312
@@ -17,7 +17,7 @@
    "built": 41
   },
   "internal": {
-   "built": 615
+   "built": 616
   }
  },
  "stale_member_id": 0,
@@ -29,16 +29,17 @@
  "refold_verdicts_by_placement": {
   "C-terminal": {
    "fail": 7,
-   "pass": 202,
-   "pass (#301)": 5
+   "pass": 197,
+   "pass (#301)": 9
   },
   "N after SP": {
+   "fail": 5,
    "fail: 10 epitope residues confidently packed on the native domain": 1,
    "fail: 17 epitope residues confidently packed on the native domain": 1,
-   "fail: 5 epitope residues confidently packed on the native domain": 8,
+   "fail: 5 epitope residues confidently packed on the native domain": 7,
    "fail: 6 epitope residues confidently packed on the native domain": 1,
    "fail: 7 epitope residues confidently packed on the native domain": 6,
-   "fail: 8 epitope residues confidently packed on the native domain": 4,
+   "fail: 8 epitope residues confidently packed on the native domain": 3,
    "fail: 9 epitope residues confidently packed on the native domain": 2,
    "fail: SpyTag003 buried (RSA 0.175); 10 epitope residues confidently packed on the native domain": 1,
    "fail: SpyTag003 buried (RSA 0.195)": 1,
@@ -54,7 +55,7 @@
    "fail: native-region lDDT 0.799 < 0.85": 2,
    "fail: native-region lDDT 0.825 < 0.85": 1,
    "fail: native-region lDDT 0.83 < 0.85": 1,
-   "pass": 1274
+   "pass": 1271
   },
   "N at residue 1, multipass": {
    "fail (kept as built)": 68,
@@ -67,8 +68,8 @@
   "internal": {
    "fail": 40,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 1042,
-   "pass (#301)": 176
+   "pass": 1043,
+   "pass (#301)": 177
   }
  },
  "arm_tables_missing": [],

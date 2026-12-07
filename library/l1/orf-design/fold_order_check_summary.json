@@ -1,13 +1,13 @@
 {
-  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-06-pre-freeze-i5/l1_order_inserts_recoded.fasta",
-  "order_of_record_sha256": "5fb68f181e244e5896e8a8b71da8a3e57d64e92a8388966b3c38d140c8e4243c",
-  "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at 821e6be0 (PR #301)",
-  "inserts": 3388,
+  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i6/l1_order_inserts_recoded.fasta",
+  "order_of_record_sha256": "582a75571612b41e109ce0358af0de44f022518c2215e86f985b8532e1d07ab2",
+  "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at 73504a5e (PR #301)",
+  "inserts": 3389,
   "status": {
-    "ok": 3388
+    "ok": 3389
   },
   "folded_form": {
-    "precursor": 2791,
+    "precursor": 2792,
     "mature chain": 597
   },
   "n_terminal_peptides_not_folded": {
@@ -24,7 +24,7 @@
       "ok": 41
     },
     "internal": {
-      "ok": 1082
+      "ok": 1083
     },
     "multipass": {
       "ok": 559

@@ -161,6 +161,8 @@ def attribution(
 
 R3_DECIDED_BY = "Becca Carlson, 2026-12-06 (r3 dossier review)"
 R3_IMPLEMENTED_BY = "Antigravity session, 2026-12-06"
+OPUS5_DECIDED_BY = "Becca Carlson, 2026-12-07 (Opus 5 Tier A finalization)"
+OPUS5_IMPLEMENTED_BY = "Antigravity session, 2026-12-07"
 
 RELOCATED = {
     # design_id (permanent, survives renumbering): (insert after residue, residues that follow)
@@ -171,6 +173,16 @@ RELOCATED = {
     "l1-p2435": (108, "PSPKQQPL"),  # EDA human iso (r3 furin stalk before R159 furin cleavage)
     "l1-p2986": (106, "PSPQQQPL"),  # EDA cyno (r3 furin stalk before furin cleavage)
     "l1-p3294": (68, "SELNPQTE"),  # TNFSF12 human iso (r3 furin stalk before R93 furin cleavage)
+    "l1-p0464": (80, "PGALDAWA"),  # COL23A1 human (Opus 5 Tier A pre-furin NC1 stalk before RLLR97)
+    "l1-p3074": (72, "LAAWAETH"),  # COL23A1 mouse (Opus 5 Tier A pre-furin NC1 stalk before RLLR89)
+    "l1-p2983": (
+        80,
+        "TLDQLKAM",
+    ),  # COL25A1 cyno (Opus 5 Tier A pre-furin NC1 stalk matching human @80)
+    "l1-p2245": (
+        68,
+        "SELNPQTE",
+    ),  # TNFSF12 human ref (Opus 5 Tier A pre-furin stalk matching iso @68)
 }
 RELOCATED_META = {
     "l1-p0976": (DECIDED_BY, IMPLEMENTED_BY, ITM2B_REASON),
@@ -199,6 +211,26 @@ RELOCATED_META = {
         R3_DECIDED_BY,
         R3_IMPLEMENTED_BY,
         "r3 dossier review (Bucket 3 Type II furin stalk): furin cuts TNFSF12 isoform at 93-94 releasing the soluble TWEAK ectodomain; cassette placed in the membrane-proximal stalk after P68 so tag stays on the membrane form (ColabFold r3.242469cdaa60cd62 pass, lDDT 0.998, 0 epitope contacts)",
+    ),
+    "l1-p0464": (
+        OPUS5_DECIDED_BY,
+        OPUS5_IMPLEMENTED_BY,
+        "Opus 5 Tier A Type II furin stalk: constitutive Golgi furin cuts COL23A1 at RLLR97/RTAR110 releasing the 60 kDa ectodomain; cassette placed in the NC1 stalk after P80 so tag stays on the membrane form (ColabFold pass, lDDT 0.956, site 0.942, 0 contacts)",
+    ),
+    "l1-p3074": (
+        OPUS5_DECIDED_BY,
+        OPUS5_IMPLEMENTED_BY,
+        "Opus 5 Tier A Type II furin stalk: constitutive Golgi furin cuts mouse COL23A1 at RLLR89/RTAR102; cassette placed in the NC1 stalk after A72 matching human @80 (ColabFold pass, 0 contacts)",
+    ),
+    "l1-p2983": (
+        OPUS5_DECIDED_BY,
+        OPUS5_IMPLEMENTED_BY,
+        "Opus 5 Tier A Type II furin stalk: constitutive furin cuts cyno COL25A1 homologous to human R112; cassette placed in the NC1 stalk after D80 matching human l1-p0465 (ColabFold pass, lDDT 1.000, site 1.000, 0 contacts)",
+    ),
+    "l1-p2245": (
+        OPUS5_DECIDED_BY,
+        OPUS5_IMPLEMENTED_BY,
+        "Opus 5 Tier A Type II furin stalk: constitutive furin cuts TNFSF12 human ref at RPRR90-93; cassette placed in the juxtamembrane stalk after P68 matching isoform l1-p3294 (ColabFold pass, lDDT 0.978, 0 contacts)",
     ),
 }
 

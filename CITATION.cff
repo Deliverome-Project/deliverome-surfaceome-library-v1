@@ -47,7 +47,7 @@ abstract: >-
   genes and 2,743 active cell-surface protein CDSs (2,393 human
   reference proteins, 150 human isoforms, and 200 mouse and cynomolgus
   orthologs stratified across all six membrane classes; 2,743 built CDSs
-  and 3,388 ordered constructs across 36 plates, 0 held), each carrying
+  and 3,389 ordered constructs across 36 plates, 0 Not Accepted), each carrying
   a 51-aa extracellular SpyTag003 and ALFA dual-epitope tag cassette and
   a 20-nt barcode compatible with FACS, optical pooled screening, and
   10x Genomics Feature Barcoding.
@@ -61,7 +61,7 @@ keywords:
   - protein tagging
   - bioinformatics
 license: MIT
-version: 1.0.7-review
+version: 1.0.8-review
 date-released: '2026-12-07'
 references:
   - type: article

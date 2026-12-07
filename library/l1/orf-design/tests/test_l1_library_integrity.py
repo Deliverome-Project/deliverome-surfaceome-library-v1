@@ -273,7 +273,7 @@ def test_snorkel_lists_are_committed_at_their_pinned_hashes():
     # l1-p1552 P2RX5) back to built snorkels;
     # 47 on 2026-12-06 (pre-freeze-i5): r3 dossier review held redundant ATP1A1 snorkel l1-p0152-a5
     # (keeps passing loop a4 @316; issued snorkel encoding stays reserved).
-    assert len(l1_snorkel.reserved_designs()) == 47
+    assert len(l1_snorkel.reserved_designs()) == 48
 
 
 @pytest.mark.skipif(not _credentials(), reason="needs S3 for the pinned snorkel lists")

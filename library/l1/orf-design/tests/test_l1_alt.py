@@ -35,26 +35,26 @@ def test_l1_alt_fixed_alfa_tags_are_diverged_and_clean() -> None:
 
 
 def test_l1_alt_summary_encodings_and_catalog_match() -> None:
-    """Committed l1-alt summary, diversified encodings, 62 SignalP igk_swap rescues, and catalog agree."""
+    """Committed l1-alt summary, diversified encodings, 59 SignalP igk_swap rescues, and catalog agree."""
     summary = json.loads((S4E9 / "l1_alt_summary.json").read_text(encoding="utf-8"))
-    assert summary["inserts"] == 3388
+    assert summary["inserts"] == 3389
     assert summary["not_accepted"] == 0
     assert summary["seam_edits"] == 0
-    assert summary["igk_swaps_rescued_for_2xalfa"] == 62
-    assert summary["unique_cassette_encodings"] == 3388
-    assert summary["unique_mid_linkers"] == 3388
+    assert summary["igk_swaps_rescued_for_2xalfa"] == 59
+    assert summary["unique_cassette_encodings"] == 3389
+    assert summary["unique_mid_linkers"] == 3389
     assert summary["synthesis_category"].get("High", 0) <= 24
 
     with (S4E9 / "l1_alt_igk_swaps.tsv").open(encoding="utf-8") as fh:
         swaps = list(csv.DictReader(fh, delimiter="\t"))
-    assert len(swaps) == 62
+    assert len(swaps) == 59
     for sw in swaps:
         assert sw["igk_pred"] == "SP"
         assert float(sw["igk_prob"]) >= 0.50
 
     with (S4E9 / "l1_alt_cassette_encodings.tsv").open(encoding="utf-8") as fh:
         encs = {r["arm_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
-    assert len(encs) == 3388
+    assert len(encs) == 3389
     cas_aa = alt.cassette_aa(summary["cassette_name"])
     seen_mids: set[str] = set()
     for er in encs.values():
@@ -66,8 +66,8 @@ def test_l1_alt_summary_encodings_and_catalog_match() -> None:
 
     with gzip.open(S4E9 / "l1_alt_order_catalog.tsv.gz", "rt", encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh, delimiter="\t"))
-    assert len(rows) == 3388
-    assert sum(1 for r in rows if r["l1_alt_igk_rescued"] == "1") == 62
+    assert len(rows) == 3389
+    assert sum(1 for r in rows if r["l1_alt_igk_rescued"] == "1") == 59
     for r in rows[:25]:
         assert cas_aa in r["tagged_protein_aa"]
         assert encs[r["arm_id"]]["cassette_nt"] in r["insert_dna"]

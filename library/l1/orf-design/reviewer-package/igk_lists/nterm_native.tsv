@@ -26,10 +26,10 @@ l1-p2388	ADAM33	isoform		nterm_native	cassette after 32 lies in the N-terminal p
 l1-p0042	ADAM7	library_reference		nterm_native	cassette after 19 lies in the N-terminal pro-peptide 19-176 (UniProt, removed in the mature protein); moved to the mature N-terminus, SignalP keeps the cleavage site
 l1-p0043	ADAM8	library_reference		nterm_native	r3 dossier review (2026-12-06): relocated after furin propeptide cleavage (R199|V200 -> @200) so tag remains on mature ADAM8; ColabFold refold r3.2bbb07b1578f91e9 pass (lDDT 0.962, site 0.823, 0 epitope contacts)
 l1-p0044	ADAM9	library_reference		nterm_native	r3 dossier review (2026-12-06): relocated after furin propeptide cleavage (R205|A206 -> @206) so tag remains on mature ADAM9; ColabFold refold r3.3269f7f153debda8 pass (lDDT 0.983, site 0.988, 0 epitope contacts)
-l1-p2389	ADAM9	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p2389	ADAM9	isoform		nterm_native	Opus 5 Tier A: ADAM9 isoform after furin R205|A206 (matching human ref l1-p0044) (ColabFold o5.49d7d93962d11dbd pass, lDDT 0.99)
 l1-p0053	ADCYAP1R1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0055	ADGRA2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0056	ADGRA3	library_reference		nterm_native	refold of native_site after 43 failed (lDDT within 15 of the site 0.338 < 0.7); next SignalP-passing form
+l1-p0056	ADGRA3	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): ADGRA3 before C43-C65 (ColabFold o5.d9828aaa6d8dbaf5 pass, lDDT 0.994)
 l1-p0057	ADGRB1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0058	ADGRB2	library_reference		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0059	ADGRB3	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (74)
@@ -41,13 +41,13 @@ l1-p3298	ADGRE5	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged f
 l1-p3321	ADGRE5	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0066	ADGRF1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0067	ADGRF3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0068	ADGRF5	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p0068	ADGRF5	library_reference		nterm_native	Opus 5 Tier A: ADGRF5 after constitutive furin RQKR@51 (ColabFold o5.2f4e901eb25b4bab pass, lDDT 0.981)
 l1-p0069	ADGRG1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0070	ADGRG2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0071	ADGRG3	library_reference		nterm_native	refold of native_site after 21 failed (SpyTag003 buried (RSA 0.168)); next SignalP-passing form
+l1-p0071	ADGRG3	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): ADGRG3 before C32-C50 (ColabFold o5.6a116df54daffa5f fail, lDDT 0.962)
 l1-p0072	ADGRG5	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
-l1-p0073	ADGRG6	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (85)
-l1-p2978	ADGRG6	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p0073	ADGRG6	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): ADGRG6 human before C38 CUB cap (ColabFold o5.d9a6b4c18bd1a7c1 pass, lDDT 0.998)
+l1-p2978	ADGRG6	ortholog		nterm_native	Disulfide-split fix (SignalP6 verified): ADGRG6 cyno before C38 CUB cap (ColabFold o5.0e8d01fa9afd30cb pass, lDDT 0.984)
 l1-p0074	ADGRL1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0075	ADGRL2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3120	ADGRL2	isoform		nterm_native	re-prediction-gated site before the predicted fold
@@ -71,8 +71,8 @@ l1-p0107	AMIGO3	library_reference		nterm_native	re-prediction-gated site before 
 l1-p2950	AMIGO3	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p0108	AMN	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (73)
 l1-p0117	ANTXR1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0118	ANTXR2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3020	ANTXR2	ortholog		nterm_native	ortholog SignalP release admitted; gated site
+l1-p0118	ANTXR2	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): ANTXR2 human before C39-C218 (ColabFold o5.3416ad313e6e57c7 pass, lDDT 0.992)
+l1-p3020	ANTXR2	ortholog		nterm_native	Disulfide-split fix (SignalP6 verified): ANTXR2 mouse before C39-C218 (ColabFold o5.fc748bdd32ea4e7f pass, lDDT 0.979)
 l1-p0119	ANTXRL	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0123	APLP1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0124	APLP2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -158,10 +158,10 @@ l1-p0293	CD33	library_reference		nterm_native	only preserved sites are inside th
 l1-p0298	CD4	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (81)
 l1-p0299	CD40	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (73)
 l1-p0301	CD44	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (25)
-l1-p0302	CD46	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (70)
-l1-p2413	CD46	isoform		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (66)
-l1-p2414	CD46	isoform		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (75)
-l1-p3324	CD46	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p0302	CD46	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): CD46 human ref before C35-C80 (ColabFold o5.c4e038704674eab6 pass, lDDT 0.994)
+l1-p2413	CD46	isoform		nterm_native	Disulfide-split fix (Opus 5 Tier A + SignalP6): CD46 iso before C35-C80 (ColabFold o5.465d0901c30bf723 pass, lDDT 0.974)
+l1-p2414	CD46	isoform		nterm_native	Disulfide-split fix (Opus 5 Tier A + SignalP6): CD46 iso before C35-C80 (ColabFold o5.4f1f522e8ed82ee3 pass, lDDT 0.974)
+l1-p3324	CD46	isoform		nterm_native	Disulfide-split fix (Opus 5 Tier A + SignalP6): CD46 iso before C35-C80 (ColabFold o5.1c7d810f9f982c4d pass, lDDT 0.975)
 l1-p0303	CD47	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (75)
 l1-p0304	CD48	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (79)
 l1-p0305	CD5	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -245,7 +245,7 @@ l1-p3161	CNTNAP1	library_reference		nterm_native	re-prediction-gated site before
 l1-p0457	CNTNAP2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3325	CNTNAP3	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0460	CNTNAP4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3073	CNTNAP4	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3073	CNTNAP4	ortholog		nterm_native	Disulfide-split fix (SignalP6 verified): CNTNAP4 mouse before C33-C179 (ColabFold o5.07bf78b070beca49 pass, lDDT 1.0)
 l1-p0461	CNTNAP5	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0468	CPD	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3075	CPD	ortholog		nterm_native	ortholog SignalP release admitted; gated site
@@ -253,7 +253,6 @@ l1-p0469	CPM	library_reference		nterm_native	only preserved sites are inside the
 l1-p2985	CPM	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p3028	CPM	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p0470	CR2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (88)
-l1-p0471	CRB1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0472	CRB2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0473	CRB3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3361	CRB3	isoform		nterm_native	r3 isoform panel swap (2026-12-06; replaces retired l1-p3330 PCDHA1:Q9Y5I3-2): CRB3 type I isoform Q9BUF7-2 tagged at @46 after SP 1-26 (matches ref CRB3 l1-p0473 @46); ColabFold refold r3.89e62843e96dcc66 pass (lDDT 0.973, site lDDT 1.000, 0 contacts)
@@ -262,7 +261,7 @@ l1-p0476	CRIM1	library_reference		nterm_native	only preserved sites are inside t
 l1-p0477	CRIPTO	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0478	CRLF2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0479	CRTAM	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3195	CSF1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p3195	CSF1	library_reference		nterm_native	Opus 5 Phase 1: CSF1 upgraded to membrane-anchored CSF1alpha (P09603-3, ENST00000420111, 256 aa) N after SP @34 (ColabFold o5.4a7aad0b0263e6c7 pass, lDDT 1.0)
 l1-p0480	CSF1R	library_reference		nterm_native	cleavage shifts to 17 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p2425	CSF1R	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0481	CSF2RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -375,17 +374,16 @@ l1-p2439	FGFR2	isoform		nterm_native	re-prediction-gated site before the predict
 l1-p0638	FGFR3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0639	FGFR4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0640	FGFRL1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (62)
-l1-p0643	FLRT2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (64)
 l1-p0644	FLRT3	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (72)
 l1-p0645	FLT1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0647	FLT3LG	library_reference		nterm_native	refold of native_site after 29 failed (6 epitope residues confidently packed on the native domain); next SignalP-passing form
+l1-p0647	FLT3LG	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): FLT3LG before C30-C111 (ColabFold o5.bc8e6b35baf90715 fail, lDDT 0.941)
 l1-p0648	FLT4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3296	FLT4	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0652	FNDC10	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0654	FOLR1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (89); refold failed at every SignalP-passing form (lDDT within 15 of the site 0.698 < 0.7): built at the first pick, flagged
 l1-p0655	FOLR2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2942	FOLR2	ortholog		nterm_native	ortholog SignalP release admitted; gated site
-l1-p0660	FSHR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p0660	FSHR	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): FSHR before C18-C25 LRRNT (ColabFold o5.a19088a8daf6f953 pass, lDDT 0.946)
 l1-p0661	FXYD5	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0663	FZD10	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0664	FZD2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -496,7 +494,6 @@ l1-p0907	IGSF8	library_reference		nterm_native	only preserved sites are inside t
 l1-p0908	IGSF9	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0909	IGSF9B	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0910	IL10RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2947	IL12RB1	ortholog		nterm_native	refold of native_site after 24 failed (lDDT within 15 of the site 0.643 < 0.7); next SignalP-passing form
 l1-p0915	IL13RA1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (75)
 l1-p0916	IL13RA2	library_reference		nterm_native	r3 dossier review Pass 2 bonus (2026-12-06): shifted from @23 to @26 (+3 aa clearing dual SP cleavage call); ColabFold refold r3.9f5bfad51d7ffebb pass (lDDT 0.968, site 0.981, 0 epitope contacts)
 l1-p0917	IL15RA	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (25)
@@ -504,9 +501,9 @@ l1-p3345	IL15RA	ortholog		nterm_native	ortholog SignalP release (2026-12-02 pane
 l1-p0918	IL17RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3037	IL17RA	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p0920	IL17RC	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0921	IL17RD	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p0921	IL17RD	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): IL17RD before C39-C88 (ColabFold o5.e67a75901848316d pass, lDDT 0.967)
 l1-p0922	IL17RE	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0923	IL18R1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (66)
+l1-p0923	IL18R1	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): IL18R1 before C22-C41 (ColabFold o5.63a475ec2e55c441 pass, lDDT 0.961)
 l1-p0925	IL1R1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0926	IL1R2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0927	IL1RAP	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -515,7 +512,6 @@ l1-p0929	IL1RAPL2	library_reference		nterm_native	cleavage shifts to 25 but stay
 l1-p0930	IL1RL1	library_reference		nterm_native	cleavage shifts to 18 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p0931	IL1RL2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0932	IL20RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0934	IL21R	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (43)
 l1-p0938	IL2RA	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (47)
 l1-p0939	IL2RB	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0940	IL2RG	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -532,8 +528,8 @@ l1-p0950	ILDR2	library_reference		nterm_native	round-2 SignalP (no_row_native): 
 l1-p2452	ILDR2	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0951	IMPG2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0952	INSR	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (85)
-l1-p0954	ISLR	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (79)
-l1-p0955	ISLR2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (59)
+l1-p0954	ISLR	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): ISLR before C19-C25 LRRNT (ColabFold o5.f96ef586ed866f6b pass, lDDT 0.99)
+l1-p0955	ISLR2	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): ISLR2 before C20-C26 LRRNT (ColabFold o5.7dfdbc24bd28d126 pass, lDDT 0.995)
 l1-p0956	ITFG1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)
 l1-p3085	ITFG1	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p0957	ITGA1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (90)
@@ -560,15 +556,15 @@ l1-p0972	ITGB5	library_reference		nterm_native	only preserved sites are inside t
 l1-p2998	ITGB5	ortholog		nterm_native	ortholog SignalP release admitted; gated site
 l1-p0974	ITGB7	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0977	IZUMO1R	library_reference		nterm_native	only preserved sites are inside the predicted fold (re-predicted after the sweep); gated pick
-l1-p0978	IZUMO2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (73)
-l1-p3039	IZUMO2	ortholog		nterm_native	ortholog SignalP release admitted; gated site
-l1-p0979	IZUMO3	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (66)
+l1-p0978	IZUMO2	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): IZUMO2 human before C21-C148 (ColabFold o5.ef66cc3f36ed942e pass, lDDT 0.962)
+l1-p3039	IZUMO2	ortholog		nterm_native	Disulfide-split fix (Opus 5 Tier A + SignalP6): IZUMO2 mouse before C21-C148 (ColabFold o5.07a1fdfc5ebfcd17 pass, lDDT 0.973)
+l1-p0979	IZUMO3	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): IZUMO3 before C21-C146 (ColabFold o5.894b9b140a3bb679 pass, lDDT 0.929)
 l1-p0980	JAG1	library_reference		nterm_native	cleavage shifts to 30 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p0981	JAG2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (60)
 l1-p0982	JAM2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0984	JAML	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1047	KDR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1049	KIAA0319	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (53)
+l1-p1049	KIAA0319	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): KIAA0319 before C25-C62 (ColabFold o5.507a98a2285d69d0 pass, lDDT 0.986)
 l1-p1051	KIR2DL1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (68)
 l1-p1052	KIR2DL2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (68)
 l1-p1053	KIR2DL3	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
@@ -604,11 +600,10 @@ l1-p1095	LILRB2	library_reference		nterm_native	only preserved sites are inside 
 l1-p1096	LILRB3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1097	LILRB4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1098	LILRB5	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)
-l1-p1100	LINGO1	library_reference		nterm_native	only preserved sites are inside the predicted fold (re-predicted after the sweep); gated pick
-l1-p1101	LINGO2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (83)
-l1-p1102	LINGO3	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (81)
+l1-p1100	LINGO1	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): LINGO1 before C42-C48 LRRNT (ColabFold o5.5232e306df2bd6c6 pass, lDDT 0.963)
+l1-p1102	LINGO3	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): LINGO3 before C25-C31 LRRNT (ColabFold o5.0def6dcde12d01ac pass, lDDT 0.987)
 l1-p1113	LRFN1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1116	LRFN4	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (72)
+l1-p1116	LRFN4	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): LRFN4 before C17-C23 LRRNT (ColabFold o5.17b6dc1d09f59042 pass, lDDT 0.985)
 l1-p1117	LRFN5	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (74)
 l1-p1118	LRIG1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1119	LRIG2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -627,7 +622,7 @@ l1-p1133	LRRC26	library_reference		nterm_native	re-prediction-gated site before 
 l1-p1134	LRRC32	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1135	LRRC37A3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1136	LRRC37B	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1137	LRRC38	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
+l1-p1137	LRRC38	library_reference		nterm_native	Disulfide-split fix (Opus 5 Tier A + SignalP6): LRRC38 before C28-C34 LRRNT (ColabFold o5.ba61e1a16f5577fd pass, lDDT 0.981)
 l1-p1139	LRRC4B	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1140	LRRC4C	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (75)
 l1-p1141	LRRC55	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -636,8 +631,7 @@ l1-p1148	LRRN2	library_reference		nterm_native	re-prediction-gated site before t
 l1-p1149	LRRN3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1150	LRRN4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1151	LRRN4CL	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
-l1-p1153	LRRTM2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (71)
-l1-p1154	LRRTM3	library_reference		nterm_native	refold of native_site after 32 failed (6 epitope residues confidently packed on the native domain); next SignalP-passing form
+l1-p1154	LRRTM3	library_reference		nterm_native	Disulfide-split fix (Opus 5 Tier A + SignalP6): LRRTM3 before C34-C40 LRRNT (ColabFold o5.11a6d9348b26f15f fail, lDDT 0.975)
 l1-p1155	LRRTM4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2462	LRRTM4	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1158	LSAMP	library_reference		nterm_native	cleavage shifts to 31 but stays upstream of the cassette, which stays at the mature N-terminus
@@ -744,9 +738,8 @@ l1-p3007	NT5E	ortholog		nterm_native	ortholog SignalP release admitted; gated si
 l1-p1333	NTM	library_reference		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p3261	NTM	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1335	NTNG2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (88)
-l1-p1336	NTRK1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1337	NTRK2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)
-l1-p1338	NTRK3	library_reference		nterm_native	only preserved sites are inside the predicted fold (re-predicted after the sweep); gated pick
+l1-p1336	NTRK1	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): NTRK1 before C36-C41 LRRNT (ColabFold o5.3ae198ac797710bc pass, lDDT 0.982)
+l1-p1338	NTRK3	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): NTRK3 before C32-C38 LRRNT (ColabFold o5.f672e8f14fd2b80f pass, lDDT 0.976)
 l1-p1341	NYX	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1345	OMG	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (54)
 l1-p2592	OMG	ortholog		nterm_native	ortholog SignalP release admitted; gated site
@@ -815,7 +808,7 @@ l1-p1636	PDPN	library_reference		nterm_native	re-prediction-gated site before th
 l1-p1637	PEAR1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)
 l1-p1638	PECAM1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1640	PGAP6	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1642	PIANP	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p1642	PIANP	library_reference		nterm_native	Opus 5 Tier A: PIANP after constitutive furin RSRR@78 at T84|A85 (ColabFold o5.a6652f697bdec1c0 pass, lDDT 0.997)
 l1-p1643	PIGR	library_reference		nterm_native	cleavage shifts to 18 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p1644	PIK3IP1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1648	PLA2R1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -828,7 +821,7 @@ l1-p1665	PLXNC1	library_reference		nterm_native	re-prediction-gated site before 
 l1-p1668	PODXL	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2488	PODXL	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1669	PODXL2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1672	PRIMA1	library_reference		nterm_native	refold of native_site after 40 failed (lDDT within 15 of the site 0.5 < 0.7); next SignalP-passing form
+l1-p1672	PRIMA1	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): PRIMA1 before C41-C48 (ColabFold o5.647cf94018fe44c6 fail, lDDT 0.962)
 l1-p1674	PRLR	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (47)
 l1-p1676	PRNP	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1677	PROCR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -864,7 +857,6 @@ l1-p1722	RAET1E	library_reference		nterm_native	only preserved sites are inside 
 l1-p1723	RAET1G	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (64)
 l1-p1725	RECK	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1726	RELL1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1728	RELT	library_reference		nterm_native	cleavage shifts to 30 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p1729	RET	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (71)
 l1-p1731	RGMB	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1738	RNF130	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -878,8 +870,8 @@ l1-p1744	ROBO3	library_reference		nterm_native	re-prediction-gated site before t
 l1-p1745	ROBO4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1746	ROR1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1747	ROR2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1749	RTN4R	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (64)
-l1-p1750	RTN4RL1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (62)
+l1-p1749	RTN4R	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): RTN4R before C27-C33 LRRNT (ColabFold o5.4ec65b796853be86 pass, lDDT 0.991)
+l1-p1750	RTN4RL1	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): RTN4RL1 before C25-C31 LRRNT (ColabFold o5.bf50ac35144172d7 pass, lDDT 0.994)
 l1-p1751	RTN4RL2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (67)
 l1-p1753	RXFP2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1756	RYK	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -1050,7 +1042,7 @@ l1-p2314	UNC5D	library_reference		nterm_native	re-prediction-gated site before t
 l1-p2627	UNC5D	ortholog		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3154	UPK3A	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2317	UPK3BL1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (68)
-l1-p2322	VASN	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (61)
+l1-p2322	VASN	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): VASN before C24-C30 LRRNT (ColabFold o5.6d219c184539f2ce pass, lDDT 0.968)
 l1-p2324	VIPR1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2325	VIPR2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
 l1-p2326	VLDLR	library_reference		nterm_native	re-prediction-gated site before the predicted fold

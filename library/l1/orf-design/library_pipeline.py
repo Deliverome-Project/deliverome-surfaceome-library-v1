@@ -542,13 +542,28 @@ def verify_candidate_cds(work: Path) -> str:
     assert all(
         ortho_trims.sha(cur[k]["cds"]) == r["restarted_cds_sha256"] for k, r in restarts.items()
     ), "an ortholog restart is not the recorded one"
+    # Opus 5 reference proteoform upgrades (cut_2026_12_07_opus5_ref_upgrades.json:
+    # CSF1alpha, SLC22A7 hOAT2-546, P2RX5-FL 444aa); verified by pinned CDS SHA-256.
+    opus5_up_path = HERE / "cut_2026_12_07_opus5_ref_upgrades.json"
+    opus5_upgrades = json.loads(opus5_up_path.read_text()) if opus5_up_path.exists() else {}
+    assert all(
+        hashlib.sha256(cur[k]["cds"].encode()).hexdigest() == u["cds_sha256"]
+        for k, u in opus5_upgrades.items()
+    ), "an Opus 5 reference proteoform upgrade does not match its recorded CDS SHA-256"
     moved = sorted(k for k in rec if cur.get(k) != rec[k])
-    allowed = (named & set(rec)) | set(starts) | set(trims) | set(restarts)
+    reverted_to_base = {k for k in opus5_upgrades if k in rec and cur.get(k) == rec[k]}
+    allowed = (
+        ((named & set(rec)) - reverted_to_base)
+        | set(starts)
+        | set(trims)
+        | set(restarts)
+        | ((set(opus5_upgrades) & set(rec)) - reverted_to_base)
+    )
     assert set(moved) == allowed, f"unexpected changed entries {sorted(set(moved) ^ allowed)}"
     withdrawn_keys = {f"lib:{g}" for g in additions(withdrawn=True)}
-    assert all(cur[k] == new[k] for k in named - excluded_keys - withdrawn_keys), (
-        "a named reference's CDS is not the rerun's"
-    )
+    assert all(
+        cur[k] == new[k] for k in named - excluded_keys - withdrawn_keys - set(opus5_upgrades)
+    ), "a named reference's CDS is not the rerun's"
     assert all(cur[k] == fixes.start_replaced(rec[k], d) for k, d in starts.items()), (
         "an ATG start replacement is not the approved one"
     )
@@ -578,9 +593,11 @@ def verify_candidate_cds(work: Path) -> str:
     # A withdrawn addition (SCNN1B) keeps its record entry but is no longer on the gene list,
     # so the rerun no longer produces it.
     active_added = {f"lib:{g}" for g in additions()}
-    assert all(cur[k] == new[k] for k in appended if k in active_added and k not in restored), (
-        "an added gene's CDS is not the rerun's"
-    )
+    assert all(
+        cur[k] == new[k]
+        for k in appended
+        if k in active_added and k not in restored and k not in opus5_upgrades
+    ), "an added gene's CDS is not the rerun's"
     extra = sorted(set(new) - set(rec))
     return (
         f"all {len(rec)} resolver-recorded designed CDS reproduce except the {len(named)} named "

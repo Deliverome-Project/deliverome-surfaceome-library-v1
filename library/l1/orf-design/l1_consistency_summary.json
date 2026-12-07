@@ -1,24 +1,24 @@
 {
- "arms_checked": 3388,
+ "arms_checked": 3389,
  "mismatches": 0,
  "mismatches_by_owner": {},
  "dna": {
-  "ok": 3388
+  "ok": 3389
  },
  "layout": {
-  "ok": 3388
+  "ok": 3389
  },
  "fold": {
-  "folded": 3388
+  "folded": 3389
  },
  "verdict": {
-  "pass": 3248,
-  "fail": 140
+  "pass": 3246,
+  "fail": 143
  },
  "failing_arms_disposition": {
   "C-terminal decision": 4,
   "internal arm built with flag": 42,
-  "N after SP rule": 30,
+  "N after SP rule": 33,
   "multipass": 61,
   "type III": 3
  },
@@ -27,7 +27,7 @@
   "constructs_l1_nterm": 1312,
   "constructs_l1_multipass": 559,
   "constructs_l1_type3": 41,
-  "constructs_l1_internal": 1082
+  "constructs_l1_internal": 1083
  },
  "biology_audit": {
   "min_clearance_aa": 12,

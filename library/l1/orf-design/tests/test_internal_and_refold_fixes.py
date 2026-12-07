@@ -431,10 +431,11 @@ def test_l1_internal_arm_decisions_hygiene_and_audit_flags():
     assert rows["l1-p2354-a5"]["refold_verdict"] == "pass"
 
     # Replacement arms are built with passing refolds
-    # (l1-p0349-a1 CDH5 @586 was superseded by l1-p0349-a3 @351 EC3 in 2026-12-06 r3 dossier review)
+    # (l1-p0349-a1 CDH5 @586 superseded by l1-p0349-a3 @351 in r3 review;
+    # l1-p0347-a4 CDH3 @324 superseded by l1-p0347-a6 @310 clear of Ca2+ site in Opus 5 Phase 1)
     for replacement in (
         "l1-p0163-a1",
-        "l1-p0347-a4",
+        "l1-p0347-a6",
         "l1-p0349-a3",
         "l1-p1204-a2",
         "l1-p0188-a3",

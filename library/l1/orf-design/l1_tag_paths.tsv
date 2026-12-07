@@ -1541,7 +1541,7 @@ l1-p1548	l1	library_reference	human	OXTR	N at residue 1, multipass	N at residue 
 l1-p1549	l1	library_reference	human	P2RX1	internal	internal	0		2	0	399	288	288	51	inter_tm			human_canonical	topo_2026_05_16	47a7ae3585219f3b9f76da1259215e95b57cffa881962fce3ee2f6364da7dd2a
 l1-p1550	l1	library_reference	human	P2RX2	internal	internal	0		2	0	471	279	279	63	inter_tm			human_canonical	topo_2026_05_16	8d81dcbb879116c8dfccbb9c94c87a9128f3d562eedb3b7b7e58a9b30f4056ac
 l1-p1551	l1	library_reference	human	P2RX3	internal	internal	0		2	0	397	284	284	45	inter_tm			human_canonical	topo_2026_05_16	0ade5cb5055eb17bde6b4f539f3f72f19246f20d8d5ee17be1f1cfac3fba4f44
-l1-p1552	l1	library_reference	human	P2RX5	internal	internal	0		2	0	422	278	278	51	inter_tm			human_isoforms	topo_2026_05_25	2e5a6c4b4c57c18d0b1b805db7681c2556559d65938c5ce7b8a7f868bc1b3231
+l1-p1552	l1	library_reference	human	P2RX5	internal	internal	0		2	0	444	293	293	51	inter_tm			human_canonical	topo_2026_05_16	78fe5994545a017480cb25a3e30c01dc84af32748c0764b7a4cbcfbc1ccddbed
 l1-p1553	l1	library_reference	human	P2RX6	internal	internal	0		2	0	441	285	285	60	inter_tm			human_canonical	topo_2026_05_16	4f3b14a96fd410f26344def88390a0e417ec8ebc4d79affe93114a13dd3a2a7b
 l1-p1554	l1	library_reference	human	P2RX7	internal	internal	0		2	0	595	281	281	49	inter_tm			human_canonical	topo_2026_05_16	155a223fdcfff03dcbafe49e96681986d306ca27fba7bd88c55e1480c0f59316
 l1-p1555	l1	library_reference	human	P2RY1	N at residue 1, multipass	N at residue 1	0		7	0	373	29	55	1	n_terminal			human_canonical	topo_2026_05_16	5dbfb306761c6e6d5c1308409611d2d21029578ad33ffea491610d95814d9128
@@ -1878,7 +1878,7 @@ l1-p1886	l1	library_reference	human	SLC22A3	internal	internal	0		12	0	556	114	11
 l1-p1887	l1	library_reference	human	SLC22A4	internal	internal	0		12	0	551	103	103	41	inter_tm			human_canonical	topo_2026_05_16	390b09d23c13a3bd3b1667e00bb0907808c87cb3a19a31b033602e415498cfa9
 l1-p1888	l1	library_reference	human	SLC22A5	internal	internal	0		12	0	557	105	105	39	inter_tm			human_canonical	topo_2026_05_16	19c4cb3ffa0e7141f36512afdf38699f8c51bb78525315d77f05427d77c6325f
 l1-p1889	l1	library_reference	human	SLC22A6	internal	internal	0		12	0	550	99	99	37	inter_tm			human_isoforms	topo_2026_05_25	dba6581ac623ba6a5b97195fe132e198a2a25786e75737f3e81f6f53fd3482a5
-l1-p1890	l1	library_reference	human	SLC22A7	internal	internal	0		12	0	548	105	105	41	inter_tm			human_canonical	topo_2026_05_16	aa881f39b14fd3a3cf6923f5e93fce3346587a5c678d1daecffe0dce2920505a
+l1-p1890	l1	library_reference	human	SLC22A7	internal	internal	0		12	0	546	103	103	41	inter_tm			human_isoforms	topo_2026_05_25	7fdb5748a4980344c2aa2b9b6069af8a4f9094bff5064e121513c75c7d25a03c
 l1-p1891	l1	library_reference	human	SLC22A8	internal	internal	0		12	0	542	83	83	41	inter_tm			human_canonical	topo_2026_05_16	2d18ac9566390f8e8a70ccbb95841c3aa5c4e4c5fd088d59fd7e1ac28d693c44
 l1-p1892	l1	library_reference	human	SLC22A9	internal	internal	0		12	0	553	109	109	38	inter_tm			human_canonical	topo_2026_05_16	ef29530fd164e88da84b681bf2a7b502320fb481aa515d240a5130c264b4a77d
 l1-p1893	l1	library_reference	human	SLC23A1	internal	internal	0		14	0	598	46	46	275	inter_tm			human_canonical	topo_2026_05_16	09fc272e7ed19017cbd61bae3b215ecf0c1f72226d84861d5838dd08562f78b3
@@ -2614,7 +2614,7 @@ l1-p3190	l1	library_reference	human	KCND2	internal	internal	0		6	0	630	35	35	346
 l1-p3191	l1	library_reference	human	KLRC1	C-terminal	C-terminal	0		1	0	233	0	142	92	c_terminal			human_canonical	topo_2026_05_16	314831cbc6e4498d0fcc752197b9432f7f2f39b80bed7e4b715a72171ac2df7b
 l1-p3192	l1	library_reference	human	KLRC2	C-terminal	C-terminal	0		1	0	231	0	138	94	c_terminal			human_canonical	topo_2026_05_16	9410cfc048656f282e485bbf3ce2ed5b572188c60e1fc6614cffd4b98a070991
 l1-p3193	l1	library_reference	human	C1orf159	N after SP	N after SP	0		1	18	198	0	94	19	n_terminal			human_isoforms	topo_2026_05_25	a70526f69aeb5a620a23b20fa74d3e7e9f20d0e74f997b4bfd301ef9bf55be53
-l1-p3195	l1	library_reference	human	CSF1	N after SP	N after SP	0		1	32	554	0	464	33	n_terminal			human_canonical	topo_2026_05_16	60b10b993cfd888778f03d4b241102486f66f721101f22ff7a1c7fa7361b039b
+l1-p3195	l1	library_reference	human	CSF1	N after SP	N after SP	0		1	32	256	0	167	33	n_terminal			human_isoforms	topo_2026_05_25	f10184cc3d51c7a5f25f796325b05e8babeb60e44c0c2192b37cf409756d9f13
 l1-p3196	l1	library_reference	human	FAM171B	N after SP	N after SP	0		1	28	826	0	325	29	n_terminal			human_canonical	topo_2026_05_16	35882e5c5f84a36cbfeea2532a4d9f39264b96a50026248e9c0e572ddfce2f2e
 l1-p3197	l1	library_reference	human	FAM234A	C-terminal	C-terminal	0		1	0	552	0	483	70	c_terminal			human_canonical	topo_2026_05_16	5a1da20522c33ec41b9f5e7ff900fe6eac33b3df453edb353e03985afbb76584
 l1-p3199	l1	library_reference	human	LNPEP	C-terminal	C-terminal	0		1	0	1025	0	894	132	c_terminal			human_canonical	topo_2026_05_16	af9d0a0d9d335ee165532ecbc020f3e0ecb82944f3feba9df619e34c98bd1106
@@ -2702,7 +2702,6 @@ l1-p3316	l1	isoform	human	SCNN1A	internal	internal	0		2	0	728	448	448	166	inter_
 l1-p3317	l1	isoform	human	SLC13A3	C-terminal	C-terminal	0		13	0	555	28	35	521	c_terminal			human_isoforms	topo_2026_05_25	349ae7ff437d023d425cb6e0eefe636ccba108667f4061e00af73a3c451331f4
 l1-p3318	l1	isoform	human	SLC6A15	C-terminal	C-terminal	0		5	0	275	54	54	156	inter_tm			human_isoforms	topo_2026_11_23_pre_freeze	78b8262b27c1f1b402767e35d138be136b90e548e55be9c18e022039c4d33bbb
 l1-p3319	l1	isoform	human	TMEM182	N at residue 1, multipass	N at residue 1	0		3	0	186	30	71	1	n_terminal			human_isoforms	topo_2026_11_23_pre_freeze	8019df7ca11d8757d36fa995ce1ce0a935ab662770b6f2d44375b0d6065455b1
-l1-p3320	l1	isoform	human	TSPAN6	C-terminal	C-terminal	0	TSPAN6 3-TM isoform ENST00000612152 (129 aa) ends after TM3 with an extracellular C-terminus (DeepTMHMM v1 I..O, 3 TMs; previously held on internal rung with no valid loop site); plain C-terminal tag at res 129 already passes ColabFold refold (tagged_sha256 9fd7f22bffa4...)	1	0	129	0	104	26	c_terminal			human_isoforms	topo_2026_11_23_pre_freeze	2b013486402608192d49eb4d66777e43939503a60809b9b1ca8da68d3150c834
 l1-p3321	l1	isoform	human	ADGRE5	N after SP	N after SP	0		7	20	742	18	438	21	n_terminal	moderate	strong	human_isoforms	topo_2026_05_25	ce170aad6e38292574b8d0634b8039a9fb765febf52f8f9cd5398de8b58a913a
 l1-p3322	l1	isoform	human	GPRC5D	N at residue 1, multipass	N at residue 1	0		7	0	300	20	23	1	n_terminal			human_isoforms	topo_2026_05_25	69e39b77893610933c3a6f21c38c8160e4f6f48ed9a4663535a35cb243981ec8
 l1-p3323	l1	isoform	human	APP	N after SP	N after SP	0		1	17	639	0	552	18	n_terminal	high	strong	human_isoforms	topo_2026_05_25	b56fadce059a556c5c4c0a7be33fce35bee99d3c72fd7d23a24b3432207740cf
@@ -2721,7 +2720,6 @@ l1-p3336	l1	isoform	human	ECE1	C-terminal	C-terminal	0		1	0	767	0	681	87	c_termi
 l1-p3337	l1	isoform	human	SLC39A14	N after SP	N after SP	0		6	30	492	16	124	31	n_terminal			human_isoforms	topo_2026_05_25	5f169b529e157a79f73a5c7077d2df3dea225d4553f74fa84fd6a06901f2a156
 l1-p3338	l1	isoform	human	NRP2	N after SP	N after SP	0		1	22	901	0	811	23	n_terminal			human_isoforms	topo_2026_05_25	ba594cad9a9043ef866965c0ad5ace1f8e8cd79ec4f9418ebc4963513e49810d
 l1-p3339	l1	isoform	human	ATP1B3	C-terminal	C-terminal	0		1	0	271	0	217	55	c_terminal			human_isoforms	topo_2026_11_23_pre_freeze	54b41c61efdd14e2aa01a02cfafff427191012405f5ea82b2c1a9a0680a1700e
-l1-p3340	l1	isoform	human	PMEPA1	N at residue 1, single-pass (type III)	N at residue 1	0		1	0	237	0	1	1	n_terminal			human_isoforms	topo_2026_05_25	7f1c47a46721675271abff7398a598a80d18f09e6578ac7e0a2e779ff44590b1
 l1-p3341	l1	library_reference	human	PCDH11X	N after SP	N after SP	0		1	23	1347	0	789	24	n_terminal			human_canonical	topo_2026_05_16	63d9ee002765ac8f69ea7413c3507933668f3db1cd501d794f97e1de08502868
 l1-p3342	l1	isoform	human	FAP	C-terminal	C-terminal	0		1	0	752	0	726	27	c_terminal	moderate	moderate	human_isoforms	topo_2026_12_02_isoform_150_refill	fb7edd8ac08ca4e9a87bd9806ae878de09214bfc1fc9ca55f8b045e3832be304
 l1-p3343	l1	ortholog	mouse	GPR119	N at residue 1, multipass	N at residue 1	0		7	0	335	19	19	147	inter_tm			mouse_ortholog	topo_2026_05_16	1e19382900889cce31a70cee8defa8dc1ee517c69c4cfe8baf5dd1d492b9b212
@@ -2742,3 +2740,5 @@ l1-p3358	l1	ortholog	cyno	BEST4	internal	internal	0		4	0	482	30	30	277	inter_tm	
 l1-p3359	l1	isoform	human	SERINC2	internal	internal	0		10	0	459	34	34	66	inter_tm			human_isoforms	topo_2026_05_25	58af545004426c8e5a9238256e2baa1be143be04f617b88063e0e22012212815
 l1-p3360	l1	isoform	human	GFRA4	N after SP	N after SP	0		0	20	299	0	279	21	no_tm			human_canonical	topo_2026_05_16	821492842e2f6e6620172dbdf8aed4672de020076c7afe6490f758be5f0e7cee
 l1-p3361	l1	isoform	human	CRB3	N after SP	N after SP	0		1	26	123	0	33	27	n_terminal			human_isoforms	topo_2026_05_25	a081aa20e7d88df0367a5eb4c123fc440e369de1bacc2ff09a901ccdcaeb4dae
+l1-p3362	l1	isoform	human	SLC12A6	internal	internal	0		12	0	1099	109	109	320	inter_tm			human_isoforms	topo_2026_05_25	eda615ee8d6be4e8af96d9fb128ef12763f10571f776e7c59e1a11ba14b71910
+l1-p3363	l1	isoform	human	SUSD3	N at residue 1, single-pass (type III)	N at residue 1	0		1	0	242	0	92	1	n_terminal			human_isoforms	topo_2026_05_25	010b2fddca449899f9f12b9a203cf56a13a17719c56cc58df5ab2951310359f7

@@ -88,7 +88,11 @@ def test_every_built_arm_that_fails_refold_carries_a_disposition():
         if r["refold_disposition"].startswith("refold_flag=fail"):
             # Becca, 2026-11-22 ("Yes, build them") and 2026-12-06 r3 review: a refold failure flags, never holds
             assert r["decided_by"].startswith(
-                ("Becca Carlson, 2026-11-22", "Becca Carlson, 2026-12-06")
+                (
+                    "Becca Carlson, 2026-11-22",
+                    "Becca Carlson, 2026-12-06",
+                    "Becca Carlson, 2026-12-07",
+                )
             ), r["candidate_id"]
             continue
         assert r["refold_disposition"].startswith("built and flagged"), (

@@ -171,10 +171,13 @@ NTERM_RULES = {
     ),
     "native: r3 dossier review relocation or isoform swap (Becca 2026-12-06)": lambda r: (
         r["arm"] == "native_site"
-        and r["reason"].startswith(("r3 dossier review", "r3 isoform panel swap"))
+        and r["reason"].startswith(
+            ("r3 dossier review", "r3 isoform panel swap", "Disulfide-split fix", "Opus 5 ")
+        )
     ),
     "igk: r3 dossier review Igκ swap (Becca 2026-12-06)": lambda r: (
-        r["arm"] == "igk_swap" and r["reason"].startswith("r3 dossier review")
+        r["arm"] == "igk_swap"
+        and r["reason"].startswith(("r3 dossier review", "Disulfide-split Igk", "Opus 5 "))
     ),
 }
 

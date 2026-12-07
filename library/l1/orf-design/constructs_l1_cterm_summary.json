@@ -1,14 +1,18 @@
 {
-  "cterm_members": 216,
-  "snorkel_members": 178,
+  "cterm_members": 215,
+  "snorkel_members": 179,
   "built": 394,
   "held": [],
   "relocated": {
+    "l1-p0464": "COL23A1: cassette after residue 80 (before the furin site)",
     "l1-p0465": "COL25A1: cassette after residue 80 (before the furin site)",
     "l1-p0539": "EDA: cassette after residue 108 (before the furin site)",
     "l1-p0976": "ITM2B: cassette after residue 235 (before the furin site)",
+    "l1-p2245": "TNFSF12: cassette after residue 68 (before the furin site)",
     "l1-p2435": "EDA: cassette after residue 108 (before the furin site)",
+    "l1-p2983": "COL25A1: cassette after residue 80 (before the furin site)",
     "l1-p2986": "EDA: cassette after residue 106 (before the furin site)",
+    "l1-p3074": "COL23A1: cassette after residue 72 (before the furin site)",
     "l1-p3294": "TNFSF12: cassette after residue 68 (before the furin site)"
   },
   "refold_moves": {
@@ -16,13 +20,13 @@
     "l1-p1070": "KLRF1: cassette after stalk residue 84"
   },
   "by_set": {
-    "library_reference": 322,
-    "isoform": 29,
+    "library_reference": 323,
+    "isoform": 28,
     "ortholog": 43
   },
   "junction_edits": {},
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
-  "inserts_with_cassette_features": 49,
+  "inserts_with_cassette_features": 50,
   "insert_nt_range": [
     623,
     4805
@@ -31,8 +35,8 @@
   "swap": {
     "members_measured": 2743,
     "cterm_median_nt": 56,
-    "cterm_max_nt": 293,
-    "cterm_over_preferred_80": 3,
-    "cterm_over_gate_100": 2
+    "cterm_max_nt": 508,
+    "cterm_over_preferred_80": 7,
+    "cterm_over_gate_100": 6
   }
 }

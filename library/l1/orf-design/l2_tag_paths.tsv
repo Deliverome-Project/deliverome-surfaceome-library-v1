@@ -488,7 +488,6 @@ l2-p1317	l2	isoform	human	SLC12A3	internal	internal	0		12	0	1021	59	59	395	inter
 l2-p1318	l2	isoform	human	SLC12A3	internal	internal	0		12	0	1030	59	59	395	inter_tm			human_isoforms	topo_2026_05_25	4ec917f9e6ec3c8af0270a32c8dc48964e77e92815616977cf675643fb6aaccc
 l2-p1320	l2	isoform	human	SLC12A4	internal	internal	0		12	0	1054	113	113	270	inter_tm			human_isoforms	topo_2026_05_25	de3013ee2a624f2d0d06209bcd00ae3e1355413824891c2b57c5e4d0f091493b
 l2-p1321	l2	isoform	human	SLC12A5	internal	internal	0		12	0	1139	116	116	303	inter_tm			human_canonical	topo_2026_05_16	d889c8b4257efc8791abcfab2133b7fdaa3bbefd2c7faf23de00687acafbd130
-l2-p1322	l2	isoform	human	SLC12A6	internal	internal	0		12	0	1099	109	109	320	inter_tm			human_isoforms	topo_2026_05_25	eda615ee8d6be4e8af96d9fb128ef12763f10571f776e7c59e1a11ba14b71910
 l2-p1323	l2	isoform	human	SLC12A6	internal	internal	0		12	0	1135	109	109	356	inter_tm			human_isoforms	topo_2026_05_25	9d892441a53e06b94c079a952ca43ca10d74800705e62baa58b92c8be1ec816c
 l2-p1324	l2	isoform	human	SLC12A6	internal	internal	0		12	0	1141	109	109	362	inter_tm			human_isoforms	topo_2026_05_25	a042901501e6c022c9e78d3e583e3e4a44b632222d37b0799b783f0ef8d99c78
 l2-p1325	l2	isoform	human	SLC12A6	internal	internal	0		12	0	1091	109	109	312	inter_tm			human_isoforms	topo_2026_05_25	bff48d52a803f8e1d9adaca37596c18354bddc9ba16983e8c7e5fbbac6af46ff
@@ -501,7 +500,6 @@ l2-p1340	l2	isoform	human	SLC19A1	C-terminal	C-terminal	0		11	0	489	19	71	419	c_
 l2-p1345	l2	isoform	human	SLC1A2	internal	internal	0		8	0	565	96	96	134	inter_tm			human_isoforms	topo_2026_05_25	3f4778f5c08097dee96fd09375721979070ca6e9d50ea41764419e5f8502a8af
 l2-p1351	l2	isoform	human	SLC1A5	N at residue 1, multipass	N at residue 1	0		5	0	339	60	60	199	inter_tm			human_isoforms	topo_2026_05_25	a3b74e0840a3276389c9b098a06f602334c673b5339921261da94f0e286bbcb6
 l2-p1365	l2	isoform	human	SLC22A5	internal	internal	0		12	0	581	129	129	39	inter_tm			human_isoforms	topo_2026_05_25	aca9b253c11cfbc31c17210920af90366d51a974df13892e086792cb681d0ed6
-l2-p1368	l2	isoform	human	SLC22A7	internal	internal	0		12	0	546	103	103	41	inter_tm			human_isoforms	topo_2026_05_25	7fdb5748a4980344c2aa2b9b6069af8a4f9094bff5064e121513c75c7d25a03c
 l2-p1371	l2	isoform	human	SLC23A1	internal	internal	0		14	0	602	46	46	279	inter_tm			human_isoforms	topo_2026_05_25	b791af0d48f57aef942acd809d763a23db538353cff0c264930218bcf2fed0f5
 l2-p1372	l2	isoform	human	SLC24A1	C-terminal	C-terminal	0		11	0	1081	416	416	39	inter_tm			human_isoforms	topo_2026_05_25	546e540df1df53c7aaf1741cd33338869a94c99dd8d921277af2656e34cbb878
 l2-p1373	l2	isoform	human	SLC24A2	C-terminal	C-terminal	0		11	0	644	82	82	53	inter_tm			human_isoforms	topo_2026_05_25	5b21cb02d45ff5808ed3b909501453091f412f566b40fb2b047c888ca772857c

@@ -484,7 +484,7 @@ CRIM1	type I	type I		1	34	extracellular	76
 CRIPTO	GPI	GPI		0	30	extracellular	
 CRLF2	type I	type I		1	22	extracellular	119
 CRTAM	type I	type I		1	17	extracellular	83
-CSF1	type I	type I		1	32	extracellular	37
+CSF1	type I	type I		1	32	extracellular	36
 CSF1R	type I	type I		1	17	extracellular	434
 CSF2RA	type I	type I		1	19	extracellular	54
 CSF2RB	type I	type I		1	22	extracellular	432
@@ -1584,7 +1584,7 @@ OXTR	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	ext
 P2RX1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	41
 P2RX2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	104
 P2RX3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	53
-P2RX5	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	84
+P2RX5	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	82
 P2RX6	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	79
 P2RX7	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	240
 P2RY1	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	47

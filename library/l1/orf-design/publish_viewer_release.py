@@ -49,7 +49,7 @@ API_BASE = "https://api.deliverome.org/surfaceome/v1/l1-design"
 REDACTED = "withheld: internal design record"
 TABLE_ORDER = ("members", "sites", "structures", "contacts", "annotations")
 OPTIONAL_TABLES = {"annotations"}
-REPLACEMENT_ISOFORM_DESIGNS = {"l1-p3359", "l1-p3360", "l1-p3361"}
+REPLACEMENT_ISOFORM_DESIGNS = {"l1-p3359", "l1-p3360", "l1-p3361", "l1-p3362", "l1-p3363"}
 NESTED_PROVENANCE_DROP_KEYS = {
     "built_by",
     "cassette_decided_by",
@@ -461,9 +461,18 @@ def _build_agent_dossier_review(
         else:
             i5_status = "verified"
 
+        pass_labels = {
+            "1": "Pass 1",
+            "2": "Pass 2",
+            "opus5_h2h": "Pass 2 (Opus 5)",
+            "opus5_unseen": "Pass 2 (Opus 5)",
+            "opus5_tierA": "Pass 3 (Opus 5 Tier A)",
+        }
         entry: dict[str, str] = {
-            "review_stage": "web-verified agent dossier review (2026-12-06)",
-            "adjudicated_pass": f"Pass {pass_num}" if pass_num else "Pass 1",
+            "review_stage": "web-verified agent dossier review (2026-12-07)",
+            "adjudicated_pass": pass_labels.get(
+                pass_num, f"Pass {pass_num}" if pass_num else "Pass 1"
+            ),
             "model": (r3_row.get("adjudicated_model") or "").strip(),
             "verdict": verdict,
             "confidence": (r3_row.get("confidence") or "").strip(),

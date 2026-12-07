@@ -143,10 +143,10 @@ ARM_DECISIONS = (
 # (SLCO4C1 @219, SLC6A1 @524), SLCO6A1 failing a2 @299 dropped, and 4 cherry-picked backup arms
 # (CD9 @174, SLC2A1 @56, SLC15A1 @106 replacing rank-3 EC5 @392, ABCB1 @741); 32 internal/snorkel
 # arms cleared from AFDB-drift fail -> pass via own_ref.
-# 2026-12-06 pre-freeze-i5: r3 dossier review (42 superseded/redundant bad arms held including
-# ATP1A1 snorkel a5; 36 passing internal arms added/re-enabled including SLC61A1, SLC2A11,
-# STEAP1B rescues and SERINC2:Q96SA4-2 replacement isoform).
-ARM_DECISIONS_SHA256 = "8213b1ceb174a23e7695c844a787e86ab8aa48641b5e0e563bcfecb8515e1863"
+# 2026-12-07 pre-freeze-i6: Opus 5 finalization (12 superseded arms held; 14 passing arms added
+# for CDH3 @343, KCNQ2 @123, LRRC8E @59, P2RX5-FL @305, PAQR7 @168/@100, PLPP3 @57,
+# SLC22A1 @47+snorkel, SLC22A7-546 @97+snorkel, SLC6A14 @181/@386, SLC12A6:Q9UHW9-2 @364).
+ARM_DECISIONS_SHA256 = "a3530464b9eb28ac7ca762001fdde5a1331d931fba05dcba3d2b7352891f61cb"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:

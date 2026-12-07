@@ -153,12 +153,12 @@ def _yes_review_leaves(get) -> list[dict]:
             ),
         ),
         leaf(
-            "Dossier review relocation (pro-peptide/SP clearance) or isoform swap",
+            "Dossier & 3D disulfide review relocation (pro-peptide/Cys1 clearance) or isoform swap",
             "native",
             get("native: r3 dossier review relocation or isoform swap (Becca 2026-12-06)"),
         ),
         leaf(
-            "Dossier review Igκ swap (pro-peptide or hydrophobic SP replaced)",
+            "Dossier & 3D disulfide review Igκ swap (pro-peptide, Cys1, or hydrophobic SP replaced)",
             "igk",
             get("igk: r3 dossier review Igκ swap (Becca 2026-12-06)"),
         ),

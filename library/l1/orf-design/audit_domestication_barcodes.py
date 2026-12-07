@@ -108,7 +108,7 @@ import assemble_candidates  # noqa: E402
 #: The commit whose arm tables are audited: main at cdb78068 (2026-11-14), the build the
 #: 2026-11-14-final order of record was made from (synthesis_compliance.INPUT_REF). Earlier
 #: audits read the draft integration branch (496d3482, then 5cfd91c0, PR #299), not on main.
-INTEGRATION_REF = "821e6be075ce243ee3815d8f92fa0966ea90d056"
+INTEGRATION_REF = "73504a5e12d9a64341a222d60c710a43e4510b64"
 RUNGS = {
     "C-terminal/snorkel": "constructs_l1_cterm",
     "N after SP": "constructs_l1_nterm",
@@ -759,14 +759,14 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-06-pre-freeze-i5/l1_order_inserts_recoded.fasta"
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i6/l1_order_inserts_recoded.fasta"
 #: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), regenerated
 #: on 2026-12-02 (2026-12-02-pre-freeze-i3): 3,368 inserts on the five rungs, EF1a p0076 default,
 #: 150 isoforms + 200 orthologs, S8E1 union + systemic PDB/Schweke homomer veto, >=25 aa physical-loop
 #: spacing, & Clause-3 snorkels.
-RECODED_SHA256 = "5fb68f181e244e5896e8a8b71da8a3e57d64e92a8388966b3c38d140c8e4243c"
+RECODED_SHA256 = "582a75571612b41e109ce0358af0de44f022518c2215e86f985b8532e1d07ab2"
 #: The synthesis_recodes.tsv this order was made with.
-RECODES_REF = "5805c7447685ebb3453996575df5be008d4553c3"
+RECODES_REF = "11e14d32bcfc8d672a7e800c9380ca74f9424dae"
 RUNG_OF_TAG = {
     "cterm": "C-terminal/snorkel",
     "nterm": "N after SP",

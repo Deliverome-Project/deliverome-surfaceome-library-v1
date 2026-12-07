@@ -29,7 +29,7 @@ SLC6A15		ENST00000679453	275	730	ensembl_only	False	observed	translation (OpenPr
 SLC6A9	P48067	ENST00000360584	706	633	both	False	observed	translation (OpenProt TE)	not_detected	2	0.2464	MINOR	multipass N-in	observed
 TMEM181	Q9P2C4-1	ENST00000367090	516	475	both	False	observed	translation (OpenProt TE)	not_detected	7	1.0	PRINCIPAL	multipass N-in	observed
 TMEM182		ENST00000409173	186	229	ensembl_only	False	observed	translation (OpenProt TE)	undetectable	1	0.1644	MINOR	multipass N-in	observed
-TSPAN6		ENST00000612152	129	245	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	1	0.0089	MINOR	multipass N-in	observed
+SLC12A6	Q9UHW9-2	ENST00000290209	1099	1150	both	True	observed	protein (deep peptides)	expressed	0	1.0	PRINCIPAL	multipass N-in	observed
 ADGRE5	P48960-2	ENST00000358600;ENST00000877688;ENST00000877689;ENST00000952179	742	835	both	True	observed	translation (OpenProt TE)	undetectable	2	0.1139	MINOR	multipass N-out	observed
 ADGRL2		ENST00000674442	1163	1403	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	1	0.3062	MINOR	multipass N-out	observed
 ADGRL2		ENST00000674209;ENST00000855574;ENST00000926503	1446	1403	ensembl_only	False	observed	translation (OpenProt TE)	undetectable	3	0.9266	MINOR	multipass N-out	observed
@@ -147,5 +147,5 @@ TMPRSS13	Q9BYE2	ENST00000445164	586	567	both	False	full_only	prediction (TRIFID)
 TNFSF10		ENST00000855871	279	281	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5252	ALTERNATIVE:2	type II	prediction_only
 TNFSF12		ENST00000700053	248	249	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6682	ALTERNATIVE:1	type II	prediction_only
 BMPR1B		ENST00000873511	500	502	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7125	ALTERNATIVE:1	type III	prediction_only
-PMEPA1	Q969W9-3	ENST00000265626;ENST00000395814;ENST00000395816	237	287	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9685	PRINCIPAL	type III	prediction_only
+SUSD3	Q96L08-2	ENST00000375469	242	255	both	True	full_only	prediction (TRIFID)	undetectable	0	0.979	PRINCIPAL	type III	prediction_only
 FAP		ENST00000856822	752	760	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.679	MINOR	type II	prediction_only
