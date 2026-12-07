@@ -45,11 +45,19 @@ panel is ``isoform_panel.tsv`` as written by ``write_panels_of_record.py`` (the 
 six refills). The earlier cohort-of-record and full-v1 gate columns are gone with the old
 cohort. Updated by Claude Code session l1-review-export-scope (brief-reconciliation fork).
 
-"Uniform" is the draw the sampler would make without strata: 100 forms uniformly from the
-observed tier and 50 from the prediction-only tier, so a class's expected count is
-``100 * p_observed + 50 * p_prediction_only``. Enrichment is the panel count over that
+"Uniform" for the isoform panel is the draw the sampler would make without strata: 100 forms
+uniformly from the observed tier and 50 from the prediction-only tier, so a class's expected
+count is ``100 * p_observed + 50 * p_prediction_only``. Enrichment is the panel count over that
 expectation, against both the cohort the allocation is computed from and the gate-passing
 forms a uniform draw could actually use.
+
+For the consolidated ortholog panel (``ortholog_panel_adopted.tsv``, n = 200 active orthologs:
+100 mouse + 100 cyno, split 50/50 into near and diverged bands), each member is mapped to the
+same six membrane classes by splitting ``multipass`` by human N-terminal orientation from the
+sampleable 1:1 Compara 116 pool (``ortholog_architecture_gate.tsv``, n = 3,643 pairs). The
+ortholog uniform expectation is the unstratified draw of 50 pairs per ``(species, band)`` cell:
+``sum_{species, band} 50 * p(class | species, band)`` over the 3,643 sampleable pairs (with the
+2,393-gene library share also recorded for reference).
 
     uv run --locked python isoform_architecture_classes.py
 """
@@ -85,6 +93,21 @@ CLASSES = [
 ]
 TAIL_ANCHOR_MAX = 30
 N_OBSERVED, N_PREDICTED = 100, 50
+N_ORTHO_PER_BAND = 50
+ORTHO_BANDS = (("mouse", "near"), ("mouse", "diverged"), ("cyno", "near"), ("cyno", "diverged"))
+
+
+def ortholog_class_6(row: dict) -> str:
+    """Map an ortholog pool row onto the six-class membrane taxonomy."""
+    tc = row["topology_class"]
+    if tc == "multipass":
+        ori = row["human_n_orientation"]
+        if ori == "O":
+            return "multipass N-out"
+        if ori == "I":
+            return "multipass N-in"
+        return "unclassified"
+    return tc
 
 
 def read(path: Path) -> list[dict]:
@@ -146,6 +169,139 @@ def write_tsv(path: Path, rows: list[dict]) -> None:
         w.writerows(rows)
 
 
+def _ortholog_counts() -> tuple[
+    list[dict],
+    list[dict],
+    Counter,
+    dict[tuple[str, str], Counter],
+    Counter,
+    dict[str, Counter],
+    Counter,
+]:
+    """Load and validate the ortholog sampleable pool (3,643 pairs) and adopted panel (200 forms)."""
+    ortho_gate = read(HERE / "ortholog_architecture_gate.tsv")
+    ortho_gate_by_id = {r["form_id"]: r for r in ortho_gate}
+    ortho_panel = read(HERE / "ortholog_panel_adopted.tsv")
+    for r in ortho_panel:
+        g_row = ortho_gate_by_id.get(r["form_id"])
+        assert g_row is not None, f"adopted ortholog missing from gate table: {r['form_id']}"
+        assert g_row["topology_class"] == r["topology_class"], (
+            f"ortholog class drift for {r['form_id']}"
+        )
+        assert (g_row["species"], g_row["band"]) == (r["species"], r["band"]), (
+            f"ortholog stratum drift for {r['form_id']}"
+        )
+    ortho_pool = Counter(ortholog_class_6(r) for r in ortho_gate)
+    ortho_pool_sb = {
+        sb: Counter(ortholog_class_6(r) for r in ortho_gate if (r["species"], r["band"]) == sb)
+        for sb in ORTHO_BANDS
+    }
+    ortho_pan = Counter(ortholog_class_6(ortho_gate_by_id[r["form_id"]]) for r in ortho_panel)
+    ortho_pan_species = {
+        sp: Counter(
+            ortholog_class_6(ortho_gate_by_id[r["form_id"]])
+            for r in ortho_panel
+            if r["species"] == sp
+        )
+        for sp in ("mouse", "cyno")
+    }
+    ortho_pan_genes = Counter(
+        ortholog_class_6(ortho_gate_by_id[r["form_id"]])
+        for r in {r["human_symbol"]: r for r in ortho_panel}.values()
+    )
+    return (
+        ortho_gate,
+        ortho_panel,
+        ortho_pool,
+        ortho_pool_sb,
+        ortho_pan,
+        ortho_pan_species,
+        ortho_pan_genes,
+    )
+
+
+def _build_class_rows(
+    *,
+    n_genes: int,
+    lib: Counter,
+    coh: dict[str, Counter],
+    drawable: dict[str, Counter],
+    coh_genes: Counter,
+    pan: Counter,
+    pan_tier: dict[str, Counter],
+    pan_genes: Counter,
+    n_ortho_gate: int,
+    n_ortho_panel: int,
+    ortho_pool: Counter,
+    ortho_pool_sb: dict[tuple[str, str], Counter],
+    ortho_pan: Counter,
+    ortho_pan_species: dict[str, Counter],
+    ortho_pan_genes: Counter,
+) -> list[dict]:
+    """Assemble the per-architecture-class summary rows for isoform and ortholog panels."""
+
+    def expected(pools: dict[str, Counter], c: str) -> float:
+        # Uniform within each tier, over the classes the sampler can draw (it drops no-TM).
+        out = 0.0
+        for t, n in (("observed", N_OBSERVED), ("full_only", N_PREDICTED)):
+            usable = sum(v for k, v in pools[t].items() if k not in ("no TM helix", "unclassified"))
+            if c not in ("no TM helix", "unclassified") and usable:
+                out += n * pools[t][c] / usable
+        return out
+
+    def expected_ortho(c: str) -> float:
+        # Uniform within each (species, band) cell (50 per cell, 200 total) over the 3,643 pool.
+        out = 0.0
+        for sb in ORTHO_BANDS:
+            usable = sum(
+                v for k, v in ortho_pool_sb[sb].items() if k not in ("no TM helix", "unclassified")
+            )
+            if c not in ("no TM helix", "unclassified") and usable:
+                out += N_ORTHO_PER_BAND * ortho_pool_sb[sb][c] / usable
+        return out
+
+    rows = []
+    for c in CLASSES:
+        e_coh, e_draw = expected(coh, c), expected(drawable, c)
+        e_ortho_pool = expected_ortho(c)
+        e_ortho_lib = n_ortho_panel * lib[c] / n_genes
+        rows.append(
+            {
+                "class": c,
+                "library_genes": lib[c],
+                "library_share": round(lib[c] / n_genes, 4),
+                "cohort_genes": coh_genes[c],
+                "cohort_forms_observed": coh["observed"][c],
+                "cohort_forms_prediction_only": coh["full_only"][c],
+                "cohort_forms": coh["observed"][c] + coh["full_only"][c],
+                "drawable_forms_gate_of_record": drawable["observed"][c] + drawable["full_only"][c],
+                "panel_forms": pan[c],
+                "panel_forms_observed": pan_tier["observed"][c],
+                "panel_forms_prediction_only": pan_tier["prediction_only"][c],
+                "panel_genes": pan_genes[c],
+                "uniform_expected_from_cohort": round(e_coh, 1),
+                "enrichment_vs_uniform_cohort": round(pan[c] / e_coh, 2) if e_coh else "",
+                "uniform_expected_from_drawable": round(e_draw, 1),
+                "enrichment_vs_uniform_drawable": round(pan[c] / e_draw, 2) if e_draw else "",
+                "ortholog_pool_pairs": ortho_pool[c],
+                "ortholog_pool_share": round(ortho_pool[c] / n_ortho_gate, 4),
+                "ortholog_panel_forms": ortho_pan[c],
+                "ortholog_panel_mouse": ortho_pan_species["mouse"][c],
+                "ortholog_panel_cyno": ortho_pan_species["cyno"][c],
+                "ortholog_panel_genes": ortho_pan_genes[c],
+                "ortholog_uniform_expected_from_pool": round(e_ortho_pool, 1),
+                "ortholog_enrichment_vs_uniform_pool": (
+                    round(ortho_pan[c] / e_ortho_pool, 2) if e_ortho_pool else ""
+                ),
+                "ortholog_uniform_expected_from_library": round(e_ortho_lib, 1),
+                "ortholog_enrichment_vs_uniform_library": (
+                    round(ortho_pan[c] / e_ortho_lib, 2) if e_ortho_lib else ""
+                ),
+            }
+        )
+    return rows
+
+
 def main() -> int:
     import rebuild_isoform_cohort as rb
     import sample_isoform_panel as s
@@ -202,43 +358,37 @@ def main() -> int:
         for t in ("observed", "prediction_only")
     }
     pan = Counter(r["topology_class"] for r in panel)
-    pan_check = counts(panel)
-    assert pan == pan_check, "panel classes differ from the gene class map"
+    assert pan == counts(panel), "panel classes differ from the gene class map"
     coh_genes = Counter(cls[g] for g in {r["gene"] for r in cohort})
     pan_genes = Counter(cls[g] for g in {r["gene"] for r in panel})
 
-    def expected(pools: dict[str, Counter], c: str) -> float:
-        # Uniform within each tier, over the classes the sampler can draw (it drops no-TM).
-        out = 0.0
-        for t, n in (("observed", N_OBSERVED), ("full_only", N_PREDICTED)):
-            usable = sum(v for k, v in pools[t].items() if k not in ("no TM helix", "unclassified"))
-            if c not in ("no TM helix", "unclassified") and usable:
-                out += n * pools[t][c] / usable
-        return out
+    (
+        ortho_gate,
+        ortho_panel,
+        ortho_pool,
+        ortho_pool_sb,
+        ortho_pan,
+        ortho_pan_species,
+        ortho_pan_genes,
+    ) = _ortholog_counts()
 
-    rows = []
-    for c in CLASSES:
-        e_coh, e_draw = expected(coh, c), expected(drawable, c)
-        rows.append(
-            {
-                "class": c,
-                "library_genes": lib[c],
-                "library_share": round(lib[c] / len(genes), 4),
-                "cohort_genes": coh_genes[c],
-                "cohort_forms_observed": coh["observed"][c],
-                "cohort_forms_prediction_only": coh["full_only"][c],
-                "cohort_forms": coh["observed"][c] + coh["full_only"][c],
-                "drawable_forms_gate_of_record": drawable["observed"][c] + drawable["full_only"][c],
-                "panel_forms": pan[c],
-                "panel_forms_observed": pan_tier["observed"][c],
-                "panel_forms_prediction_only": pan_tier["prediction_only"][c],
-                "panel_genes": pan_genes[c],
-                "uniform_expected_from_cohort": round(e_coh, 1),
-                "enrichment_vs_uniform_cohort": round(pan[c] / e_coh, 2) if e_coh else "",
-                "uniform_expected_from_drawable": round(e_draw, 1),
-                "enrichment_vs_uniform_drawable": round(pan[c] / e_draw, 2) if e_draw else "",
-            }
-        )
+    rows = _build_class_rows(
+        n_genes=len(genes),
+        lib=lib,
+        coh=coh,
+        drawable=drawable,
+        coh_genes=coh_genes,
+        pan=pan,
+        pan_tier=pan_tier,
+        pan_genes=pan_genes,
+        n_ortho_gate=len(ortho_gate),
+        n_ortho_panel=len(ortho_panel),
+        ortho_pool=ortho_pool,
+        ortho_pool_sb=ortho_pool_sb,
+        ortho_pan=ortho_pan,
+        ortho_pan_species=ortho_pan_species,
+        ortho_pan_genes=ortho_pan_genes,
+    )
     write_tsv(OUT, rows)
     write_tsv(OUT_GENES, gene_rows)
 
@@ -247,6 +397,9 @@ def main() -> int:
         "library_genes": len(genes),
         "cohort_forms": len(cohort),
         "panel_forms": len(panel),
+        "ortholog_pool_pairs": len(ortho_gate),
+        "ortholog_panel_forms": len(ortho_panel),
+        "ortholog_panel_genes": len({r["human_symbol"] for r in ortho_panel}),
         "class_rows": {r["class"]: {k: v for k, v in r.items() if k != "class"} for r in rows},
         "built_reference_subclasses": dict(
             Counter(
@@ -273,6 +426,75 @@ def main() -> int:
     return 0
 
 
+def _annotate_enrichment_labels(
+    ax2,
+    drawn: list[str],
+    iso_x,
+    ortho_x,
+    enr_iso: list[float],
+    enr_ortho: list[float],
+    iso_marker_color: str,
+    ortho_marker_color: str,
+) -> None:
+    """Place fold-enrichment labels cleanly around isoform and ortholog markers."""
+    label_bbox = {"facecolor": "white", "edgecolor": "none", "alpha": 0.90, "pad": 1.0}
+    for cls_name, xi, xo, ei, eo in zip(drawn, iso_x, ortho_x, enr_iso, enr_ortho, strict=True):
+        if cls_name == "GPI":
+            # Both panels sit at 2.45x; nudge slightly outward so each sits cleanly above its marker.
+            ax2.text(
+                xi - 0.05,
+                ei + 0.14,
+                f"{ei:.2f}x",
+                ha="center",
+                va="bottom",
+                fontsize=8.8,
+                fontweight="bold",
+                color=iso_marker_color,
+            )
+            ax2.text(
+                xo + 0.05,
+                eo + 0.14,
+                f"{eo:.2f}x",
+                ha="center",
+                va="bottom",
+                fontsize=8.8,
+                fontweight="bold",
+                color=ortho_marker_color,
+            )
+        else:
+            for xm, e, col, is_iso in (
+                (xi, ei, iso_marker_color, True),
+                (xo, eo, ortho_marker_color, False),
+            ):
+                if e >= 1.0:
+                    ax2.text(
+                        xm,
+                        e + 0.14,
+                        f"{e:.2f}x",
+                        ha="center",
+                        va="bottom",
+                        fontsize=8.8,
+                        fontweight="bold",
+                        color=col,
+                    )
+                else:
+                    # Below 1x: stagger slightly outward and place cleanly below each marker.
+                    dx = -0.04 if is_iso else 0.05
+                    dy = 0.16 if is_iso else 0.18
+                    ax2.text(
+                        xm + dx,
+                        e - dy,
+                        f"{e:.2f}x",
+                        ha="center",
+                        va="top",
+                        fontsize=8.2,
+                        fontweight="bold",
+                        color=col,
+                        bbox=label_bbox,
+                        zorder=7,
+                    )
+
+
 def plot(rows: list[dict]) -> None:
     import matplotlib.pyplot as plt
     import numpy as np
@@ -288,116 +510,116 @@ def plot(rows: list[dict]) -> None:
     drawn = ["type I", "type II", "type III", "GPI", "multipass N-out", "multipass N-in"]
     labels = ["type I", "type II", "type III", "GPI", "multipass\nN-out", "multipass\nN-in"]
     data = {r["class"]: r for r in rows}
+    ortho_pool_tot = sum(data[c]["ortholog_pool_pairs"] for c in drawn)
     series = [
         ("Library genes", [data[c]["library_genes"] for c in drawn]),
         ("Gate-passing isoforms", [data[c]["drawable_forms_gate_of_record"] for c in drawn]),
-        ("Isoform panel drawn", [data[c]["panel_forms"] for c in drawn]),
+        ("Isoform panel", [data[c]["panel_forms"] for c in drawn]),
+        ("Ortholog panel", [data[c]["ortholog_panel_forms"] for c in drawn]),
     ]
     colors = get_categorical_colors(4)
-    bar_colors = [colors[0], colors[2], colors[3]]
+    bar_colors = [colors[0], colors[2], colors[3], colors[1]]
+    iso_marker_color = "#4A3998"
+    ortho_marker_color = "#1B4A40"
 
-    fig, ax = plt.subplots(figsize=(11.5, 5.6))
+    fig, ax = plt.subplots(figsize=(12.6, 5.9))
+    left_top, right_top = 54.0, 4.25
     x = np.arange(len(drawn))
-    width = 0.25
-    for i, (name, vals) in enumerate(series):
+    width = 0.19
+    offsets = (-1.5, -0.5, 0.5, 1.5)
+    bar_labels: list[tuple[float, float, int]] = []
+    for offset, (name, vals), color in zip(offsets, series, bar_colors, strict=True):
         tot = sum(vals)
         share = [100 * v / tot for v in vals]
         bars = ax.bar(
-            x + (i - 1) * width,
+            x + offset * width,
             share,
             width,
             label=f"{name} (n = {tot:,})",
-            color=bar_colors[i],
+            color=color,
             alpha=0.92,
+            zorder=2,
         )
         for bar, v in zip(bars, vals, strict=True):
-            ax.text(
-                bar.get_x() + bar.get_width() / 2,
-                bar.get_height() + 0.8,
-                f"{v:,}",
-                ha="center",
-                va="bottom",
-                fontsize=9.5,
-                color=COLORS["dark"],
-            )
+            bar_labels.append((bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.65, v))
 
     ax.set_xticks(x, labels)
+    ax.set_xlim(-0.55, len(drawn) - 0.45)
     ax.set_ylabel("Share of the six classes (%)")
-    ax.set_ylim(0, 62)
+    ax.set_ylim(0, left_top)
+    ax.set_yticks(range(0, 55, 10))
     ax.spines["top"].set_visible(False)
 
-    # Separate right-hand axis showing enrichment vs. uniform draw over gate-passing forms
+    # Right-hand axis: enrichment vs. uniform draw for both stratified panels.
     ax2 = ax.twinx()
-    enr = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
+    enr_iso = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
+    enr_ortho = [data[c]["ortholog_enrichment_vs_uniform_pool"] for c in drawn]
     ax2.axhline(1.0, color="0.55", lw=1.0, ls="--", zorder=1)
-    diamond_x = x + width
+    # Render bar counts on ax2 (zorder=4) so the 1x reference line breaks cleanly behind 16 and 17.
+    for bx, by_left, v in bar_labels:
+        ax2.text(
+            bx,
+            by_left * (right_top / left_top),
+            f"{v:,}",
+            ha="center",
+            va="bottom",
+            fontsize=8.6,
+            color=COLORS["dark"],
+            bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.90, "pad": 0.5},
+            zorder=4,
+        )
+    iso_x = x + 0.5 * width
+    ortho_x = x + 1.5 * width
     ax2.scatter(
-        diamond_x,
-        enr,
-        s=75,
+        iso_x,
+        enr_iso,
+        s=72,
         marker="D",
-        color=COLORS["dark"],
+        color=iso_marker_color,
         edgecolor="white",
-        linewidth=1.1,
-        zorder=5,
-        label="Panel enrichment vs. uniform draw (right axis)",
+        linewidth=1.2,
+        zorder=6,
+        label="Isoform enrichment vs. uniform draw (right axis)",
     )
-    for cls_name, xi, e in zip(drawn, diamond_x, enr, strict=True):
-        if e >= 1.0:
-            ax2.text(
-                xi,
-                e + 0.09,
-                f"{e:.2f}x",
-                ha="center",
-                va="bottom",
-                fontsize=9.5,
-                fontweight="bold",
-                color=COLORS["dark"],
-            )
-        elif cls_name == "multipass N-out":
-            ax2.text(
-                xi + 0.11,
-                e,
-                f"{e:.2f}x",
-                ha="left",
-                va="center",
-                fontsize=9.5,
-                fontweight="bold",
-                color=COLORS["dark"],
-                bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.85, "pad": 1.0},
-            )
-        else:
-            ax2.text(
-                xi,
-                e - 0.10,
-                f"{e:.2f}x",
-                ha="center",
-                va="top",
-                fontsize=9.5,
-                fontweight="bold",
-                color=COLORS["dark"],
-                bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.78, "pad": 1.2},
-            )
+    ax2.scatter(
+        ortho_x,
+        enr_ortho,
+        s=68,
+        marker="s",
+        color=ortho_marker_color,
+        edgecolor="white",
+        linewidth=1.2,
+        zorder=6,
+        label=f"Ortholog enrichment vs. uniform pool (n = {ortho_pool_tot:,}; right axis)",
+    )
+    _annotate_enrichment_labels(
+        ax2, drawn, iso_x, ortho_x, enr_iso, enr_ortho, iso_marker_color, ortho_marker_color
+    )
+
     ax2.set_ylabel("Panel / uniform expectation (fold)", color=COLORS["dark"])
-    ax2.set_ylim(0, 2.65)
+    ax2.set_ylim(0, right_top)
+    ax2.set_yticks([0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0])
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(True)
     ax2.spines["right"].set_color("0.4")
 
     h1, l1 = ax.get_legend_handles_labels()
     h2, l2 = ax2.get_legend_handles_labels()
+    # Matplotlib fills ncol=3 column-major: col 1 pools, col 2 panels, col 3 enrichments.
+    handles = [h1[0], h1[1], h1[2], h1[3], h2[0], h2[1]]
+    leg_labels = [l1[0], l1[1], l1[2], l1[3], l2[0], l2[1]]
     ax.legend(
-        h1 + h2,
-        l1 + l2,
+        handles,
+        leg_labels,
         frameon=False,
-        fontsize=10.0,
+        fontsize=9.4,
         loc="lower center",
         bbox_to_anchor=(0.5, 1.02),
-        ncol=2,
-        columnspacing=1.8,
-        handletextpad=0.6,
+        ncol=3,
+        columnspacing=1.5,
+        handletextpad=0.5,
     )
-    fig.tight_layout(rect=[0, 0, 1, 0.94])
+    fig.tight_layout(rect=[0, 0, 1, 0.93])
     save_figure(fig, str(FIGURE))
     plt.close(fig)
 

@@ -1,10 +1,10 @@
-class	library_genes	library_share	cohort_genes	cohort_forms_observed	cohort_forms_prediction_only	cohort_forms	drawable_forms_gate_of_record	panel_forms	panel_forms_observed	panel_forms_prediction_only	panel_genes	uniform_expected_from_cohort	enrichment_vs_uniform_cohort	uniform_expected_from_drawable	enrichment_vs_uniform_drawable
-type I	858	0.3585	442	394	523	917	833	61	43	18	54	72.4	0.84	71.2	0.86
-type II	131	0.0547	55	46	62	108	103	17	10	7	15	8.5	2.0	8.9	1.91
-type III	29	0.0121	12	12	11	23	22	5	3	2	4	2.0	2.52	2.1	2.35
-GPI	146	0.061	55	46	38	84	69	16	10	6	14	7.4	2.16	6.5	2.45
-multipass N-out	680	0.2842	135	118	174	292	271	19	13	6	15	22.5	0.85	23.0	0.83
-multipass N-in	549	0.2294	261	189	307	496	471	32	21	11	30	37.2	0.86	38.3	0.84
-single-pass other	0	0.0	0	0	0	0	0	0	0	0	0	0.0		0.0	
-no TM helix	0	0.0	0	0	0	0	0	0	0	0	0	0.0		0.0	
-unclassified	0	0.0	0	0	0	0	0	0	0	0	0	0.0		0.0	
+class	library_genes	library_share	cohort_genes	cohort_forms_observed	cohort_forms_prediction_only	cohort_forms	drawable_forms_gate_of_record	panel_forms	panel_forms_observed	panel_forms_prediction_only	panel_genes	uniform_expected_from_cohort	enrichment_vs_uniform_cohort	uniform_expected_from_drawable	enrichment_vs_uniform_drawable	ortholog_pool_pairs	ortholog_pool_share	ortholog_panel_forms	ortholog_panel_mouse	ortholog_panel_cyno	ortholog_panel_genes	ortholog_uniform_expected_from_pool	ortholog_enrichment_vs_uniform_pool	ortholog_uniform_expected_from_library	ortholog_enrichment_vs_uniform_library
+type I	858	0.3585	442	394	523	917	833	61	43	18	54	72.4	0.84	71.2	0.86	1267	0.3478	54	27	27	53	69.6	0.78	71.7	0.75
+type II	131	0.0547	55	46	62	108	103	17	10	7	15	8.5	2.0	8.9	1.91	206	0.0565	28	14	14	27	11.3	2.47	10.9	2.56
+type III	29	0.0121	12	12	11	23	22	5	3	2	4	2.0	2.52	2.1	2.35	53	0.0145	9	4	5	9	2.9	3.08	2.4	3.71
+GPI	146	0.061	55	46	38	84	69	16	10	6	14	7.4	2.16	6.5	2.45	208	0.0571	28	14	14	26	11.4	2.45	12.2	2.29
+multipass N-out	680	0.2842	135	118	174	292	271	19	13	6	15	22.5	0.85	23.0	0.83	938	0.2575	40	20	20	39	51.5	0.78	56.8	0.7
+multipass N-in	549	0.2294	261	189	307	496	471	32	21	11	30	37.2	0.86	38.3	0.84	971	0.2665	41	21	20	40	53.2	0.77	45.9	0.89
+single-pass other	0	0.0	0	0	0	0	0	0	0	0	0	0.0		0.0		0	0.0	0	0	0	0	0.0		0.0	
+no TM helix	0	0.0	0	0	0	0	0	0	0	0	0	0.0		0.0		0	0.0	0	0	0	0	0.0		0.0	
+unclassified	0	0.0	0	0	0	0	0	0	0	0	0	0.0		0.0		0	0.0	0	0	0	0	0.0		0.0	

@@ -2,6 +2,9 @@
   "library_genes": 2393,
   "cohort_forms": 1920,
   "panel_forms": 150,
+  "ortholog_pool_pairs": 3643,
+  "ortholog_panel_forms": 200,
+  "ortholog_panel_genes": 194,
   "class_rows": {
     "type I": {
       "library_genes": 858,
@@ -18,7 +21,17 @@
       "uniform_expected_from_cohort": 72.4,
       "enrichment_vs_uniform_cohort": 0.84,
       "uniform_expected_from_drawable": 71.2,
-      "enrichment_vs_uniform_drawable": 0.86
+      "enrichment_vs_uniform_drawable": 0.86,
+      "ortholog_pool_pairs": 1267,
+      "ortholog_pool_share": 0.3478,
+      "ortholog_panel_forms": 54,
+      "ortholog_panel_mouse": 27,
+      "ortholog_panel_cyno": 27,
+      "ortholog_panel_genes": 53,
+      "ortholog_uniform_expected_from_pool": 69.6,
+      "ortholog_enrichment_vs_uniform_pool": 0.78,
+      "ortholog_uniform_expected_from_library": 71.7,
+      "ortholog_enrichment_vs_uniform_library": 0.75
     },
     "type II": {
       "library_genes": 131,
@@ -35,7 +48,17 @@
       "uniform_expected_from_cohort": 8.5,
       "enrichment_vs_uniform_cohort": 2.0,
       "uniform_expected_from_drawable": 8.9,
-      "enrichment_vs_uniform_drawable": 1.91
+      "enrichment_vs_uniform_drawable": 1.91,
+      "ortholog_pool_pairs": 206,
+      "ortholog_pool_share": 0.0565,
+      "ortholog_panel_forms": 28,
+      "ortholog_panel_mouse": 14,
+      "ortholog_panel_cyno": 14,
+      "ortholog_panel_genes": 27,
+      "ortholog_uniform_expected_from_pool": 11.3,
+      "ortholog_enrichment_vs_uniform_pool": 2.47,
+      "ortholog_uniform_expected_from_library": 10.9,
+      "ortholog_enrichment_vs_uniform_library": 2.56
     },
     "type III": {
       "library_genes": 29,
@@ -52,7 +75,17 @@
       "uniform_expected_from_cohort": 2.0,
       "enrichment_vs_uniform_cohort": 2.52,
       "uniform_expected_from_drawable": 2.1,
-      "enrichment_vs_uniform_drawable": 2.35
+      "enrichment_vs_uniform_drawable": 2.35,
+      "ortholog_pool_pairs": 53,
+      "ortholog_pool_share": 0.0145,
+      "ortholog_panel_forms": 9,
+      "ortholog_panel_mouse": 4,
+      "ortholog_panel_cyno": 5,
+      "ortholog_panel_genes": 9,
+      "ortholog_uniform_expected_from_pool": 2.9,
+      "ortholog_enrichment_vs_uniform_pool": 3.08,
+      "ortholog_uniform_expected_from_library": 2.4,
+      "ortholog_enrichment_vs_uniform_library": 3.71
     },
     "GPI": {
       "library_genes": 146,
@@ -69,7 +102,17 @@
       "uniform_expected_from_cohort": 7.4,
       "enrichment_vs_uniform_cohort": 2.16,
       "uniform_expected_from_drawable": 6.5,
-      "enrichment_vs_uniform_drawable": 2.45
+      "enrichment_vs_uniform_drawable": 2.45,
+      "ortholog_pool_pairs": 208,
+      "ortholog_pool_share": 0.0571,
+      "ortholog_panel_forms": 28,
+      "ortholog_panel_mouse": 14,
+      "ortholog_panel_cyno": 14,
+      "ortholog_panel_genes": 26,
+      "ortholog_uniform_expected_from_pool": 11.4,
+      "ortholog_enrichment_vs_uniform_pool": 2.45,
+      "ortholog_uniform_expected_from_library": 12.2,
+      "ortholog_enrichment_vs_uniform_library": 2.29
     },
     "multipass N-out": {
       "library_genes": 680,
@@ -86,7 +129,17 @@
       "uniform_expected_from_cohort": 22.5,
       "enrichment_vs_uniform_cohort": 0.85,
       "uniform_expected_from_drawable": 23.0,
-      "enrichment_vs_uniform_drawable": 0.83
+      "enrichment_vs_uniform_drawable": 0.83,
+      "ortholog_pool_pairs": 938,
+      "ortholog_pool_share": 0.2575,
+      "ortholog_panel_forms": 40,
+      "ortholog_panel_mouse": 20,
+      "ortholog_panel_cyno": 20,
+      "ortholog_panel_genes": 39,
+      "ortholog_uniform_expected_from_pool": 51.5,
+      "ortholog_enrichment_vs_uniform_pool": 0.78,
+      "ortholog_uniform_expected_from_library": 56.8,
+      "ortholog_enrichment_vs_uniform_library": 0.7
     },
     "multipass N-in": {
       "library_genes": 549,
@@ -103,7 +156,17 @@
       "uniform_expected_from_cohort": 37.2,
       "enrichment_vs_uniform_cohort": 0.86,
       "uniform_expected_from_drawable": 38.3,
-      "enrichment_vs_uniform_drawable": 0.84
+      "enrichment_vs_uniform_drawable": 0.84,
+      "ortholog_pool_pairs": 971,
+      "ortholog_pool_share": 0.2665,
+      "ortholog_panel_forms": 41,
+      "ortholog_panel_mouse": 21,
+      "ortholog_panel_cyno": 20,
+      "ortholog_panel_genes": 40,
+      "ortholog_uniform_expected_from_pool": 53.2,
+      "ortholog_enrichment_vs_uniform_pool": 0.77,
+      "ortholog_uniform_expected_from_library": 45.9,
+      "ortholog_enrichment_vs_uniform_library": 0.89
     },
     "single-pass other": {
       "library_genes": 0,
@@ -120,7 +183,17 @@
       "uniform_expected_from_cohort": 0.0,
       "enrichment_vs_uniform_cohort": "",
       "uniform_expected_from_drawable": 0.0,
-      "enrichment_vs_uniform_drawable": ""
+      "enrichment_vs_uniform_drawable": "",
+      "ortholog_pool_pairs": 0,
+      "ortholog_pool_share": 0.0,
+      "ortholog_panel_forms": 0,
+      "ortholog_panel_mouse": 0,
+      "ortholog_panel_cyno": 0,
+      "ortholog_panel_genes": 0,
+      "ortholog_uniform_expected_from_pool": 0.0,
+      "ortholog_enrichment_vs_uniform_pool": "",
+      "ortholog_uniform_expected_from_library": 0.0,
+      "ortholog_enrichment_vs_uniform_library": ""
     },
     "no TM helix": {
       "library_genes": 0,
@@ -137,7 +210,17 @@
       "uniform_expected_from_cohort": 0.0,
       "enrichment_vs_uniform_cohort": "",
       "uniform_expected_from_drawable": 0.0,
-      "enrichment_vs_uniform_drawable": ""
+      "enrichment_vs_uniform_drawable": "",
+      "ortholog_pool_pairs": 0,
+      "ortholog_pool_share": 0.0,
+      "ortholog_panel_forms": 0,
+      "ortholog_panel_mouse": 0,
+      "ortholog_panel_cyno": 0,
+      "ortholog_panel_genes": 0,
+      "ortholog_uniform_expected_from_pool": 0.0,
+      "ortholog_enrichment_vs_uniform_pool": "",
+      "ortholog_uniform_expected_from_library": 0.0,
+      "ortholog_enrichment_vs_uniform_library": ""
     },
     "unclassified": {
       "library_genes": 0,
@@ -154,7 +237,17 @@
       "uniform_expected_from_cohort": 0.0,
       "enrichment_vs_uniform_cohort": "",
       "uniform_expected_from_drawable": 0.0,
-      "enrichment_vs_uniform_drawable": ""
+      "enrichment_vs_uniform_drawable": "",
+      "ortholog_pool_pairs": 0,
+      "ortholog_pool_share": 0.0,
+      "ortholog_panel_forms": 0,
+      "ortholog_panel_mouse": 0,
+      "ortholog_panel_cyno": 0,
+      "ortholog_panel_genes": 0,
+      "ortholog_uniform_expected_from_pool": 0.0,
+      "ortholog_enrichment_vs_uniform_pool": "",
+      "ortholog_uniform_expected_from_library": 0.0,
+      "ortholog_enrichment_vs_uniform_library": ""
     }
   },
   "built_reference_subclasses": {
