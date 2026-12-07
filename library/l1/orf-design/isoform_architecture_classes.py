@@ -426,75 +426,6 @@ def main() -> int:
     return 0
 
 
-def _annotate_enrichment_labels(
-    ax2,
-    drawn: list[str],
-    iso_x,
-    ortho_x,
-    enr_iso: list[float],
-    enr_ortho: list[float],
-    iso_marker_color: str,
-    ortho_marker_color: str,
-) -> None:
-    """Place fold-enrichment labels cleanly around isoform and ortholog markers."""
-    label_bbox = {"facecolor": "white", "edgecolor": "none", "alpha": 0.90, "pad": 1.0}
-    for cls_name, xi, xo, ei, eo in zip(drawn, iso_x, ortho_x, enr_iso, enr_ortho, strict=True):
-        if cls_name == "GPI":
-            # Both panels sit at 2.45x; nudge slightly outward so each sits cleanly above its marker.
-            ax2.text(
-                xi - 0.05,
-                ei + 0.14,
-                f"{ei:.2f}x",
-                ha="center",
-                va="bottom",
-                fontsize=8.8,
-                fontweight="bold",
-                color=iso_marker_color,
-            )
-            ax2.text(
-                xo + 0.05,
-                eo + 0.14,
-                f"{eo:.2f}x",
-                ha="center",
-                va="bottom",
-                fontsize=8.8,
-                fontweight="bold",
-                color=ortho_marker_color,
-            )
-        else:
-            for xm, e, col, is_iso in (
-                (xi, ei, iso_marker_color, True),
-                (xo, eo, ortho_marker_color, False),
-            ):
-                if e >= 1.0:
-                    ax2.text(
-                        xm,
-                        e + 0.14,
-                        f"{e:.2f}x",
-                        ha="center",
-                        va="bottom",
-                        fontsize=8.8,
-                        fontweight="bold",
-                        color=col,
-                    )
-                else:
-                    # Below 1x: stagger slightly outward and place cleanly below each marker.
-                    dx = -0.04 if is_iso else 0.05
-                    dy = 0.16 if is_iso else 0.18
-                    ax2.text(
-                        xm + dx,
-                        e - dy,
-                        f"{e:.2f}x",
-                        ha="center",
-                        va="top",
-                        fontsize=8.2,
-                        fontweight="bold",
-                        color=col,
-                        bbox=label_bbox,
-                        zorder=7,
-                    )
-
-
 def plot(rows: list[dict]) -> None:
     import matplotlib.pyplot as plt
     import numpy as np
@@ -510,7 +441,6 @@ def plot(rows: list[dict]) -> None:
     drawn = ["type I", "type II", "type III", "GPI", "multipass N-out", "multipass N-in"]
     labels = ["type I", "type II", "type III", "GPI", "multipass\nN-out", "multipass\nN-in"]
     data = {r["class"]: r for r in rows}
-    ortho_pool_tot = sum(data[c]["ortholog_pool_pairs"] for c in drawn)
     series = [
         ("Library genes", [data[c]["library_genes"] for c in drawn]),
         ("Gate-passing isoforms", [data[c]["drawable_forms_gate_of_record"] for c in drawn]),
@@ -519,73 +449,19 @@ def plot(rows: list[dict]) -> None:
     ]
     colors = get_categorical_colors(4)
     bar_colors = [colors[0], colors[2], colors[3], colors[1]]
-    iso_marker_color = "#4A3998"
-    ortho_marker_color = "#1B4A40"
 
-    fig, (ax_top, ax_bot) = plt.subplots(
-        2,
-        1,
-        figsize=(12.6, 7.2),
-        sharex=True,
-        gridspec_kw={"height_ratios": [1.05, 1.85], "hspace": 0.16},
-    )
+    fig, ax = plt.subplots(figsize=(11.8, 5.2))
     x = np.arange(len(drawn))
     width = 0.19
     offsets = (-1.5, -0.5, 0.5, 1.5)
 
-    # Top panel (A): enrichment vs. uniform draw for both stratified panels.
-    enr_iso = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
-    enr_ortho = [data[c]["ortholog_enrichment_vs_uniform_pool"] for c in drawn]
-    ax_top.axhline(1.0, color="0.55", lw=1.1, ls="--", zorder=1)
-    iso_x = x - 0.14
-    ortho_x = x + 0.14
-    ax_top.vlines(iso_x, 1.0, enr_iso, color=iso_marker_color, lw=1.4, alpha=0.55, zorder=3)
-    ax_top.vlines(ortho_x, 1.0, enr_ortho, color=ortho_marker_color, lw=1.4, alpha=0.55, zorder=3)
-    ax_top.scatter(
-        iso_x,
-        enr_iso,
-        s=76,
-        marker="D",
-        color=iso_marker_color,
-        edgecolor="white",
-        linewidth=1.2,
-        zorder=6,
-        label="Isoform panel enrichment vs. uniform draw",
-    )
-    ax_top.scatter(
-        ortho_x,
-        enr_ortho,
-        s=72,
-        marker="s",
-        color=ortho_marker_color,
-        edgecolor="white",
-        linewidth=1.2,
-        zorder=6,
-        label=f"Ortholog panel enrichment vs. uniform pool (n = {ortho_pool_tot:,})",
-    )
-    _annotate_enrichment_labels(
-        ax_top, drawn, iso_x, ortho_x, enr_iso, enr_ortho, iso_marker_color, ortho_marker_color
-    )
-    ax_top.set_ylabel("Panel / uniform\nexpectation (fold)")
-    ax_top.set_ylim(0, 4.35)
-    ax_top.set_yticks([0.0, 1.0, 2.0, 3.0, 4.0])
-    ax_top.spines["top"].set_visible(False)
-    ax_top.spines["right"].set_visible(False)
-    ax_top.text(-0.52, 4.25, "A", fontsize=12, fontweight="bold", va="top", ha="left")
-    ax_top.legend(
-        frameon=False,
-        fontsize=9.4,
-        loc="upper right",
-        ncol=2,
-        columnspacing=1.4,
-        handletextpad=0.5,
-    )
+    ax.yaxis.grid(True, color="0.90", lw=0.8, zorder=0)
+    ax.set_axisbelow(True)
 
-    # Bottom panel (B): grouped bars for share of the six membrane classes.
     for offset, (name, vals), color in zip(offsets, series, bar_colors, strict=True):
         tot = sum(vals)
         share = [100 * v / tot for v in vals]
-        bars = ax_bot.bar(
+        bars = ax.bar(
             x + offset * width,
             share,
             width,
@@ -595,31 +471,30 @@ def plot(rows: list[dict]) -> None:
             zorder=2,
         )
         for bar, v in zip(bars, vals, strict=True):
-            ax_bot.text(
+            ax.text(
                 bar.get_x() + bar.get_width() / 2,
-                bar.get_height() + 0.7,
+                bar.get_height() + 0.8,
                 f"{v:,}",
                 ha="center",
                 va="bottom",
-                fontsize=8.6,
+                fontsize=8.8,
                 color=COLORS["dark"],
                 zorder=4,
             )
 
-    ax_bot.set_xticks(x, labels)
-    ax_bot.set_xlim(-0.55, len(drawn) - 0.45)
-    ax_bot.set_ylabel("Share of the six classes (%)")
-    ax_bot.set_ylim(0, 54.0)
-    ax_bot.set_yticks(range(0, 55, 10))
-    ax_bot.spines["top"].set_visible(False)
-    ax_bot.spines["right"].set_visible(False)
-    ax_bot.text(-0.52, 52.5, "B", fontsize=12, fontweight="bold", va="top", ha="left")
-    ax_bot.legend(
+    ax.set_xticks(x, labels)
+    ax.set_xlim(-0.55, len(drawn) - 0.45)
+    ax.set_ylabel("Share of the six membrane classes (%)")
+    ax.set_ylim(0, 54.0)
+    ax.set_yticks(range(0, 55, 10))
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.legend(
         frameon=False,
-        fontsize=9.4,
+        fontsize=9.6,
         loc="upper right",
         ncol=2,
-        columnspacing=1.4,
+        columnspacing=1.5,
         handletextpad=0.5,
     )
     fig.tight_layout()
