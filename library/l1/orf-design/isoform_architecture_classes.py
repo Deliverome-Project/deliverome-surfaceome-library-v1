@@ -72,7 +72,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-AP = REPO / "library/l1/proteoform-selection"
+AP = REPO / "scratch/becca/appris-principal"
 sys.path.insert(0, str(AP))
 sys.path.insert(0, str(HERE))
 
@@ -522,16 +522,70 @@ def plot(rows: list[dict]) -> None:
     iso_marker_color = "#4A3998"
     ortho_marker_color = "#1B4A40"
 
-    fig, ax = plt.subplots(figsize=(12.6, 5.9))
-    left_top, right_top = 54.0, 4.25
+    fig, (ax_top, ax_bot) = plt.subplots(
+        2,
+        1,
+        figsize=(12.6, 7.2),
+        sharex=True,
+        gridspec_kw={"height_ratios": [1.05, 1.85], "hspace": 0.16},
+    )
     x = np.arange(len(drawn))
     width = 0.19
     offsets = (-1.5, -0.5, 0.5, 1.5)
-    bar_labels: list[tuple[float, float, int]] = []
+
+    # Top panel (A): enrichment vs. uniform draw for both stratified panels.
+    enr_iso = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
+    enr_ortho = [data[c]["ortholog_enrichment_vs_uniform_pool"] for c in drawn]
+    ax_top.axhline(1.0, color="0.55", lw=1.1, ls="--", zorder=1)
+    iso_x = x - 0.14
+    ortho_x = x + 0.14
+    ax_top.vlines(iso_x, 1.0, enr_iso, color=iso_marker_color, lw=1.4, alpha=0.55, zorder=3)
+    ax_top.vlines(ortho_x, 1.0, enr_ortho, color=ortho_marker_color, lw=1.4, alpha=0.55, zorder=3)
+    ax_top.scatter(
+        iso_x,
+        enr_iso,
+        s=76,
+        marker="D",
+        color=iso_marker_color,
+        edgecolor="white",
+        linewidth=1.2,
+        zorder=6,
+        label="Isoform panel enrichment vs. uniform draw",
+    )
+    ax_top.scatter(
+        ortho_x,
+        enr_ortho,
+        s=72,
+        marker="s",
+        color=ortho_marker_color,
+        edgecolor="white",
+        linewidth=1.2,
+        zorder=6,
+        label=f"Ortholog panel enrichment vs. uniform pool (n = {ortho_pool_tot:,})",
+    )
+    _annotate_enrichment_labels(
+        ax_top, drawn, iso_x, ortho_x, enr_iso, enr_ortho, iso_marker_color, ortho_marker_color
+    )
+    ax_top.set_ylabel("Panel / uniform\nexpectation (fold)")
+    ax_top.set_ylim(0, 4.35)
+    ax_top.set_yticks([0.0, 1.0, 2.0, 3.0, 4.0])
+    ax_top.spines["top"].set_visible(False)
+    ax_top.spines["right"].set_visible(False)
+    ax_top.text(-0.52, 4.25, "A", fontsize=12, fontweight="bold", va="top", ha="left")
+    ax_top.legend(
+        frameon=False,
+        fontsize=9.4,
+        loc="upper right",
+        ncol=2,
+        columnspacing=1.4,
+        handletextpad=0.5,
+    )
+
+    # Bottom panel (B): grouped bars for share of the six membrane classes.
     for offset, (name, vals), color in zip(offsets, series, bar_colors, strict=True):
         tot = sum(vals)
         share = [100 * v / tot for v in vals]
-        bars = ax.bar(
+        bars = ax_bot.bar(
             x + offset * width,
             share,
             width,
@@ -541,85 +595,34 @@ def plot(rows: list[dict]) -> None:
             zorder=2,
         )
         for bar, v in zip(bars, vals, strict=True):
-            bar_labels.append((bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.65, v))
+            ax_bot.text(
+                bar.get_x() + bar.get_width() / 2,
+                bar.get_height() + 0.7,
+                f"{v:,}",
+                ha="center",
+                va="bottom",
+                fontsize=8.6,
+                color=COLORS["dark"],
+                zorder=4,
+            )
 
-    ax.set_xticks(x, labels)
-    ax.set_xlim(-0.55, len(drawn) - 0.45)
-    ax.set_ylabel("Share of the six classes (%)")
-    ax.set_ylim(0, left_top)
-    ax.set_yticks(range(0, 55, 10))
-    ax.spines["top"].set_visible(False)
-
-    # Right-hand axis: enrichment vs. uniform draw for both stratified panels.
-    ax2 = ax.twinx()
-    enr_iso = [data[c]["enrichment_vs_uniform_drawable"] for c in drawn]
-    enr_ortho = [data[c]["ortholog_enrichment_vs_uniform_pool"] for c in drawn]
-    ax2.axhline(1.0, color="0.55", lw=1.0, ls="--", zorder=1)
-    # Render bar counts on ax2 (zorder=4) so the 1x reference line breaks cleanly behind 16 and 17.
-    for bx, by_left, v in bar_labels:
-        ax2.text(
-            bx,
-            by_left * (right_top / left_top),
-            f"{v:,}",
-            ha="center",
-            va="bottom",
-            fontsize=8.6,
-            color=COLORS["dark"],
-            bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.90, "pad": 0.5},
-            zorder=4,
-        )
-    iso_x = x + 0.5 * width
-    ortho_x = x + 1.5 * width
-    ax2.scatter(
-        iso_x,
-        enr_iso,
-        s=72,
-        marker="D",
-        color=iso_marker_color,
-        edgecolor="white",
-        linewidth=1.2,
-        zorder=6,
-        label="Isoform enrichment vs. uniform draw (right axis)",
-    )
-    ax2.scatter(
-        ortho_x,
-        enr_ortho,
-        s=68,
-        marker="s",
-        color=ortho_marker_color,
-        edgecolor="white",
-        linewidth=1.2,
-        zorder=6,
-        label=f"Ortholog enrichment vs. uniform pool (n = {ortho_pool_tot:,}; right axis)",
-    )
-    _annotate_enrichment_labels(
-        ax2, drawn, iso_x, ortho_x, enr_iso, enr_ortho, iso_marker_color, ortho_marker_color
-    )
-
-    ax2.set_ylabel("Panel / uniform expectation (fold)", color=COLORS["dark"])
-    ax2.set_ylim(0, right_top)
-    ax2.set_yticks([0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0])
-    ax2.spines["top"].set_visible(False)
-    ax2.spines["right"].set_visible(True)
-    ax2.spines["right"].set_color("0.4")
-
-    h1, l1 = ax.get_legend_handles_labels()
-    h2, l2 = ax2.get_legend_handles_labels()
-    # Matplotlib fills ncol=3 column-major: col 1 pools, col 2 panels, col 3 enrichments.
-    handles = [h1[0], h1[1], h1[2], h1[3], h2[0], h2[1]]
-    leg_labels = [l1[0], l1[1], l1[2], l1[3], l2[0], l2[1]]
-    ax.legend(
-        handles,
-        leg_labels,
+    ax_bot.set_xticks(x, labels)
+    ax_bot.set_xlim(-0.55, len(drawn) - 0.45)
+    ax_bot.set_ylabel("Share of the six classes (%)")
+    ax_bot.set_ylim(0, 54.0)
+    ax_bot.set_yticks(range(0, 55, 10))
+    ax_bot.spines["top"].set_visible(False)
+    ax_bot.spines["right"].set_visible(False)
+    ax_bot.text(-0.52, 52.5, "B", fontsize=12, fontweight="bold", va="top", ha="left")
+    ax_bot.legend(
         frameon=False,
         fontsize=9.4,
-        loc="lower center",
-        bbox_to_anchor=(0.5, 1.02),
-        ncol=3,
-        columnspacing=1.5,
+        loc="upper right",
+        ncol=2,
+        columnspacing=1.4,
         handletextpad=0.5,
     )
-    fig.tight_layout(rect=[0, 0, 1, 0.93])
+    fig.tight_layout()
     save_figure(fig, str(FIGURE))
     plt.close(fig)
 
