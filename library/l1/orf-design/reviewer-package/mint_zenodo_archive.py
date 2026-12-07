@@ -95,44 +95,60 @@ def sha256_file(path: Path) -> str:
 
 def default_metadata(version: str, *, access_right: str = "closed") -> dict[str, Any]:
     """Zenodo deposition metadata block (defaults to closed/restricted access for private review)."""
-    return {
-        "metadata": {
-            "title": f"Deliverome L1 Surface-Protein ORF Library — Frozen Review Archive (v{version})",
-            "upload_type": "dataset",
-            "version": version,
-            "publication_date": date.today().isoformat(),
-            "description": (
-                "Self-contained offline reproducibility archive for the Deliverome L1 "
-                "surface-protein ORF library design: exported review repository git bundle, "
-                "SHA-256-pinned input bundle, optional frozen OCI container image, and "
-                "checksum manifest."
-            ),
-            "creators": [
-                {
-                    "name": "Carlson, Rebecca J.",
-                    "affiliation": "Deliverome Bio, Inc.",
-                    "orcid": "0000-0002-5423-9717",
-                },
-                {
-                    "name": "Remick, Brenna C.",
-                    "affiliation": "Deliverome Bio, Inc.",
-                    "orcid": "0000-0001-5333-6657",
-                },
-                {
-                    "name": "ter Weele, Maria A.",
-                    "affiliation": "Deliverome Bio, Inc.",
-                    "orcid": "0000-0002-4747-2166",
-                },
-                {
-                    "name": "Hollingsworth, L. Robert",
-                    "affiliation": "Deliverome Bio, Inc.",
-                    "orcid": "0000-0002-4130-3580",
-                },
-            ],
-            "access_right": access_right,
-            "keywords": ["surfaceome", "ORF library", "functional genomics", "reproducibility"],
-        }
+    meta: dict[str, Any] = {
+        "title": f"Deliverome Surfaceome Library v1 — Standalone Reproducibility Archive (v{version})",
+        "upload_type": "dataset",
+        "version": version,
+        "publication_date": date.today().isoformat(),
+        "description": (
+            "Self-contained offline reproducibility archive for the Deliverome v1 "
+            "surface-protein ORF library (2,397 genes, 2,743 built CDSs, 3,388 constructs, "
+            "36 plates; 2026-12-06-pre-freeze-i5): full exported review repository git bundle, "
+            "SHA-256-pinned offline replay input bundle (3,341 files, 31/31 stages verified), "
+            "pinned upstream external release tar (282 files), RERUN.md instructions, and "
+            "SHA256SUMS manifest. Companion to the GitHub review repository archive "
+            "(DOI 10.5281/zenodo.24570263)."
+        ),
+        "creators": [
+            {
+                "name": "Carlson, Rebecca J.",
+                "affiliation": "Deliverome Bio, Inc.",
+                "orcid": "0000-0002-5423-9717",
+            },
+            {
+                "name": "Remick, Brenna C.",
+                "affiliation": "Deliverome Bio, Inc.",
+                "orcid": "0000-0001-5333-6657",
+            },
+            {
+                "name": "ter Weele, Maria A.",
+                "affiliation": "Deliverome Bio, Inc.",
+                "orcid": "0000-0002-4747-2166",
+            },
+            {
+                "name": "Hollingsworth, L. Robert",
+                "affiliation": "Deliverome Bio, Inc.",
+                "orcid": "0000-0002-4130-3580",
+            },
+        ],
+        "access_right": access_right,
+        "keywords": ["surfaceome", "ORF library", "functional genomics", "reproducibility"],
+        "related_identifiers": [
+            {
+                "identifier": "10.5281/zenodo.24570263",
+                "relation": "isSupplementTo",
+                "resource_type": "software",
+            },
+            {
+                "identifier": "https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1",
+                "relation": "isSupplementTo",
+                "resource_type": "software",
+            },
+        ],
     }
+    if access_right == "open":
+        meta["license"] = "cc-by-4.0"
+    return {"metadata": meta}
 
 
 def _copy_or_link(src: Path, dest: Path, *, hardlink: bool) -> None:

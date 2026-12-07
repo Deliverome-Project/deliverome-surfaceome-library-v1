@@ -454,20 +454,20 @@ def _build_agent_dossier_review(
         )
         if verdict == "reject" or changed_res or changed_arm:
             i5_status = (
-                f"resolved/updated in pre-freeze-i5 (reviewed @{rev_res} -> @{cur_res})"
+                f"updated after dossier review (reviewed @{rev_res} -> @{cur_res})"
                 if changed_res
-                else "resolved/updated in pre-freeze-i5"
+                else "updated after dossier review"
             )
         else:
             i5_status = "verified"
 
         entry: dict[str, str] = {
-            "review_round": "r3 (2026-12-06 web-verified)",
+            "review_stage": "web-verified agent dossier review (2026-12-06)",
             "adjudicated_pass": f"Pass {pass_num}" if pass_num else "Pass 1",
             "model": (r3_row.get("adjudicated_model") or "").strip(),
             "verdict": verdict,
             "confidence": (r3_row.get("confidence") or "").strip(),
-            "pre_freeze_i5_status": i5_status,
+            "resolution": i5_status,
             "summary": summary,
         }
         if driver:
@@ -480,22 +480,21 @@ def _build_agent_dossier_review(
 
     if site["design_id"] in REPLACEMENT_ISOFORM_DESIGNS:
         return {
-            "review_round": "r3 isoform replacement (pre-freeze-i5)",
+            "review_stage": "isoform panel replacement (2026-12-06)",
             "verdict": "makes_sense",
-            "pre_freeze_i5_status": "added in pre-freeze-i5",
+            "resolution": "added as full-anchor replacement isoform",
             "summary": (
-                "Promoted as replacement isoform in pre-freeze-i5 after r3 dossier audit; "
-                "native and tagged refolds verified clean."
+                "Promoted as a full-anchor replacement isoform after dossier review; "
+                "native and tagged ColabFold refolds verified."
             ),
         }
 
     return {
-        "review_round": "t1 (verified clean, unchanged in r3)",
+        "review_stage": "terminal dossier review (verified clean)",
         "verdict": "makes_sense",
-        "pre_freeze_i5_status": "verified",
+        "resolution": "verified",
         "summary": (
-            "Passed t1 terminal review (makes_sense) and tagged refold QC with no flags; "
-            "retained unchanged through r3."
+            "Passed terminal dossier review (makes_sense) and tagged refold QC with no flags."
         ),
     }
 
@@ -535,9 +534,14 @@ def prepare_public_data_dir(
             )
     _write_tsv(m_path, m_cols, m_rows)
 
-    # 2. Sites: redact internal provenance, sanitize scientific text, inject r3 reviews on primaries.
+    # 2. Sites: keep only active built primaries and ranked alternatives (never superseded/excluded),
+    # redact internal provenance, sanitize scientific text, and inject r3 reviews on primaries.
     s_path = data_dir / "l1_design_sites.tsv"
-    s_cols, s_rows = _read_tsv(s_path)
+    s_cols, s_rows_all = _read_tsv(s_path)
+    s_rows = [r for r in s_rows_all if r.get("status") in ("built", "alternative")]
+    active_built_site_ids = {
+        r["site_id"] for r in s_rows if r.get("status") == "built" and r.get("is_primary") == "1"
+    }
 
     exact_matched_by_design: dict[str, set[str]] = {}
     for row in s_rows:
@@ -574,15 +578,22 @@ def prepare_public_data_dir(
             )
             entry = _build_agent_dossier_review(row, r3_row)
             rat_obj["agent_dossier_review"] = entry
-            review_counts[entry["review_round"]] += 1
+            review_counts[entry["review_stage"]] += 1
         row["rationale_json"] = (
             json.dumps(rat_obj, sort_keys=True, separators=(",", ":")) if rat_obj else ""
         )
     _write_tsv(s_path, s_cols, s_rows)
 
-    # 3. Structures: drop s3_uri, redact decided_by/implemented_by, keep sanitized reason & note.
+    # 3. Structures: keep native models + tagged refolds bound to active built constructs only;
+    # drop superseded/unmatched tagged folds, drop s3_uri, redact decided_by/implemented_by.
     st_path = data_dir / "l1_design_structures.tsv"
-    st_cols, st_rows = _read_tsv(st_path)
+    st_cols, st_rows_all = _read_tsv(st_path)
+    st_rows = [
+        row
+        for row in st_rows_all
+        if row.get("kind") == "native"
+        or (row.get("kind") == "tagged" and row.get("site_id") in active_built_site_ids)
+    ]
     for row in st_rows:
         row["s3_uri"] = ""
         row["decided_by"] = REDACTED
@@ -603,6 +614,8 @@ def prepare_public_data_dir(
 
     manifest_path = data_dir / "manifest.json"
     manifest = json.loads(manifest_path.read_text())
+    manifest["counts"]["sites"] = len(s_rows)
+    manifest["counts"]["structures"] = len(st_rows)
     manifest["inputs"] = _public_inputs(manifest["inputs"])
     manifest["implemented_by"] = REDACTED
     manifest["content_sha256"] = content_sha256
@@ -658,6 +671,10 @@ def _d1_query(env: dict[str, str], sql_str: str) -> list[dict]:
         except urllib.error.HTTPError as exc:
             if attempt == 4:
                 raise RuntimeError(f"D1 HTTP {exc.code}: {exc.read().decode()[:300]}") from exc
+            time.sleep(2**attempt)
+        except Exception as exc:
+            if attempt == 4:
+                raise RuntimeError(f"D1 request failed: {exc!r}") from exc
             time.sleep(2**attempt)
     return []
 
