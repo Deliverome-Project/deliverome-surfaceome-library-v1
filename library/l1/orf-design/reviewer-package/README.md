@@ -153,10 +153,10 @@ generated from this one by `export_review_repo.py`. It contains:
 The latest published GitHub release on that repository is
 [`bundle-2026-12-07`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-07)
 as two tarballs: `l1-reviewer-bundle-2026-12-07.tar.gz` (3,345 replay files, 1.52 GB compressed,
-SHA-256 `b318055bffcfea8c2f5ed70ec3e9e244e47fd59a004630cdb04128749cf06ba3`; gzipped to stay under
+SHA-256 `ca3ef7c6b4ed9ec42f81a621c4e67b4a7552ac3919a8d38a1bf6568a9a6ab19a`; gzipped to stay under
 GitHub's 2 GiB asset limit) and `l1-pinned-releases-2026-12-07.tar` (the rest of every pinned
 release and every S3 file the brief cites, 282 files, 1.97 GB, SHA-256
-`cc7e716d324a38a5fae9cf2483da725e021b8bff6cef7fb3120539395ee1aa35`). The working
+`6704ee3840c712613846989f34ef98f746e87b95ef87e7290542b6f1c22ba3ff`). The working
 [`bundle_manifest.tsv`](bundle_manifest.tsv) indexes those exact **3,627** files (**3,345** replay /
 **282** supplement) matching order of record `2026-12-07-pre-freeze-i6`.
 `tar -xf` reads both.

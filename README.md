@@ -37,9 +37,9 @@ as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-
 which indexes **3,627 files**: **3,345** `read_by_replay=yes` files [3.26 GB uncompressed]
 and **282** `read_by_replay=no` supplement files [1.97 GB uncompressed].
 For `bundle-2026-12-07`: `l1-reviewer-bundle-2026-12-07.tar.gz` holds the replay files
-(1.52 GB compressed, SHA-256 `b318055bffcfea8c2f5ed70ec3e9e244e47fd59a004630cdb04128749cf06ba3`)
+(1.52 GB compressed, SHA-256 `ca3ef7c6b4ed9ec42f81a621c4e67b4a7552ac3919a8d38a1bf6568a9a6ab19a`)
 and `l1-pinned-releases-2026-12-07.tar` holds the supplement files for inspection only
-(1.97 GB, SHA-256 `cc7e716d324a38a5fae9cf2483da725e021b8bff6cef7fb3120539395ee1aa35`).
+(1.97 GB, SHA-256 `6704ee3840c712613846989f34ef98f746e87b95ef87e7290542b6f1c22ba3ff`).
 After the download, no credentials or network access are used.
 
 **Where the data lives.** Every bundle file has one listed home in
