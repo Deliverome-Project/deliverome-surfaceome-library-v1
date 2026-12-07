@@ -1,0 +1,25 @@
+{
+  "topology_version": "topo_2026_12_06_isoform_cohort_2393",
+  "snapshot": "2026-12-06-isoform-cohort-2393",
+  "cohort": "human_isoforms",
+  "base_snapshot": "accessible-surfaceome/topology/2026-11-20-isoform-cohort-rebuild/topology.parquet",
+  "tool": "DeepTMHMM v1 (deeptmhmm-1.0-academic, Modal volume deeptmhmm-v1); runtime identity in 2026-12-06_isoform_cohort_2393.3line.runtime.json",
+  "tool_version": "deeptmhmm-1.0-academic",
+  "command": "rebuild_isoform_cohort.py fasta --base-key accessible-surfaceome/topology/2026-11-20-isoform-cohort-rebuild/topology.parquet --base-sha256 ccc4ed1831749848ddc53447b6428a7012164f35e1def04cf69add605198e7f4 --out topology_runs/2026-12-06_isoform_cohort_2393.fasta; modal run library/l1/proteoform-selection/modal/deeptmhmm_v1_app.py::sweep --fasta library/l1/orf-design/topology_runs/2026-12-06_isoform_cohort_2393.fasta --out library/l1/orf-design/topology_runs/2026-12-06_isoform_cohort_2393.3line",
+  "modal_app_run": "ap-YBGeoCsST3DkCFjvgJ3FYu",
+  "run_completed": "2026-12-07T03:36:12+00:00",
+  "sequences": 23,
+  "why": "every evidence-bar form and built L1 reference of the exact 2,393-gene active L1 reference cohort (including the 50 added co-receptor/proteomics genes) whose protein still had no DeepTMHMM v1 row in 2026-11-20-isoform-cohort-rebuild",
+  "implemented_by": "Antigravity subagent, 2026-12-06",
+  "snapshot_key": "accessible-surfaceome/topology/2026-12-06-isoform-cohort-2393/topology.parquet",
+  "snapshot_sha256": "daee2948bb8ed6f93dca2979a988f1211bf4bfc0aa699dd65745ee8d47ad8576",
+  "rows_before": 72774,
+  "rows_after": 72797,
+  "rows_added": 23,
+  "labels": {
+    "SP+TM": 12,
+    "TM": 6,
+    "SP": 3,
+    "GLOB": 2
+  }
+}

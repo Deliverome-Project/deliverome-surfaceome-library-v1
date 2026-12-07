@@ -290,11 +290,11 @@ def lines_ok(tpm: pd.DataFrame, reqs: list[list[str]], lines: list[str], thr: fl
 
 
 def rerun_gene_filter():
-    """The S1E3 filter, offline; returns the imported final_library module."""
+    """The baseline S1E3 filter (median-TPM Gate 5), offline; returns final_library."""
     import library_pipeline
 
     work = Path(tempfile.mkdtemp(prefix="coreceptor-host-line-"))
-    passed = library_pipeline.run_gene_filter(work)
+    passed = library_pipeline.run_gene_filter(work, use_screening_line_coreceptor=False)
     assert len(passed) == EXPECTED_GENES, f"filter rerun gave {len(passed)} genes"
     os.chdir(work / "s1e3")
     import final_library as fl

@@ -406,6 +406,7 @@ def main(argv=None) -> int:
         help="fail short fragments (<25%% of reference length, or <100 aa and <50%% of reference)",
     )
     ap.add_argument("--cohort", type=Path, default=None, help="override cohort TSV path")
+    ap.add_argument("--cds-key", default=None, help="override reference CDS S3 key")
     ap.add_argument("--snapshot-key", default=None, help="override topology snapshot S3 key")
     ap.add_argument("--snapshot-sha256", default=None, help="override topology snapshot SHA-256")
     ap.add_argument("--out", type=Path, default=OUT, help="output gate TSV path")
@@ -417,6 +418,7 @@ def main(argv=None) -> int:
         cohort_path=args.cohort,
         snapshot_key=args.snapshot_key,
         snapshot_sha256=args.snapshot_sha256,
+        cds_key=args.cds_key,
     )
     rows = gate(
         inp,

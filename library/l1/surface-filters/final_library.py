@@ -169,6 +169,41 @@ def _is_self_partner(g, p):
 CODELIVER = False  # co-deliverability rejected: a partner that isn't endogenously expressed in
 # common cell lines still won't chaperone the gene to the surface, so keep the ubiquity rule.
 
+# Consolidated Gate 5 screening-line co-receptor rule (2026-11-22 / 2026-12-06): when the
+# ARCHS4 v2.5 42-shortlist-line partner table (coreceptor_host_line_genes.tsv) is staged
+# beside final_library.py, obligate heteromers pass Gate 5 iff every required partner
+# (counting one per curated alternatives group) reaches >= 10 CPM in >= 2 of the 42
+# screening lines, excluding MHC class II single chains (HLA-D*: obligate a/b heterodimer +
+# CD74/HLA-DM/CIITA machinery and >200-nt homologous swap tracts). When the table is absent
+# (standalone historical S1E3 replay), Gate 5 falls back to HPA median cell-line TPM >= 5.
+MHC_II_PREFIX = "HLA-D"
+_ADOPTED_SCREENING_COL = "ok: ADOPTED: ARCHS4 for all 42 lines, >= 10 CPM in >= 2"
+_SCREENING_LINE_RULE = {}
+_sl_path = os.path.join(HERE, "coreceptor_host_line_genes.tsv")
+if os.path.exists(_sl_path):
+    for _row in csv.DictReader(open(_sl_path), delimiter="\t"):
+        _SCREENING_LINE_RULE[_row["gene"]] = {
+            "ok": _row.get(_ADOPTED_SCREENING_COL) == "True",
+            "lines_ge10": _row.get("archs4_lines_ge10") or "",
+        }
+
+
+def screening_line_count(g):
+    """Number of the 42 ARCHS4 v2.5 screening lines where every required partner is >= 10 CPM."""
+    entry = _SCREENING_LINE_RULE.get(g)
+    if not entry or not entry["lines_ge10"]:
+        return None
+    return int(float(entry["lines_ge10"]))
+
+
+def is_mhc_class_ii_excluded(g, f):
+    """Whether Gate 5 explicitly excludes this gene as an MHC class II single chain."""
+    return bool(
+        _SCREENING_LINE_RULE
+        and f.get("co_receptor_dependency") == "required"
+        and g.startswith(MHC_II_PREFIX)
+    )
+
 
 def coreceptor_ok(g, f):
     reviewed = reviewed_partner_ok(
@@ -180,12 +215,16 @@ def coreceptor_ok(g, f):
         return True
     if f.get("co_receptor_dependency") != "required":
         return True
+    if _SCREENING_LINE_RULE and g.startswith(MHC_II_PREFIX):
+        return False
     o = part.get(g)
     if not o or not o["partners"]:
         return False
     non_self = [p for p in o["partners"] if not _is_self_partner(g, p)]
     if not non_self:  # all partners are self/homo-oligomer -> satisfied
         return True
+    if _SCREENING_LINE_RULE and g in _SCREENING_LINE_RULE:
+        return _SCREENING_LINE_RULE[g]["ok"]
     if CODELIVER and all(_partner_sym(p) in cohort_genes for p in non_self):
         return True  # co-deliverable: every required partner is itself a library gene
     meds = [m for m in (partner_median(p) for p in non_self) if m is not None]

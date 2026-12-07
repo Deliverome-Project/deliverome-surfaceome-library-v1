@@ -234,6 +234,7 @@ CALHM1	Q8IU99	pass	multipass_with_exposed_loops	T2
 CALHM2	Q9HA72	pass	multipass_with_exposed_loops	T2	
 CALHM4	Q5JW98	pass	multipass_with_exposed_loops	T2	
 CASR	P41180	pass	classical_surface_receptor	T2	
+CATSPERG	Q6ZRH7	pass	tissue_restricted_surface	T1	
 CCKAR	P32238	pass	classical_surface_receptor	T2	
 CCKBR	P32239	pass	cell_state_induced	T3	
 CCR1	P32246	pass	classical_surface_receptor	T2	
@@ -280,6 +281,7 @@ CD300A	Q9UGN4	pass	classical_surface_receptor	T1
 CD300C	Q08708	pass	classical_surface_receptor	T1	
 CD300E	Q496F6	pass	tissue_restricted_surface	T1	
 CD300H	A0A0K2S4Q6	pass	tissue_restricted_surface	T1	
+CD300LB	A8K4G0	pass	tissue_restricted_surface	T1	
 CD300LD	Q6UXZ3	pass	tissue_restricted_surface	T1	
 CD300LF	Q8TDQ1	pass	classical_surface_receptor	T1	
 CD300LG	Q6UXG3	pass	tissue_restricted_surface	T1	
@@ -309,6 +311,7 @@ CD7	P09564	pass	classical_surface_receptor	T1
 CD70	P32970	pass	cell_state_induced	T3	
 CD72	P21854	pass	classical_surface_receptor	T1	
 CD74	P04233	pass	classical_surface_receptor	T1	
+CD79B	P40259	pass	classical_surface_receptor	T1	
 CD80	P33681	pass	classical_surface_receptor	T1	
 CD81	P60033	pass	multipass_with_exposed_loops	T2	
 CD82	P27701	pass	multipass_with_exposed_loops	T2	
@@ -374,11 +377,14 @@ CHRM2	P08172	pass	classical_surface_receptor	T2
 CHRM3	P20309	pass	classical_surface_receptor	T2	
 CHRM4	P08173	pass	classical_surface_receptor	T2	
 CHRM5	P08912	pass	classical_surface_receptor	T2	
+CHRNA2	Q15822	pass	multipass_with_exposed_loops	T2	
+CHRNA3	P32297	pass	multipass_with_exposed_loops	T2	
 CHRNA4	P43681	pass	multipass_with_exposed_loops	T2	
 CHRNA6	Q15825	pass	tissue_restricted_surface	T2	
 CHRNA7	P36544	pass	multipass_with_exposed_loops	T2	
 CHRNA9	Q9UGM1	pass	multipass_with_exposed_loops	T2	
 CHRNB3	Q05901	pass	tissue_restricted_surface	T2	
+CHRNB4	P30926	pass	multipass_with_exposed_loops	T2	
 CHST15	Q7LFX5	pass	cell_state_induced	T3	
 CLCA2	Q9UQC9	pass	tissue_restricted_surface	T1	
 CLCA4	Q14CN2	pass	gpi_anchored	T1	
@@ -457,6 +463,7 @@ CNTN3	Q9P232	pass	gpi_anchored	T1
 CNTN4	Q8IWV2	pass	tissue_restricted_surface	T1	
 CNTN5	O94779	pass	tissue_restricted_surface	T1	
 CNTN6	Q9UQ52	pass	gpi_anchored	T1	
+CNTNAP1	P78357	pass	tissue_restricted_surface	T1	
 CNTNAP2	Q9UHC6	pass	classical_surface_receptor	T1	
 CNTNAP3	Q9BZ76	pass	tissue_restricted_surface	T1	
 CNTNAP3B	Q96NU0	pass	classical_surface_receptor	T1	
@@ -683,6 +690,7 @@ FZD6	O60353	pass	classical_surface_receptor	T2
 FZD7	O75084	pass	cell_state_induced	T3	
 FZD8	Q9H461	pass	classical_surface_receptor	T2	
 FZD9	O00144	pass	classical_surface_receptor	T2	
+GABBR1	Q9UBS5	pass	classical_surface_receptor	T2	
 GABBR2	O75899	pass	classical_surface_receptor	T2	
 GABRA1	P14867	pass	multipass_with_exposed_loops	T2	
 GABRA2	P47869	pass	multipass_with_exposed_loops	T2	
@@ -828,6 +836,13 @@ GRIK1	P39086	pass	multipass_with_exposed_loops	T2
 GRIK2	Q13002	pass	multipass_with_exposed_loops	T2	
 GRIK3	Q13003	pass	multipass_with_exposed_loops	T2	
 GRIK4	Q16099	pass	multipass_with_exposed_loops	T2	
+GRIN1	Q05586	pass	multipass_with_exposed_loops	T2	
+GRIN2A	Q12879	pass	multipass_with_exposed_loops	T2	
+GRIN2B	Q13224	pass	multipass_with_exposed_loops	T2	
+GRIN2C	Q14957	pass	multipass_with_exposed_loops	T2	
+GRIN2D	O15399	pass	tissue_restricted_surface	T2	
+GRIN3A	Q8TCU5	pass	multipass_with_exposed_loops	T2	
+GRIN3B	O60391	pass	tissue_restricted_surface	T2	
 GRM1	Q13255	pass	classical_surface_receptor	T2	
 GRM2	Q14416	pass	classical_surface_receptor	T2	
 GRM3	Q14832	pass	classical_surface_receptor	T2	
@@ -969,6 +984,7 @@ ITGA1	P56199	pass	classical_surface_receptor	T1
 ITGA10	O75578	pass	classical_surface_receptor	T1	
 ITGA11	Q9UKX5	pass	cell_state_induced	T3	
 ITGA2	P17301	pass	classical_surface_receptor	T1	
+ITGA2B	P08514	pass	classical_surface_receptor	T1	
 ITGA3	P26006	pass	classical_surface_receptor	T1	
 ITGA4	P13612	pass	classical_surface_receptor	T1	
 ITGA5	P08648	pass	classical_surface_receptor	T1	
@@ -976,7 +992,12 @@ ITGA6	P23229	pass	classical_surface_receptor	T1
 ITGA7	Q13683	pass	classical_surface_receptor	T1	
 ITGA8	P53708	pass	classical_surface_receptor	T1	
 ITGA9	Q13797	pass	classical_surface_receptor	T1	
+ITGAD	Q13349	pass	classical_surface_receptor	T1	
+ITGAE	P38570	pass	tissue_restricted_surface	T1	
+ITGAL	P20701	pass	classical_surface_receptor	T1	
+ITGAM	P11215	pass	classical_surface_receptor	T1	
 ITGAV	P06756	pass	classical_surface_receptor	T1	
+ITGAX	P20702	pass	classical_surface_receptor	T1	
 ITGB1	P05556	pass	classical_surface_receptor	T1	
 ITGB2	P05107	pass	classical_surface_receptor	T1	
 ITGB3	P05106	pass	classical_surface_receptor	T1	
@@ -1008,6 +1029,7 @@ KCNC2	Q96PR1	pass	tissue_restricted_surface	T2
 KCNC3	Q14003	pass	multipass_with_exposed_loops	T2	
 KCNC4	Q03721	pass	multipass_with_exposed_loops	T2	
 KCND1	Q9NSA2	pass	multipass_with_exposed_loops	T2	
+KCND2	Q9NZV8	pass	cell_state_induced	T3	
 KCND3	Q9UK17	pass	multipass_with_exposed_loops	T2	
 KCNE2	Q9Y6J6	pass	classical_surface_receptor	T1	
 KCNE3	Q9Y6H6	pass	classical_surface_receptor	T1	
@@ -1078,9 +1100,12 @@ KITLG	P21583	pass	dual_localization	T1
 KL	Q9UEF7	pass	tissue_restricted_surface	T1	
 KLB	Q86Z14	pass	classical_surface_receptor	T1	
 KLRB1	Q12918	pass	classical_surface_receptor	T1	
+KLRC1	P26715	pass	classical_surface_receptor	T1	
+KLRC2	P26717	pass	cell_state_induced	T3	
 KLRF1	Q9NZS2	pass	classical_surface_receptor	T1	
 KLRF2	D3W0D1	pass	tissue_restricted_surface	T1	
 KLRG1	Q96E93	pass	classical_surface_receptor	T1	
+KLRK1	P26718	pass	classical_surface_receptor	T1	
 KREMEN1	Q96MU8	pass	classical_surface_receptor	T1	
 KREMEN2	Q8NCW0	pass	classical_surface_receptor	T1	
 L1CAM	P32004	pass	classical_surface_receptor	T1	
@@ -1103,6 +1128,7 @@ LHFPL6	Q9Y693	pass	tissue_restricted_surface	T2
 LIFR	P42702	pass	classical_surface_receptor	T1	
 LILRA1	O75019	pass	classical_surface_receptor	T1	
 LILRA2	Q8N149	pass	classical_surface_receptor	T1	
+LILRA4	P59901	pass	tissue_restricted_surface	T1	
 LILRA5	A6NI73	pass	classical_surface_receptor	T1	
 LILRA6	Q6PI73	pass	tissue_restricted_surface	T1	
 LILRB1	Q8NHL6	pass	classical_surface_receptor	T1	
@@ -1296,9 +1322,11 @@ MYMK	A6NI61	pass	cell_state_induced	T3
 NAALAD2	Q9Y3Q0	pass	tissue_restricted_surface	T1	
 NAALADL1	Q9UQQ1	pass	cell_state_induced	T3	
 NAALADL2	Q58DX5	pass	cell_state_induced	T3	
+NALCN	Q8IZF0	pass	multipass_with_exposed_loops		
 NCAM1	P13591	pass	classical_surface_receptor	T1	
 NCAM2	O15394	pass	classical_surface_receptor	T1	
 NCR1	O76036	pass	classical_surface_receptor	T1	
+NCR2	O95944	pass	cell_state_induced	T3	
 NCR3	O14931	pass	classical_surface_receptor	T1	
 NCR3LG1	Q68D85	pass	cell_state_induced	T3	
 NECTIN1	Q15223	pass	classical_surface_receptor	T1	
@@ -1756,12 +1784,14 @@ SIGLEC11	Q96RL6	pass	tissue_restricted_surface	T1
 SIGLEC12	Q96PQ1	pass	cell_state_induced	T3	
 SIGLEC14	Q08ET2	pass	classical_surface_receptor	T1	
 SIGLEC15	Q6ZMC9	pass	classical_surface_receptor	T1	
+SIGLEC16	A6NMB1	pass	tissue_restricted_surface	T1	
 SIGLEC5	O15389	pass	classical_surface_receptor	T1	
 SIGLEC6	O43699	pass	classical_surface_receptor	T1	
 SIGLEC7	Q9Y286	pass	classical_surface_receptor	T1	
 SIGLEC8	Q9NYZ4	pass	tissue_restricted_surface	T1	
 SIGLEC9	Q9Y336	pass	classical_surface_receptor	T1	
 SIRPA	P78324	pass	classical_surface_receptor	T1	
+SIRPB1	O00241	pass	tissue_restricted_surface	T1	
 SIRPB2	Q5JXA9	pass	tissue_restricted_surface	T1	
 SIRPG	Q9P1W8	pass	tissue_restricted_surface	T1	
 SIT1	Q9Y3P8	pass	tissue_restricted_surface		
@@ -1917,6 +1947,7 @@ SLC4A4	Q9Y6R1	pass	multipass_with_exposed_loops	T2
 SLC4A7	Q9Y6M7	pass	multipass_with_exposed_loops	T2	
 SLC4A8	Q2Y0W8	pass	multipass_with_exposed_loops	T2	
 SLC4A9	Q96Q91	pass	tissue_restricted_surface	T2	
+SLC51A	Q86UW1	pass	tissue_restricted_surface	T2	
 SLC52A1	Q9NWF4	pass	multipass_with_exposed_loops	T2	
 SLC52A2	Q9HAB3	pass	multipass_with_exposed_loops	T2	
 SLC52A3	Q9NQ40	pass	multipass_with_exposed_loops	T2	
@@ -2186,6 +2217,8 @@ TRABD2A	Q86V40	pass	gpi_anchored	T1
 TRABD2B	A6NFA1	pass	gpi_anchored	T1	
 TRAT1	Q6PIZ9	pass	tissue_restricted_surface		
 TREH	O43280	pass	gpi_anchored	T1	
+TREM1	Q9NP99	pass	classical_surface_receptor	T1	
+TREM2	Q9NZC2	pass	classical_surface_receptor	T1	
 TREML2	Q5T2D2	pass	classical_surface_receptor	T1	
 TRHDE	Q9UKU6	pass	tissue_restricted_surface	T1	
 TRHR	P34981	pass	tissue_restricted_surface	T2	
@@ -2244,6 +2277,7 @@ UNC5C	O95185	pass	classical_surface_receptor	T1
 UNC5D	Q6UXZ4	pass	classical_surface_receptor	T1	
 UNC93A	Q86WB7	pass	multipass_with_exposed_loops	T2	
 UPK1B	O75841	pass	tissue_restricted_surface	T2	
+UPK3A	O75631	pass	tissue_restricted_surface	T1	
 USH2A	O75445	pass	tissue_restricted_surface		
 UTS2R	Q9UKP6	pass	classical_surface_receptor	T2	
 VANGL1	Q8TAA9	pass	multipass_with_exposed_loops	T2	

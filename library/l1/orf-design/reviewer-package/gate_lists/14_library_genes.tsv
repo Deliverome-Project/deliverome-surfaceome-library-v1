@@ -236,7 +236,7 @@ CALHM4	core		gene filter
 CALHM5	little-studied UniProt tier		gene filter
 CASR	core		gene filter
 CATSPERE	little-studied UniProt tier		gene filter
-CATSPERG	little-studied UniProt tier		gene filter
+CATSPERG	core		gene filter
 CCKAR	core		gene filter
 CCKBR	core		gene filter
 CCR1	core		gene filter
@@ -284,6 +284,7 @@ CD300A	core		gene filter
 CD300C	core		gene filter
 CD300E	core		gene filter
 CD300H	core		gene filter
+CD300LB	core		gene filter
 CD300LD	core		gene filter
 CD300LF	core		gene filter
 CD300LG	core		gene filter
@@ -313,6 +314,7 @@ CD7	core		gene filter
 CD70	core		gene filter
 CD72	core		gene filter
 CD74	core		gene filter
+CD79B	core		gene filter
 CD80	core		gene filter
 CD81	core		gene filter
 CD82	core		gene filter
@@ -374,11 +376,14 @@ CHRM2	core		gene filter
 CHRM3	core		gene filter
 CHRM4	core		gene filter
 CHRM5	core		gene filter
+CHRNA2	core		gene filter
+CHRNA3	core		gene filter
 CHRNA4	core		gene filter
 CHRNA6	core		gene filter
 CHRNA7	core		gene filter
 CHRNA9	core		gene filter
 CHRNB3	core		gene filter
+CHRNB4	core		gene filter
 CHST15	core		gene filter
 CIST1	little-studied UniProt tier		gene filter
 CLCA2	core		gene filter
@@ -453,6 +458,7 @@ CNTN3	core		gene filter
 CNTN4	core		gene filter
 CNTN5	core		gene filter
 CNTN6	core		gene filter
+CNTNAP1	core		gene filter
 CNTNAP2	core		gene filter
 CNTNAP3	core		gene filter
 CNTNAP3B	core		gene filter
@@ -667,6 +673,7 @@ FZD6	core		gene filter
 FZD7	core		gene filter
 FZD8	core		gene filter
 FZD9	core		gene filter
+GABBR1	core		gene filter
 GABBR2	core		gene filter
 GABRA1	core		gene filter
 GABRA2	core		gene filter
@@ -815,6 +822,13 @@ GRIK1	core		gene filter
 GRIK2	core		gene filter
 GRIK3	core		gene filter
 GRIK4	core		gene filter
+GRIN1	core		gene filter
+GRIN2A	core		gene filter
+GRIN2B	core		gene filter
+GRIN2C	core		gene filter
+GRIN2D	core		gene filter
+GRIN3A	core		gene filter
+GRIN3B	core		gene filter
 GRM1	core		gene filter
 GRM2	core		gene filter
 GRM3	core		gene filter
@@ -956,6 +970,7 @@ ITGA1	core		gene filter
 ITGA10	core		gene filter
 ITGA11	core		gene filter
 ITGA2	core		gene filter
+ITGA2B	core		gene filter
 ITGA3	core		gene filter
 ITGA4	core		gene filter
 ITGA5	core		gene filter
@@ -963,7 +978,12 @@ ITGA6	core		gene filter
 ITGA7	core		gene filter
 ITGA8	core		gene filter
 ITGA9	core		gene filter
+ITGAD	core		gene filter
+ITGAE	core		gene filter
+ITGAL	core		gene filter
+ITGAM	core		gene filter
 ITGAV	core		gene filter
+ITGAX	core		gene filter
 ITGB1	core		gene filter
 ITGB2	core		gene filter
 ITGB3	core		gene filter
@@ -995,6 +1015,7 @@ KCNC2	core		gene filter
 KCNC3	core		gene filter
 KCNC4	core		gene filter
 KCND1	core		gene filter
+KCND2	core		gene filter
 KCND3	core		gene filter
 KCNE2	core		gene filter
 KCNE3	core		gene filter
@@ -1066,9 +1087,12 @@ KITLG	core		gene filter
 KL	core		gene filter
 KLB	core		gene filter
 KLRB1	core		gene filter
+KLRC1	core		gene filter
+KLRC2	core		gene filter
 KLRF1	core		gene filter
 KLRF2	core		gene filter
 KLRG1	core		gene filter
+KLRK1	core		gene filter
 KREMEN1	core		gene filter
 KREMEN2	core		gene filter
 L1CAM	core		gene filter
@@ -1088,6 +1112,7 @@ LHFPL6	core		gene filter
 LIFR	core		gene filter
 LILRA1	core		gene filter
 LILRA2	core		gene filter
+LILRA4	core		gene filter
 LILRA5	core		gene filter
 LILRA6	core		gene filter
 LILRB1	core		gene filter
@@ -1272,6 +1297,7 @@ NAALADL2	core		gene filter
 NCAM1	core		gene filter
 NCAM2	core		gene filter
 NCR1	core		gene filter
+NCR2	core		gene filter
 NCR3	core		gene filter
 NCR3LG1	core		gene filter
 NECTIN1	core		gene filter
@@ -1814,12 +1840,14 @@ SIGLEC11	core		gene filter
 SIGLEC12	core		gene filter
 SIGLEC14	core		gene filter
 SIGLEC15	core		gene filter
+SIGLEC16	core		gene filter
 SIGLEC5	core		gene filter
 SIGLEC6	core		gene filter
 SIGLEC7	core		gene filter
 SIGLEC8	core		gene filter
 SIGLEC9	core		gene filter
 SIRPA	core		gene filter
+SIRPB1	core		gene filter
 SIRPB2	core		gene filter
 SIRPG	core		gene filter
 SLAMF1	core		gene filter
@@ -1978,6 +2006,7 @@ SLC4A4	core		gene filter
 SLC4A7	core		gene filter
 SLC4A8	core		gene filter
 SLC4A9	core		gene filter
+SLC51A	core		gene filter
 SLC52A1	core		gene filter
 SLC52A2	core		gene filter
 SLC52A3	core		gene filter
@@ -2248,6 +2277,8 @@ TPSG1	core		gene filter
 TRABD2A	core		gene filter
 TRABD2B	core		gene filter
 TREH	core		gene filter
+TREM1	core		gene filter
+TREM2	core		gene filter
 TREML2	core		gene filter
 TRHDE	core		gene filter
 TRHR	core		gene filter
@@ -2302,6 +2333,7 @@ UNC5C	core		gene filter
 UNC5D	core		gene filter
 UNC93A	core		gene filter
 UPK1B	core		gene filter
+UPK3A	core		gene filter
 UPK3BL1	little-studied UniProt tier		gene filter
 UPK3BL2	little-studied UniProt tier		gene filter
 UTS2R	core		gene filter
@@ -2346,38 +2378,6 @@ ZP1	core		gene filter
 ZP2	core		gene filter
 ZP3	core		gene filter
 ZP4	core		gene filter
-ITGA2B	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-UPK3A	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-ITGAD	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-ITGAL	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-ITGAM	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-ITGAX	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-CHRNB4	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-CNTNAP1	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-GRIN1	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-KLRK1	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-SLC51A	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-CD300LB	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-CD79B	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-GABBR1	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-ITGAE	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-LILRA4	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-NCR2	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-SIGLEC16	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-SIRPB1	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-TREM1	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-TREM2	dated addition	2026-11-21	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-21: every required partner >= 10 TPM in >= 2 of the 42 S2E18 shortlist lines (HPA v23 29 lines, ARCHS4 v2.5 13 lines at 15 CPM); coreceptor_host_line.py
-CHRNA2	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-CHRNA3	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-GRIN2A	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-GRIN2B	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-GRIN2C	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-GRIN2D	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-GRIN3A	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-GRIN3B	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-KCND2	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-KLRC1	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
-KLRC2	dated addition	2026-11-22	accessible-surfaceome release 1.3.0 (doi:10.5281/zenodo.23445521); co-receptor gate restated 2026-11-22 (coreceptor_host_line.py; ARCHS4 v2.5 cell-line panel consensus, all 42 shortlist lines)
 C1orf159	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
 CSF1	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
 FAM171B	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)

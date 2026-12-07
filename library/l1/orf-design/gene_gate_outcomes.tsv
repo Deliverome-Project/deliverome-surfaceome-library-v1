@@ -48,6 +48,7 @@ MUC22	E2RYF6	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_rea
 MUC3A	Q02505	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
 MUC3B	Q9H195	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
 MUC4	Q99102	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
+NALCN	Q8IZF0	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
 NOTCH1	P46531	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
 NOTCH2	Q04721	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
 NOTCH3	Q9UM47	excluded			ORF size	pass	pass	pass	pass	pass	pass	pass	fail	not_reached
@@ -259,22 +260,14 @@ CATSPERH	E9PQX1	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_
 CATSPERQ	Q2WGJ8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CD180	Q99467	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CD247	P20963	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CD300LB	A8K4G0	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CD3D	P04234	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CD3E	P07766	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CD3G	P09693	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CD79A	P11912	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CD79B	P40259	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CD8B	P10966	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CHRFAM7A	Q494W8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRNA1	P02708	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRNA10	Q9GZZ6	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CHRNA2	Q15822	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CHRNA3	P32297	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CHRNA5	P30532	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRNB1	P11230	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRNB2	P17787	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CHRNB4	P30926	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRND	Q07001	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRNE	Q04844	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CHRNG	P07510	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -283,10 +276,8 @@ CLCNKB	P51801	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_re
 CNGA4	Q8IV77	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CNGB1	Q14028	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CNGB3	Q9NQW8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CNTNAP1	P78357	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 DUOX1	Q9NRD9	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 DUOX2	Q9NRD8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GABBR1	Q9UBS5	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 GABRA3	P34903	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 GABRA5	P31644	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 GABRB1	P18505	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -302,13 +293,6 @@ GP1BA	P07359	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_rea
 GP1BB	P13224	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 GP9	P14770	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 GRIK5	Q16478	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN1	Q05586	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN2A	Q12879	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN2B	Q13224	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN2C	Q14957	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN2D	O15399	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN3A	Q8TCU5	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-GRIN3B	O60391	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 HCST	Q9UBK5	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 HLA-DPA1	P20036	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 HLA-DPB1	P04440	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -325,14 +309,6 @@ HTR3B	O95264	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_rea
 HTR3C	Q8WXA8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 HTR3D	Q70Z44	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 HTR3E	A5X5Y0	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-ITGA2B	P08514	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-ITGAD	Q13349	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-ITGAE	P38570	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-ITGAL	P20701	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-ITGAM	P11215	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-ITGAX	P20702	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KCND2	Q9NZV8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KCNE1	P15382	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNF1	Q9H3M0	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNG1	Q9UIX4	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNG2	Q9UJ96	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -341,22 +317,14 @@ KCNJ11	Q14654	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_re
 KCNJ16	Q9NPI9	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNJ3	P48549	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNJ8	Q15842	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KCNMB3	Q9NPA1	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KCNQ3	O43525	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNS3	Q9BQ31	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KCNV2	Q8TDN2	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KLRC1	P26715	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KLRC2	P26717	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 KLRD1	Q13241	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-KLRK1	P26718	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 LHFPL5	Q8TAF8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-LILRA4	P59901	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 LRRC52	Q8N7C0	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 MC2R	Q01718	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 MEP1A	Q16819	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-NALCN	Q8IZF0	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 NALF1	B1AL88	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-NCR2	O95944	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 OR14A2	Q96R54	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 OR2J2	O76002	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 OR6Y1	Q8NGX8	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -364,8 +332,6 @@ PCDHA8	Q9Y5H6	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_re
 PKD1L1	Q8TDX9	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 PKD1L3	Q7Z443	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 PTCRA	Q6ISU1	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-PTPRCAP	Q14761	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-RAMP1	O60894	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 RAMP2	O60895	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 RAMP3	O60896	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 RHCE	P18577	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -376,10 +342,7 @@ SGCA	Q16586	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reac
 SGCB	Q16585	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 SGCD	Q92629	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 SGCG	Q13326	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-SIGLEC16	A6NMB1	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-SIRPB1	O00241	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 SLC3A1	Q07837	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-SLC51A	Q86UW1	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 SLC51B	Q86UW2	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 SLC6A18	Q96N87	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 SLC6A19	Q695T7	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -390,12 +353,9 @@ TENM3	Q9P273	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_rea
 TMIE	Q8NEW7	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 TRA	P0DSE1	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 TRB	P0DSE2	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-TREM1	Q9NP99	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-TREM2	Q9NZC2	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 TYROBP	O43914	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 UPK1A	O00322	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 UPK2	O00526	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-UPK3A	O75631	excluded			co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CMTM2	Q8TAZ6	excluded			ectodomain	pass	pass	pass	pass	pass	pass	pass	pass	fail
 CMTM4	Q8IZR5	excluded			ectodomain	pass	pass	pass	pass	pass	pass	pass	pass	fail
 CMTM6	Q9NX76	excluded			ectodomain	pass	pass	pass	pass	pass	pass	pass	pass	fail
@@ -512,10 +472,18 @@ TAS2R33	P0DSN6	excluded			expression	pass	pass	pass	pass	pass	fail	not_reached	n
 TAS2R36	P0DTE0	excluded			expression	pass	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached
 TAS2R40	P59535	excluded			expression	pass	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached
 BSND	Q8WZ55	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+CD79A	P11912	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+CHRFAM7A	Q494W8	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+CHRNA5	P30532	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 DCHS2	Q6V1P9	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 FXYD1	O00168	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+KCNE1	P15382	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 KCNK15	Q9H427	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+KCNMB3	Q9NPA1	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+KCNQ3	O43525	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 NCSTN	Q92542	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+PTPRCAP	Q14761	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
+RAMP1	O60894	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 SGCE	O43556	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 SGCZ	Q96LD1	excluded			localization	pass	pass	pass	pass	pass	pass	fail	not_reached	not_reached
 A2ML1	A8K2U0	excluded			surface evidence	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -3202,6 +3170,7 @@ CALHM1	Q8IU99	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CALHM2	Q9HA72	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CALHM4	Q5JW98	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CASR	P41180	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CATSPERG	Q6ZRH7	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CCKAR	P32238	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CCKBR	P32239	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CCR1	P32246	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3248,6 +3217,7 @@ CD300A	Q9UGN4	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD300C	Q08708	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD300E	Q496F6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD300H	A0A0K2S4Q6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CD300LB	A8K4G0	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD300LD	Q6UXZ3	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD300LF	Q8TDQ1	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD300LG	Q6UXG3	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3277,6 +3247,7 @@ CD7	P09564	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD70	P32970	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD72	P21854	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD74	P04233	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CD79B	P40259	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD80	P33681	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD81	P60033	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CD82	P27701	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3338,11 +3309,14 @@ CHRM2	P08172	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRM3	P20309	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRM4	P08173	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRM5	P08912	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CHRNA2	Q15822	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CHRNA3	P32297	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRNA4	P43681	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRNA6	Q15825	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRNA7	P36544	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRNA9	Q9UGM1	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHRNB3	Q05901	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CHRNB4	P30926	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CHST15	Q7LFX5	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CLCA2	Q9UQC9	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CLCA4	Q14CN2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3416,6 +3390,7 @@ CNTN3	Q9P232	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CNTN4	Q8IWV2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CNTN5	O94779	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CNTN6	Q9UQ52	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CNTNAP1	P78357	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CNTNAP2	Q9UHC6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CNTNAP3	Q9BZ76	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CNTNAP3B	Q96NU0	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3624,6 +3599,7 @@ FZD6	O60353	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 FZD7	O75084	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 FZD8	Q9H461	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 FZD9	O00144	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GABBR1	Q9UBS5	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GABBR2	O75899	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GABRA1	P14867	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GABRA2	P47869	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3768,6 +3744,13 @@ GRIK1	P39086	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GRIK2	Q13002	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GRIK3	Q13003	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GRIK4	Q16099	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN1	Q05586	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN2A	Q12879	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN2B	Q13224	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN2C	Q14957	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN2D	O15399	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN3A	Q8TCU5	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+GRIN3B	O60391	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GRM1	Q13255	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GRM2	Q14416	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 GRM3	Q14832	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3906,6 +3889,7 @@ ITGA1	P56199	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA10	O75578	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA11	Q9UKX5	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA2	P17301	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+ITGA2B	P08514	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA3	P26006	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA4	P13612	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA5	P08648	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3913,7 +3897,12 @@ ITGA6	P23229	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA7	Q13683	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA8	P53708	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGA9	Q13797	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+ITGAD	Q13349	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+ITGAE	P38570	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+ITGAL	P20701	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+ITGAM	P11215	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGAV	P06756	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+ITGAX	P20702	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGB1	P05556	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGB2	P05107	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ITGB3	P05106	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -3944,6 +3933,7 @@ KCNC2	Q96PR1	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KCNC3	Q14003	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KCNC4	Q03721	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KCND1	Q9NSA2	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+KCND2	Q9NZV8	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KCND3	Q9UK17	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KCNE2	Q9Y6J6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KCNE3	Q9Y6H6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -4013,9 +4003,12 @@ KITLG	P21583	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KL	Q9UEF7	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KLB	Q86Z14	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KLRB1	Q12918	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+KLRC1	P26715	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+KLRC2	P26717	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KLRF1	Q9NZS2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KLRF2	D3W0D1	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KLRG1	Q96E93	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+KLRK1	P26718	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KREMEN1	Q96MU8	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 KREMEN2	Q8NCW0	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 L1CAM	P32004	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -4035,6 +4028,7 @@ LHFPL6	Q9Y693	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 LIFR	P42702	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 LILRA1	O75019	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 LILRA2	Q8N149	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+LILRA4	P59901	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 LILRA5	A6NI73	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 LILRA6	Q6PI73	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 LILRB1	Q8NHL6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -4212,6 +4206,7 @@ NAALADL2	Q58DX5	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 NCAM1	P13591	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 NCAM2	O15394	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 NCR1	O76036	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+NCR2	O95944	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 NCR3	O14931	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 NCR3LG1	Q68D85	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 NECTIN1	Q15223	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -4613,12 +4608,14 @@ SIGLEC11	Q96RL6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC12	Q96PQ1	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC14	Q08ET2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC15	Q6ZMC9	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+SIGLEC16	A6NMB1	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC5	O15389	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC6	O43699	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC7	Q9Y286	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC8	Q9NYZ4	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIGLEC9	Q9Y336	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIRPA	P78324	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+SIRPB1	O00241	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIRPB2	Q5JXA9	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SIRPG	Q9P1W8	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLAMF1	Q13291	in_library	core	T3		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -4772,6 +4769,7 @@ SLC4A4	Q9Y6R1	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLC4A7	Q9Y6M7	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLC4A8	Q2Y0W8	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLC4A9	Q96Q91	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+SLC51A	Q86UW1	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLC52A1	Q9NWF4	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLC52A2	Q9HAB3	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 SLC52A3	Q9NQ40	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -5024,6 +5022,8 @@ TPSG1	Q9NRR2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 TRABD2A	Q86V40	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 TRABD2B	A6NFA1	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 TREH	O43280	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+TREM1	Q9NP99	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+TREM2	Q9NZC2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 TREML2	Q5T2D2	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 TRHDE	Q9UKU6	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 TRHR	P34981	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -5078,6 +5078,7 @@ UNC5C	O95185	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 UNC5D	Q6UXZ4	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 UNC93A	Q86WB7	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 UPK1B	O75841	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
+UPK3A	O75631	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 UTS2R	Q9UKP6	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 VANGL1	Q8TAA9	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
 VANGL2	Q9ULK5	in_library	core	T2		pass	pass	pass	pass	pass	pass	pass	pass	pass
@@ -5117,7 +5118,6 @@ ZP3	P21754	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ZP4	Q12836	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 CALHM3	Q86XJ0	in_library	little-studied UniProt tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CATSPERE	Q5SY80	in_library	little-studied UniProt tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
-CATSPERG	Q6ZRH7	in_library	little-studied UniProt tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 OR4S2	Q8NH73	in_library	GPCR screen tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 GALR3	O60755	in_library	GPCR screen tier		expression	pass	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached
 GPR33	Q49SQ1	in_library	GPCR screen tier		expression	pass	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached

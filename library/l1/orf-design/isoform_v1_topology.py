@@ -65,7 +65,13 @@ def load_base(key: str | None, sha: str | None) -> tuple[pd.DataFrame, str, str]
     return pd.read_parquet(path), key, sha
 
 
-def cohort_sequences(cohort: str, base_key: str | None, base_sha: str | None) -> dict:
+def cohort_sequences(
+    cohort: str,
+    base_key: str | None,
+    base_sha: str | None,
+    *,
+    cds_key: str | None = None,
+) -> dict:
     """{name: sequence} for the forms and references of ``cohort`` with no v1 row."""
     import gate_isoform_cohort as g
 
@@ -75,6 +81,7 @@ def cohort_sequences(cohort: str, base_key: str | None, base_sha: str | None) ->
         cohort_path=None if cohort == "pinned" else Path(cohort),
         snapshot_key=base_key,
         snapshot_sha256=base_sha,
+        cds_key=cds_key,
     )
     proteins = g.form_proteins(inp)
     gene_of = {g.form_id(r): r["gene"] for r in inp["cohort"]}

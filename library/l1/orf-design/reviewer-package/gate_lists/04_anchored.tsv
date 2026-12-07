@@ -393,7 +393,7 @@ CATSPER4	Q7RTX7	pass	6	multi_pass
 CATSPERB	Q9H7T0	pass	1	single_pass_T1		
 CATSPERD	Q86XM0	pass	1	single_pass_T1		
 CATSPERE	Q5SY80	pass	1	single_pass_T1	LL	
-CATSPERG	Q6ZRH7	pass	1	single_pass_T1	LL	
+CATSPERG	Q6ZRH7	pass	1	single_pass_T1	T1	
 CATSPERH	E9PQX1	pass	3	multi_pass		yes
 CATSPERQ	Q2WGJ8	pass	2	multi_pass		yes
 CCKAR	P32238	pass	7	GPCR	T2	
@@ -444,7 +444,7 @@ CD300A	Q9UGN4	pass	1	single_pass_T1	T1
 CD300C	Q08708	pass	1	single_pass_T1	T1	
 CD300E	Q496F6	pass	1	single_pass_T1	T1	
 CD300H	A0A0K2S4Q6	pass	1	single_pass_T1	T1	
-CD300LB	A8K4G0	pass	1	single_pass_T1		
+CD300LB	A8K4G0	pass	1	single_pass_T1	T1	
 CD300LD	Q6UXZ3	pass	1	single_pass_T1	T1	
 CD300LF	Q8TDQ1	pass	1	single_pass_T1	T1	
 CD300LG	Q6UXG3	pass	1	single_pass_T1	T1	
@@ -478,7 +478,7 @@ CD70	P32970	pass	1	single_pass_T2	T3
 CD72	P21854	pass	1	single_pass_T2	T1	
 CD74	P04233	pass	1	single_pass_T2	T1	
 CD79A	P11912	pass	1	single_pass_T1		
-CD79B	P40259	pass	1	single_pass_T1		
+CD79B	P40259	pass	1	single_pass_T1	T1	
 CD80	P33681	pass	1	single_pass_T1	T1	
 CD81	P60033	pass	4	tetraspanin	T2	
 CD82	P27701	pass	4	tetraspanin	T2	
@@ -548,8 +548,8 @@ CHRM4	P08173	pass	7	GPCR	T2
 CHRM5	P08912	pass	7	GPCR	T2	
 CHRNA1	P02708	pass	4	multi_pass		
 CHRNA10	Q9GZZ6	pass	4	multi_pass		
-CHRNA2	Q15822	pass	4	multi_pass		
-CHRNA3	P32297	pass	4	multi_pass		
+CHRNA2	Q15822	pass	4	multi_pass	T2	
+CHRNA3	P32297	pass	4	multi_pass	T2	
 CHRNA4	P43681	pass	4	multi_pass	T2	
 CHRNA5	P30532	pass	4	multi_pass		
 CHRNA6	Q15825	pass	4	multi_pass	T2	
@@ -558,7 +558,7 @@ CHRNA9	Q9UGM1	pass	4	multi_pass	T2
 CHRNB1	P11230	pass	4	multi_pass		
 CHRNB2	P17787	pass	4	multi_pass		
 CHRNB3	Q05901	pass	4	multi_pass	T2	
-CHRNB4	P30926	pass	4	multi_pass		
+CHRNB4	P30926	pass	4	multi_pass	T2	
 CHRND	Q07001	pass	4	multi_pass		
 CHRNE	Q04844	pass	4	multi_pass		
 CHRNG	P07510	pass	4	multi_pass		
@@ -646,7 +646,7 @@ CNTN3	Q9P232	pass	0	GPI_anchored	T1
 CNTN4	Q8IWV2	pass	0	GPI_anchored	T1	
 CNTN5	O94779	pass	0	GPI_anchored	T1	
 CNTN6	Q9UQ52	pass	0	GPI_anchored	T1	
-CNTNAP1	P78357	pass	1	single_pass_T1		
+CNTNAP1	P78357	pass	1	single_pass_T1	T1	
 CNTNAP2	Q9UHC6	pass	1	single_pass_T1	T1	
 CNTNAP3	Q9BZ76	pass	1	single_pass_T1	T1	
 CNTNAP3B	Q96NU0	pass	1	single_pass_T1	T1	
@@ -877,7 +877,7 @@ FZD6	O60353	pass	7	GPCR	T2
 FZD7	O75084	pass	7	GPCR	T3	
 FZD8	Q9H461	pass	7	GPCR	T2	
 FZD9	O00144	pass	7	GPCR	T2	
-GABBR1	Q9UBS5	pass	7	GPCR		
+GABBR1	Q9UBS5	pass	7	GPCR	T2	
 GABBR2	O75899	pass	7	GPCR	T2	
 GABRA1	P14867	pass	4	multi_pass	T2	
 GABRA2	P47869	pass	4	multi_pass	T2	
@@ -1041,13 +1041,13 @@ GRIK2	Q13002	pass	3	multi_pass	T2
 GRIK3	Q13003	pass	3	multi_pass	T2	
 GRIK4	Q16099	pass	3	multi_pass	T2	
 GRIK5	Q16478	pass	3	multi_pass		
-GRIN1	Q05586	pass	3	multi_pass		
-GRIN2A	Q12879	pass	3	multi_pass		
-GRIN2B	Q13224	pass	3	multi_pass		
-GRIN2C	Q14957	pass	3	multi_pass		
-GRIN2D	O15399	pass	3	multi_pass		
-GRIN3A	Q8TCU5	pass	3	multi_pass		
-GRIN3B	O60391	pass	3	multi_pass		
+GRIN1	Q05586	pass	3	multi_pass	T2	
+GRIN2A	Q12879	pass	3	multi_pass	T2	
+GRIN2B	Q13224	pass	3	multi_pass	T2	
+GRIN2C	Q14957	pass	3	multi_pass	T2	
+GRIN2D	O15399	pass	3	multi_pass	T2	
+GRIN3A	Q8TCU5	pass	3	multi_pass	T2	
+GRIN3B	O60391	pass	3	multi_pass	T2	
 GRM1	Q13255	pass	7	GPCR	T2	
 GRM2	Q14416	pass	7	GPCR	T2	
 GRM3	Q14832	pass	7	GPCR	T2	
@@ -1205,7 +1205,7 @@ ITGA1	P56199	pass	1	single_pass_T1	T1
 ITGA10	O75578	pass	1	single_pass_T1	T1	
 ITGA11	Q9UKX5	pass	1	single_pass_T1	T3	
 ITGA2	P17301	pass	1	single_pass_T1	T1	
-ITGA2B	P08514	pass	1	single_pass_T1		
+ITGA2B	P08514	pass	1	single_pass_T1	T1	
 ITGA3	P26006	pass	1	single_pass_T1	T1	
 ITGA4	P13612	pass	1	single_pass_T1	T1	
 ITGA5	P08648	pass	1	single_pass_T1	T1	
@@ -1213,12 +1213,12 @@ ITGA6	P23229	pass	1	single_pass_T1	T1
 ITGA7	Q13683	pass	1	single_pass_T1	T1	
 ITGA8	P53708	pass	1	single_pass_T1	T1	
 ITGA9	Q13797	pass	1	single_pass_T1	T1	
-ITGAD	Q13349	pass	1	single_pass_T1		
-ITGAE	P38570	pass	1	single_pass_T1		
-ITGAL	P20701	pass	1	single_pass_T1		
-ITGAM	P11215	pass	1	single_pass_T1		
+ITGAD	Q13349	pass	1	single_pass_T1	T1	
+ITGAE	P38570	pass	1	single_pass_T1	T1	
+ITGAL	P20701	pass	1	single_pass_T1	T1	
+ITGAM	P11215	pass	1	single_pass_T1	T1	
 ITGAV	P06756	pass	1	single_pass_T1	T1	
-ITGAX	P20702	pass	1	single_pass_T1		
+ITGAX	P20702	pass	1	single_pass_T1	T1	
 ITGB1	P05556	pass	1	single_pass_T1	T1	
 ITGB2	P05107	pass	1	single_pass_T1	T1	
 ITGB3	P05106	pass	1	single_pass_T1	T1	
@@ -1250,7 +1250,7 @@ KCNC2	Q96PR1	pass	6	multi_pass	T2
 KCNC3	Q14003	pass	6	multi_pass	T2	
 KCNC4	Q03721	pass	6	multi_pass	T2	
 KCND1	Q9NSA2	pass	6	multi_pass	T2	
-KCND2	Q9NZV8	pass	6	multi_pass		
+KCND2	Q9NZV8	pass	6	multi_pass	T3	
 KCND3	Q9UK17	pass	6	multi_pass	T2	
 KCNE1	P15382	pass	1	single_pass_T1		
 KCNE2	Q9Y6J6	pass	1	single_pass_T1	T1	
@@ -1337,13 +1337,13 @@ KITLG	P21583	pass	1	single_pass_T1	T1
 KL	Q9UEF7	pass	1	single_pass_T1	T1	
 KLB	Q86Z14	pass	1	single_pass_T1	T1	
 KLRB1	Q12918	pass	1	single_pass_T2	T1	
-KLRC1	P26715	pass	1	single_pass_T2		
-KLRC2	P26717	pass	1	single_pass_T2		
+KLRC1	P26715	pass	1	single_pass_T2	T1	
+KLRC2	P26717	pass	1	single_pass_T2	T3	
 KLRD1	Q13241	pass	1	single_pass_T2		
 KLRF1	Q9NZS2	pass	1	single_pass_T2	T1	
 KLRF2	D3W0D1	pass	1	single_pass_T2	T1	
 KLRG1	Q96E93	pass	1	single_pass_T2	T1	
-KLRK1	P26718	pass	1	single_pass_T2		
+KLRK1	P26718	pass	1	single_pass_T2	T1	
 KREMEN1	Q96MU8	pass	1	single_pass_T1	T1	
 KREMEN2	Q8NCW0	pass	1	single_pass_T1	T1	
 L1CAM	P32004	pass	1	single_pass_T1	T1	
@@ -1367,7 +1367,7 @@ LHFPL6	Q9Y693	pass	4	tetraspanin	T2
 LIFR	P42702	pass	1	single_pass_T1	T1	
 LILRA1	O75019	pass	1	single_pass_T1	T1	
 LILRA2	Q8N149	pass	1	single_pass_T1	T1	
-LILRA4	P59901	pass	1	single_pass_T1		
+LILRA4	P59901	pass	1	single_pass_T1	T1	
 LILRA5	A6NI73	pass	1	single_pass_T1	T1	
 LILRA6	Q6PI73	pass	1	single_pass_T1	T1	
 LILRB1	Q8NHL6	pass	1	single_pass_T1	T1	
@@ -1569,7 +1569,7 @@ NALF1	B1AL88	pass	1	single_pass_T1
 NCAM1	P13591	pass	1	single_pass_T1	T1	
 NCAM2	O15394	pass	1	single_pass_T1	T1	
 NCR1	O76036	pass	1	single_pass_T1	T1	
-NCR2	O95944	pass	1	single_pass_T1		
+NCR2	O95944	pass	1	single_pass_T1	T3	
 NCR3	O14931	pass	1	single_pass_T1	T1	
 NCR3LG1	Q68D85	pass	1	single_pass_T1	T3	
 NCSTN	Q92542	pass	1	single_pass_T1		
@@ -2119,14 +2119,14 @@ SIGLEC11	Q96RL6	pass	1	single_pass_T1	T1
 SIGLEC12	Q96PQ1	pass	1	single_pass_T1	T3	
 SIGLEC14	Q08ET2	pass	1	single_pass_T1	T1	
 SIGLEC15	Q6ZMC9	pass	1	single_pass_T1	T1	
-SIGLEC16	A6NMB1	pass	1	single_pass_T1		
+SIGLEC16	A6NMB1	pass	1	single_pass_T1	T1	
 SIGLEC5	O15389	pass	1	single_pass_T1	T1	
 SIGLEC6	O43699	pass	1	single_pass_T1	T1	
 SIGLEC7	Q9Y286	pass	1	single_pass_T1	T1	
 SIGLEC8	Q9NYZ4	pass	1	single_pass_T1	T1	
 SIGLEC9	Q9Y336	pass	1	single_pass_T1	T1	
 SIRPA	P78324	pass	1	single_pass_T1	T1	
-SIRPB1	O00241	pass	1	single_pass_T1		
+SIRPB1	O00241	pass	1	single_pass_T1	T1	
 SIRPB2	Q5JXA9	pass	1	single_pass_T1	T1	
 SIRPG	Q9P1W8	pass	1	single_pass_T1	T1	
 SIT1	Q9Y3P8	pass	1	single_pass_T1		
@@ -2283,7 +2283,7 @@ SLC4A4	Q9Y6R1	pass	14	multi_pass	T2
 SLC4A7	Q9Y6M7	pass	14	multi_pass	T2	
 SLC4A8	Q2Y0W8	pass	14	multi_pass	T2	
 SLC4A9	Q96Q91	pass	12	multi_pass	T2	
-SLC51A	Q86UW1	pass	7	GPCR		
+SLC51A	Q86UW1	pass	7	GPCR	T2	
 SLC51B	Q86UW2	pass	1	single_pass_T1		
 SLC52A1	Q9NWF4	pass	11	multi_pass	T2	
 SLC52A2	Q9HAB3	pass	11	multi_pass	T2	
@@ -2569,8 +2569,8 @@ TRABD2B	A6NFA1	pass	0	GPI_anchored	T1
 TRAT1	Q6PIZ9	pass	1	single_pass_T1		
 TRB	P0DSE2	pass	1	single_pass_T1		
 TREH	O43280	pass	0	GPI_anchored	T1	
-TREM1	Q9NP99	pass	1	single_pass_T1		
-TREM2	Q9NZC2	pass	1	single_pass_T1		
+TREM1	Q9NP99	pass	1	single_pass_T1	T1	
+TREM2	Q9NZC2	pass	1	single_pass_T1	T1	
 TREML2	Q5T2D2	pass	1	single_pass_T1	T1	
 TRHDE	Q9UKU6	pass	1	single_pass_T2	T1	
 TRHR	P34981	pass	7	GPCR	T2	
@@ -2632,7 +2632,7 @@ UNC93A	Q86WB7	pass	12	multi_pass	T2
 UPK1A	O00322	pass	4	tetraspanin		
 UPK1B	O75841	pass	4	tetraspanin	T2	
 UPK2	O00526	pass	1	single_pass_T1		
-UPK3A	O75631	pass	1	single_pass_T1		
+UPK3A	O75631	pass	1	single_pass_T1	T1	
 USH2A	O75445	pass	1	single_pass_T1		
 UTS2R	Q9UKP6	pass	7	GPCR	T2	
 VANGL1	Q8TAA9	pass	4	multi_pass	T2	

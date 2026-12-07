@@ -17,7 +17,7 @@ to rerun every design decision offline. Explore all 2,743 members interactively 
 
 | Read | What it gives you |
 |---|---|
-| [Design brief](library/l1/orf-design/reviewer-package/BRIEF.md) | the design as one argument: which genes, which protein form of each, where the tag goes and why, the construct and vector, barcodes and readout, and the 6 open decisions we would like reviewers to weigh in on |
+| [Design brief](library/l1/orf-design/reviewer-package/BRIEF.md) | the design as one argument: which genes, which protein form of each, where the tag goes and why, the construct and vector, barcodes and readout, and the 4 open decisions we would like reviewers to weigh in on |
 | [Flat construct catalog](library/l1/orf-design/reviewer-package/l1_order_catalog.tsv.gz) ([data dictionary](library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md)) | single plate-ordered TSV of all **3,388** planned constructs across **2,743** built CDSs and **36** plates, with gene/species/topology/tag-site metadata, ColabFold refold metrics, `decided_by`/`reason`, protein sequences, and synthesis-recoded DNA inserts |
 | [Provenance & versions](library/l1/orf-design/reviewer-package/PROVENANCE_VERSIONS.md) | exact pinned container digests, Python lockfile, ColabFold/DeepTMHMM/SignalP 6/NetGPI/ProDomino versions and weight checksums, and upstream database releases |
 | [Data & code licensing](LICENSING.md) | per-source upstream licences, attribution, and why each dataset lives on public R2, in this repo, at its upstream host, or in the private release |

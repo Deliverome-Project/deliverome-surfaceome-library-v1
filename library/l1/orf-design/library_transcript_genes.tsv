@@ -294,7 +294,7 @@ CD302	ENSG00000241399	12	12	0	12	intact protein_coding copy	l1-p0291
 CD320	ENSG00000167775	15	15	0	15	intact protein_coding copy	l1-p0292	
 CD33	ENSG00000105383	9	9	0	9	intact protein_coding copy	l1-p0293	
 CD34	ENSG00000174059	5	5	0	5	intact protein_coding copy	l1-p0294	
-CD36	ENSG00000135218	114	114	0	109	intact protein_coding copy	l1-p0295;l1-p3232	
+CD36	ENSG00000135218	114	114	0	109	intact protein_coding copy	l1-p0295	
 CD37	ENSG00000104894	13	13	0	11	intact protein_coding copy	l1-p0296	
 CD38	ENSG00000004468	4	4	0	3	intact protein_coding copy	l1-p0297	
 CD4	ENSG00000010610	7	7	0	6	intact protein_coding copy	l1-p0298	
@@ -477,7 +477,7 @@ CPM	ENSG00000135678	23	23	0	20	intact protein_coding copy	l1-p0469
 CR2	ENSG00000117322	10	10	0	9	intact protein_coding copy	l1-p0470	
 CRB1	ENSG00000134376	10	10	0	10	intact protein_coding copy	l1-p0471	
 CRB2	ENSG00000148204	5	5	0	5	intact protein_coding copy	l1-p0472	
-CRB3	ENSG00000130545	4	4	0	4	intact protein_coding copy	l1-p0473	
+CRB3	ENSG00000130545	4	4	0	4	intact protein_coding copy	l1-p0473;l1-p3361	
 CRHR1	ENSG00000120088	28	10	0	10	intact protein_coding copy	l1-p0474	
 CRHR2	ENSG00000106113	8	8	0	8	intact protein_coding copy	l1-p0475	
 CRIM1	ENSG00000150938	18	15	0	14	intact protein_coding copy	l1-p0476	
@@ -666,7 +666,6 @@ FOLR2	ENSG00000165457	16	16	0	11	intact protein_coding copy	l1-p0655
 FPR1	ENSG00000171051	11	11	0	11	intact protein_coding copy	l1-p0656	
 FPR2	ENSG00000171049	6	6	0	3	intact protein_coding copy	l1-p0657	
 FPR3	ENSG00000187474	5	5	0	5	intact protein_coding copy	l1-p0658	
-FRMD3	ENSG00000172159	10	10	0	10	intact protein_coding copy	l1-p0659	
 FSHR	ENSG00000170820	4	4	0	3	intact protein_coding copy	l1-p0660	
 FXYD5	ENSG00000089327	39	39	0	39	intact protein_coding copy	l1-p0661	
 FZD1	ENSG00000157240	1	1	0	1	intact protein_coding copy	l1-p0662	
@@ -701,7 +700,7 @@ GDPD5	ENSG00000158555	26	26	0	24	intact protein_coding copy	l1-p0689
 GFRA1	ENSG00000151892	19	19	0	15	intact protein_coding copy	l1-p0690	
 GFRA2	ENSG00000168546	10	10	0	9	intact protein_coding copy	l1-p0691	
 GFRA3	ENSG00000146013	5	5	0	5	intact protein_coding copy	l1-p0692	
-GFRA4	ENSG00000125861	4	4	0	4	intact protein_coding copy	l1-p0693	
+GFRA4	ENSG00000125861	4	4	0	4	intact protein_coding copy	l1-p0693;l1-p3360	
 GFRAL	ENSG00000187871	1	1	0	1	intact protein_coding copy	l1-p0694	
 GGT1	ENSG00000100031	148	148	0	139	intact protein_coding copy	l1-p0695	
 GGT5	ENSG00000099998	51	51	0	51	intact protein_coding copy	l1-p0696	
@@ -1134,7 +1133,6 @@ LINGO3	ENSG00000220008	3	3	0	3	intact protein_coding copy	l1-p1102
 LINGO4	ENSG00000213171	1	1	0	1	intact protein_coding copy	l1-p1103	
 LMBR1L	ENSG00000139636	27	27	0	22	intact protein_coding copy	l1-p1104	
 LMBRD2	ENSG00000164187	5	5	0	5	intact protein_coding copy	l1-p1105	
-LMLN	ENSG00000185621	10	10	0	9	intact protein_coding copy	l1-p1106	
 LNPEP	ENSG00000113441	4	4	0	4	intact protein_coding copy	l1-p3199	
 LPAR1	ENSG00000198121	44	44	0	44	intact protein_coding copy	l1-p1107	
 LPAR2	ENSG00000064547	51	51	0	47	intact protein_coding copy	l1-p1108	
@@ -1363,7 +1361,7 @@ NRROS	ENSG00000174004	2	2	0	2	intact protein_coding copy	l1-p1328
 NRXN1	ENSG00000179915	29	29	0	26	intact protein_coding copy	l1-p1329	
 NRXN2	ENSG00000110076	15	15	0	11	intact protein_coding copy	l1-p1330;l1-p2474	
 NRXN3	ENSG00000021645	14	14	0	13	intact protein_coding copy	l1-p1331	
-NT5E	ENSG00000135318	10	10	0	10	intact protein_coding copy	l1-p1332;l1-p3260	
+NT5E	ENSG00000135318	10	10	0	10	intact protein_coding copy	l1-p1332	
 NTM	ENSG00000182667	11	11	0	9	intact protein_coding copy	l1-p1333;l1-p2475;l1-p3261	
 NTNG1	ENSG00000162631	8	8	0	8	intact protein_coding copy	l1-p1334	
 NTNG2	ENSG00000196358	15	15	0	15	intact protein_coding copy	l1-p1335	
@@ -1621,7 +1619,7 @@ PCDH19	ENSG00000165194	6	6	0	5	intact protein_coding copy	l1-p1579
 PCDH7	ENSG00000169851	9	9	0	9	intact protein_coding copy	l1-p1580	
 PCDH8	ENSG00000136099	2	2	0	2	intact protein_coding copy	l1-p1581;l1-p2480	
 PCDH9	ENSG00000184226	5	5	0	5	intact protein_coding copy	l1-p1582	
-PCDHA1	ENSG00000204970	6	3	0	3	intact protein_coding copy	l1-p1583;l1-p3330	
+PCDHA1	ENSG00000204970	6	3	0	3	intact protein_coding copy	l1-p1583	
 PCDHA10	ENSG00000250120	8	4	0	4	intact protein_coding copy	l1-p1584;l1-p3331	
 PCDHA11	ENSG00000249158	6	3	0	3	intact protein_coding copy	l1-p1585	
 PCDHA12	ENSG00000251664	6	3	0	3	intact protein_coding copy	l1-p1586	
@@ -1836,7 +1834,7 @@ SEMA6C	ENSG00000143434	32	32	0	32	intact protein_coding copy	l1-p1793
 SEMA6D	ENSG00000137872	35	35	0	33	intact protein_coding copy	l1-p1794;l1-p3333	
 SEMA7A	ENSG00000138623	6	3	0	3	intact protein_coding copy	l1-p1795;l1-p3267	
 SERINC1	ENSG00000111897	10	10	0	10	intact protein_coding copy	l1-p1796;l1-p3268;l1-p3269	
-SERINC2	ENSG00000168528	16	16	0	16	intact protein_coding copy	l1-p1797	
+SERINC2	ENSG00000168528	16	16	0	16	intact protein_coding copy	l1-p1797;l1-p3359	
 SERINC3	ENSG00000132824	16	16	0	16	intact protein_coding copy	l1-p1798;l1-p3270	
 SERINC5	ENSG00000164300	6	6	0	6	intact protein_coding copy	l1-p1799	
 SERTM2	ENSG00000260802	1	1	0	1	intact protein_coding copy	l1-p1800	

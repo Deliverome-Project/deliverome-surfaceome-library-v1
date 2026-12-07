@@ -38,6 +38,7 @@ INPUTS = HERE / "library_pipeline_inputs.json"
 ADDITIONS = HERE / "gene_list_additions.tsv"
 EXCLUSIONS = HERE / "gene_list_exclusions.tsv"
 CORECEPTOR_ADDITIONS = HERE / "coreceptor_rule_additions_proposed.tsv"
+CORECEPTOR_HOST_LINE_GENES = HERE / "coreceptor_host_line_genes.tsv"
 GAP_ADDITIONS = HERE / "gap_gene_additions_proposed.tsv"
 S1E3 = REPO / "library/l1/surface-filters"
 PREFIX = "sprint4/s4e9-orf-design-fg-panel/"
@@ -124,7 +125,7 @@ GENE_LIST_INPUTS = {
 }
 
 
-def run_gene_filter(work: Path) -> set[str]:
+def run_gene_filter(work: Path, *, use_screening_line_coreceptor: bool = True) -> set[str]:
     """The S1E3 cohort filter over accessible-surfaceome release 1.3.0, offline.
 
     Per-gene records come from the release's deep-dive tarball (each file checked against
@@ -132,7 +133,10 @@ def run_gene_filter(work: Path) -> set[str]:
     the API's; the low-literature UniProt gate reads the release's ``low_lit_uniprot``
     badge, which equals (UniProt bit and n_papers_found < 100), the pair the gate tests.
     MyGene symbol resolution replays from its pinned responses, and the run fails if the
-    resolver had to ask the network.
+    resolver had to ask the network. When ``use_screening_line_coreceptor`` is True (the
+    default), Gate 5 evaluates the adopted 42-line ARCHS4 v2.5 co-receptor rule
+    (``coreceptor_host_line_genes.tsv``, excluding MHC-II single chains) directly inside
+    ``final_library.py``.
     """
     import csv
     import tarfile
@@ -146,6 +150,8 @@ def run_gene_filter(work: Path) -> set[str]:
         if rel:
             (s1 / rel).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(got[name], s1 / rel)
+    if use_screening_line_coreceptor:
+        shutil.copy(CORECEPTOR_HOST_LINE_GENES, s1 / CORECEPTOR_HOST_LINE_GENES.name)
     rel_dir = work / "release"
     with tarfile.open(got["deep_dives_1.3.0.tar.gz"]) as tar:
         tar.extractall(
@@ -193,13 +199,13 @@ def verify_gene_list(work: Path) -> str:
     passed = run_gene_filter(work)
     with EXCLUSIONS.open() as fh:
         excluded = {r["gene"]: r["reason"] for r in csv.DictReader(fh, delimiter="\t")}
-    # The co-receptor gate restated on 2026-11-21 (Becca: every required partner >= 10 TPM in
-    # >= 2 of the 42 S2E18 shortlist lines, replacing S1E3's median >= 5 TPM). It admits genes
-    # that pass every other S1E3 gate; coreceptor_host_line.py derives them from the same
-    # filter rerun and writes them to coreceptor_rule_additions_proposed.tsv. It drops none.
+    # The co-receptor gate restated on 2026-11-21/22 (Becca: every required partner >= 10 CPM in
+    # >= 2 of the 42 S2E18 shortlist lines in ARCHS4 v2.5, excluding MHC-II single chains) is
+    # evaluated directly in Gate 5 of final_library.py via coreceptor_host_line_genes.tsv.
+    # coreceptor_rule_additions_proposed.tsv records all 40 genes admitted by the ARCHS4 rule
+    # relative to the earlier median-TPM rule (32 active in library + 8 withdrawn MHC-II chains).
     with CORECEPTOR_ADDITIONS.open() as fh:
         restated = {r["gene"] for r in csv.DictReader(fh, delimiter="\t")}
-    assert not restated & passed, f"restated additions already pass S1E3: {restated & passed}"
     # Genes Becca added from the surface-proteomics challenge set (2026-11-20 and 2026-11-22),
     # taking survey detection as surface evidence in place of the catalog's; they pass the
     # construct gates but not S1E3's surface-evidence gate, so they are listed, not derived.
@@ -216,15 +222,25 @@ def verify_gene_list(work: Path) -> str:
         if not (r.get("withdrawn") or "").strip() and "2026-11-23-abundance-v8" in r["source"]
     }
     withdrawn = set(additions(withdrawn=True))
+    active_restated_set = restated - withdrawn
+    withdrawn_restated_set = restated & withdrawn
+    assert active_restated_set <= passed, (
+        f"active screening-line co-receptor rescues missing from Gate 5 filter output: "
+        f"{sorted(active_restated_set - passed)}"
+    )
+    assert not (withdrawn_restated_set & passed), (
+        f"withdrawn MHC-II chains should be excluded at Gate 5: "
+        f"{sorted(withdrawn_restated_set & passed)}"
+    )
     library = set(json.loads(gene_list(work / "genes").read_text()))
-    unexplained = sorted(((passed | restated | gap | v8_gap) - set(excluded) - withdrawn) ^ library)
+    unexplained = sorted(((passed | gap | v8_gap) - set(excluded) - withdrawn) ^ library)
     assert not unexplained, f"filter output differs from the gene list for {unexplained}"
-    active_restated = len(restated - withdrawn)
     active_gap = len((gap | v8_gap) - withdrawn)
     return (
-        f"S1E3 filter over surfaceome release 1.3.0 passes {len(passed)} genes; plus "
-        f"{active_restated} active restated co-receptor additions ({len(restated & withdrawn)} "
-        f"withdrawn); plus {active_gap} active surface-proteomics additions "
+        f"S1E3 filter over surfaceome release 1.3.0 (with Gate 5 ARCHS4 42-line rule: "
+        f"{len(active_restated_set)} screening-line rescues passed directly, "
+        f"{len(withdrawn_restated_set)} MHC-II chains excluded) passes {len(passed)} genes; plus "
+        f"{active_gap} active surface-proteomics additions "
         f"({len(gap & withdrawn)} superseded, {len(v8_gap)} v8 additions); minus "
         f"{len(excluded)} recorded exclusion(s) ({', '.join(excluded)}) = "
         f"the {len(library)} library genes exactly"

@@ -59,7 +59,6 @@ from __future__ import annotations
 import csv
 import json
 import sys
-import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -121,7 +120,7 @@ def built_reference_rows(genes, v1: dict, cls: dict, gpi, classify) -> list[dict
         f = v1_features(v1[g]) if g in v1 else None
         own = classify(f["tm"], f["sp"], f["n_term"], g in gpi) if f else "no built reference"
         sub = ""
-        if f and own == "multipass":
+        if f and own.startswith("multipass"):
             sub = f"multipass, N-terminus {f['n_term']}"
         elif f and own == "type II" and f["c_tail"] != "" and f["c_tail"] <= TAIL_ANCHOR_MAX:
             sub = f"type II, C-tail <= {TAIL_ANCHOR_MAX} aa (tail-anchored-like)"
@@ -151,29 +150,16 @@ def main() -> int:
     import rebuild_isoform_cohort as rb
     import sample_isoform_panel as s
     from gpi import gpi_genes
-    from panel_inputs import stage
     from redraw_isoform_panel_2026_11_22 import split_classify
 
     from deliverome_analysis.cloning import library_design as ld
     from deliverome_analysis.surfaceome import topology
 
-    work = Path(tempfile.mkdtemp(prefix="isoform-classes-"))
-    snap = stage(work / "panel")
-    gpi = gpi_genes(snap / "gpi_set.tsv")
-    by_acc, by_ref_gene = s._topology_sources(
-        reference_three_line=snap / "library_reference_missing_topology.3line",
-        deeptmhmm_dir=snap,
-    )
-    base = s.classify
-    s.classify = split_classify(base)
-    try:
-        gene_class = s._gene_class(snap / "reference_selection.tsv", gpi, by_acc, by_ref_gene)
-    finally:
-        s.classify = base
+    gpi = gpi_genes(HERE / "gpi_set.tsv")
     genes = rb.library_genes()
-    cls = {g: gene_class.get(g, "unclassified") for g in genes}
 
-    # The built reference, classified on its own v1 string (sequence-matched).
+    # Classify every active built L1 reference directly from its sequence-matched DeepTMHMM v1
+    # string and gpi_set.tsv (zero unclassified, zero excluded genes).
     manifest = HERE / "candidate_manifest_tranches.tsv"
     refs = {
         m["gene_symbol"]: m["sequence"]
@@ -182,7 +168,16 @@ def main() -> int:
     }
     rep = topology.resolve(refs, tool=topology.TOOL_V1)
     v1 = {r["key"]: r["per_residue_topology"] for r in rep.to_dict("records") if r["found"]}
-    gene_rows = built_reference_rows(genes, v1, cls, gpi, s.classify)
+    classify = split_classify(s.classify)
+    cls = {
+        g: (
+            classify(f["tm"], f["sp"], f["n_term"], g in gpi)
+            if (f := (v1_features(v1[g]) if g in v1 else None)) is not None
+            else "unclassified"
+        )
+        for g in genes
+    }
+    gene_rows = built_reference_rows(genes, v1, cls, gpi, classify)
 
     cohort = read(rb.OUT_COHORT)
     gate_path = HERE / "isoform_gate_2026_11_23.tsv"

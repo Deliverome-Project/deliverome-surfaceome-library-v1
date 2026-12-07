@@ -352,10 +352,16 @@ def test_isoform_panel_matches_active_manifest_1_to_1() -> None:
 
 
 def test_isoform_architecture_classes_matches_panel_and_gate() -> None:
-    """isoform_architecture_classes.tsv must sum to 150 panel forms and 1,749 passing gate forms."""
+    """isoform_architecture_classes.tsv must sum to 2,393 library genes (0 unclassified), 150 panel forms, and 1,769 passing gate forms."""
     iso_rows = _read_tsv(S4E9 / "isoform_panel.tsv")
     iac_rows = _read_tsv(S4E9 / "isoform_architecture_classes.tsv")
     gate_rows = _read_tsv(S4E9 / "isoform_gate_2026_11_23.tsv")
+
+    lib_sum = sum(int(r["library_genes"]) for r in iac_rows)
+    unclassified = next(int(r["library_genes"]) for r in iac_rows if r["class"] == "unclassified")
+    assert lib_sum == 2393 and unclassified == 0, (
+        f"library_genes sum ({lib_sum}) != 2393 or unclassified ({unclassified}) != 0"
+    )
 
     panel_sum = sum(int(r["panel_forms"]) for r in iac_rows)
     assert panel_sum == len(iso_rows) == 150, (
@@ -377,7 +383,7 @@ def test_isoform_architecture_classes_matches_panel_and_gate() -> None:
 
     drawable_sum = sum(int(r["drawable_forms_gate_of_record"]) for r in iac_rows)
     gate_pass = sum(1 for r in gate_rows if r["verdict"] == "pass")
-    assert drawable_sum == gate_pass == 1749, (
+    assert drawable_sum == gate_pass == 1769, (
         f"drawable_forms_gate_of_record sum ({drawable_sum}) != gate pass rows ({gate_pass})"
     )
 

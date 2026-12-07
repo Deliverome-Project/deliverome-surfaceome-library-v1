@@ -52,7 +52,7 @@ def main(argv=None) -> int:
 
     tiers = {r["gene"]: F.tier(r) for r in F.recs if F.passes(r)}
     # Genes outside the core enter by a named tier despite failing a gate; without this they
-    # read as excluded although they are in the library (236 genes, e.g. OR8J2).
+    # read as excluded although they are in the library (215 genes, e.g. OR8J2).
     entry = {
         "LL": "little-studied UniProt tier",
         "SV": "GPCR screen tier",

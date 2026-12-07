@@ -85,6 +85,8 @@ def tested_values(F, r) -> dict[str, dict[str, str]]:
             "partner_median_celline_tpm": " | ".join(
                 f"{p}={fmt(m) if m is not None else 'unresolved'}" for p, m in meds.items()
             ),
+            "archs4_screening_lines_ge10_cpm": fmt(F.screening_line_count(g)),
+            "mhc_class_ii_excluded": "yes" if F.is_mhc_class_ii_excluded(g, f) else "",
             "allowlisted_alone": "yes" if g in F.CORECEPTOR_ALLOWLIST else "",
         },
         "expression": {
@@ -258,8 +260,10 @@ def main(argv=None) -> int:
         "first). Gates apply in order and stop at a gene's first failure, so a gene appears up to",
         "and including the gate that excluded it, and in no later one. The per-gene summary across",
         "all gates is [`gene_gate_outcomes.tsv`](../../gene_gate_outcomes.tsv); the script asserts",
-        "every pass/fail here agrees with it. Topology values are DeepTMHMM v1 (1.0.24) on the",
-        "UniProt canonical sequence, as recorded in the release.",
+        "every pass/fail here agrees with it. Gate 5 (`co-receptor`) applies the adopted 42-line",
+        "ARCHS4 v2.5 screening-line rule (every required partner >= 10 CPM in >= 2 of 42 screening",
+        "lines, excluding MHC class II single chains and Jurkat-only TCR-CD3). Topology values are",
+        "DeepTMHMM v1 (1.0.24) on the UniProt canonical sequence, as recorded in the release.",
         "",
         "| Gate | Genes tested (combined) | Genes remaining (`*_passed.tsv`) | Genes excluded (`*_excluded.tsv`) |",
         "|---|---:|---:|---:|",
@@ -278,7 +282,7 @@ def main(argv=None) -> int:
         f"The filter passes {total:,} genes (core {n_core:,} plus the three tiers); "
         f"{len(removed_from_filter)} removed afterwards ([`gene_list_exclusions.tsv`]"
         f"(../../gene_list_exclusions.tsv): {', '.join(removed_from_filter)}) leaves "
-        f"{lib:,}, the library's gene count. Cohort: {len(F.recs):,} genes.",
+        f"{lib:,} filter-derived library genes. Cohort: {len(F.recs):,} genes.",
         "",
     ]
     lib_rows, in_lib = library_gene_rows(committed, membership, removed)
@@ -286,8 +290,10 @@ def main(argv=None) -> int:
     lines.insert(
         len(lines) - 1,
         f"[`14_library_genes.tsv`](14_library_genes.tsv) lists all {len(lib_rows):,} library genes: "
-        f"the {len(in_lib):,} above and {len(lib_rows) - len(in_lib)} dated additions "
-        "([`gene_list_additions.tsv`](../../gene_list_additions.tsv)).\n",
+        f"the {len(in_lib):,} filter-derived genes above and {len(lib_rows) - len(in_lib)} "
+        "surface-proteomics dated additions "
+        "([`gene_list_additions.tsv`](../../gene_list_additions.tsv); the 32 screening-line "
+        "co-receptor rescues and release 1.3.0 `SLC67A1` are passed directly by the filter).\n",
     )
     (OUT / "README.md").write_text("\n".join(lines))
 

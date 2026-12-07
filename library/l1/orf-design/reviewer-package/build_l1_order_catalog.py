@@ -203,9 +203,16 @@ def build_tsv_text() -> str:
 
         placement, site = _placement_and_site(rung, rrow)
         cov = cov_by_insert.get(prow["insert_id"], {})
-        refold_verdict = (
-            rrow.get("refold_verdict") or rrow.get("order_verdict") or rf.get("verdict") or ""
-        )
+        cov_verdict = cov.get("legacy_verdict", "")
+        cov_reasons = cov.get("legacy_verdict_reasons", "")
+        if cov_verdict == "fail" and cov_reasons:
+            refold_verdict = f"fail: {cov_reasons}"
+        elif cov_verdict:
+            refold_verdict = cov_verdict
+        else:
+            refold_verdict = (
+                rrow.get("refold_verdict") or rrow.get("order_verdict") or rf.get("verdict") or ""
+            )
         writer.writerow(
             {
                 "insert_id": prow["insert_id"],

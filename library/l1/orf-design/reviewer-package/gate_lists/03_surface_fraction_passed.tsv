@@ -272,7 +272,7 @@ CATSPER4	Q7RTX7	pass	surface_dominant
 CATSPERB	Q9H7T0	pass	surface_dominant		
 CATSPERD	Q86XM0	pass	surface_dominant		
 CATSPERE	Q5SY80	pass	surface_dominant	LL	
-CATSPERG	Q6ZRH7	pass	surface_dominant	LL	
+CATSPERG	Q6ZRH7	pass	surface_dominant	T1	
 CATSPERH	E9PQX1	pass	surface_dominant		yes
 CATSPERQ	Q2WGJ8	pass	surface_dominant		yes
 CATSPERT	Q53TS8	pass	surface_dominant		
@@ -328,7 +328,7 @@ CD300A	Q9UGN4	pass	surface_dominant	T1
 CD300C	Q08708	pass	surface_dominant	T1	
 CD300E	Q496F6	pass	surface_dominant	T1	
 CD300H	A0A0K2S4Q6	pass	surface_dominant	T1	
-CD300LB	A8K4G0	pass	surface_dominant		
+CD300LB	A8K4G0	pass	surface_dominant	T1	
 CD300LD	Q6UXZ3	pass	surface_dominant	T1	
 CD300LF	Q8TDQ1	pass	surface_dominant	T1	
 CD300LG	Q6UXG3	pass	surface_dominant	T1	
@@ -362,7 +362,7 @@ CD70	P32970	pass	mixed	T3
 CD72	P21854	pass	surface_dominant	T1	
 CD74	P04233	pass	mixed	T1	
 CD79A	P11912	pass	surface_dominant		
-CD79B	P40259	pass	surface_dominant		
+CD79B	P40259	pass	surface_dominant	T1	
 CD80	P33681	pass	surface_dominant	T1	
 CD81	P60033	pass	mixed	T2	
 CD82	P27701	pass	surface_dominant	T2	
@@ -434,8 +434,8 @@ CHRM4	P08173	pass	surface_dominant	T2
 CHRM5	P08912	pass	surface_dominant	T2	
 CHRNA1	P02708	pass	mixed		
 CHRNA10	Q9GZZ6	pass	mixed		
-CHRNA2	Q15822	pass	surface_dominant		
-CHRNA3	P32297	pass	mixed		
+CHRNA2	Q15822	pass	surface_dominant	T2	
+CHRNA3	P32297	pass	mixed	T2	
 CHRNA4	P43681	pass	mixed	T2	
 CHRNA5	P30532	pass	mixed		
 CHRNA6	Q15825	pass	mixed	T2	
@@ -444,7 +444,7 @@ CHRNA9	Q9UGM1	pass	surface_dominant	T2
 CHRNB1	P11230	pass	surface_dominant		
 CHRNB2	P17787	pass	surface_dominant		
 CHRNB3	Q05901	pass	surface_dominant	T2	
-CHRNB4	P30926	pass	surface_dominant		
+CHRNB4	P30926	pass	surface_dominant	T2	
 CHRND	Q07001	pass	surface_dominant		
 CHRNE	Q04844	pass	surface_dominant		
 CHRNG	P07510	pass	surface_dominant		
@@ -535,7 +535,7 @@ CNTN3	Q9P232	pass	surface_dominant	T1
 CNTN4	Q8IWV2	pass	surface_dominant	T1	
 CNTN5	O94779	pass	surface_dominant	T1	
 CNTN6	Q9UQ52	pass	surface_dominant	T1	
-CNTNAP1	P78357	pass	mixed		
+CNTNAP1	P78357	pass	mixed	T1	
 CNTNAP2	Q9UHC6	pass	surface_dominant	T1	
 CNTNAP3	Q9BZ76	pass	surface_dominant	T1	
 CNTNAP3B	Q96NU0	pass	surface_dominant	T1	
@@ -793,7 +793,7 @@ FZD6	O60353	pass	surface_dominant	T2
 FZD7	O75084	pass	surface_dominant	T3	
 FZD8	Q9H461	pass	surface_dominant	T2	
 FZD9	O00144	pass	surface_dominant	T2	
-GABBR1	Q9UBS5	pass	mixed		
+GABBR1	Q9UBS5	pass	mixed	T2	
 GABBR2	O75899	pass	mixed	T2	
 GABRA1	P14867	pass	surface_dominant	T2	
 GABRA2	P47869	pass	surface_dominant	T2	
@@ -959,13 +959,13 @@ GRIK2	Q13002	pass	surface_dominant	T2
 GRIK3	Q13003	pass	surface_dominant	T2	
 GRIK4	Q16099	pass	surface_dominant	T2	
 GRIK5	Q16478	pass	mixed		
-GRIN1	Q05586	pass	mixed		
-GRIN2A	Q12879	pass	mixed		
-GRIN2B	Q13224	pass	mixed		
-GRIN2C	Q14957	pass	surface_dominant		
-GRIN2D	O15399	pass	surface_dominant		
-GRIN3A	Q8TCU5	pass	surface_dominant		
-GRIN3B	O60391	pass	surface_dominant		
+GRIN1	Q05586	pass	mixed	T2	
+GRIN2A	Q12879	pass	mixed	T2	
+GRIN2B	Q13224	pass	mixed	T2	
+GRIN2C	Q14957	pass	surface_dominant	T2	
+GRIN2D	O15399	pass	surface_dominant	T2	
+GRIN3A	Q8TCU5	pass	surface_dominant	T2	
+GRIN3B	O60391	pass	surface_dominant	T2	
 GRM1	Q13255	pass	surface_dominant	T2	
 GRM2	Q14416	pass	surface_dominant	T2	
 GRM3	Q14832	pass	mixed	T2	
@@ -1131,7 +1131,7 @@ ITGA1	P56199	pass	surface_dominant	T1
 ITGA10	O75578	pass	surface_dominant	T1	
 ITGA11	Q9UKX5	pass	surface_dominant	T3	
 ITGA2	P17301	pass	surface_dominant	T1	
-ITGA2B	P08514	pass	surface_dominant		
+ITGA2B	P08514	pass	surface_dominant	T1	
 ITGA3	P26006	pass	surface_dominant	T1	
 ITGA4	P13612	pass	surface_dominant	T1	
 ITGA5	P08648	pass	mixed	T1	
@@ -1139,12 +1139,12 @@ ITGA6	P23229	pass	surface_dominant	T1
 ITGA7	Q13683	pass	surface_dominant	T1	
 ITGA8	P53708	pass	surface_dominant	T1	
 ITGA9	Q13797	pass	surface_dominant	T1	
-ITGAD	Q13349	pass	mixed		
-ITGAE	P38570	pass	surface_dominant		
-ITGAL	P20701	pass	surface_dominant		
-ITGAM	P11215	pass	surface_dominant		
+ITGAD	Q13349	pass	mixed	T1	
+ITGAE	P38570	pass	surface_dominant	T1	
+ITGAL	P20701	pass	surface_dominant	T1	
+ITGAM	P11215	pass	surface_dominant	T1	
 ITGAV	P06756	pass	surface_dominant	T1	
-ITGAX	P20702	pass	surface_dominant		
+ITGAX	P20702	pass	surface_dominant	T1	
 ITGB1	P05556	pass	surface_dominant	T1	
 ITGB2	P05107	pass	surface_dominant	T1	
 ITGB3	P05106	pass	surface_dominant	T1	
@@ -1177,7 +1177,7 @@ KCNC2	Q96PR1	pass	surface_dominant	T2
 KCNC3	Q14003	pass	surface_dominant	T2	
 KCNC4	Q03721	pass	mixed	T2	
 KCND1	Q9NSA2	pass	surface_dominant	T2	
-KCND2	Q9NZV8	pass	mixed		
+KCND2	Q9NZV8	pass	mixed	T3	
 KCND3	Q9UK17	pass	surface_dominant	T2	
 KCNE1	P15382	pass	mixed		
 KCNE2	Q9Y6J6	pass	surface_dominant	T1	
@@ -1265,13 +1265,13 @@ KL	Q9UEF7	pass	mixed	T1
 KLB	Q86Z14	pass	mixed	T1	
 KLK2	P20151	pass	mixed		
 KLRB1	Q12918	pass	surface_dominant	T1	
-KLRC1	P26715	pass	surface_dominant		
-KLRC2	P26717	pass	surface_dominant		
+KLRC1	P26715	pass	surface_dominant	T1	
+KLRC2	P26717	pass	surface_dominant	T3	
 KLRD1	Q13241	pass	surface_dominant		
 KLRF1	Q9NZS2	pass	surface_dominant	T1	
 KLRF2	D3W0D1	pass	surface_dominant	T1	
 KLRG1	Q96E93	pass	surface_dominant	T1	
-KLRK1	P26718	pass	surface_dominant		
+KLRK1	P26718	pass	surface_dominant	T1	
 KREMEN1	Q96MU8	pass	surface_dominant	T1	
 KREMEN2	Q8NCW0	pass	surface_dominant	T1	
 L1CAM	P32004	pass	surface_dominant	T1	
@@ -1301,7 +1301,7 @@ LHFPL6	Q9Y693	pass	surface_dominant	T2
 LIFR	P42702	pass	surface_dominant	T1	
 LILRA1	O75019	pass	surface_dominant	T1	
 LILRA2	Q8N149	pass	surface_dominant	T1	
-LILRA4	P59901	pass	surface_dominant		
+LILRA4	P59901	pass	surface_dominant	T1	
 LILRA5	A6NI73	pass	mixed	T1	
 LILRA6	Q6PI73	pass	surface_dominant	T1	
 LILRB1	Q8NHL6	pass	surface_dominant	T1	
@@ -1518,7 +1518,7 @@ NALF1	B1AL88	pass	mixed
 NCAM1	P13591	pass	surface_dominant	T1	
 NCAM2	O15394	pass	mixed	T1	
 NCR1	O76036	pass	surface_dominant	T1	
-NCR2	O95944	pass	surface_dominant		
+NCR2	O95944	pass	surface_dominant	T3	
 NCR3	O14931	pass	surface_dominant	T1	
 NCR3LG1	Q68D85	pass	mixed	T3	
 NCSTN	Q92542	pass	mixed		
@@ -2102,14 +2102,14 @@ SIGLEC11	Q96RL6	pass	surface_dominant	T1
 SIGLEC12	Q96PQ1	pass	surface_dominant	T3	
 SIGLEC14	Q08ET2	pass	surface_dominant	T1	
 SIGLEC15	Q6ZMC9	pass	mixed	T1	
-SIGLEC16	A6NMB1	pass	surface_dominant		
+SIGLEC16	A6NMB1	pass	surface_dominant	T1	
 SIGLEC5	O15389	pass	surface_dominant	T1	
 SIGLEC6	O43699	pass	surface_dominant	T1	
 SIGLEC7	Q9Y286	pass	surface_dominant	T1	
 SIGLEC8	Q9NYZ4	pass	surface_dominant	T1	
 SIGLEC9	Q9Y336	pass	surface_dominant	T1	
 SIRPA	P78324	pass	surface_dominant	T1	
-SIRPB1	O00241	pass	surface_dominant		
+SIRPB1	O00241	pass	surface_dominant	T1	
 SIRPB2	Q5JXA9	pass	surface_dominant	T1	
 SIRPG	Q9P1W8	pass	surface_dominant	T1	
 SIT1	Q9Y3P8	pass	surface_dominant		
@@ -2266,7 +2266,7 @@ SLC4A4	Q9Y6R1	pass	surface_dominant	T2
 SLC4A7	Q9Y6M7	pass	surface_dominant	T2	
 SLC4A8	Q2Y0W8	pass	mixed	T2	
 SLC4A9	Q96Q91	pass	surface_dominant	T2	
-SLC51A	Q86UW1	pass	surface_dominant		
+SLC51A	Q86UW1	pass	surface_dominant	T2	
 SLC51B	Q86UW2	pass	mixed		
 SLC52A1	Q9NWF4	pass	surface_dominant	T2	
 SLC52A2	Q9HAB3	pass	surface_dominant	T2	
@@ -2566,8 +2566,8 @@ TRABD2B	A6NFA1	pass	surface_dominant	T1
 TRAT1	Q6PIZ9	pass	surface_dominant		
 TRB	P0DSE2	pass	surface_dominant		
 TREH	O43280	pass	surface_dominant	T1	
-TREM1	Q9NP99	pass	surface_dominant		
-TREM2	Q9NZC2	pass	surface_dominant		
+TREM1	Q9NP99	pass	surface_dominant	T1	
+TREM2	Q9NZC2	pass	surface_dominant	T1	
 TREML2	Q5T2D2	pass	surface_dominant	T1	
 TREML4	Q6UXN2	pass	mixed		
 TRHDE	Q9UKU6	pass	surface_dominant	T1	
@@ -2630,7 +2630,7 @@ UNC93A	Q86WB7	pass	mixed	T2
 UPK1A	O00322	pass	surface_dominant		
 UPK1B	O75841	pass	mixed	T2	
 UPK2	O00526	pass	surface_dominant		
-UPK3A	O75631	pass	surface_dominant		
+UPK3A	O75631	pass	surface_dominant	T1	
 UPK3B	Q9BT76	pass	surface_dominant		
 USH2A	O75445	pass	surface_dominant		
 UTS2R	Q9UKP6	pass	surface_dominant	T2	

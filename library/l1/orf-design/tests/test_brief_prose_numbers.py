@@ -139,7 +139,7 @@ CLAIMS = [
     ("That gives {} GPI genes with {} L1 CDSs.", ["gpi.gpi_set_genes", "gpi.l1_gpi_members"]),
     # swap impurity by construct length (section 3)
     (
-        "Impurity rises mildly with insert length ({}% longest quarter vs. {}% shortest; Spearman {}); "
+        "median specific-partner swap rate: {}% in the longest quarter vs. {}% in the shortest; Spearman `r = {}`): only "
         "the {} barcodes > 1%",
         [
             "swap_pool.by_length.longest_quarter_specific_median_pct",

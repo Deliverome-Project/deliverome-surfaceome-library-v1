@@ -81,6 +81,8 @@ sys.path.insert(0, str(HERE))
 import gate_isoform_cohort as gate_mod  # noqa: E402
 import reproduce_isoform_universe as rep  # noqa: E402
 
+from deliverome_analysis.cloning import library_design as ld  # noqa: E402
+
 LIBRARY_FILE = REPO / "library/l1/tag-site-architecture/library_members.json"
 #: The 2026-11-12 panel of record, kept under a dated name. ``isoform_panel.tsv`` now holds
 #: the applied 2026-11-22 redraw plus refills (``write_panels_of_record.py``); this script
@@ -127,18 +129,19 @@ def sha256(path: Path) -> str:
 
 
 def library_genes() -> list[str]:
-    """The current library: the committed list plus active L1 reference genes it lacks."""
+    """The active unique L1 library_reference genes from candidate_manifest_tranches.tsv."""
     from deliverome_analysis.cloning import library_design as ld
 
-    listed = set(json.loads(LIBRARY_FILE.read_text()))
-    built = {
-        m["gene_symbol"]
-        for m in ld.designed_proteins(
-            HERE / "candidate_manifest_tranches.tsv", library=ld.LIBRARY_L1
-        ).values()
-        if m["candidate_set"] == "library_reference"
-    }
-    return sorted(listed | built)
+    with (HERE / "candidate_manifest_tranches.tsv").open() as fh:
+        return sorted(
+            {
+                ld.gene_from_key(r["key"])
+                for r in csv.DictReader(fh, delimiter="\t")
+                if r["library"] == ld.LIBRARY_L1
+                and r["set"] == "library_reference"
+                and ld.is_active(r)
+            }
+        )
 
 
 # ---- step 1: the universe ----------------------------------------------------------------
@@ -174,7 +177,7 @@ def build_universe(work: Path) -> Path:
     new = sorted(set(blob["index"]) - set(before))
     fetched = {
         "atlas_build_id": 607,
-        "fetched": "2026-11-20, PeptideAtlas build 607 live (accessions absent from the replay)",
+        "fetched": "2026-12-06, PeptideAtlas build 607 live (accessions absent from the replay)",
         "index": {a: blob["index"][a] for a in new},
         "pools": {k: blob["pools"][k] for k in sorted({blob["index"][a] for a in new})},
     }
@@ -243,7 +246,9 @@ def write_fasta(args) -> int:
     import isoform_v1_topology as v1
 
     build_universe(args.work)
-    seqs = v1.cohort_sequences(str(candidate_table(args.work)), args.base_key, args.base_sha256)
+    seqs = v1.cohort_sequences(
+        str(candidate_table(args.work)), args.base_key, args.base_sha256, cds_key=ld.CDS_KEY
+    )
     if args.out.exists():
         raise SystemExit(f"{args.out} exists; runs use fresh names")
     args.out.write_text("".join(f">{n}\n{s}\n" for n, s in seqs.items()))
@@ -290,6 +295,7 @@ def fresh_cohort(work: Path, snapshot_key: str, snapshot_sha: str) -> tuple[list
         cohort_path=candidate_table(work),
         snapshot_key=snapshot_key,
         snapshot_sha256=snapshot_sha,
+        cds_key=ld.CDS_KEY,
     )
     proteins = gate_mod.form_proteins(inp)
     refs = inp["refs"]
@@ -481,6 +487,7 @@ def build(args) -> int:
         cohort_path=OUT_COHORT,
         snapshot_key=args.snapshot_key,
         snapshot_sha256=args.snapshot_sha256,
+        cds_key=ld.CDS_KEY,
     )
     gated = gate_mod.gate(inp)
     for g in gated:
@@ -500,7 +507,6 @@ def build(args) -> int:
     with PANEL_OF_RECORD.open() as fh:
         of_record = list(csv.DictReader(fh, delimiter="\t"))
     assert rec_panel == of_record, f"the sampler wrapper does not reproduce {PANEL_OF_RECORD.name}"
-
     v1_panel, v1_repl, v1_sum = run_sampler(
         draw_dir,
         snap / "isoform_cohorts.tsv",
