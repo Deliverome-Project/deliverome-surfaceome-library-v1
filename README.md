@@ -34,14 +34,14 @@ Comments are welcome directly on the [hosted design brief](https://deliverome.or
 
 You need [uv](https://docs.astral.sh/uv/) and the frozen input bundle, attached to this
 repository's release
-[`bundle-2026-12-07`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-07)
+[`bundle-2026-12-07b`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-07b)
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
-which indexes **3,629 files**: **3,347** `read_by_replay=yes` files [3.26 GB uncompressed]
+which indexes **3,629 files**: **3,347** `read_by_replay=yes` files [3.28 GB uncompressed]
 and **282** `read_by_replay=no` supplement files [1.97 GB uncompressed].
-For `bundle-2026-12-07`: `l1-reviewer-bundle-2026-12-07.tar.gz` holds the replay files
-(1.52 GB compressed, SHA-256 `ca3ef7c6b4ed9ec42f81a621c4e67b4a7552ac3919a8d38a1bf6568a9a6ab19a`)
-and `l1-pinned-releases-2026-12-07.tar` holds the supplement files for inspection only
-(1.97 GB, SHA-256 `6704ee3840c712613846989f34ef98f746e87b95ef87e7290542b6f1c22ba3ff`).
+For `bundle-2026-12-07b`: `l1-reviewer-bundle-2026-12-07b.tar.gz` holds the replay files
+(1.53 GB compressed, SHA-256 `13e2100a89c52f2262cd4fcc451125c853b378d71e0cfc11cf8366d1c6e61ce5`)
+and `l1-pinned-releases-2026-12-07b.tar` holds the supplement files for inspection only
+(1.97 GB, SHA-256 `cc7e716d324a38a5fae9cf2483da725e021b8bff6cef7fb3120539395ee1aa35`).
 After the download, no credentials or network access are used.
 
 **Where the data lives.** Every bundle file has one listed home in
@@ -58,17 +58,17 @@ The release tarballs alone are enough to rerun everything; the public bucket and
 for reading or citing individual files without them.
 
 ```bash
-gh release download bundle-2026-12-07 --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..
+gh release download bundle-2026-12-07b --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..
 ```
 
 ```bash
-mkdir -p ../l1-reviewer-bundle && tar -xf ../l1-reviewer-bundle-2026-12-07.tar.gz -C ../l1-reviewer-bundle
+mkdir -p ../l1-reviewer-bundle && tar -xf ../l1-reviewer-bundle-2026-12-07b.tar.gz -C ../l1-reviewer-bundle
 ```
 
 To inspect the full releases as well, unpack the second tarball into the same folder:
 
 ```bash
-tar -xf ../l1-pinned-releases-2026-12-07.tar -C ../l1-reviewer-bundle
+tar -xf ../l1-pinned-releases-2026-12-07b.tar -C ../l1-reviewer-bundle
 ```
 
 ```bash
