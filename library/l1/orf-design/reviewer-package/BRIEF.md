@@ -2,7 +2,7 @@
 
 Library designed by [Becca Carlson](https://www.linkedin.com/in/beccajcarlson); reviewed by [Maria ter Weele](https://www.linkedin.com/in/maria-ter-weele) and [Brenna Remick](https://www.linkedin.com/in/brenna-remick-phd-91b185144), who also performed the key experiments. Questions? Contact [becca@deliverome.org](mailto:becca@deliverome.org).
 
-> **Authoring note:** We drafted this brief and its analysis pipelines with generative-AI assistance; the Deliverome team reviewed and verified every design choice, biological judgment, and conclusion.
+> **Authoring note:** We used AI coding and writing agents extensively to draft the prose and analysis pipelines for this design brief; the Deliverome team directed the library design, ran all experiments, and reviewed and verified every biological judgment, number, and conclusion.
 
 The Deliverome **v1 surface-protein ORF library** (**L1** in construct IDs and tables) is a pooled, barcoded lentiviral library of human cell-surface protein coding sequences (CDSs) — plus stratified human isoform and mouse/cynomolgus ortholog panels — each carrying an extracellular 51-aa dual-epitope tag (N-terminus, C-terminus, or extracellular loop). The library is not yet ordered. We are building v1 as an open **community resource** for academia and industry, and working with Addgene to deposit both the pooled library and individual plasmids.
 
