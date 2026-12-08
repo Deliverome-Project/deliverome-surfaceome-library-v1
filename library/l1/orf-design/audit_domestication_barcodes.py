@@ -108,7 +108,7 @@ import assemble_candidates  # noqa: E402
 #: The commit whose arm tables are audited: main at cdb78068 (2026-11-14), the build the
 #: 2026-11-14-final order of record was made from (synthesis_compliance.INPUT_REF). Earlier
 #: audits read the draft integration branch (496d3482, then 5cfd91c0, PR #299), not on main.
-INTEGRATION_REF = "73504a5e12d9a64341a222d60c710a43e4510b64"
+INTEGRATION_REF = "90f4466fdfdbfa3ef342f0270068a011dba6120b"
 RUNGS = {
     "C-terminal/snorkel": "constructs_l1_cterm",
     "N after SP": "constructs_l1_nterm",
@@ -142,6 +142,16 @@ EXTRA_TYPE_IIS = {  # recognition sites, top strand; reported only
 WRAP_5 = assemble_candidates.ESP3I_5
 WRAP_3 = assemble_candidates.ESP3I_3
 BARCODE_SLOT = "N" * 20
+BC_LEFT_MARKER = (
+    assemble_candidates.L1_BEFORE_BARCODE[len(assemble_candidates.STOP) :]
+    if hasattr(assemble_candidates, "L1_BEFORE_BARCODE")
+    else "CCTAATACGACTCACTATAGGGAGTCGTTAGCTGCCGTTCC"
+)
+BC_RIGHT_MARKER = (
+    assemble_candidates.FELDMAN_3PRIME
+    if hasattr(assemble_candidates, "FELDMAN_3PRIME")
+    else "ACTGGCTATTCATTCGCCCTTTGGGAAAGCACACGTC"
+)
 SPLICE_DONOR = re.compile(r"GT[AG]AG")
 POLYA = ("AATAAA", "ATTAAA")
 
@@ -330,11 +340,30 @@ def edit_log(manifest: dict, cds: dict, con: dict) -> tuple[list[dict], dict]:
 # --------------------------------------------------------------------------- swap tract
 
 
+def barcode_slot_span(insert: str) -> tuple[int, int] | None:
+    """Return ``(start, end)`` of the 20-nt barcode slot (either real ACGT or 20-N placeholder)."""
+    i = insert.rfind(BC_LEFT_MARKER)
+    if i >= 0:
+        lo = i + len(BC_LEFT_MARKER)
+        hi = lo + 20
+        if hi + len(BC_RIGHT_MARKER) <= len(insert) and insert[hi:].startswith(BC_RIGHT_MARKER):
+            return lo, hi
+    j = insert.find(BARCODE_SLOT)
+    return (j, j + 20) if j >= 0 else None
+
+
+def mask_barcode_slot(insert: str) -> str:
+    span = barcode_slot_span(insert)
+    if span is None:
+        return insert
+    return insert[: span[0]] + BARCODE_SLOT + insert[span[1] :]
+
+
 def upstream_of_barcode(insert: str) -> str | None:
-    i = insert.find(BARCODE_SLOT)
-    if i < 0:
+    span = barcode_slot_span(insert)
+    if span is None:
         return None
-    return insert[len(WRAP_5) : i]
+    return insert[len(WRAP_5) : span[0]]
 
 
 def same_member_swap(rows: list[dict], ups: list[str | None], have: list[int]) -> dict:
@@ -493,8 +522,9 @@ def barcode_audit(inserts: list[dict], backbone: str) -> dict:
         if not ok:
             screen_fail["RBP motif"] += 1
     rc = [seqtools.reverse_complement(c) for c in codes]
-    hay = [backbone, seqtools.reverse_complement(backbone)] + [i["insert"] for i in inserts]
-    hay += [seqtools.reverse_complement(i["insert"]) for i in inserts]
+    masked_inserts = [mask_barcode_slot(i["insert"]) for i in inserts]
+    hay = [backbone, seqtools.reverse_complement(backbone), *masked_inserts]
+    hay += [seqtools.reverse_complement(s) for s in masked_inserts]
     joined = "|".join(hay)
     in_dna = [c for c, r in zip(codes, rc, strict=True) if c in joined or r in joined]
 
@@ -617,7 +647,7 @@ def audit(inserts: list[dict], cds: dict, con: dict, manifest_by_design: dict) -
                 and protein.count("*") == 1
                 and protein.endswith("*"),
                 "protein_matches_table": bool(coding) and protein_matches(protein.rstrip("*"), r),
-                "barcode_slots": ins["insert"].count(BARCODE_SLOT),
+                "barcode_slots": 1 if barcode_slot_span(ins["insert"]) is not None else 0,
                 "native_nt_not_verbatim": native_off,  # -1: leader arm not leader + ORF
                 "problem": problem,
             }
@@ -759,14 +789,14 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i6/l1_order_inserts_recoded.fasta"
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta"
 #: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), regenerated
 #: on 2026-12-02 (2026-12-02-pre-freeze-i3): 3,368 inserts on the five rungs, EF1a p0076 default,
 #: 150 isoforms + 200 orthologs, S8E1 union + systemic PDB/Schweke homomer veto, >=25 aa physical-loop
 #: spacing, & Clause-3 snorkels.
-RECODED_SHA256 = "582a75571612b41e109ce0358af0de44f022518c2215e86f985b8532e1d07ab2"
+RECODED_SHA256 = "89d3c41f8e64a507247717fcf3146f685afe7cacec959bae4be8622b846c47e8"
 #: The synthesis_recodes.tsv this order was made with.
-RECODES_REF = "11e14d32bcfc8d672a7e800c9380ca74f9424dae"
+RECODES_REF = "603b1234a0a03c16f036717c890a208041d2a1e6"
 RUNG_OF_TAG = {
     "cterm": "C-terminal/snorkel",
     "nterm": "N after SP",
@@ -867,10 +897,9 @@ def recoded_check(
             problems["protein changed"] += 1
         if not protein_matches(prot_a.rstrip("*"), o["row"]):
             problems["protein does not match the arm table"] += 1
-        if (
-            len(ca) != len(cb)
-            or a[len(WRAP_5 + KOZAK) + len(ca) :] != b[len(WRAP_5 + KOZAK) + len(cb) :]
-        ):
+        if len(ca) != len(cb) or mask_barcode_slot(
+            a[len(WRAP_5 + KOZAK) + len(ca) :]
+        ) != mask_barcode_slot(b[len(WRAP_5 + KOZAK) + len(cb) :]):
             problems["readout block, barcode slot or wrapper changed"] += 1
         diffs = [k for k in range(0, len(ca), 3) if ca[k : k + 3] != cb[k : k + 3]]
         nonsyn = [

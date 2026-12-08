@@ -1,7 +1,7 @@
 LOCUS       l1_AXL_ires            11440 bp    ds-DNA  circular UNK 22-NOV-2026
 DEFINITION  Worked example, not a registered construct: L1 AXL insert (l1-p0168,
-            barcode 20 N placeholder) in the p0076 library layout, EF1a - insert
-            - IRES2 - PuroR - WPRE.
+            assigned 20-nt barcode) in the p0076 library layout, EF1a - insert -
+            IRES2 - PuroR - WPRE.
 ACCESSION   l1_example_AXL_ires_puro
 VERSION     l1_example_AXL_ires_puro
 KEYWORDS    .
@@ -241,7 +241,7 @@ FEATURES             Location/Qualifiers
      primer_bind     8665..8683
                      /label="5' handle (JT832)"
      misc_feature    8684..8703
-                     /label="barcode (20 N placeholder)"
+                     /label="barcode (20 nt)"
      misc_feature    8704..8720
                      /label="padlock construct (Feldman, 17 nt)"
      primer_bind     8721..8740
@@ -510,8 +510,8 @@ ORIGIN
      8461 gagctgcagg aggagctgac cccccaaccc agccagaccc taaggattcc tgtagctgcc
      8521 tcactgcggc tgaggtccat cctgctggac gctatgtcct ctgcccttcc acaaccccta
      8581 gccccgctca gcctgctgat aggggctccc cagcagcccc agggcaggag gatggtgcct
-     8641 gacctaatac gactcactat agggagtcgt tagctgccgt tccnnnnnnn nnnnnnnnnn
-     8701 nnnactggct attcattcgc cctttgggaa agcacacgtc gctttaaggc cggtcctagc
+     8641 gacctaatac gactcactat agggagtcgt tagctgccgt tccagccgga caataccaga
+     8701 taaactggct attcattcgc cctttgggaa agcacacgtc gctttaaggc cggtcctagc
      8761 aaagagagac gggcgcgccc ccctctccct cccccccccc taacgttact ggccgaagcc
      8821 gcttggaata aggccggtgt gcgtttgtct atatgttatt ttccaccata ttgccgtctt
      8881 ttggcaatgt gagggcccgg aaacctggcc ctgtcgtctt gacgagcatt cctaggggtc

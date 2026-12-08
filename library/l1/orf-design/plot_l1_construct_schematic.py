@@ -91,7 +91,7 @@ READOUT = [
     ("pad", None, None),
     ("T7 promoter (readout)", "T7", "t7"),
     ("5' handle (JT832)", "5' handle\n(JT832)", "primer"),
-    ("barcode (20 N placeholder)", "barcode", "barcode"),
+    ("barcode (20 nt)", "barcode", "barcode"),
     ("padlock construct (Feldman, 17 nt)", "padlock", "primer"),
     ("RT site (Feldman, T9A)", "RT site\n(T9A)", "primer"),
     ("10x Capture Sequence 1", "10x CS1", "cs1"),
@@ -169,7 +169,10 @@ def check_maps(a, b) -> tuple[str, str, tuple[int, int]]:
     # the readout must be l1_readout exactly
     stop_codon = seq[spans[0][0] - 1 : spans[0][1]]
     assert stop_codon in ("TAA", "TAG", "TGA"), stop_codon
-    assert seq[spans[1][0] - 1 : spans[-1][1]] == l1_readout("N" * 20)[3:], "readout != l1_readout"
+    bc_s, bc_e = spans[4]
+    bc = seq[bc_s - 1 : bc_e]
+    assert len(bc) == 20 and not (set(bc) - {"A", "C", "G", "T"}), f"bad barcode {bc!r}"
+    assert seq[spans[1][0] - 1 : spans[-1][1]] == l1_readout(bc)[3:], "readout != l1_readout"
     return oh5, oh3, ins_a
 
 

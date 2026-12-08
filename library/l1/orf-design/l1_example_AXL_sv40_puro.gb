@@ -1,6 +1,6 @@
 LOCUS       l1_AXL_sv40            11120 bp    ds-DNA  circular SYN 22-NOV-2026
 DEFINITION  Worked example, not a registered construct: L1 AXL insert (l1-p0168,
-            barcode 20 N placeholder) in the P-0050 layout, PuroR from its own
+            assigned 20-nt barcode) in the P-0050 layout, PuroR from its own
             SV40 promoter, no IRES.
 ACCESSION   l1_example_AXL_sv40_puro
 VERSION     l1_example_AXL_sv40_puro
@@ -241,7 +241,7 @@ FEATURES             Location/Qualifiers
      primer_bind     8665..8683
                      /label="5' handle (JT832)"
      misc_feature    8684..8703
-                     /label="barcode (20 N placeholder)"
+                     /label="barcode (20 nt)"
      misc_feature    8704..8720
                      /label="padlock construct (Feldman, 17 nt)"
      primer_bind     8721..8740
@@ -508,8 +508,8 @@ ORIGIN
      8461 gagctgcagg aggagctgac cccccaaccc agccagaccc taaggattcc tgtagctgcc
      8521 tcactgcggc tgaggtccat cctgctggac gctatgtcct ctgcccttcc acaaccccta
      8581 gccccgctca gcctgctgat aggggctccc cagcagcccc agggcaggag gatggtgcct
-     8641 gacctaatac gactcactat agggagtcgt tagctgccgt tccnnnnnnn nnnnnnnnnn
-     8701 nnnactggct attcattcgc cctttgggaa agcacacgtc gctttaaggc cggtcctagc
+     8641 gacctaatac gactcactat agggagtcgt tagctgccgt tccagccgga caataccaga
+     8701 taaactggct attcattcgc cctttgggaa agcacacgtc gctttaaggc cggtcctagc
      8761 aaagagagac gggcgcgcct gcatctcaat tagtcagcaa ccaggtgtgg aaagtcccca
      8821 ggctccccag caggcagaag tatgcaaagc atgcatctca attagtcagc aaccatagtc
      8881 ccgcccctaa ctccgcccat cccgccccta actccgccca gttccgccca ttctccgccc

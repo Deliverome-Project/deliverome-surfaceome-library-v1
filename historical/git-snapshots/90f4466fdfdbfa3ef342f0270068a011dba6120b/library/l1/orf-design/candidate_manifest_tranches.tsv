@@ -4090,7 +4090,7 @@ l2-p1364	l2-p1364	iso:SLC22A5:ENST00000938827	isoform	human	ENST00000938827	name
 l2-p1365	l2-p1365	iso:SLC22A5:O76082-3	isoform	human	ENST00000435065	named transcript	0	1746	9313	0	0	6	2	1836	False	deferred	not reserved	l2		l1-p3844		
 l2-p1366	l2-p1366	iso:SLC22A6:ENST00000856538	isoform	human	ENST00000856538	named transcript	0	1656	9223	2	3	6	2	1746	False	deferred	not reserved	l2		l1-p3845		
 l2-p1367	l2-p1367	iso:SLC22A7:ENST00000875170	isoform	human	ENST00000875170	named transcript	0	1650	9217	4	4	6	2	1740	False	deferred	not reserved	l2		l1-p3846		
-l2-p1368	l2-p1368	iso:SLC22A7:Q9Y694-2	isoform	human	ENST00000372589	named transcript	0	1641	9208	4	4	6	2	1731	False	deferred	not reserved	l2		l1-p3847		
+l2-p1368	l2-p1368	iso:SLC22A7:Q9Y694-2	isoform	human	ENST00000372589	named transcript	0	1641	9208	4	4	6	2	1731	False	deferred	not reserved	l2		l1-p3847	duplicate_of:l1-p1890 (isoform_is_reference)	
 l2-p1369	l2-p1369	iso:SLC22A9:ENST00000863024	isoform	human	ENST00000863024	named transcript	0	1659	9226	1	1	6	2	1749	False	deferred	not reserved	l2		l1-p3848		
 l2-p1370	l2-p1370	iso:SLC22A9:ENST00000863026	isoform	human	ENST00000863026	named transcript	0	1659	9226	1	1	6	2	1749	False	deferred	not reserved	l2		l1-p3849	moved_to:l1-p3277	
 l2-p1371	l2-p1371	iso:SLC23A1:Q9UHI7-2	isoform	human	ENST00000353963	named transcript	0	1809	9376	4	5	6	2	1899	False	deferred	not reserved	l2		l1-p3850		

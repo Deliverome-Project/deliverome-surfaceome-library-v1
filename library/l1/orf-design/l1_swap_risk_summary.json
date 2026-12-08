@@ -12,8 +12,8 @@
   "preferred_bp": 80,
   "seed": 20261029,
   "cterm_junction_edits": {},
-  "whole_cassette_draw": "FAILED after 28 of 431 C-terminal members: l1-p0307: ran out of encoding space after 28 of 431 members were issued (spanning flank homology 194 nt with l1-p1932; 27 prefixes and 28 suffixes already taken by its own partners). Could not encode 'GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS' (51 aa) in 20000 attempts. Rejections: gc=1, homopolymer=19999. Dominant cause is 'homopolymer': max_homopolymer=4 is too tight for this peptide.",
-  "whole_cassette_widened_draw": "issued 431 new, pinned 0, in 7 s",
+  "whole_cassette_draw": "FAILED after 28 of 431 C-terminal members: l1-p0307: ran out of encoding space after 28 of 431 members were issued (spanning flank homology 194 nt with l1-p2080; 27 prefixes and 28 suffixes already taken by its own partners). Could not encode 'GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS' (51 aa) in 20000 attempts. Rejections: gc=1, homopolymer=19999. Dominant cause is 'homopolymer': max_homopolymer=4 is too tight for this peptide.",
+  "whole_cassette_widened_draw": "issued 431 new, pinned 0, in 8 s",
   "linkers_only_draw": "issued 0 new, pinned 527, in 1 s",
   "linkers_only_audit": {
     "members": 527,

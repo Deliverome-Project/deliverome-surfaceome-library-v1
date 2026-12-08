@@ -109,7 +109,7 @@ C-terminal/snorkel	l1-p1911	l1-p1911-a1	l1-p1911	SLC28A3	2387	2	True	AarI;BtgZI;
 C-terminal/snorkel	l1-p1912	l1-p1912-a1	l1-p1912	SLC29A1	1682	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p2217	1	0	56
 C-terminal/snorkel	l1-p1913	l1-p1913-a1	l1-p1913	SLC29A2	1682	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p0300	1	0	56
 C-terminal/snorkel	l1-p1914	l1-p1914-a1	l1-p1914	SLC29A4	1904	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p1734	1	0	56
-C-terminal/snorkel	l1-p1934	l1-p1934-a1	l1-p1934	SLC36A1	1742	2	True	SapI	True	True	True	1	0		56	l1-p0116	1	0	56
+C-terminal/snorkel	l1-p1934	l1-p1934-a1	l1-p1934	SLC36A1	1742	2	True	SapI	True	True	True	1	0		56	l1-p0116	1	1	56
 C-terminal/snorkel	l1-p1935	l1-p1935-a1	l1-p1935	SLC36A2	1763	2	True	SapI	True	True	True	1	0		56	l1-p2276-a5	1	0	56
 C-terminal/snorkel	l1-p1936	l1-p1936-a1	l1-p1936	SLC38A1	1775	2	True	SapI	True	True	True	1	0		56	l1-p1045-a4	1	0	56
 C-terminal/snorkel	l1-p1937	l1-p1937-a1	l1-p1937	SLC38A12	1802	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0151-a5	1	0	56
@@ -138,7 +138,7 @@ C-terminal/snorkel	l1-p2211	l1-p2211-a1	l1-p2211	TMPRSS11D	1568	2	True	SapI	True
 C-terminal/snorkel	l1-p2212	l1-p2212-a1	l1-p2212	TMPRSS11E	1583	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p2320-a4	1	0	56
 C-terminal/snorkel	l1-p2213	l1-p2213-a1	l1-p2213	TMPRSS11F	1628	2	True	SapI	True	True	True	1	0		56	l1-p2350-a6	1	0	56
 C-terminal/snorkel	l1-p2214	l1-p2214-a1	l1-p2214	TMPRSS13	2015	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0618	1	1	56
-C-terminal/snorkel	l1-p2215	l1-p2215-a1	l1-p2215	TMPRSS15	3371	2	True	SapI	True	True	True	1	0		56	l1-p2524	1	0	56
+C-terminal/snorkel	l1-p2215	l1-p2215-a1	l1-p2215	TMPRSS15	3371	2	True	SapI	True	True	True	1	0		56	l1-p2524	1	1	56
 C-terminal/snorkel	l1-p2216	l1-p2216-a1	l1-p2216	TMPRSS2	1790	2	True	SapI	True	True	True	1	0		56	l1-p2496	1	0	56
 C-terminal/snorkel	l1-p2217	l1-p2217-a1	l1-p2217	TMPRSS3	1673	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p0427	1	0	56
 C-terminal/snorkel	l1-p2218	l1-p2218-a1	l1-p2218	TMPRSS4	1625	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p1212	1	0	56
@@ -223,7 +223,7 @@ C-terminal/snorkel	l1-p0129-a3	l1-p0129-a3	l1-p0129	AQP2	1292	2	True	SapI	True	T
 C-terminal/snorkel	l1-p0130-a3	l1-p0130-a3	l1-p0130	AQP3	1355	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p3111-a2	3	0	56
 C-terminal/snorkel	l1-p0131-a6	l1-p0131-a6	l1-p0131	AQP4	1448	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p3349	3	0	56
 C-terminal/snorkel	l1-p0132-a3	l1-p0132-a3	l1-p0132	AQP5	1274	2	True	SapI	True	True	True	1	0		56	l1-p2296-a6	2	0	56
-C-terminal/snorkel	l1-p0133-a3	l1-p0133-a3	l1-p0133	AQP7	1505	2	True	SapI	True	True	True	1	0		56	l1-p0184	2	0	56
+C-terminal/snorkel	l1-p0133-a3	l1-p0133-a3	l1-p0133	AQP7	1505	2	True	SapI	True	True	True	1	0		56	l1-p0184	2	1	56
 C-terminal/snorkel	l1-p0134-a3	l1-p0134-a3	l1-p0134	AQP9	1364	2	True	SapI	True	True	True	1	0		56	l1-p0463	3	0	56
 C-terminal/snorkel	l1-p0150-a3	l1-p0150-a3	l1-p0150	ATP11C	3866	2	True	SapI	True	True	True	1	0		56	l1-p0423	2	0	56
 C-terminal/snorkel	l1-p0151-a5	l1-p0151-a5	l1-p0151	ATP12A	3596	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1937	3	0	56
@@ -245,7 +245,7 @@ C-terminal/snorkel	l1-p0402-a6	l1-p0402-a6	l1-p0402	CLDN23	1355	2	True	SapI	True
 C-terminal/snorkel	l1-p0403-a5	l1-p0403-a5	l1-p0403	CLDN24	1139	2	True	SapI	True	True	True	1	0		56	l1-p2246	3	0	56
 C-terminal/snorkel	l1-p0404-a5	l1-p0404-a5	l1-p0404	CLDN25	1166	2	True	SapI	True	True	True	1	0		56	l1-p0614	3	0	56
 C-terminal/snorkel	l1-p0433-a3	l1-p0433-a3	l1-p0433	CLRN1	1175	2	True	SapI	True	True	True	1	0		56	l1-p0507-a4	3	0	56
-C-terminal/snorkel	l1-p0441-a2	l1-p0441-a2	l1-p0441	CNGA1	2537	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p2969	2	0	56
+C-terminal/snorkel	l1-p0441-a2	l1-p0441-a2	l1-p0441	CNGA1	2537	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p2969	2	1	56
 C-terminal/snorkel	l1-p0442-a3	l1-p0442-a3	l1-p0442	CNGA2	2471	2	True	SapI	True	True	True	1	0		53	l1-p0403-a5	2	0	53
 C-terminal/snorkel	l1-p0498-a3	l1-p0498-a3	l1-p0498	CYBRD1	1337	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p0462	3	0	56
 C-terminal/snorkel	l1-p0502-a4	l1-p0502-a4	l1-p0502	DAGLA	3605	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p3276-a6	3	0	56
@@ -314,7 +314,7 @@ C-terminal/snorkel	l1-p1772-a5	l1-p1772-a5	l1-p1772	SCNN1A	2486	2	True	AarI;PaqC
 C-terminal/snorkel	l1-p1799-a5	l1-p1799-a5	l1-p1799	SERINC5	1862	2	True	SapI	True	True	True	1	0		56	l1-p2020-a6	3	0	56
 C-terminal/snorkel	l1-p1804-a6	l1-p1804-a6	l1-p1804	SGMS2	1574	2	True	SapI	True	True	True	1	0		56	l1-p1925-a4	3	0	56
 C-terminal/snorkel	l1-p1845-a3	l1-p1845-a3	l1-p1845	SLC14A2	3239	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p3021	3	0	56
-C-terminal/snorkel	l1-p1848-a3	l1-p1848-a3	l1-p1848	SLC16A1	1979	2	True	SapI	True	True	True	1	0		56	l1-p0709-a3	3	0	56
+C-terminal/snorkel	l1-p1848-a3	l1-p1848-a3	l1-p1848	SLC16A1	1979	2	True	SapI	True	True	True	1	0		56	l1-p0709-a3	3	1	56
 C-terminal/snorkel	l1-p1850-a3	l1-p1850-a3	l1-p1850	SLC16A12	2027	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1954	3	0	56
 C-terminal/snorkel	l1-p1851-a6	l1-p1851-a6	l1-p1851	SLC16A14	2009	2	True	SapI	True	True	True	1	0		56	l1-p1923-a3	3	0	56
 C-terminal/snorkel	l1-p1853-a3	l1-p1853-a3	l1-p1853	SLC16A3	1874	2	True	SapI	True	True	True	1	0		56	l1-p1571-a6	3	0	56
@@ -324,7 +324,7 @@ C-terminal/snorkel	l1-p1857-a3	l1-p1857-a3	l1-p1857	SLC16A7	1913	2	True	SapI	Tru
 C-terminal/snorkel	l1-p1858-a3	l1-p1858-a3	l1-p1858	SLC16A8	1991	2	True	SapI	True	True	True	1	0		56	l1-p3026	3	3	56
 C-terminal/snorkel	l1-p1859-a5	l1-p1859-a5	l1-p1859	SLC16A9	2006	2	True	SapI	True	True	True	1	0		56	l1-p3348-a3	3	0	56
 C-terminal/snorkel	l1-p1864-a3	l1-p1864-a3	l1-p1864	SLC19A1	2252	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		53	l1-p3112	3	0	53
-C-terminal/snorkel	l1-p1865-a3	l1-p1865-a3	l1-p1865	SLC19A2	1970	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1254-a2	3	0	56
+C-terminal/snorkel	l1-p1865-a3	l1-p1865-a3	l1-p1865	SLC19A2	1970	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1254-a2	2	0	56
 C-terminal/snorkel	l1-p1876-a6	l1-p1876-a6	l1-p1876	SLC22A1	2141	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p2210	2	0	56
 C-terminal/snorkel	l1-p1887-a6	l1-p1887-a6	l1-p1887	SLC22A4	2132	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1932-a5	3	0	56
 C-terminal/snorkel	l1-p1888-a6	l1-p1888-a6	l1-p1888	SLC22A5	2150	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1841	3	0	56
@@ -335,7 +335,7 @@ C-terminal/snorkel	l1-p1916-a9	l1-p1916-a9	l1-p1916	SLC2A11	1976	2	True	AarI;Paq
 C-terminal/snorkel	l1-p1923-a3	l1-p1923-a3	l1-p1923	SLC2A7	2015	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1851-a6	2	0	56
 C-terminal/snorkel	l1-p1924-a6	l1-p1924-a6	l1-p1924	SLC2A9	2099	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0178-a5	3	0	56
 C-terminal/snorkel	l1-p1925-a4	l1-p1925-a4	l1-p1925	SLC30A1	2000	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1031-a2	2	0	56
-C-terminal/snorkel	l1-p1926-a3	l1-p1926-a3	l1-p1926	SLC30A10	1934	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0537	3	0	56
+C-terminal/snorkel	l1-p1926-a3	l1-p1926-a3	l1-p1926	SLC30A10	1934	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0537	2	0	56
 C-terminal/snorkel	l1-p1928-a6	l1-p1928-a6	l1-p1928	SLC33A2	1715	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0562	3	0	56
 C-terminal/snorkel	l1-p1932-a5	l1-p1932-a5	l1-p1932	SLC35F2	1601	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1887-a6	3	0	56
 C-terminal/snorkel	l1-p1967-a2	l1-p1967-a2	l1-p1967	SLC46A2	1904	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p1656-a4	2	0	56
@@ -346,14 +346,14 @@ C-terminal/snorkel	l1-p2022-a5	l1-p2022-a5	l1-p2022	SLC7A8	2084	2	True	AarI;BtgZ
 C-terminal/snorkel	l1-p2069-a6	l1-p2069-a6	l1-p2069	SPNS2	2126	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p3317	3	1	56
 C-terminal/snorkel	l1-p2078-a3	l1-p2078-a3	l1-p2078	STEAP1	1496	2	True	SapI	True	True	True	1	0		56	l1-p2723-a6	3	0	56
 C-terminal/snorkel	l1-p2080-a3	l1-p2080-a3	l1-p2080	STEAP2	1949	2	True	SapI	True	True	True	1	0		56	l1-p0177-a3	3	0	56
-C-terminal/snorkel	l1-p2153-a2	l1-p2153-a2	l1-p2153	TM4SF18	1082	2	True	SapI	True	True	True	1	0		56	l1-p0717-a3	3	0	56
+C-terminal/snorkel	l1-p2153-a2	l1-p2153-a2	l1-p2153	TM4SF18	1082	2	True	SapI	True	True	True	1	0		56	l1-p0717-a3	3	1	56
 C-terminal/snorkel	l1-p2154-a2	l1-p2154-a2	l1-p2154	TM4SF4	1085	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p3192	2	0	56
 C-terminal/snorkel	l1-p2192-a2	l1-p2192-a2	l1-p2192	TMEM229B	980	2	True	SapI	True	True	True	1	0		56	l1-p3205-a7	2	0	56
-C-terminal/snorkel	l1-p2266-a4	l1-p2266-a4	l1-p2266	TRPA1	3836	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p1161	2	0	56
+C-terminal/snorkel	l1-p2266-a4	l1-p2266-a4	l1-p2266	TRPA1	3836	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p1161	2	1	56
 C-terminal/snorkel	l1-p2268-a6	l1-p2268-a6	l1-p2268	TRPC3	3242	2	True	SapI	True	True	True	1	0		56	l1-p0562	3	0	56
 C-terminal/snorkel	l1-p2272-a6	l1-p2272-a6	l1-p2272	TRPC7	3065	2	True	SapI	True	True	True	1	0		56	l1-p1968	3	0	56
 C-terminal/snorkel	l1-p2274-a5	l1-p2274-a5	l1-p2274	TRPM4	4121	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p1661-a6	3	0	56
-C-terminal/snorkel	l1-p2276-a5	l1-p2276-a5	l1-p2276	TRPM8	3791	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1935	3	0	56
+C-terminal/snorkel	l1-p2276-a5	l1-p2276-a5	l1-p2276	TRPM8	3791	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1935	3	1	56
 C-terminal/snorkel	l1-p2281-a8	l1-p2281-a8	l1-p2281	TRPV6	2774	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p1041-a3	2	0	56
 C-terminal/snorkel	l1-p2296-a6	l1-p2296-a6	l1-p2296	TSPAN4	1193	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p1025-a4	3	0	56
 C-terminal/snorkel	l1-p2299-a3	l1-p2299-a3	l1-p2299	TSPAN7	1226	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p2637	2	0	56
@@ -758,7 +758,7 @@ N after SP	l1-p0608	l1-p0608-a1	l1-p0608	FAM187A	1553	2	True	SapI	True	True	True
 N after SP	l1-p0857	l1-p0857-a1	l1-p0857	HHLA2	1556	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p0499:igk_tag	1	0	50
 N after SP	l1-p2337	l1-p2337-a1	l1-p2337	VSIG8	1556	2	True	SapI	True	True	True	1	0		51	l1-p0005:igk_tag	1	0	51
 N after SP	l1-p0474	l1-p0474-a1	l1-p0474	CRHR1	1559	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1848-a1	1	0	49
-N after SP	l1-p0852	l1-p0852-a1	l1-p0852	HEPACAM	1562	2	True	SapI	True	True	True	1	0		48	l1-p1356:igk_tag	1	0	48
+N after SP	l1-p0852	l1-p0852-a1	l1-p0852	HEPACAM	1526	2	True	SapI	True	True	True	1	0		48	l1-p1356:igk_tag	1	0	48
 N after SP	l1-p1719	l1-p1719-a1	l1-p1719	PVR	1565	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		75	l1-p2968	1	0	75
 N after SP	l1-p2235	l1-p2235-a1	l1-p2235	TNFRSF19	1565	2	True	SapI	True	True	True	1	0		48	l1-p1154	1	0	48
 N after SP	l1-p2239	l1-p2239-a1	l1-p2239	TNFRSF25	1565	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p0750:igk_tag	1	0	48
@@ -879,7 +879,7 @@ N after SP	l1-p1663	l1-p1663-a1	l1-p1663	PLXDC1	1814	2	True	SapI	True	True	True	
 N after SP	l1-p0380	l1-p0380-a1	l1-p0380	CHRNA7	1820	2	True	SapI	True	True	True	1	0		48	l1-p1776	1	0	48
 N after SP	l1-p0919	l1-p0919-a1	l1-p0919	IL17RB	1841	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p0691	1	0	49
 N after SP	l1-p0028	l1-p0028-a1	l1-p0028	ACVRL1	1823	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p0673	1	0	48
-N after SP	l1-p2133	l1-p2133-a1	l1-p2133	TGFBR1	1823	2	True	SapI	True	True	True	1	0		51	l1-p1013-a3	1	0	51
+N after SP	l1-p2133	l1-p2133-a1	l1-p2133	TGFBR1	1823	2	True	SapI	True	True	True	1	0		51	l1-p1013-a3	1	1	51
 N after SP	l1-p2950	l1-p2950-a1	l1-p2950	AMIGO3	1823	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		47	l1-p1217	1	0	47
 N after SP	l1-p0107	l1-p0107-a1	l1-p0107	AMIGO3	1826	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		47	l1-p0224-a2	1	0	47
 N after SP	l1-p0640	l1-p0640-a1	l1-p0640	FGFRL1	1826	2	True	AarI;PaqCI;SapI	True	True	True	1	0		51	l1-p2007-a1	1	0	51
@@ -964,7 +964,7 @@ N after SP	l1-p3079	l1-p3079-a1	l1-p3079	GPC6	1979	2	True	AarI;BtgZI;PaqCI;SapI	
 N after SP	l1-p0264	l1-p0264-a1	l1-p0264	CD19	1982	2	True	SapI	True	True	True	1	0		49	l1-p1170	1	0	49
 N after SP	l1-p0738	l1-p0738-a1	l1-p0738	GPC4	1979	2	True	SapI	True	True	True	1	0		49	l1-p1466:igk_tag	1	0	49
 N after SP	l1-p0930	l1-p0930-a1	l1-p0930	IL1RL1	1982	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p1513:igk_tag	1	0	50
-N after SP	l1-p0891	l1-p0891-a1	l1-p0891	IFNAR1	1985	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p0131-a7	1	0	48
+N after SP	l1-p0891	l1-p0891-a1	l1-p0891	IFNAR1	1967	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p0131-a7	1	0	48
 N after SP	l1-p0735	l1-p0735-a1	l1-p0735	GPC1	1988	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1442:igk_tag	1	0	49
 N after SP	l1-p1668	l1-p1668-a1	l1-p1668	PODXL	1988	2	True	SapI	True	True	True	1	0		916	l1-p2488	1	0	916
 N after SP	l1-p0731	l1-p0731-a1	l1-p0731	GP5	1994	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		46	l1-p0735	1	1	46
@@ -1422,7 +1422,7 @@ N after SP	l1-p0585	l1-p0585-a1	l1-p0585	EPHB6	3380	2	True	AarI;BtgZI;PaqCI;SapI
 N after SP	l1-p2167	l1-p2167-a1	l1-p2167	TMEM132A	3383	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p0283	1	0	49
 N after SP	l1-p1802	l1-p1802-a1	l1-p1802	SEZ6L	3386	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1494:igk_tag	1	0	48
 N after SP	l1-p0454	l1-p0454-a1	l1-p0454	CNTN4	3392	2	True	SapI	True	True	True	1	0		50	l1-p3072	1	0	50
-N after SP	l1-p3072	l1-p3072-a1	l1-p3072	CNTN4	3392	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p0454	1	0	50
+N after SP	l1-p3072	l1-p3072-a1	l1-p3072	CNTN4	3392	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p0454	1	1	50
 N after SP	l1-p1767	l1-p1767-a1	l1-p1767	SCART1	3395	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1371:igk_tag	1	0	48
 N after SP	l1-p0453	l1-p0453-a1	l1-p0453	CNTN3	3398	2	True	AarI;PaqCI;SapI	True	True	True	1	0		52	l1-p1542	1	0	52
 N after SP	l1-p0456	l1-p0456-a1	l1-p0456	CNTN6	3398	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p2073:igk_tag	1	0	48
@@ -1449,7 +1449,7 @@ N after SP	l1-p1119	l1-p1119-a1	l1-p1119	LRIG2	3509	2	True	AarI;PaqCI;SapI	True	
 N after SP	l1-p1581	l1-p1581-a1	l1-p1581	PCDH8	3524	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		626	l1-p2480	1	1	626
 N after SP	l1-p1707	l1-p1707-a1	l1-p1707	PTK7	3497	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p0113-a5	1	0	48
 N after SP	l1-p1049	l1-p1049-a1	l1-p1049	KIAA0319	3530	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p3079	1	0	49
-N after SP	l1-p0831	l1-p0831-a1	l1-p0831	GUCY2C	3527	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1926-a2	1	0	49
+N after SP	l1-p0831	l1-p0831-a1	l1-p0831	GUCY2C	3527	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1926-a1	1	0	49
 N after SP	l1-p0964	l1-p0964-a1	l1-p0964	ITGA6	3527	2	True	BtgZI;SapI	True	True	True	1	0		585	l1-p2453	1	0	585
 N after SP	l1-p1794	l1-p1794-a1	l1-p1794	SEMA6D	3533	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		1331	l1-p3333	1	0	1331
 N after SP	l1-p1790	l1-p1790-a1	l1-p1790	SEMA5A	3536	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		47	l1-p0437	1	0	47
@@ -1555,7 +1555,7 @@ N after SP	l1-p0588	l1-p0588-a1	l1-p0588	ERBB3	4346	2	True	BtgZI;SapI	True	True	
 N after SP	l1-p0068	l1-p0068-a1	l1-p0068	ADGRF5	4352	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1977-a2	1	0	49
 N after SP	l1-p1047	l1-p1047-a1	l1-p1047	KDR	4382	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p3180	1	0	48
 N after SP	l1-p0648	l1-p0648-a1	l1-p0648	FLT4	4403	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		67	l1-p3296	1	0	67
-N after SP	l1-p0898	l1-p0898-a1	l1-p0898	IGF1R	4415	2	True	BtgZI;SapI	True	True	True	1	0		51	l1-p0143-a5	1	0	51
+N after SP	l1-p0898	l1-p0898-a1	l1-p0898	IGF1R	4415	2	True	BtgZI;SapI	True	True	True	1	0		51	l1-p0143-a3	1	0	51
 N after SP	l1-p3075	l1-p3075-a1	l1-p3075	CPD	4445	2	True	AarI;PaqCI;SapI	True	True	True	1	0		71	l1-p0468	1	3	71
 N after SP	l1-p1743	l1-p1743-a1	l1-p1743	ROBO2	4448	2	True	SapI	True	True	True	1	0		48	l1-p0547	1	0	48
 N after SP	l1-p0164	l1-p0164-a1	l1-p0164	ATRNL1	4334	2	True	AarI;PaqCI;SapI	True	True	True	1	0		52	l1-p1271:igk_tag	1	0	52
@@ -1572,7 +1572,7 @@ N after SP	l1-p0909	l1-p0909-a1	l1-p0909	IGSF9B	4625	2	True	AarI;BtgZI;PaqCI;Sap
 N after SP	l1-p3004	l1-p3004-a1	l1-p3004	MRC2	4628	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p1241	1	0	50
 N after SP	l1-p1713	l1-p1713-a1	l1-p1713	PTPRK	4634	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		1523	l1-p2493	1	0	1523
 N after SP	l1-p1716	l1-p1716-a1	l1-p1716	PTPRT	4637	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		51	l1-p0016	1	0	51
-N after SP	l1-p2934	l1-p2934-a1	l1-p2934	CD109	4640	2	True	SapI	True	True	True	1	0		58	l1-p0255	1	0	58
+N after SP	l1-p2934	l1-p2934-a1	l1-p2934	CD109	4640	2	True	SapI	True	True	True	1	0		58	l1-p0255	1	1	58
 N after SP	l1-p0255	l1-p0255-a1	l1-p0255	CD109	4649	2	True	SapI	True	True	True	1	0		58	l1-p2934	1	0	58
 N after SP	l1-p1710	l1-p1710-a1	l1-p1710	PTPRG	4655	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p2041-a3	1	0	48
 N after SP	l1-p0505	l1-p0505-a1	l1-p0505	DCC	4655	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p0851	1	0	48
@@ -1865,7 +1865,7 @@ N at residue 1, multipass	l1-p0873:igk_tag	l1-p0873-a1	l1-p0873	HTR1E	1472	2	Tru
 N at residue 1, multipass	l1-p0874:igk_tag	l1-p0874-a1	l1-p0874	HTR1F	1475	2	True	BtgZI;SapI	True	True	True	1	0		47	l1-p2306	1	0	47
 N at residue 1, multipass	l1-p0875:igk_tag	l1-p0875-a1	l1-p0875	HTR2A	1790	2	True	SapI	True	True	True	1	0		71	l1-p2997:igk_tag	1	0	71
 N at residue 1, multipass	l1-p0876:igk_tag	l1-p0876-a1	l1-p0876	HTR2B	1820	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p0706-a4	1	0	50
-N at residue 1, multipass	l1-p0879:igk_tag	l1-p0879-a1	l1-p0879	HTR4	1541	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p3166	1	0	48
+N at residue 1, multipass	l1-p0879:igk_tag	l1-p0879-a1	l1-p0879	HTR4	1541	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p3166	1	1	48
 N at residue 1, multipass	l1-p0880:igk_tag	l1-p0880-a1	l1-p0880	HTR5A	1448	2	True	SapI	True	True	True	1	0		50	l1-p1323	1	0	50
 N at residue 1, multipass	l1-p0881:igk_tag	l1-p0881-a1	l1-p0881	HTR6	1697	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p0555	1	1	48
 N at residue 1, multipass	l1-p0882:igk_tag	l1-p0882-a1	l1-p0882	HTR7	1814	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1378:igk_tag	1	0	48
@@ -1937,7 +1937,7 @@ N at residue 1, multipass	l1-p1365:igk_tag	l1-p1365-a1	l1-p1365	OR10H2	1322	2	Tr
 N at residue 1, multipass	l1-p1366:igk_tag	l1-p1366-a1	l1-p1366	OR10H4	1325	2	True	SapI	True	True	True	1	0		48	l1-p0186	1	0	48
 N at residue 1, multipass	l1-p1367:igk_tag	l1-p1367-a1	l1-p1367	OR10H5	1322	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p1177	1	0	49
 N at residue 1, multipass	l1-p1368:igk_tag	l1-p1368-a1	l1-p1368	OR10J1	1304	2	True	SapI	True	True	True	1	0		49	l1-p0977	1	0	49
-N at residue 1, multipass	l1-p1369:igk_tag	l1-p1369-a1	l1-p1369	OR10J5	1304	2	True	SapI	True	True	True	1	0		49	l1-p2945	1	0	49
+N at residue 1, multipass	l1-p1369:igk_tag	l1-p1369-a1	l1-p1369	OR10J5	1304	2	True	SapI	True	True	True	1	0		49	l1-p2945	1	1	49
 N at residue 1, multipass	l1-p1370:igk_tag	l1-p1370-a1	l1-p1370	OR10K1	1316	2	True	SapI	True	True	True	1	0		48	l1-p2937	1	0	48
 N at residue 1, multipass	l1-p1371:igk_tag	l1-p1371-a1	l1-p1371	OR10K2	1313	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1767	1	0	48
 N at residue 1, multipass	l1-p1372:igk_tag	l1-p1372-a1	l1-p1372	OR10P1	1316	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1765	1	0	48
@@ -1955,7 +1955,7 @@ N at residue 1, multipass	l1-p1383:igk_tag	l1-p1383-a1	l1-p1383	OR11L1	1343	2	Tr
 N at residue 1, multipass	l1-p1384:igk_tag	l1-p1384-a1	l1-p1384	OR12D2	1298	2	True	SapI	True	True	True	1	0		49	l1-p3250:igk_tag	1	0	49
 N at residue 1, multipass	l1-p1385:igk_tag	l1-p1385-a1	l1-p1385	OR13A1	1361	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p2267-a3	1	0	50
 N at residue 1, multipass	l1-p1386:igk_tag	l1-p1386-a1	l1-p1386	OR13D1	1319	2	True	SapI	True	True	True	1	0		51	l1-p2328:igk_tag	1	0	51
-N at residue 1, multipass	l1-p1387:igk_tag	l1-p1387-a1	l1-p1387	OR14A16	1304	2	True	SapI	True	True	True	1	0		50	l1-p1509:igk_tag	1	0	50
+N at residue 1, multipass	l1-p1387:igk_tag	l1-p1387-a1	l1-p1387	OR14A16	1304	2	True	SapI	True	True	True	1	0		50	l1-p1509:igk_tag	1	1	50
 N at residue 1, multipass	l1-p1388:igk_tag	l1-p1388-a1	l1-p1388	OR14I1	1310	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1829:igk_tag	1	0	49
 N at residue 1, multipass	l1-p1389:igk_tag	l1-p1389-a1	l1-p1389	OR14J1	1340	2	True	AarI;PaqCI;SapI	True	True	True	1	0		52	l1-p3229	1	0	52
 N at residue 1, multipass	l1-p1390:igk_tag	l1-p1390-a1	l1-p1390	OR14L1	1352	2	True	SapI	True	True	True	1	0		50	l1-p0006:igk_tag	1	0	50
@@ -2069,13 +2069,13 @@ N at residue 1, multipass	l1-p1498:igk_tag	l1-p1498-a1	l1-p1498	OR5C1	1337	2	Tru
 N at residue 1, multipass	l1-p1499:igk_tag	l1-p1499-a1	l1-p1499	OR5D16	1361	2	True	SapI	True	True	True	1	0		48	l1-p2283-a4	1	0	48
 N at residue 1, multipass	l1-p1500:igk_tag	l1-p1500-a1	l1-p1500	OR5H6	1304	2	True	SapI	True	True	True	1	0		50	l1-p3012-a4	1	0	50
 N at residue 1, multipass	l1-p1501:igk_tag	l1-p1501-a1	l1-p1501	OR5J2	1313	2	True	SapI	True	True	True	1	0		49	l1-p2336	1	0	49
-N at residue 1, multipass	l1-p1502:igk_tag	l1-p1502-a1	l1-p1502	OR5V1	1340	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1610	1	0	48
+N at residue 1, multipass	l1-p1502:igk_tag	l1-p1502-a1	l1-p1502	OR5V1	1340	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1610	1	1	48
 N at residue 1, multipass	l1-p1503:igk_tag	l1-p1503-a1	l1-p1503	OR6B2	1313	2	True	SapI	True	True	True	1	0		48	l1-p0401-a4	1	0	48
 N at residue 1, multipass	l1-p1504:igk_tag	l1-p1504-a1	l1-p1504	OR6B3	1370	2	True	AarI;PaqCI;SapI	True	True	True	1	0		54	l1-p3057	1	0	54
 N at residue 1, multipass	l1-p1505:igk_tag	l1-p1505-a1	l1-p1505	OR6C1	1313	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1031-a4	1	0	49
 N at residue 1, multipass	l1-p1506:igk_tag	l1-p1506-a1	l1-p1506	OR6C2	1313	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1034-a5	1	0	49
 N at residue 1, multipass	l1-p1507:igk_tag	l1-p1507-a1	l1-p1507	OR6C3	1310	2	True	SapI	True	True	True	1	0		49	l1-p3089:igk_tag	1	0	49
-N at residue 1, multipass	l1-p1508:igk_tag	l1-p1508-a1	l1-p1508	OR6C4	1304	2	True	SapI	True	True	True	1	0		47	l1-p0370	1	0	47
+N at residue 1, multipass	l1-p1508:igk_tag	l1-p1508-a1	l1-p1508	OR6C4	1304	2	True	SapI	True	True	True	1	0		47	l1-p0370	1	1	47
 N at residue 1, multipass	l1-p1509:igk_tag	l1-p1509-a1	l1-p1509	OR6C68	1313	2	True	SapI	True	True	True	1	0		50	l1-p1387:igk_tag	1	0	50
 N at residue 1, multipass	l1-p1510:igk_tag	l1-p1510-a1	l1-p1510	OR6C70	1313	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1817	1	0	48
 N at residue 1, multipass	l1-p1511:igk_tag	l1-p1511-a1	l1-p1511	OR6C74	1313	2	True	SapI	True	True	True	1	0		49	l1-p2428	1	0	49
@@ -2165,7 +2165,7 @@ N at residue 1, multipass	l1-p1991:igk_tag	l1-p1991-a1	l1-p1991	SLC5A8	2207	2	Tr
 N at residue 1, multipass	l1-p1992:igk_tag	l1-p1992-a1	l1-p1992	SLC5A9	2420	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		1748	l1-p2510:igk_tag	1	0	1748
 N at residue 1, multipass	l1-p2030:igk_tag	l1-p2030-a1	l1-p2030	SLC9A8	2120	2	True	SapI	True	True	True	1	0		50	l1-p0693	1	0	50
 N at residue 1, multipass	l1-p2032:igk_tag	l1-p2032-a1	l1-p2032	SLC9C1	3908	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p3332	1	0	49
-N at residue 1, multipass	l1-p2033:igk_tag	l1-p2033-a1	l1-p2033	SLC9C2	3749	2	True	BtgZI;SapI	True	True	True	1	0		47	l1-p0306	1	0	47
+N at residue 1, multipass	l1-p2033:igk_tag	l1-p2033-a1	l1-p2033	SLC9C2	3749	2	True	BtgZI;SapI	True	True	True	1	0		47	l1-p0306	1	1	47
 N at residue 1, multipass	l1-p2072:igk_tag	l1-p2072-a1	l1-p2072	SSTR1	1550	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1151	1	0	49
 N at residue 1, multipass	l1-p2073:igk_tag	l1-p2073-a1	l1-p2073	SSTR2	1484	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p2303:igk_tag	1	0	48
 N at residue 1, multipass	l1-p2074:igk_tag	l1-p2074-a1	l1-p2074	SSTR3	1631	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p1580	1	0	50
@@ -2361,12 +2361,12 @@ internal	l1-p0130-a6	l1-p0130-a6	l1-p0130	AQP3	1190	2	True	BtgZI;SapI	True	True	
 internal	l1-p0131-a3	l1-p0131-a3	l1-p0131	AQP4	1283	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p0681	3	0	48
 internal	l1-p0131-a7	l1-p0131-a7	l1-p0131	AQP4	1283	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p0681	3	0	48
 internal	l1-p0132-a1	l1-p0132-a1	l1-p0132	AQP5	1109	2	True	SapI	True	True	True	1	0		49	l1-p1099-a4	2	0	49
-internal	l1-p0133-a5	l1-p0133-a5	l1-p0133	AQP7	1340	2	True	SapI	True	True	True	1	0		50	l1-p1698:igk_tag	2	0	50
+internal	l1-p0133-a5	l1-p0133-a5	l1-p0133	AQP7	1340	2	True	SapI	True	True	True	1	0		50	l1-p1698:igk_tag	2	1	50
 internal	l1-p0134-a4	l1-p0134-a4	l1-p0134	AQP9	1199	2	True	SapI	True	True	True	1	0		48	l1-p1482:igk_tag	3	0	48
 internal	l1-p0134-a5	l1-p0134-a5	l1-p0134	AQP9	1199	2	True	SapI	True	True	True	1	0		48	l1-p1482:igk_tag	3	0	48
 internal	l1-p0135-a4	l1-p0135-a4	l1-p0135	AREG	1070	2	True	SapI	True	True	True	1	0		48	l1-p2741:igk_tag	1	0	48
-internal	l1-p0143-a4	l1-p0143-a4	l1-p0143	ASIC1	1898	2	True	AarI;PaqCI;SapI	True	True	True	1	0		51	l1-p0898	2	0	51
-internal	l1-p0143-a5	l1-p0143-a5	l1-p0143	ASIC1	1898	2	True	AarI;PaqCI;SapI	True	True	True	1	0		51	l1-p0898	2	0	51
+internal	l1-p0143-a3	l1-p0143-a3	l1-p0143	ASIC1	1898	2	True	AarI;PaqCI;SapI	True	True	True	1	0		51	l1-p0898	2	0	51
+internal	l1-p0143-a6	l1-p0143-a6	l1-p0143	ASIC1	1898	2	True	AarI;PaqCI;SapI	True	True	True	1	0		51	l1-p0898	2	0	51
 internal	l1-p0144-a3	l1-p0144-a3	l1-p0144	ASIC2	2003	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p0710-a5	3	0	50
 internal	l1-p0144-a4	l1-p0144-a4	l1-p0144	ASIC2	2003	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p0710-a5	3	0	50
 internal	l1-p0144-a5	l1-p0144-a5	l1-p0144	ASIC2	2003	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p0710-a5	3	0	50
@@ -2503,7 +2503,7 @@ internal	l1-p0433-a4	l1-p0433-a4	l1-p0433	CLRN1	1010	2	True	SapI	True	True	True	
 internal	l1-p0433-a5	l1-p0433-a5	l1-p0433	CLRN1	1010	2	True	SapI	True	True	True	1	0		49	l1-p0318-a2	3	0	49
 internal	l1-p0434-a2	l1-p0434-a2	l1-p0434	CLRN3	992	2	True	SapI	True	True	True	1	1		48	l1-p1887-a5	2	0	48
 internal	l1-p0434-a3	l1-p0434-a3	l1-p0434	CLRN3	992	2	True	SapI	True	True	True	1	0		48	l1-p1887-a5	2	0	48
-internal	l1-p0441-a4	l1-p0441-a4	l1-p0441	CNGA1	2372	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p3053-a2	2	0	49
+internal	l1-p0441-a4	l1-p0441-a4	l1-p0441	CNGA1	2372	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p3053-a2	2	1	49
 internal	l1-p0442-a5	l1-p0442-a5	l1-p0442	CNGA2	2306	2	True	SapI	True	True	True	1	0		49	l1-p0833	2	0	49
 internal	l1-p0443-a6	l1-p0443-a6	l1-p0443	CNGA3	2396	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		80	l1-p2939-a6	1	0	80
 internal	l1-p0488-a2	l1-p0488-a2	l1-p0488	CXADR	1409	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p0906	3	0	49
@@ -2724,9 +2724,8 @@ internal	l1-p1145-a4	l1-p1145-a4	l1-p1145	LRRC8D	2888	2	True	SapI	True	True	True
 internal	l1-p1146-a3	l1-p1146-a3	l1-p1146	LRRC8E	2702	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p3185	1	0	49
 internal	l1-p1181-a2	l1-p1181-a2	l1-p1181	LYPD6	827	2	True	SapI	True	True	True	1	0		50	l1-p2331	2	0	50
 internal	l1-p1181-a3	l1-p1181-a3	l1-p1181	LYPD6	827	2	True	SapI	True	True	True	1	1		50	l1-p2331	2	0	50
-internal	l1-p1192-a2	l1-p1192-a2	l1-p1192	MARVELD3	1517	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1496:igk_tag	3	0	48
-internal	l1-p1192-a3	l1-p1192-a3	l1-p1192	MARVELD3	1517	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1496:igk_tag	3	0	48
-internal	l1-p1192-a4	l1-p1192-a4	l1-p1192	MARVELD3	1517	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1496:igk_tag	3	0	48
+internal	l1-p1192-a2	l1-p1192-a2	l1-p1192	MARVELD3	1517	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1496:igk_tag	2	0	48
+internal	l1-p1192-a4	l1-p1192-a4	l1-p1192	MARVELD3	1517	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1496:igk_tag	2	0	48
 internal	l1-p1204-a2	l1-p1204-a2	l1-p1204	MDGA2	3389	2	True	SapI	True	True	True	1	0		49	l1-p1092	1	0	49
 internal	l1-p1213-a2	l1-p1213-a2	l1-p1213	MFSD2A	1904	2	True	SapI	True	True	True	1	0		49	l1-p3329	1	0	49
 internal	l1-p1214-a1	l1-p1214-a1	l1-p1214	MFSD2B	1826	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p3109:igk_tag	1	0	50
@@ -2854,9 +2853,9 @@ internal	l1-p1799-a3	l1-p1799-a3	l1-p1799	SERINC5	1697	2	True	SapI	True	True	Tru
 internal	l1-p1799-a6	l1-p1799-a6	l1-p1799	SERINC5	1697	2	True	SapI	True	True	True	1	0		49	l1-p0789:igk_tag	3	0	49
 internal	l1-p1804-a4	l1-p1804-a4	l1-p1804	SGMS2	1409	2	True	SapI	True	True	True	1	0		48	l1-p1340:igk_tag	3	0	48
 internal	l1-p1804-a5	l1-p1804-a5	l1-p1804	SGMS2	1409	2	True	SapI	True	True	True	1	0		48	l1-p1340:igk_tag	3	0	48
-internal	l1-p1832-a4	l1-p1832-a4	l1-p1832	SLC12A2	3950	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p1836-a4	3	3	50
-internal	l1-p1832-a5	l1-p1832-a5	l1-p1832	SLC12A2	3950	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p1836-a4	3	3	50
 internal	l1-p1832-a6	l1-p1832-a6	l1-p1832	SLC12A2	3950	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p1836-a4	3	3	50
+internal	l1-p1832-a7	l1-p1832-a7	l1-p1832	SLC12A2	3950	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p1836-a4	3	3	50
+internal	l1-p1832-a8	l1-p1832-a8	l1-p1832	SLC12A2	3950	2	True	BtgZI;SapI	True	True	True	1	0		50	l1-p1836-a4	3	3	50
 internal	l1-p1833-a4	l1-p1833-a4	l1-p1833	SLC12A3	3401	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p2199:igk_tag	1	0	48
 internal	l1-p1834-a4	l1-p1834-a4	l1-p1834	SLC12A4	3569	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		62	l1-p1835-a3	2	0	62
 internal	l1-p1834-a5	l1-p1834-a5	l1-p1834	SLC12A4	3569	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		62	l1-p1835-a3	2	0	62
@@ -2878,9 +2877,9 @@ internal	l1-p1846-a7	l1-p1846-a7	l1-p1846	SLC15A1	2438	2	True	AarI;PaqCI;SapI	Tr
 internal	l1-p1847-a4	l1-p1847-a4	l1-p1847	SLC15A2	2501	2	True	SapI	True	True	True	1	0		50	l1-p3228	3	0	50
 internal	l1-p1847-a5	l1-p1847-a5	l1-p1847	SLC15A2	2501	2	True	SapI	True	True	True	1	0		50	l1-p3228	3	0	50
 internal	l1-p1847-a6	l1-p1847-a6	l1-p1847	SLC15A2	2501	2	True	SapI	True	True	True	1	0		50	l1-p3228	3	0	50
-internal	l1-p1848-a1	l1-p1848-a1	l1-p1848	SLC16A1	1814	2	True	SapI	True	True	True	1	0		50	l1-p2333	3	0	50
-internal	l1-p1848-a4	l1-p1848-a4	l1-p1848	SLC16A1	1814	2	True	SapI	True	True	True	1	0		50	l1-p2333	3	0	50
-internal	l1-p1849-a4	l1-p1849-a4	l1-p1849	SLC16A10	1859	2	True	SapI	True	True	True	1	0		48	l1-p0086:igk_tag	1	3	48
+internal	l1-p1848-a1	l1-p1848-a1	l1-p1848	SLC16A1	1814	2	True	SapI	True	True	True	1	0		50	l1-p2333	3	1	50
+internal	l1-p1848-a4	l1-p1848-a4	l1-p1848	SLC16A1	1814	2	True	SapI	True	True	True	1	0		50	l1-p2333	3	1	50
+internal	l1-p1849-a4	l1-p1849-a4	l1-p1849	SLC16A10	1859	2	True	SapI	True	True	True	1	0		48	l1-p0086:igk_tag	1	4	48
 internal	l1-p1850-a4	l1-p1850-a4	l1-p1850	SLC16A12	1862	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p0444	3	0	49
 internal	l1-p1850-a6	l1-p1850-a6	l1-p1850	SLC16A12	1862	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p0444	3	0	49
 internal	l1-p1851-a4	l1-p1851-a4	l1-p1851	SLC16A14	1844	2	True	SapI	True	True	True	1	0		49	l1-p1859-a4	3	0	49
@@ -2907,8 +2906,7 @@ internal	l1-p1862-a2	l1-p1862-a2	l1-p1862	SLC17A3	1808	2	True	SapI	True	True	Tru
 internal	l1-p1863-a2	l1-p1863-a2	l1-p1863	SLC17A4	1805	2	True	SapI	True	True	True	1	0		51	l1-p1751	1	0	51
 internal	l1-p1864-a1	l1-p1864-a1	l1-p1864	SLC19A1	2087	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p0725	3	0	50
 internal	l1-p1864-a2	l1-p1864-a2	l1-p1864	SLC19A1	2087	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p0725	3	0	50
-internal	l1-p1865-a1	l1-p1865-a1	l1-p1865	SLC19A2	1805	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p3362-a1	3	0	48
-internal	l1-p1865-a4	l1-p1865-a4	l1-p1865	SLC19A2	1805	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p3362-a1	3	0	48
+internal	l1-p1865-a1	l1-p1865-a1	l1-p1865	SLC19A2	1805	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p3362-a1	2	0	48
 internal	l1-p1866-a1	l1-p1866-a1	l1-p1866	SLC19A3	1802	2	True	SapI	True	True	True	1	0		49	l1-p1582	3	0	49
 internal	l1-p1866-a4	l1-p1866-a4	l1-p1866	SLC19A3	1802	2	True	SapI	True	True	True	1	0		49	l1-p1582	3	0	49
 internal	l1-p1866-a6	l1-p1866-a6	l1-p1866	SLC19A3	1802	2	True	SapI	True	True	True	1	0		49	l1-p1582	3	0	49
@@ -2953,7 +2951,7 @@ internal	l1-p1892-a4	l1-p1892-a4	l1-p1892	SLC22A9	1973	2	True	BtgZI;SapI	True	Tr
 internal	l1-p1893-a2	l1-p1893-a2	l1-p1893	SLC23A1	2108	2	True	BtgZI;SapI	True	True	True	1	0		51	l1-p0549	3	0	51
 internal	l1-p1893-a4	l1-p1893-a4	l1-p1893	SLC23A1	2108	2	True	BtgZI;SapI	True	True	True	1	0		51	l1-p0549	3	0	51
 internal	l1-p1893-a5	l1-p1893-a5	l1-p1893	SLC23A1	2108	2	True	BtgZI;SapI	True	True	True	1	0		51	l1-p0549	3	0	51
-internal	l1-p1894-a6	l1-p1894-a6	l1-p1894	SLC23A2	2264	2	True	SapI	True	True	True	1	0		48	l1-p2351-a2	1	0	48
+internal	l1-p1894-a6	l1-p1894-a6	l1-p1894	SLC23A2	2264	2	True	SapI	True	True	True	1	0		48	l1-p2351-a2	1	1	48
 internal	l1-p1899-a2	l1-p1899-a2	l1-p1899	SLC26A1	2417	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p3097	1	0	49
 internal	l1-p1900-a1	l1-p1900-a1	l1-p1900	SLC26A11	2132	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p0212	3	0	49
 internal	l1-p1900-a4	l1-p1900-a4	l1-p1900	SLC26A11	2132	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p0212	3	0	49
@@ -2967,7 +2965,7 @@ internal	l1-p1905-a5	l1-p1905-a5	l1-p1905	SLC26A6	2591	2	True	AarI;BtgZI;PaqCI;S
 internal	l1-p1906-a2	l1-p1906-a2	l1-p1906	SLC26A7	2282	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p3285-a4	3	0	49
 internal	l1-p1906-a3	l1-p1906-a3	l1-p1906	SLC26A7	2282	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p3285-a4	3	0	49
 internal	l1-p1906-a4	l1-p1906-a4	l1-p1906	SLC26A7	2282	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p3285-a4	3	0	49
-internal	l1-p1907-a1	l1-p1907-a1	l1-p1907	SLC26A8	3224	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p0779:igk_tag	1	0	50
+internal	l1-p1907-a1	l1-p1907-a1	l1-p1907	SLC26A8	3224	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p0779:igk_tag	1	1	50
 internal	l1-p1908-a4	l1-p1908-a4	l1-p1908	SLC26A9	2687	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p3103-a4	2	0	50
 internal	l1-p1908-a5	l1-p1908-a5	l1-p1908	SLC26A9	2687	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p3103-a4	2	0	50
 internal	l1-p1915-a4	l1-p1915-a4	l1-p1915	SLC2A1	1790	2	True	BtgZI;SapI	True	True	True	1	0		131	l1-p3014-a5	3	0	131
@@ -2990,8 +2988,7 @@ internal	l1-p1923-a5	l1-p1923-a5	l1-p1923	SLC2A7	1850	2	True	BtgZI;SapI	True	Tru
 internal	l1-p1924-a5	l1-p1924-a5	l1-p1924	SLC2A9	1934	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p0001-a3	3	0	48
 internal	l1-p1924-a7	l1-p1924-a7	l1-p1924	SLC2A9	1934	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p0001-a3	3	0	48
 internal	l1-p1925-a3	l1-p1925-a3	l1-p1925	SLC30A1	1835	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1844-a6	2	0	49
-internal	l1-p1926-a1	l1-p1926-a1	l1-p1926	SLC30A10	1769	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p0831	3	0	49
-internal	l1-p1926-a2	l1-p1926-a2	l1-p1926	SLC30A10	1769	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p0831	3	0	49
+internal	l1-p1926-a1	l1-p1926-a1	l1-p1926	SLC30A10	1769	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p0831	2	0	49
 internal	l1-p1928-a1	l1-p1928-a1	l1-p1928	SLC33A2	1550	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p1706	3	0	49
 internal	l1-p1928-a4	l1-p1928-a4	l1-p1928	SLC33A2	1550	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p1706	3	0	49
 internal	l1-p1929-a2	l1-p1929-a2	l1-p1929	SLC34A1	2231	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p2187:igk_tag	1	0	49
@@ -3117,11 +3114,11 @@ internal	l1-p2081-a6	l1-p2081-a6	l1-p2081	STEAP3	1808	2	True	AarI;PaqCI;SapI	Tru
 internal	l1-p2081-a7	l1-p2081-a7	l1-p2081	STEAP3	1808	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p0708-a5	3	0	48
 internal	l1-p2082-a2	l1-p2082-a2	l1-p2082	STEAP4	1691	2	True	AarI;PaqCI;SapI	True	True	True	1	0		47	l1-p0628	2	0	47
 internal	l1-p2082-a6	l1-p2082-a6	l1-p2082	STEAP4	1691	2	True	AarI;PaqCI;SapI	True	True	True	1	0		47	l1-p0628	2	0	47
-internal	l1-p2152-a2	l1-p2152-a2	l1-p2152	TM4SF1	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1541	3	0	49
-internal	l1-p2152-a3	l1-p2152-a3	l1-p2152	TM4SF1	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1541	3	0	49
-internal	l1-p2152-a4	l1-p2152-a4	l1-p2152	TM4SF1	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1541	3	0	49
-internal	l1-p2153-a4	l1-p2153-a4	l1-p2153	TM4SF18	917	2	True	SapI	True	True	True	1	0		49	l1-p0457	3	0	49
-internal	l1-p2153-a5	l1-p2153-a5	l1-p2153	TM4SF18	917	2	True	SapI	True	True	True	1	0		49	l1-p0457	3	0	49
+internal	l1-p2152-a2	l1-p2152-a2	l1-p2152	TM4SF1	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1541	3	1	49
+internal	l1-p2152-a3	l1-p2152-a3	l1-p2152	TM4SF1	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1541	3	1	49
+internal	l1-p2152-a4	l1-p2152-a4	l1-p2152	TM4SF1	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1541	3	1	49
+internal	l1-p2153-a4	l1-p2153-a4	l1-p2153	TM4SF18	917	2	True	SapI	True	True	True	1	0		49	l1-p0457	3	1	49
+internal	l1-p2153-a5	l1-p2153-a5	l1-p2153	TM4SF18	917	2	True	SapI	True	True	True	1	0		49	l1-p0457	3	1	49
 internal	l1-p2154-a3	l1-p2154-a3	l1-p2154	TM4SF4	920	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p2320-a3	2	0	49
 internal	l1-p2155-a2	l1-p2155-a2	l1-p2155	TM4SF5	905	2	True	SapI	True	True	True	1	0		50	l1-p1362:igk_tag	2	0	50
 internal	l1-p2155-a3	l1-p2155-a3	l1-p2155	TM4SF5	905	2	True	SapI	True	True	True	1	0		50	l1-p1362:igk_tag	2	0	50
@@ -3152,7 +3149,7 @@ internal	l1-p2198-a2	l1-p2198-a2	l1-p2198	TMEM47	857	2	True	SapI	True	True	True	
 internal	l1-p2198-a3	l1-p2198-a3	l1-p2198	TMEM47	857	2	True	SapI	True	True	True	1	0		50	l1-p3347-a2	2	0	50
 internal	l1-p2205-a2	l1-p2205-a2	l1-p2205	TMEM8B	3086	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p1005-a4	1	0	50
 internal	l1-p2206-a2	l1-p2206-a2	l1-p2206	TMEM95	842	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p0248:igk_tag	1	0	50
-internal	l1-p2266-a2	l1-p2266-a2	l1-p2266	TRPA1	3671	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p0289	2	0	48
+internal	l1-p2266-a2	l1-p2266-a2	l1-p2266	TRPA1	3671	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p0289	2	1	48
 internal	l1-p2267-a3	l1-p2267-a3	l1-p2267	TRPC1	2693	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p1385:igk_tag	1	0	50
 internal	l1-p2268-a4	l1-p2268-a4	l1-p2268	TRPC3	3077	2	True	SapI	True	True	True	1	0		49	l1-p3002	3	0	49
 internal	l1-p2268-a5	l1-p2268-a5	l1-p2268	TRPC3	3077	2	True	SapI	True	True	True	1	0		49	l1-p3002	3	0	49
@@ -3170,8 +3167,8 @@ internal	l1-p2274-a3	l1-p2274-a3	l1-p2274	TRPM4	3956	2	True	AarI;BtgZI;PaqCI;Sap
 internal	l1-p2274-a4	l1-p2274-a4	l1-p2274	TRPM4	3956	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p1084	3	0	50
 internal	l1-p2275-a3	l1-p2275-a3	l1-p2275	TRPM5	3809	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		51	l1-p1773-a2	2	0	51
 internal	l1-p2275-a4	l1-p2275-a4	l1-p2275	TRPM5	3809	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		51	l1-p1773-a2	2	0	51
-internal	l1-p2276-a2	l1-p2276-a2	l1-p2276	TRPM8	3626	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p2742:igk_tag	3	0	49
-internal	l1-p2276-a6	l1-p2276-a6	l1-p2276	TRPM8	3626	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p2742:igk_tag	3	0	49
+internal	l1-p2276-a2	l1-p2276-a2	l1-p2276	TRPM8	3626	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p2742:igk_tag	3	1	49
+internal	l1-p2276-a6	l1-p2276-a6	l1-p2276	TRPM8	3626	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p2742:igk_tag	3	1	49
 internal	l1-p2277-a4	l1-p2277-a4	l1-p2277	TRPV1	2831	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		53	l1-p1464:igk_tag	2	0	53
 internal	l1-p2277-a5	l1-p2277-a5	l1-p2277	TRPV1	2831	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		53	l1-p1464:igk_tag	2	0	53
 internal	l1-p2278-a1	l1-p2278-a1	l1-p2278	TRPV3	2684	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p1030-a6	2	0	49

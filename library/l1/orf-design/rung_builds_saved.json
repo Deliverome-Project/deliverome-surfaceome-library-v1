@@ -1,5 +1,22 @@
 {
   "bundles": {
+    "90f4466fdfdbfa3ef342f0270068a011dba6120b": {
+      "made": "order of record 2026-12-07-pre-freeze-i7 (cut in its PR)",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/90f4466f/rung_builds.tar",
+      "sha256": "69e9bff89e613607ca7912777ec499b08a47ed98a7dc9c1e025166e544f29d85",
+      "files": {
+        "constructs_l1_cterm.fasta": "c5e48c40633a3fd5080044ac9a54a1b921676c559496a32e7a2196ca796f2515",
+        "constructs_l1_cterm.tsv": "ca713a70f2ece4eceaa0ea71a721a1987805c2694c9709fa1b0acee169f4bb72",
+        "constructs_l1_internal.fasta": "c821000d346c6e043accb73a93533d4a4eab64abb44b34b0f36a62351d674213",
+        "constructs_l1_internal.tsv": "f02ea38f7717267082e4f0db4c96e881639aef1e395c2a4fbbbf9e08774dfea1",
+        "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
+        "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
+        "constructs_l1_nterm.fasta": "5f48f0c6b4622aa759a644d42c364061f8a4f1e919d58f1b223293d6b0f57aa2",
+        "constructs_l1_nterm.tsv": "f588131576693ac4e475719dc686abd2fe3211528c7cbb7b68044d2df5d66977",
+        "constructs_l1_type3.fasta": "3a716513eebf2a94f374684887ade2600e597df2ba54ac2d33c233516fa32bda",
+        "constructs_l1_type3.tsv": "92dd08664c60a863374a04c817367fc7815774ba60087d4e181c32f3c50e533d"
+      }
+    },
     "73504a5e12d9a64341a222d60c710a43e4510b64": {
       "made": "order of record 2026-12-07-pre-freeze-i6 (cut in its PR)",
       "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/73504a5e/rung_builds.tar",

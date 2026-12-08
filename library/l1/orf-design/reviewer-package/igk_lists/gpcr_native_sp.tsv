@@ -7,7 +7,7 @@ l1-p2991	FZD3	ortholog	cyno	igk_swap	nterm_igk_native_cleavage_lost	7	22	25	roun
 l1-p0668	FZD6	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	18	19	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p0670	FZD8	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	24	28	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p0724	GLP2R	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	7	66	68	UniProt O95838 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
-l1-p0806	GPRC5B	library_reference	human	igk_swap	nterm_igk_short_n_tail_multipass	7	27	31	pre-freeze-g short-N-tail multipass filter (n_tm >= 2, mature N-tail <= 50 aa by DeepTMHMM v1): swapped native SP (1-28, prior clv=28, p=0.9791) to Igk leader to eliminate native-SP cleavage ambiguity and TM0 retention risk observed on SLC9A3 in the K562 pilot; SignalP 6 SP@20 p=0.9824, DeepTMHMM v1 SP=1-20/cassette=O, ColabFold PASS (0 clashes)
+l1-p0806	GPRC5B	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	27	32	N-glyc sequon fix: GPRC5B Igk(1-28) shifted nat 31->32 (ins 24->25, SignalP6 P_SP=0.9998 @20) (ColabFold i7.7d683a08f1b94c38 pass, lDDT 0.921)
 l1-p0807	GPRC5C	library_reference	human	igk_swap	nterm_igk_short_n_tail_multipass	7	23	25	pre-freeze-g short-N-tail multipass filter (n_tm >= 2, mature N-tail <= 50 aa by DeepTMHMM v1): swapped native SP (1-23, prior clv=23, p=0.9836) to Igk leader to eliminate native-SP cleavage ambiguity and TM0 retention risk observed on SLC9A3 in the K562 pilot; SignalP 6 SP@20 p=0.9822, DeepTMHMM v1 SP=1-20/cassette=O, ColabFold PASS (0 clashes)
 l1-p0820	GRM1	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_unconfirmed	7	30	35	UniProt Q13255 (first 70 aa identical); UniProt SIGNAL 1-18 (not within 3 of 30); DeepTMHMM v2 (topo_2026_09_27_dtm2); DeepTMHMM v2 SP 1-24 (not within 3 of 30)
 l1-p0824	GRM5	library_reference	human	igk_swap	nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	7	18	23	UniProt P41594 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
@@ -16,7 +16,7 @@ l1-p1752	RXFP1	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7
 l1-p2282	TSHR	library_reference	human	igk_swap	nterm_igk_native_cleavage_lost	7	20	22	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p0053	ADCYAP1R1	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold
 l1-p0055	ADGRA2	library_reference	human	native_site	nterm_native	7	33	35	re-prediction-gated site before the predicted fold
-l1-p0056	ADGRA3	library_reference	human	native_site	nterm_native	7	30	54	Disulfide-split fix (SignalP6 verified): ADGRA3 before C43-C65 (ColabFold o5.d9828aaa6d8dbaf5 pass, lDDT 0.994)
+l1-p0056	ADGRA3	library_reference	human	native_site	nterm_native	7	30	40	Disulfide-split fix (SignalP6 verified): ADGRA3 before C43-C65 (ColabFold o5.d9828aaa6d8dbaf5 pass, lDDT 0.994)
 l1-p0057	ADGRB1	library_reference	human	native_site	nterm_native	7	30	38	re-prediction-gated site before the predicted fold
 l1-p0058	ADGRB2	library_reference	human	native_site	nterm_native	7	32	38	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0059	ADGRB3	library_reference	human	native_site	nterm_native	7	25	27	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (74)
@@ -28,13 +28,13 @@ l1-p3298	ADGRE5	ortholog	mouse	native_site	nterm_native	7	23	26	round-2 SignalP 
 l1-p3321	ADGRE5	isoform	human	native_site	nterm_native	7	20	21	re-prediction-gated site before the predicted fold
 l1-p0066	ADGRF1	library_reference	human	native_site	nterm_native	7	19	20	re-prediction-gated site before the predicted fold
 l1-p0067	ADGRF3	library_reference	human	native_site	nterm_native	7	19	38	re-prediction-gated site before the predicted fold
-l1-p0068	ADGRF5	library_reference	human	native_site	nterm_native	7	21	26	Opus 5 Tier A: ADGRF5 after constitutive furin RQKR@51 (ColabFold o5.2f4e901eb25b4bab pass, lDDT 0.981)
+l1-p0068	ADGRF5	library_reference	human	native_site	nterm_native	7	21	51	Opus 5 Tier A: ADGRF5 after constitutive furin RQKR@51 (ColabFold o5.2f4e901eb25b4bab pass, lDDT 0.981)
 l1-p0069	ADGRG1	library_reference	human	native_site	nterm_native	7	22	26	re-prediction-gated site before the predicted fold
 l1-p0070	ADGRG2	library_reference	human	native_site	nterm_native	7	37	51	re-prediction-gated site before the predicted fold
-l1-p0071	ADGRG3	library_reference	human	native_site	nterm_native	7	20	32	Disulfide-split fix (SignalP6 verified): ADGRG3 before C32-C50 (ColabFold o5.6a116df54daffa5f fail, lDDT 0.962)
+l1-p0071	ADGRG3	library_reference	human	native_site	nterm_native	7	20	23	Disulfide-split fix (SignalP6 verified): ADGRG3 before C32-C50 (ColabFold o5.6a116df54daffa5f fail, lDDT 0.962)
 l1-p0072	ADGRG5	library_reference	human	native_site	nterm_native	7	19	22	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
-l1-p0073	ADGRG6	library_reference	human	native_site	nterm_native	7	37	38	Disulfide-split fix (SignalP6 verified): ADGRG6 human before C38 CUB cap (ColabFold o5.d9a6b4c18bd1a7c1 pass, lDDT 0.998)
-l1-p2978	ADGRG6	ortholog	cyno	native_site	nterm_native	7	37	42	Disulfide-split fix (SignalP6 verified): ADGRG6 cyno before C38 CUB cap (ColabFold o5.0e8d01fa9afd30cb pass, lDDT 0.984)
+l1-p0073	ADGRG6	library_reference	human	native_site	nterm_native	7	37	37	Disulfide-split fix (SignalP6 verified): ADGRG6 human before C38 CUB cap (ColabFold o5.d9a6b4c18bd1a7c1 pass, lDDT 0.998)
+l1-p2978	ADGRG6	ortholog	cyno	native_site	nterm_native	7	37	37	Disulfide-split fix (SignalP6 verified): ADGRG6 cyno before C38 CUB cap (ColabFold o5.0e8d01fa9afd30cb pass, lDDT 0.984)
 l1-p0074	ADGRL1	library_reference	human	native_site	nterm_native	7	20	29	re-prediction-gated site before the predicted fold
 l1-p0075	ADGRL2	library_reference	human	native_site	nterm_native	7	25	27	re-prediction-gated site before the predicted fold
 l1-p3120	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	re-prediction-gated site before the predicted fold
@@ -54,7 +54,7 @@ l1-p0599	F2R	library_reference	human	native_site	nterm_native	7	21	23	re-predict
 l1-p0600	F2RL1	library_reference	human	native_site	nterm_native	7	23	43	re-prediction-gated site before the predicted fold
 l1-p0601	F2RL2	library_reference	human	native_site	nterm_native	7	21	32	re-prediction-gated site before the predicted fold
 l1-p0602	F2RL3	library_reference	human	native_site	nterm_native	7	19	29	re-prediction-gated site before the predicted fold
-l1-p0660	FSHR	library_reference	human	native_site	nterm_native	7	17	18	Disulfide-split fix (SignalP6 verified): FSHR before C18-C25 LRRNT (ColabFold o5.a19088a8daf6f953 pass, lDDT 0.946)
+l1-p0660	FSHR	library_reference	human	native_site	nterm_native	7	17	17	Disulfide-split fix (SignalP6 verified): FSHR before C18-C25 LRRNT (ColabFold o5.a19088a8daf6f953 pass, lDDT 0.946)
 l1-p0663	FZD10	library_reference	human	native_site	nterm_native	7	20	30	re-prediction-gated site before the predicted fold
 l1-p0664	FZD2	library_reference	human	native_site	nterm_native	7	23	30	re-prediction-gated site before the predicted fold
 l1-p0665	FZD3	library_reference	human	native_site	nterm_native	7	22	24	cleavage shifts to 17 but stays upstream of the cassette, which stays at the mature N-terminus
@@ -92,7 +92,7 @@ l1-p2098	TAS1R1	library_reference	human	native_site	nterm_native	7	22	23	re-pred
 l1-p2099	TAS1R2	library_reference	human	native_site	nterm_native	7	21	25	cleavage shifts to 24 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p2100	TAS1R3	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold
 l1-p2156	TM7SF3	library_reference	human	native_site	nterm_native	7	20	22	re-prediction-gated site before the predicted fold
-l1-p3059	TM7SF3	ortholog	mouse	native_site	nterm_native	7	19	23	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3059	TM7SF3	ortholog	mouse	native_site	nterm_native	7	19	24	N-glyc sequon fix: TM7SF3 shifted 23->24 past N22-V-T (SignalP6 P_SP=0.9998 @19) (ColabFold i7.1f9e5d1a5e767550 pass, lDDT 0.999)
 l1-p2173	TMEM145	library_reference	human	native_site	nterm_native	7	29	31	refold of native_site after 30 failed (6 epitope residues confidently packed on the native domain); next SignalP-passing form
 l1-p2200	TMEM67	library_reference	human	native_site	nterm_native	7	36	38	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (91)
 l1-p3297	TMEM67	ortholog	cyno	native_site	nterm_native	7	26	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage

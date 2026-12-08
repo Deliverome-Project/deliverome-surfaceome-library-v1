@@ -32,6 +32,7 @@ OPUS5_PHASES = (
     ("phase1_h2h_opus5", "opus5_h2h"),
     ("phase2_unseen_opus5", "opus5_unseen"),
     ("phase3_tierA_opus5", "opus5_tierA"),
+    ("phase4_tier1_ext_opus5", "opus5_tier1_ext"),
 )
 
 

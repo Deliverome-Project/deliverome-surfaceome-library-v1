@@ -1,7 +1,7 @@
 {
-  "main": "73504a5e12d9a64341a222d60c710a43e4510b64",
-  "tag": "2026-12-07-pre-freeze-i6",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i6/l1_order_inserts_recoded.fasta",
-  "fasta_sha256": "582a75571612b41e109ce0358af0de44f022518c2215e86f985b8532e1d07ab2",
-  "published_from": "11e14d32bcfc8d672a7e800c9380ca74f9424dae"
+  "main": "90f4466fdfdbfa3ef342f0270068a011dba6120b",
+  "tag": "2026-12-07-pre-freeze-i7",
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta",
+  "fasta_sha256": "89d3c41f8e64a507247717fcf3146f685afe7cacec959bae4be8622b846c47e8",
+  "published_from": "603b1234a0a03c16f036717c890a208041d2a1e6"
 }

@@ -18,7 +18,7 @@ to rerun every design decision offline. Explore all 2,743 members interactively 
 | Read | What it gives you |
 |---|---|
 | [Design brief](library/l1/orf-design/reviewer-package/BRIEF.md) | the design as one argument: which genes, which protein form of each, where the tag goes and why, the construct and vector, barcodes and readout, and the 4 open decisions we would like reviewers to weigh in on |
-| [Flat construct catalog](library/l1/orf-design/reviewer-package/l1_order_catalog.tsv.gz) ([data dictionary](library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md)) | single plate-ordered TSV of all **3,389** planned constructs across **2,743** built CDSs and **36** plates, with gene/species/topology/tag-site metadata, ColabFold refold metrics, `decided_by`/`reason`, protein sequences, and synthesis-recoded DNA inserts |
+| [Flat construct catalog](library/l1/orf-design/reviewer-package/l1_order_catalog.tsv.gz) ([data dictionary](library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md)) | single plate-ordered TSV of all **3,386** planned constructs across **2,743** built CDSs and **36** plates, with gene/species/topology/tag-site metadata, assigned 20-nt barcodes (`0` `N` bases), ColabFold refold metrics, `decided_by`/`reason`, protein sequences, and synthesis-recoded DNA inserts |
 | [Provenance & versions](library/l1/orf-design/reviewer-package/PROVENANCE_VERSIONS.md) | exact pinned container digests, Python lockfile, ColabFold/DeepTMHMM/SignalP 6/NetGPI/ProDomino versions and weight checksums, and upstream database releases |
 | [Data & code licensing](LICENSING.md) | per-source upstream licences, attribution, and why each dataset lives on public R2, in this repo, at its upstream host, or in the private release |
 | [Destination backbone map](library/l1/orf-design/p0076_EF1a_IRES_puro_backbone.gb) | insert-agnostic `p0076` (`EF1α – IRES2 – PuroR`) destination backbone (GenBank) |
@@ -34,7 +34,7 @@ You need [uv](https://docs.astral.sh/uv/) and the frozen input bundle, attached 
 repository's release
 [`bundle-2026-12-07`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-07)
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
-which indexes **3,627 files**: **3,345** `read_by_replay=yes` files [3.26 GB uncompressed]
+which indexes **3,629 files**: **3,347** `read_by_replay=yes` files [3.26 GB uncompressed]
 and **282** `read_by_replay=no` supplement files [1.97 GB uncompressed].
 For `bundle-2026-12-07`: `l1-reviewer-bundle-2026-12-07.tar.gz` holds the replay files
 (1.52 GB compressed, SHA-256 `ca3ef7c6b4ed9ec42f81a621c4e67b4a7552ac3919a8d38a1bf6568a9a6ab19a`)
@@ -50,7 +50,7 @@ and a test fails if any file of the bundle is missing from it:
 |---|---|---|
 | public bucket / upstream source | the public releases whose terms allow redistribution: Ensembl 115/116 and Compara, the AlphaFold DB models, UniProt, APPRIS (CC BY-NC-ND 4.0 unmodified, non-commercial), Pfam-A, HPA v23, GTEx v10, and the accessible-surfaceome release (**2,960** files on public R2 [3.54 GB], **0** upstream-only files; each row names its license) | anyone, no account: <https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev/> + the `location` column, or `uv run --locked python public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
 | this repository | small tables (≤ 5 MB), **215** files (0.09 GB) | already here, under `data/<bucket>/<key>` |
-| release | everything else (**452** files, 1.59 GB): our own predictions and records, and public sources whose redistribution terms are unclear or restricted (PeptideAtlas, OpenProt, ARCHS4, the Tedman et al. tables, and private `accessible-surfaceome` repo snapshots) | the release tarballs above, which also hold the complete bundle |
+| release | everything else (**454** files, 1.59 GB): our own predictions and records, and public sources whose redistribution terms are unclear or restricted (PeptideAtlas, OpenProt, ARCHS4, the Tedman et al. tables, and private `accessible-surfaceome` repo snapshots) | the release tarballs above, which also hold the complete bundle |
 
 The release tarballs alone are enough to rerun everything; the public bucket and `data/` are
 for reading or citing individual files without them.

@@ -39,6 +39,7 @@ COLUMNS = [
     "plate",
     "well",
     "arm_id",
+    "barcode",
     "design_id",
     "gene_symbol",
     "candidate_set",
@@ -155,6 +156,12 @@ def build_tsv_text() -> str:
     plan = _read_tsv(RP / "l1_order_plan.tsv")
     cov_by_insert = {r["insert_id"]: r for r in _read_tsv(RP / "l1_order_refold_covariates.tsv")}
     synth = {r["arm_id"]: r for r in _read_tsv(S4E9 / "synthesis_compliance.tsv")}
+    bc_path = S4E9 / "l1_barcode_assignments.tsv"
+    barcode_by_arm = (
+        {r["arm_id"]: r["barcode"].strip().upper() for r in _read_tsv(bc_path)}
+        if bc_path.exists()
+        else {}
+    )
     manifest = {r["design_id"]: r for r in _read_tsv(S4E9 / "candidate_manifest_tranches.tsv")}
     tag_paths = {r["candidate_id"]: r for r in _read_tsv(S4E9 / "l1_tag_paths.tsv")}
     rung_rows = _load_rung_rows()
@@ -184,6 +191,13 @@ def build_tsv_text() -> str:
         rrow = rung_rows.get((rung, arm_id)) or rung_rows.get((rung, design_id), {})
 
         dna = fasta[arm_id]
+        bc = barcode_by_arm.get(arm_id, "")
+        if barcode_by_arm:
+            if not bc or "N" in dna:
+                raise ValueError(f"{arm_id}: missing assigned barcode or N base in insert DNA")
+            expected_tail = qc.l1_readout(bc)[len(qc.STOP) :] + qc.ESP3I_3
+            if not dna.endswith(expected_tail):
+                raise ValueError(f"{arm_id}: assigned barcode {bc} does not match readout slot")
         sha = hashlib.sha256(dna.encode("ascii")).hexdigest()
         if sha != srow["recoded_insert_sha256"]:
             raise ValueError(
@@ -219,6 +233,7 @@ def build_tsv_text() -> str:
                 "plate": prow["plate"],
                 "well": prow["well"],
                 "arm_id": arm_id,
+                "barcode": bc,
                 "design_id": design_id,
                 "gene_symbol": srow["gene_symbol"],
                 "candidate_set": prow["set"],

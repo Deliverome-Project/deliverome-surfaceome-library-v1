@@ -72,7 +72,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-AP = REPO / "scratch/becca/appris-principal"
+AP = REPO / "library/l1/proteoform-selection"
 sys.path.insert(0, str(AP))
 sys.path.insert(0, str(HERE))
 

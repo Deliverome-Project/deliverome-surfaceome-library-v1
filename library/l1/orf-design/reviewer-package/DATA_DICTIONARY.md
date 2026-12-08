@@ -30,7 +30,7 @@ Unpack with `gunzip -k l1_order_catalog.tsv.gz` (or open directly in Python with
 | `signal_peptide_aa` | integer | Signal peptide length in residues predicted by DeepTMHMM 1.0.24 (`0` if none). |
 | `native_aa` | integer | Native untagged protein length (amino acids, excluding stop). |
 | `tagged_aa` | integer | Ordered tagged protein length (amino acids, translated from `insert_dna`, including Igκ leader or snorkel where used). |
-| `insert_nt` | integer | Total synthesized DNA insert length in nucleotides (Esp3I shuttle sites, Kozak, tagged ORF, stop+CC pad, T7, JT832 handle, 20-N barcode placeholder, padlock, RT T9A, 10x CS1). |
+| `insert_nt` | integer | Total synthesized DNA insert length in nucleotides (Esp3I shuttle sites, Kozak, tagged ORF, stop+CC pad, T7, JT832 handle, assigned 20-nt barcode, padlock, RT T9A, 10x CS1). |
 | `vector_bp` | integer | Total assembled lentiviral plasmid length in base pairs inside destination vector `p0039` (`EFS–insert–IRES2–PuroR–WPRE`). |
 | `synthesis_category` | enum | Vendor-calibrated synthesis complexity tier after synonymous recoding (`Low`, `Medium`, `High`; `0` constructs are `Not Accepted`). |
 | `codons_recoded` | integer | Number of synonymous codons edited in `synthesis_compliance.py` to clear GC, repeat, or Tn5-ME synthesis thresholds (protein, cassette, and readout block unchanged). |
@@ -54,4 +54,4 @@ Unpack with `gunzip -k l1_order_catalog.tsv.gz` (or open directly in Python with
 | `reason` | string | Human-readable rationale for the construct's placement, leader swap, or disposition. |
 | `insert_sha256` | hex | SHA-256 digest of `insert_dna`, matching `synthesis_compliance.tsv` (`recoded_insert_sha256`). |
 | `tagged_protein_aa` | string | Complete amino acid sequence encoded by `insert_dna`. |
-| `insert_dna` | string | Complete synthesis-ready DNA insert sequence (uppercase A/C/G/T, with a 20-`N` placeholder at the barcode slot assigned at order synthesis). |
+| `insert_dna` | string | Complete synthesis-ready DNA insert sequence (uppercase A/C/G/T only, with its assigned ViennaRNA-screened 20-nt barcode stamped into the readout slot; `0` `N` bases). |

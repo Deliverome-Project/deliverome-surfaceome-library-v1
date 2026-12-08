@@ -84,7 +84,7 @@ from deliverome_analysis.cloning.plasmid_qc import P003_CASSETTE_PEPTIDE  # noqa
 #: 2026-11-14b and the SLC68A1 arm; #331/#333 internal redesign; #324 disposition gate). A
 #: commit on main, so main alone rebuilds the order (pinned_refs stage). 496d3482 was the
 #: draft integration branch and is superseded.
-INPUT_REF = "73504a5e12d9a64341a222d60c710a43e4510b64"
+INPUT_REF = "90f4466fdfdbfa3ef342f0270068a011dba6120b"
 RUNG_REFS = {
     "nterm": INPUT_REF,
     "multipass": INPUT_REF,
@@ -100,7 +100,7 @@ INSERT_NUMBERING = HERE / "l1_insert_numbering.tsv"
 RECODES = HERE / "synthesis_recodes.tsv"
 SUMMARY = HERE / "synthesis_compliance_summary.json"
 #: The order of record. Versioned by date: a new run writes a new key, never over an old one.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i6/l1_order_inserts_recoded.fasta"
+FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta"
 DOMESTICATION_EDITS = HERE / "l1_domestication_edits.tsv"
 #: Superseded orders of record, kept unchanged: 2026-11-21-arm-linkers (sha256 8b1c4ed3…, the
 #: same inserts with the 109 snorkel arms on one shared module encoding); 2026-11-15-final-e (sha256 20e8f275…, the same
@@ -111,6 +111,7 @@ DOMESTICATION_EDITS = HERE / "l1_domestication_edits.tsv"
 #: inserts from the draft integration build 496d3482, which is not on main).
 BARCODE_BLOCK = HERE / "l1_barcode_block_provisional.tsv"
 BARCODE_EXTENSION = HERE / "l1_barcode_block_extension_2026-11-15.tsv"
+BARCODE_ASSIGNMENTS = HERE / "l1_barcode_assignments.tsv"
 
 ME = "CTGTCTCTTATACACATCT"  # Tn5 mosaic end
 ME_MAX_REFUSED = 3
@@ -126,7 +127,45 @@ IGK_LEADER = qc.IGK_LEADER_AA + qc.IGK_PLUS1_AA
 SP_MARGIN = 3
 DONOR = re.compile("GT[AG]AGT")
 POLYA = ("AATAAA", "ATTAAA")
+POLYA_DSE_SCORE_MIN = 4.5
+POLYA_GT_RUN = re.compile(r"(?:TT|TG|GT){2,}")
 EARLY_ATG_MAX_NT = 60
+
+
+def score_polya_sites(dna: str) -> list[tuple[int, str, float]]:
+    """Return ``(pos, hexamer, score)`` for canonical poly(A) hexamers with a strong GU/U-rich DSE.
+
+    A bare ``AATAAA`` inside an exon rarely triggers premature cleavage/polyadenylation on its
+    own; cleavage risk requires a downstream GU/U-rich element (+10..+45 nt) and is reinforced
+    by an upstream ``UGUA`` (``TGTA``, -45..-7 nt). Sites scoring >= :data:`POLYA_DSE_SCORE_MIN`
+    are cleared by a single silent synonymous codon change outside protected regions.
+    """
+    hits: list[tuple[int, str, float]] = []
+    n = len(dna)
+    for hexamer in POLYA:
+        for m in re.finditer(hexamer, dna):
+            pos = m.start()
+            dse = dna[pos + 10 : min(n, pos + 46)]
+            if len(dse) < 20:
+                continue
+            use = dna[max(0, pos - 45) : max(0, pos - 6)]
+            t_frac = dse.count("T") / len(dse)
+            gt_frac = (dse.count("G") + dse.count("T")) / len(dse)
+            gt_runs = len(POLYA_GT_RUN.findall(dse))
+            score = 2.0 if hexamer == "AATAAA" else 1.0
+            if t_frac >= 0.36 and gt_frac >= 0.65:
+                score += 2.0
+            elif t_frac >= 0.30 and gt_frac >= 0.60:
+                score += 1.0
+            if gt_runs >= 2:
+                score += 1.0
+            if "TGTA" in use:
+                score += 0.5
+            if score >= POLYA_DSE_SCORE_MIN:
+                hits.append((pos, hexamer, round(score, 2)))
+    return hits
+
+
 FIVE = qc.ESP3I_5 + qc.KOZAK
 DECIDED_BY = 'l1-reviewer-package (delegated by Becca 2026-11-12, "use your best judgment")'
 IMPLEMENTED_BY = "Claude Code session l1-reviewer-package, PR #283 (synthesis_compliance.py)"
@@ -307,6 +346,13 @@ def load_inserts() -> tuple[list[dict], dict[str, str]]:
             insert_of_arm = {
                 r["arm_id"]: r["insert_id"] for r in csv.DictReader(fh, delimiter="\t")
             }
+    barcode_of_arm: dict[str, str] = {}
+    if BARCODE_ASSIGNMENTS.exists():
+        with BARCODE_ASSIGNMENTS.open() as fh:
+            barcode_of_arm = {
+                r["arm_id"]: r["barcode"].strip().upper()
+                for r in csv.DictReader(fh, delimiter="\t")
+            }
     out, shas = [], {}
     for rung in RUNGS:
         fa_text = git_show(f"{REL}/constructs_l1_{rung}.fasta", RUNG_REFS[rung])
@@ -328,6 +374,16 @@ def load_inserts() -> tuple[list[dict], dict[str, str]]:
             if not did.startswith("l1-p"):
                 did = design_of_member.get(row["candidate_id"], did)
             arm = arm_ids.arm_id_for(rung, row, did, decisions)
+            bc = barcode_of_arm.get(arm, "")
+            if barcode_of_arm:
+                assert len(bc) == 20 and not (set(bc) - {"A", "C", "G", "T"}), (
+                    f"{arm}: missing or invalid assigned barcode {bc!r} in {BARCODE_ASSIGNMENTS.name}"
+                )
+                assert three.count(qc.BARCODE_SLOT) == 1, f"{arm}: expected one 20-N barcode slot"
+                three = three.replace(qc.BARCODE_SLOT, bc, 1)
+                assert "N" not in five and "N" not in orf and "N" not in three, (
+                    f"{arm}: unexpected N base after stamping barcode"
+                )
             out.append(
                 {
                     "rung": rung,
@@ -336,6 +392,7 @@ def load_inserts() -> tuple[list[dict], dict[str, str]]:
                     "construct": current_name(head.split()[0], did, member_of_design),
                     "design_id": did,
                     "gene_symbol": row["gene_symbol"],
+                    "barcode": bc,
                     "five": five,
                     "orf": orf,
                     "three": three,
@@ -610,6 +667,33 @@ class Recoder:
             edited.add(choice[0])
             self.apply(choice[0], choice[1], "direct_repeat")
 
+    def fix_native_polya_dse(self) -> None:
+        """Clear native canonical AATAAA/ATTAAA hexamers backed by a strong downstream GU/U-rich DSE.
+
+        Operates strictly outside protected codons (Met1, cassette +/- 1, Igκ leader, native SP + 3)
+        using a single highest-usage (>= 10%) synonymous codon that destroys the hexamer without
+        introducing any Type IIS site, splice donor, poly(A) hexamer, or Tn5 mosaic end.
+        """
+        orf_lo = self.off
+        orf_hi = self.off + 3 * len(self.codons)
+        for pos, _hexamer, _score in score_polya_sites(self.seq()):
+            if pos + 6 <= orf_lo or pos >= orf_hi:
+                continue
+            best: tuple[float, int, str] | None = None
+            for ci in self.window_codons(pos, pos + 6):
+                for cand_c, freq in self.options(ci):
+                    old = self.codons[ci]
+                    self.codons[ci] = cand_c
+                    still_there = self.seq()[pos : pos + 6] in POLYA
+                    self.codons[ci] = old
+                    if still_there:
+                        continue
+                    if self.acceptable(ci, cand_c) and (best is None or freq > best[0]):
+                        best = (freq, ci, cand_c)
+            if best is not None:
+                self.apply(best[1], best[2], "native_polya_dse")
+                self.polya0 = sum(self.seq().count(p) for p in POLYA)
+
     def run(
         self,
         *,
@@ -618,6 +702,7 @@ class Recoder:
     ) -> str:
         if dom_edits:
             self.fix_domestication_motifs(dom_edits)
+        self.fix_native_polya_dse()
         if recode_synthesis:
             self.fix_me()
             self.fix_repeats()
@@ -718,9 +803,10 @@ def run(check: bool = False) -> int:
         cas0 = cassette_end_gc(s0, rec.cas_end)
         d_edits = dom_motif_edits.get(ins["design_id"], [])
         need_synth = not compliant(before)
+        need_polya = bool(score_polya_sites(s0))
         s1 = (
             rec.run(dom_edits=d_edits, recode_synthesis=need_synth)
-            if (need_synth or d_edits)
+            if (need_synth or d_edits or need_polya)
             else s0
         )
         after = metrics(s1) if rec.edits else before
@@ -777,20 +863,80 @@ def run(check: bool = False) -> int:
             f">{ins['arm_id']} {ins['insert_id'] or '-'} {ins['design_id']} {ins['rung']}\n{s1}\n"
         )
     fasta_text = "".join(fasta)
-    # No provisional L1 barcode may occur as a whole 20-mer (either strand) inside any insert.
+    n_bc_checked, n_bc_assigned, barcode_hits = _verify_assigned_barcodes(inserts, fasta)
+    summary = _build_summary(
+        shas, rows, recodes, fasta, fasta_text, n_bc_checked, n_bc_assigned, barcode_hits
+    )
+    outputs = {
+        OUT: tsv_text(rows),
+        RECODES: tsv_text(recodes),
+        SUMMARY: json.dumps(summary, indent=2) + "\n",
+    }
+    if check:
+        stale = [p.name for p, text in outputs.items() if p.read_text() != text]
+        if stale:
+            raise SystemExit(f"stale: {stale}; rerun synthesis_compliance.py")
+        print(f"{len(rows)} inserts; {summary['codons_recoded']} codons recoded; tables reproduce")
+        return 0
+    for p, text in outputs.items():
+        p.write_text(text)
+    (HERE / "_synthesis_recoded.fasta").write_text(fasta_text)
+    print(json.dumps(summary, indent=2))
+    return 0
+
+
+def _verify_assigned_barcodes(inserts: list[dict], fasta: list[str]) -> tuple[int, int, list[str]]:
+    """Verify assigned barcodes are unique, zero-N, reserved, and absent off-target."""
+    assigned_bcs = [ins["barcode"] for ins in inserts if ins.get("barcode")]
+    if assigned_bcs:
+        assert len(assigned_bcs) == len(inserts), "partial barcode assignment"
+        assert len(set(assigned_bcs)) == len(assigned_bcs), "duplicate assigned barcodes"
+        assert all("N" not in rec.split("\n", 1)[1] for rec in fasta), (
+            "N placeholder bases remain in synthesis FASTA"
+        )
     barcodes = set()
     for table in (BARCODE_BLOCK, BARCODE_EXTENSION):
         if table.exists():
             with table.open() as fh:
                 barcodes |= {r["barcode"].upper() for r in csv.DictReader(fh, delimiter="\t")}
+    if assigned_bcs:
+        unknown_bcs = set(assigned_bcs) - barcodes
+        assert not unknown_bcs, (
+            f"assigned barcodes not in reserved L1 block: {sorted(unknown_bcs)[:5]}"
+        )
     seen = set()
-    for rec in fasta:
+    bc_prefix = qc.L1_BEFORE_BARCODE[len(qc.STOP) :]
+    for ins, rec in zip(inserts, fasta, strict=True):
         seq = rec.split("\n")[1]
-        for t in (seq, rc(seq)):
-            seen.update(t[i : i + 20] for i in range(len(t) - 19))
+        if ins.get("barcode"):
+            slot_marker = bc_prefix + ins["barcode"]
+            idx = seq.rfind(slot_marker)
+            assert idx >= 0, f"{ins['arm_id']}: assigned barcode missing from readout slot"
+            bc_lo = idx + len(bc_prefix)
+            masked = seq[:bc_lo] + "N" * 20 + seq[bc_lo + 20 :]
+        else:
+            masked = seq
+        for t in (masked, rc(masked)):
+            for i in range(len(t) - 19):
+                km = t[i : i + 20]
+                if "N" not in km:
+                    seen.add(km)
     barcode_hits = sorted(barcodes & seen)
-    assert not barcode_hits, f"provisional barcodes inside inserts: {barcode_hits[:5]}"
-    summary = {
+    assert not barcode_hits, f"provisional barcodes inside inserts (off-target): {barcode_hits[:5]}"
+    return len(barcodes), len(assigned_bcs), barcode_hits
+
+
+def _build_summary(
+    shas: dict[str, str],
+    rows: list[dict],
+    recodes: list[dict],
+    fasta: list[str],
+    fasta_text: str,
+    n_barcodes_checked: int,
+    n_barcodes_assigned: int,
+    barcode_hits: list[str],
+) -> dict:
+    return {
         "input_refs": RUNG_REFS,
         "input_sha256": shas,
         "inserts": len(rows),
@@ -816,28 +962,14 @@ def run(check: bool = False) -> int:
         "members_recoded": len({r["design_id"] for r in recodes}),
         "members": len({r["design_id"] for r in rows}),
         "recodes_by_reason": dict(Counter(r["reason"] for r in recodes)),
-        "provisional_barcodes_checked": len(barcodes),
+        "provisional_barcodes_checked": n_barcodes_checked,
+        "barcodes_assigned": n_barcodes_assigned,
+        "barcode_n_bases_in_order": sum(rec.split("\n", 1)[1].count("N") for rec in fasta),
         "provisional_barcodes_inside_an_insert": len(barcode_hits),
         "recode_log_sha256": hashlib.sha256(tsv_text(recodes).encode()).hexdigest(),
         "recoded_fasta": f"processed://{FASTA_KEY}",
         "recoded_fasta_sha256": hashlib.sha256(fasta_text.encode()).hexdigest(),
     }
-    outputs = {
-        OUT: tsv_text(rows),
-        RECODES: tsv_text(recodes),
-        SUMMARY: json.dumps(summary, indent=2) + "\n",
-    }
-    if check:
-        stale = [p.name for p, text in outputs.items() if p.read_text() != text]
-        if stale:
-            raise SystemExit(f"stale: {stale}; rerun synthesis_compliance.py")
-        print(f"{len(rows)} inserts; {summary['codons_recoded']} codons recoded; tables reproduce")
-        return 0
-    for p, text in outputs.items():
-        p.write_text(text)
-    (HERE / "_synthesis_recoded.fasta").write_text(fasta_text)
-    print(json.dumps(summary, indent=2))
-    return 0
 
 
 def calibrate() -> int:

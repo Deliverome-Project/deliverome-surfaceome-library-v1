@@ -175,23 +175,25 @@ _S1E3 = "library/l1/surface-filters"
 #: ``historical/git-snapshots/<commit>/<path>`` with ``SHA256SUMS.json`` so exported
 #: repos and Zenodo archives replay offline with zero ``.git`` history.
 PINNED_GIT_SNAPSHOTS: tuple[tuple[str, str], ...] = (
-    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-07-pre-freeze-i6)
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_nterm.fasta"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_nterm.tsv"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_multipass.fasta"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_multipass.tsv"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_type3.fasta"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_type3.tsv"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_internal.fasta"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_internal.tsv"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_cterm.fasta"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_cterm.tsv"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/candidate_manifest_tranches.tsv"),
-    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/l1_cassette_encodings.tsv"),
-    ("11e14d32bcfc8d672a7e800c9380ca74f9424dae", f"{_S4E9}/synthesis_recodes.tsv"),
+    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-07-pre-freeze-i7)
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_nterm.fasta"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_nterm.tsv"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_multipass.fasta"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_multipass.tsv"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_type3.fasta"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_type3.tsv"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_internal.fasta"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_internal.tsv"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_cterm.fasta"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/candidate_manifest_tranches.tsv"),
+    ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("603b1234a0a03c16f036717c890a208041d2a1e6", f"{_S4E9}/synthesis_recodes.tsv"),
     # reviewer-package/fold_order_check.py
-    ("73504a5e", f"{_S4E9}/tag_refold_structures.tsv"),
+    ("90f4466f", f"{_S4E9}/tag_refold_structures.tsv"),
     # Prior cut snapshots retained for historical comparison & exporter smoke tests
+    ("73504a5e12d9a64341a222d60c710a43e4510b64", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("73504a5e", f"{_S4E9}/tag_refold_structures.tsv"),
     ("821e6be075ce243ee3815d8f92fa0966ea90d056", f"{_S4E9}/constructs_l1_cterm.tsv"),
     ("821e6be0", f"{_S4E9}/tag_refold_structures.tsv"),
     ("303d82d3526f6f316823def3e36390a7a9246a44", f"{_S4E9}/constructs_l1_cterm.tsv"),

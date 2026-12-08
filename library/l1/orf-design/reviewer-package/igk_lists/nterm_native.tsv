@@ -107,7 +107,7 @@ l1-p0198	BTNL3	library_reference		nterm_native	only preserved sites are inside t
 l1-p0200	C11orf24	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0204	C19orf18	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3193	C1orf159	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p0211	CA12	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p0211	CA12	library_reference		nterm_native	N-glyc sequon fix: CA12 shifted 28->30 past N28-W-T (SignalP6 P_SP=0.9998 @24) (ColabFold i7.35edd9fd6e6dccd7 pass, lDDT 0.982)
 l1-p0212	CA14	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (84)
 l1-p0213	CA4	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (86)
 l1-p0214	CA9	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -460,14 +460,13 @@ l1-p0837	GYPE	library_reference		nterm_native	re-prediction-gated site before th
 l1-p0839	HAVCR1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (36)
 l1-p0841	HBEGF	library_reference		nterm_native	cassette after 27 lies in the N-terminal pro-peptide 20-62 (UniProt, removed in the mature protein); moved to the mature N-terminus, SignalP keeps the cleavage site
 l1-p0851	HEG1	library_reference		nterm_native	cleavage shifts to 29 but stays upstream of the cassette, which stays at the mature N-terminus
-l1-p0852	HEPACAM	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (51)
 l1-p0854	HEPH	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
 l1-p0855	HEPHL1	library_reference		nterm_native	cleavage shifts to 20 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p0856	HFE	library_reference		nterm_native	cleavage shifts to 21 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p0857	HHLA2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0858	HJV	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (71)
 l1-p2448	HLA-G	isoform		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
-l1-p0878	HTR3A	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p0878	HTR3A	library_reference		nterm_native	N-glyc sequon fix: HTR3A shifted 29->30 past N28-T-T (SignalP6 P_SP=0.9998 @23) (ColabFold i7.61eeaaf8fafa0f20 pass, lDDT 0.975)
 l1-p0883	HYAL2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0884	ICAM1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
 l1-p3036	ICAM1	ortholog		nterm_native	ortholog SignalP release admitted; gated site
@@ -476,7 +475,6 @@ l1-p0886	ICAM3	library_reference		nterm_native	only preserved sites are inside t
 l1-p0888	ICAM5	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (86)
 l1-p0889	ICOS	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
 l1-p0890	ICOSLG	library_reference		nterm_native	refold failed at every SignalP-passing form; built and flagged under the multipass rung's disposition rule (epitope_packed): the model packs epitope residues on the native domain; fold intact; same rule as the multipass rung; read ALFA as the display control
-l1-p0891	IFNAR1	library_reference		nterm_native	r3 dossier review (2026-12-06): shifted from @23 to @27 to clear UniProt signal peptide 1-27; ColabFold refold r3.3ede181dff1900a4 pass (lDDT 0.984, site 0.995, 0 epitope contacts)
 l1-p0892	IFNAR2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0893	IFNGR1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0894	IFNGR2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -495,7 +493,6 @@ l1-p0908	IGSF9	library_reference		nterm_native	re-prediction-gated site before t
 l1-p0909	IGSF9B	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0910	IL10RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0915	IL13RA1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (75)
-l1-p0916	IL13RA2	library_reference		nterm_native	r3 dossier review Pass 2 bonus (2026-12-06): shifted from @23 to @26 (+3 aa clearing dual SP cleavage call); ColabFold refold r3.9f5bfad51d7ffebb pass (lDDT 0.968, site 0.981, 0 epitope contacts)
 l1-p0917	IL15RA	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (25)
 l1-p3345	IL15RA	ortholog		nterm_native	ortholog SignalP release (2026-12-02 panel refill replacing <30aa-parent ortholog): native SP 1-30 preserved, tag after 32, ColabFold PASS
 l1-p0918	IL17RA	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -818,7 +815,7 @@ l1-p1650	PLB1	library_reference		nterm_native	cleavage shifts to 21 but stays up
 l1-p1651	PLET1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (73)
 l1-p1663	PLXDC1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1665	PLXNC1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p1668	PODXL	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p1668	PODXL	library_reference		nterm_native	N-glyc sequon fix: PODXL shifted 34->35 past N33-A-T (SignalP6 P_SP=0.9997 @25) (ColabFold i7.d0ea99eac653b633 pass, lDDT 0.988)
 l1-p2488	PODXL	isoform		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1669	PODXL2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1672	PRIMA1	library_reference		nterm_native	Disulfide-split fix (SignalP6 verified): PRIMA1 before C41-C48 (ColabFold o5.647cf94018fe44c6 fail, lDDT 0.962)
@@ -935,10 +932,10 @@ l1-p1950	SLC39A4	library_reference		nterm_native	re-prediction-gated site before
 l1-p1951	SLC39A5	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1952	SLC39A6	library_reference		nterm_native	r3 dossier review (2026-12-06): relocated to @232 clearing N-terminal PEST/cleavage region of LIV-1/SLC39A6; ColabFold refold r3.b217d7bce16071b5 flagged (native-region lDDT 0.782 < 0.85, 0 epitope contacts, RSA 0.707/0.722; built under refold-flag-never-hold)
 l1-p1953	SLC39A8	library_reference		nterm_native	cleavage shifts to 24 but stays upstream of the cassette, which stays at the mature N-terminus
-l1-p2024	SLC8A2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p2024	SLC8A2	library_reference		nterm_native	N-glyc sequon fix: SLC8A2 shifted 35->36 past N34-T-T (SignalP6 P_SP=0.9999 @20) (ColabFold i7.98aae7cf3b28acee pass, lDDT 0.988)
 l1-p2027	SLC9A2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2034	SLC9D1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2047	SLITRK1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p2047	SLITRK1	library_reference		nterm_native	N-glyc sequon fix: SLITRK1 shifted 19->20 past N18-V-S (SignalP6 P_SP=0.9998 @17) (ColabFold i7.0fd4206e7f4d26d8 pass, lDDT 0.958)
 l1-p2048	SLITRK2	library_reference		nterm_native	refold of native_site after 25 failed (lDDT within 15 of the site 0.698 < 0.7); next SignalP-passing form
 l1-p2049	SLITRK3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2050	SLITRK4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -984,7 +981,7 @@ l1-p2147	TLR10	library_reference		nterm_native	re-prediction-gated site before t
 l1-p2150	TLR5	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (81)
 l1-p2151	TLR6	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2156	TM7SF3	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3059	TM7SF3	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3059	TM7SF3	ortholog		nterm_native	N-glyc sequon fix: TM7SF3 shifted 23->24 past N22-V-T (SignalP6 P_SP=0.9998 @19) (ColabFold i7.1f9e5d1a5e767550 pass, lDDT 0.999)
 l1-p2157	TM9SF1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (86)
 l1-p2160	TMDD1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2161	TMEFF1	library_reference		nterm_native	re-prediction-gated site before the predicted fold

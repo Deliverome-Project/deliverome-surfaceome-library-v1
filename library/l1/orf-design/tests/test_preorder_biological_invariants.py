@@ -659,3 +659,54 @@ def test_no_minimal_ectodomain_non_gpi_reference_genes() -> None:
         f"Active non-GPI L1 reference genes below 30 aa ectodomain gate ({len(violations)}): "
         f"{violations[:10]}"
     )
+
+
+def test_zero_unreviewed_nterm_sequon_split_insertions() -> None:
+    """No N-after-SP construct splits an N-X-[ST] (X != P) sequon outside 4 reviewed SP-boundary sites."""
+    from deliverome_analysis.cloning import plasmid_qc as qc
+    from deliverome_analysis.cloning import seqtools
+
+    reviewed_sp_boundary = {"l1-p0258", "l1-p2488", "l1-p3177", "l1-p3200"}
+    cas = qc.P003_CASSETTE_PEPTIDE
+    splits: list[str] = []
+    for header, seq in seqtools.read_fasta(S4E9 / "constructs_l1_nterm.fasta"):
+        did = header.split("|")[0].split()[0]
+        if did in reviewed_sp_boundary:
+            continue
+        prot = qc.translate_insert(seq)
+        c = prot.find(cas)
+        assert c >= 0, f"{did}: cassette not found"
+        left, right = prot[:c], prot[c + len(cas) :]
+        if (
+            len(left) >= 1
+            and len(right) >= 2
+            and left[-1] == "N"
+            and right[0] != "P"
+            and right[1] in "ST"
+        ) or (
+            len(left) >= 2
+            and len(right) >= 1
+            and left[-2] == "N"
+            and left[-1] != "P"
+            and right[0] in "ST"
+        ):
+            splits.append(f"{did} ({left[-3:]}|{right[:3]})")
+    assert not splits, f"N-after-SP constructs splitting an N-X-[ST] sequon: {splits}"
+
+
+def test_zero_editable_native_polya_dse_in_order_catalog() -> None:
+    """Every editable canonical AATAAA/ATTAAA + strong DSE inside an ordered ORF is silently cleared."""
+    import gzip
+
+    import synthesis_compliance as sc
+
+    protected_sp_only = {"l1-p0722"}  # GLIPR1L1 native SP (protected)
+    remaining: list[str] = []
+    with gzip.open(REVIEWER / "l1_order_catalog.tsv.gz", "rt", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            if r["design_id"] in protected_sp_only:
+                continue
+            hits = sc.score_polya_sites(r["insert_dna"].upper())
+            if hits:
+                remaining.append(f"{r['arm_id']} ({r['gene_symbol']}): {hits}")
+    assert not remaining, f"Uncleaned native AATAAA+DSE sites in order catalog: {remaining[:10]}"

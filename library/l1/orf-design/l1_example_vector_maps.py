@@ -72,32 +72,48 @@ KEYS = {
 }
 DESCRIPTION = {
     "ires": (
-        "Worked example, not a registered construct: L1 AXL insert (l1-p0168, barcode 20 N "
-        "placeholder) in the p0076 library layout, EF1a - insert - IRES2 - PuroR - WPRE"
+        "Worked example, not a registered construct: L1 AXL insert (l1-p0168, assigned 20-nt "
+        "barcode) in the p0076 library layout, EF1a - insert - IRES2 - PuroR - WPRE"
     ),
     "sv40": (
-        "Worked example, not a registered construct: L1 AXL insert (l1-p0168, barcode 20 N "
-        "placeholder) in the P-0050 layout, PuroR from its own SV40 promoter, no IRES"
+        "Worked example, not a registered construct: L1 AXL insert (l1-p0168, assigned 20-nt "
+        "barcode) in the P-0050 layout, PuroR from its own SV40 promoter, no IRES"
     ),
 }
+BARCODE_ASSIGNMENTS = HERE / "l1_barcode_assignments.tsv"
 
 
 def label(f) -> str:
     return f.qualifiers.get("label", [""])[0]
 
 
-def member_insert() -> tuple[str, str]:
-    """The AXL member's bare insert (wrapper removed) and its recorded protein hash."""
+def member_barcode() -> str:
+    """Return AXL's assigned 20-nt [ACGT] barcode from l1_barcode_assignments.tsv."""
+    with BARCODE_ASSIGNMENTS.open(encoding="utf-8") as fh:
+        for r in csv.DictReader(fh, delimiter="\t"):
+            if r["design_id"] == MEMBER:
+                bc = r["barcode"].strip().upper()
+                assert len(bc) == 20 and not (set(bc) - {"A", "C", "G", "T"}), bc
+                return bc
+    raise SystemExit(f"{MEMBER}: no assigned barcode in {BARCODE_ASSIGNMENTS.name}")
+
+
+def member_insert() -> tuple[str, str, str]:
+    """The AXL member's bare insert (wrapper removed, real barcode stamped), protein hash, and barcode."""
     wrapped = read_fasta(SOURCE_FASTA)[MEMBER]
     assert wrapped.startswith(UPSTREAM + KOZAK) and wrapped.endswith(CS1 + DOWNSTREAM), MEMBER
+    bc = member_barcode()
+    assert wrapped.count("N" * 20) == 1, MEMBER
+    wrapped = wrapped.replace("N" * 20, bc, 1)
+    assert "N" not in wrapped, MEMBER
     rows = [
         r for r in csv.DictReader(SOURCE_TSV.open(), delimiter="\t") if r["candidate_id"] == MEMBER
     ]
     assert len(rows) == 1 and rows[0]["gene_symbol"] == GENE, rows
-    return wrapped[len(UPSTREAM) : -len(DOWNSTREAM)], rows[0]["protein_sha256"]
+    return wrapped[len(UPSTREAM) : -len(DOWNSTREAM)], rows[0]["protein_sha256"], bc
 
 
-def refine(rec, protein_sha: str):
+def refine(rec, protein_sha: str, barcode: str):
     """Split and rename the insert's readout labels; add one translated CDS for the ORF."""
     seq = str(rec.seq).upper()
     feats = []
@@ -119,8 +135,8 @@ def refine(rec, protein_sha: str):
             assert seq[s:e] == FWD_PRIMER
             f.qualifiers["label"] = ["5' handle (JT832)"]
         elif lab == "barcode":
-            assert seq[s:e] == "N" * 20
-            f.qualifiers["label"] = ["barcode (20 N placeholder)"]
+            assert seq[s:e] == barcode
+            f.qualifiers["label"] = ["barcode (20 nt)"]
         elif lab == "T7 promoter" and seq[s:e] == T7_PROMOTER:  # the insert's, not the backbone's
             f.qualifiers["label"] = ["T7 promoter (readout)"]
         feats.append(f)
@@ -162,14 +178,15 @@ def merge_puro(rec) -> None:
     rec.features.sort(key=lambda f: int(f.location.start))
 
 
-def check(rec, protein: str, n_esp3i_expected: int = 2) -> list[str]:
+def check(rec, protein: str, barcode: str, n_esp3i_expected: int = 2) -> list[str]:
     """Checks shared by both maps; returns human-readable lines, raises on failure."""
     seq = str(rec.seq).upper()
+    assert "N" not in seq, "ambiguous N base found in assembled example plasmid"
     lines = []
     want = {
         "T7 promoter (readout)": T7_PROMOTER,
         "5' handle (JT832)": FWD_PRIMER,
-        "barcode (20 N placeholder)": "N" * 20,
+        "barcode (20 nt)": barcode,
         "padlock construct (Feldman, 17 nt)": PADLOCK,
         "RT site (Feldman, T9A)": RT_SITE,
         "10x Capture Sequence 1": CS1,
@@ -224,7 +241,7 @@ def main(argv=None) -> int:
     )
     args = ap.parse_args(argv)
 
-    insert, protein_sha = member_insert()
+    insert, protein_sha, barcode = member_insert()
 
     # the committed backbone assemble_vector uses must be the registered p0076 map
     bb_local = str(SeqIO.read(assemble_vector.BACKBONE, "genbank").seq).upper()
@@ -238,7 +255,7 @@ def main(argv=None) -> int:
     problems, warnings = assemble_vector.verify(ires, insert)
     if problems:
         raise SystemExit("assemble_vector.verify failed:\n  " + "\n  ".join(problems))
-    protein = refine(ires, protein_sha)
+    protein = refine(ires, protein_sha, barcode)
     ires.id = ires.name = "l1_AXL_ires"
     ires.description = DESCRIPTION["ires"]
     ires.annotations["accession"] = "l1_example_AXL_ires_puro"
@@ -257,7 +274,7 @@ def main(argv=None) -> int:
 
     report = {}
     for kind, rec in (("ires", ires), ("sv40", sv40)):
-        lines = check(rec, protein)
+        lines = check(rec, protein, barcode)
         labels = {label(f) for f in rec.features}
         need = ["EF1a_v1", "WPRE", "5' LTR (truncated)", "3' LTR (Delta-U3)", "cPPT/CTS"]
         need += ["IRES2_v1"] if kind == "ires" else ["SV40 enhancer", "SV40 promoter"]

@@ -45,6 +45,7 @@ ORDER_PLAN_TSV = RP / "l1_order_plan.tsv"
 IGK_LISTS = RP / "igk_lists"
 BARCODES_TSV = S4E9 / "l1_barcode_block_provisional.tsv"
 BARCODES_EXT_TSV = S4E9 / "l1_barcode_block_extension_2026-11-15.tsv"
+BARCODE_ASSIGNMENTS_TSV = S4E9 / "l1_barcode_assignments.tsv"
 POOL_QC_JSON = S4E9 / "l1_pool_qc_summary.json"
 RECODES_TSV = S4E9 / "synthesis_recodes.tsv"
 
@@ -113,8 +114,11 @@ def test_p0076_ef1a_backbone_integrity() -> None:
     assert ef1a_hi - ef1a_lo == 1179
     assert ef1a_hi == qc.P0076_SLOT_START  # cloning slot begins immediately 3' of EF1a_v1
 
-    # Byte-for-byte agreement with the worked AXL example plasmid outside the 195-bp slot.
+    # Byte-for-byte agreement with the worked AXL example plasmid outside the 195-bp slot,
+    # and zero ambiguous N bases anywhere in either backbone or example plasmid.
     axl = str(SeqIO.read(str(AXL_GB), "genbank").seq).upper()
+    assert "N" not in bb, "ambiguous N base found in p0076 backbone"
+    assert "N" not in axl, "ambiguous N base found in worked AXL example plasmid"
     tail_len = len(bb) - (qc.P0076_SLOT_START + qc.BACKBONE_SLOT_LEN)
     assert axl[: qc.P0076_SLOT_START] == bb[: qc.P0076_SLOT_START]
     assert axl[-tail_len:] == bb[qc.P0076_SLOT_START + qc.BACKBONE_SLOT_LEN :]
@@ -132,21 +136,40 @@ def test_zero_provisional_barcodes_in_p0076_ef1a_backbone() -> None:
     assert not hits, f"Barcodes found inside p0076 (EF1a) backbone: {hits[:5]}"
 
 
-def test_all_3389_order_inserts_wrappers_kozak_readout_and_translation() -> None:
+def test_all_3386_order_inserts_wrappers_kozak_readout_real_barcodes_and_translation() -> None:
     rows = _catalog()
-    assert len(rows) == 3389
+    assert len(rows) == 3386
+    with BARCODE_ASSIGNMENTS_TSV.open() as fh:
+        assigned = {
+            r["arm_id"]: r["barcode"].strip().upper() for r in csv.DictReader(fh, delimiter="\t")
+        }
+    assert len(assigned) == len(rows) == 3386
+    assert len(set(assigned.values())) == 3386, "duplicate assigned barcodes"
+    reserved: set[str] = set()
+    for path in (BARCODES_TSV, BARCODES_EXT_TSV):
+        with path.open() as fh:
+            reserved |= {r["barcode"].strip().upper() for r in csv.DictReader(fh, delimiter="\t")}
+    assert set(assigned.values()) <= reserved, "assigned barcode outside reserved L1 block"
+
     prefix = qc.ESP3I_5 + qc.KOZAK
-    suffix = qc.l1_readout(qc.BARCODE_SLOT)[len(qc.STOP) :] + qc.ESP3I_3
     valid_stops = {"TAA", "TAG", "TGA"}
 
     bad_layout: list[str] = []
     bad_hash: list[str] = []
     bad_sites: list[str] = []
     bad_aa: list[str] = []
+    bad_n: list[str] = []
 
     for r in rows:
         arm = r["arm_id"]
         dna = r["insert_dna"].upper()
+        bc = assigned[arm]
+        if "N" in dna:
+            bad_n.append(arm)
+        if r.get("barcode") != bc or len(bc) != 20 or set(bc) - {"A", "C", "G", "T"}:
+            bad_layout.append(f"{arm}: barcode mismatch {r.get('barcode')!r} != {bc!r}")
+            continue
+        suffix = qc.l1_readout(bc)[len(qc.STOP) :] + qc.ESP3I_3
         if len(dna) != int(r["insert_nt"]):
             bad_layout.append(f"{arm}: len {len(dna)} != {r['insert_nt']}")
             continue
@@ -165,19 +188,19 @@ def test_all_3389_order_inserts_wrappers_kozak_readout_and_translation() -> None
         if not qc.wrapper_sites_only(dna):
             bad_sites.append(arm)
 
+    assert not bad_n, f"Ambiguous N bases found in ordered inserts ({len(bad_n)}): {bad_n[:5]}"
     assert not bad_layout, f"Layout/framing failures ({len(bad_layout)}): {bad_layout[:5]}"
     assert not bad_hash, f"SHA-256 mismatches ({len(bad_hash)}): {bad_hash[:5]}"
     assert not bad_aa, f"Translation/premature-stop mismatches ({len(bad_aa)}): {bad_aa[:5]}"
     assert not bad_sites, f"Unexpected Type IIS sites ({len(bad_sites)}): {bad_sites[:5]}"
 
 
-def test_all_3389_order_inserts_igk_cassette_and_snorkel_elements() -> None:
+def test_all_3386_order_inserts_igk_cassette_and_snorkel_elements() -> None:
     rows = _catalog()
     igk_ids = _igk_design_ids()
-    assert len(igk_ids) == 848
+    assert len(igk_ids) == 851
 
     prefix = qc.ESP3I_5 + qc.KOZAK
-    suffix = qc.l1_readout(qc.BARCODE_SLOT)[len(qc.STOP) :] + qc.ESP3I_3
     igk_expected_nt = qc.IGK_LEADER_NT + qc.IGK_PLUS1_NT
     igk_expected_aa = qc.IGK_LEADER_AA + qc.IGK_PLUS1_AA
 
@@ -190,6 +213,7 @@ def test_all_3389_order_inserts_igk_cassette_and_snorkel_elements() -> None:
         arm = r["arm_id"]
         did = r["design_id"]
         dna = r["insert_dna"].upper()
+        suffix = qc.l1_readout(r["barcode"])[len(qc.STOP) :] + qc.ESP3I_3
         coding = dna[len(prefix) : len(dna) - len(suffix)]
         prot = r["tagged_protein_aa"]
 
@@ -221,16 +245,16 @@ def test_all_3389_order_inserts_igk_cassette_and_snorkel_elements() -> None:
 
     assert not igk_bad, f"Igκ leader mismatches ({len(igk_bad)}): {igk_bad[:5]}"
     assert not cassette_bad, f"Cassette element failures ({len(cassette_bad)}): {cassette_bad[:5]}"
-    assert len(seen_cassettes) == len(rows) == 3389, "Duplicate cassette DNA across pool"
+    assert len(seen_cassettes) == len(rows) == 3386, "Duplicate cassette DNA across pool"
     assert snorkel_count == 179
 
 
-def test_all_3389_assembled_p0076_plasmids_golden_gate_lengths_and_features() -> None:
+def test_all_3386_assembled_p0076_plasmids_golden_gate_lengths_and_features() -> None:
     bb, feats = _p0076()
     rows = _catalog()
     with ORDER_PLAN_TSV.open() as fh:
         plan_by_arm = {r["arm_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
-    assert len(plan_by_arm) == len(rows) == 3389
+    assert len(plan_by_arm) == len(rows) == 3386
 
     # Core backbone features that must appear once on every assembled circular plasmid.
     key_feats = {
@@ -253,6 +277,7 @@ def test_all_3389_assembled_p0076_plasmids_golden_gate_lengths_and_features() ->
         arm = r["arm_id"]
         dna = r["insert_dna"].upper()
         vec = qc.place_in_backbone(bb, dna)
+        assert "N" not in vec, f"{arm}: ambiguous N base in assembled p0076 plasmid"
         expected_bp = int(r["vector_bp"])
         plan_bp = int(plan_by_arm[arm]["vector_bp"])
         if len(vec) != expected_bp or len(vec) != plan_bp:
@@ -292,9 +317,9 @@ def test_recoding_compliance_and_p0076_pool_qc_summary_freshness() -> None:
     ]
     assert not rare, f"Rare codons (< 10% Kazusa usage) in recodes: {rare[:5]}"
 
-    # Committed pool QC summary matches p0076 and the current 3,388-insert order with 0 failures.
+    # Committed pool QC summary matches p0076 and the current 3,386-insert order with 0 failures.
     summary = json.loads(POOL_QC_JSON.read_text())
     assert summary["backbone"] == "p0076_EF1a_IRES_puro_backbone.gb"
     assert "EF1a_v1" in summary["backbone_features_checked"]
-    assert summary["inserts"] == 3389
+    assert summary["inserts"] == 3386
     assert summary["failing_checks"] == []

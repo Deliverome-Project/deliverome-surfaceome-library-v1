@@ -108,3 +108,16 @@ def test_recoder_rejects_new_polya_signal_and_committed_recodes_use_common_codon
     reasons = [r["reason"] for r in rows]
     assert reasons.count("domestication_polya") == 4
     assert reasons.count("domestication_splice_donor") == 7
+
+
+def test_recoder_clears_native_polya_with_strong_dse_silently():
+    # AATAAA (Asn-Lys) followed +10..+45 nt by GU/U-rich DSE -> cleared with 1 silent edit
+    dse = "GCTGTTTGTGTTGGTTTGTGTGGTTTGTTTGTGTGG"
+    orf = "ATG" + "GCT" * 5 + "AATAAA" + "GCT" * 3 + dse + "GCT" * 3 + _cassette_dna() + "TAA"
+    ins = _toy_insert(orf)
+    assert sc.score_polya_sites(ins["five"] + orf + ins["three"])
+    rec = sc.Recoder(ins, seqtools.synonymous_codons(min_usage=sc.MIN_USAGE))
+    out = rec.run(recode_synthesis=False)
+    assert not sc.score_polya_sites(out)
+    assert seqtools.translate("".join(rec.codons)) == seqtools.translate(orf)
+    assert len(rec.edits) == 1 and rec.edits[0]["reason"] == "native_polya_dse"

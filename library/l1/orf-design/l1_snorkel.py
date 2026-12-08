@@ -146,7 +146,9 @@ ARM_DECISIONS = (
 # 2026-12-07 pre-freeze-i6: Opus 5 finalization (12 superseded arms held; 14 passing arms added
 # for CDH3 @343, KCNQ2 @123, LRRC8E @59, P2RX5-FL @305, PAQR7 @168/@100, PLPP3 @57,
 # SLC22A1 @47+snorkel, SLC22A7-546 @97+snorkel, SLC6A14 @181/@386, SLC12A6:Q9UHW9-2 @364).
-ARM_DECISIONS_SHA256 = "a3530464b9eb28ac7ca762001fdde5a1331d931fba05dcba3d2b7352891f61cb"
+# 2026-12-07 pre-freeze-i7: Opus 5 Phase 4 polish (held MARVELD3-a3, SLC19A2-a4, SLC30A10-a2,
+# plus superseded ASIC1 a4/a5 & SLC12A2 a4/a5; added published ASIC1 a3@298, a6@147 & SLC12A2 a7@573, a8@459).
+ARM_DECISIONS_SHA256 = "d2d432300faf99be9b25a50f8459d597286a29b9615a216f5d3687a1afa67d71"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:

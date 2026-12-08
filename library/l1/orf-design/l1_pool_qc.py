@@ -91,6 +91,7 @@ BACKBONE_GB = HERE / "p0076_EF1a_IRES_puro_backbone.gb"
 ARM_ENCODINGS = HERE / "l1_arm_cassette_encodings.tsv"
 CTERM_ENCODINGS = HERE / "l1_cassette_encodings.tsv"
 COMPLETENESS = HERE / "l1_completeness.tsv"
+BARCODE_ASSIGNMENTS = HERE / "l1_barcode_assignments.tsv"
 OUT_TSV = HERE / "l1_pool_qc.tsv"
 OUT_JSON = HERE / "l1_pool_qc_summary.json"
 
@@ -301,6 +302,7 @@ def spec_for(
     natives: dict[str, str],
     by_arm: dict[str, str],
     by_cid: dict[str, str],
+    barcode: str = BARCODE_SLOT,
 ) -> qc.Spec:
     # The per-arm table keys a single-arm rung (nterm, multipass, type3) by its design id and
     # an internal arm by its arm id; try both, then the row's own id.
@@ -319,7 +321,7 @@ def spec_for(
         gene=ins["gene"],
         designed_insert=ins["insert"],
         backbone=bb,
-        barcode=BARCODE_SLOT,
+        barcode=barcode,
         cassette_nt=cassette or qc.P003_CASSETTE_NT,
         cassette_peptide=qc.P003_CASSETTE_PEPTIDE,
         require_p003_tag_codons=True,
@@ -337,7 +339,9 @@ def spec_for(
     return spec
 
 
-def extra_findings(ins: dict, native: str) -> list[qc.Finding]:
+def extra_findings(
+    ins: dict, native: str, barcode: str = BARCODE_SLOT, *, forbid_n: bool = False
+) -> list[qc.Finding]:
     """Checks that need the arm table or the pool's fixed layout."""
     insert, row = ins["insert"], ins["row"]
     out = []
@@ -371,18 +375,30 @@ def extra_findings(ins: dict, native: str) -> list[qc.Finding]:
             )
         )
     ok_open = insert.startswith(OPENING)
+    expected_tail = qc.l1_readout(barcode)[len(qc.STOP) :] + qc.ESP3I_3
     tail_ok = False
     if orf is not None:
         end = insert.find(orf[1]) + len(orf[1])
-        tail_ok = insert[end:] == READOUT_BLOCK
+        tail_ok = insert[end:] == expected_tail
     detail = []
     if not ok_open:
         detail.append("does not open with Esp3I + Kozak + ATG")
     if not tail_ok:
         detail.append(
-            "after the stop is not the L1 readout block (pad, T7, handle, 20 N, Feldman 3', CS1)"
+            "after the stop is not the expected L1 readout block (pad, T7, handle, barcode, Feldman 3', CS1)"
         )
     out.append(qc.Finding("insert_ends", ok_open and tail_ok, "; ".join(detail) or "as the pool's"))
+    if forbid_n:
+        n_count = insert.count("N")
+        out.append(
+            qc.Finding(
+                "no_ambiguous_bases",
+                n_count == 0,
+                "0 N bases (real assigned barcode)"
+                if n_count == 0
+                else f"{n_count} N base(s) found in ordered insert",
+            )
+        )
     out.append(qc.check_synthesis_windows(insert, qc.Spec(plasmid="", designed_insert=insert)))
     return out
 
@@ -398,6 +414,9 @@ def cassette_window(insert: str) -> tuple[str, str] | None:
     s = orf[0] + 3 * protein.find(qc.P003_CASSETTE_PEPTIDE)
     e = s + len(qc.P003_CASSETTE_NT)
     window = insert[max(0, s - WINDOW_FLANK) : e + WINDOW_FLANK]
+    marker = qc.L1_BEFORE_BARCODE[len(qc.STOP) :]
+    if marker in window:
+        window = window.split(marker, 1)[0] + marker
     return insert[s:e], window.split("N")[0]
 
 
@@ -465,12 +484,21 @@ def run(order: Path | None = None) -> tuple[list[dict], dict]:
     by_arm, by_cid, enc_source = issued_encodings()
     natives = cons.current_natives(needed={i["candidate_id"] for i in inserts})
 
+    barcode_by_arm: dict[str, str] = {}
+    if order is not None and BARCODE_ASSIGNMENTS.exists():
+        barcode_by_arm = {
+            r["arm_id"]: r["barcode"].strip().upper() for r in read_tsv(BARCODE_ASSIGNMENTS)
+        }
+
     rows: list[dict] = []
     findings_of: dict[str, list[qc.Finding]] = {}
     for ins in inserts:
-        spec = spec_for(ins, bb, feats, natives, by_arm, by_cid)
+        bc = barcode_by_arm.get(ins["arm_id"], BARCODE_SLOT) if order is not None else BARCODE_SLOT
+        spec = spec_for(ins, bb, feats, natives, by_arm, by_cid, barcode=bc)
         found = qc.check_plasmid(assemble(bb, ins["insert"]), spec)
-        found += extra_findings(ins, natives.get(ins["candidate_id"], ""))
+        found += extra_findings(
+            ins, natives.get(ins["candidate_id"], ""), barcode=bc, forbid_n=order is not None
+        )
         findings_of[ins["arm_id"]] = found
 
     # cassette_not_shared
@@ -553,9 +581,17 @@ def run(order: Path | None = None) -> tuple[list[dict], dict]:
     failing = sorted(c for c in checks if counts[c][FAIL]) + [
         f.check for f in pool if not f.ok and f.severity == "error"
     ]
+    if order and "deliverome-processed/" in str(order):
+        inserts_source = (
+            "processed://" + str(order).split("deliverome-processed/", 1)[1].rsplit(".", 1)[0]
+        )
+    elif order:
+        inserts_source = order.name
+    else:
+        inserts_source = "committed constructs_l1_*.fasta"
     summary = {
         "inserts": len(inserts),
-        "inserts_source": str(order) if order else "committed constructs_l1_*.fasta",
+        "inserts_source": inserts_source,
         "inserts_sha256": sha("".join(i["insert"] for i in inserts)),
         "cassette_encodings": enc_source,
         "checks": {c: dict(counts[c]) for c in checks},

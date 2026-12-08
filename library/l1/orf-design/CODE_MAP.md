@@ -58,6 +58,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`apply_preorder_audit_fixes_2026_11_24.py`](apply_preorder_audit_fixes_2026_11_24.py) | one-off | Apply the 2026-11-24 pre-order biological audit fixes to the L1 internal arm tables. | — |
 | [`apply_reference_fixes.py`](apply_reference_fixes.py) | stage | Apply the approved L1 reference-form fixes: named references and start-codon replacements. | `library_cds_boundary_decisions.tsv`, `reference_changes_summary.json` |
 | [`assemble_vector.py`](assemble_vector.py) | called | Assemble a finished, fully annotated plasmid: p0039 backbone + one shuttled insert. | — |
+| [`assign_l1_barcodes.py`](assign_l1_barcodes.py) | documented | Deterministically assign real, ViennaRNA-accessible 20-nt barcodes from the reserved L1 block. | `l1_barcode_assignments.tsv` |
 | [`assign_p0040_barcode.py`](assign_p0040_barcode.py) | called | Give p0040 its own barcode, so it is distinguishable from p0016 by amplicon. | — |
 | [`audit_compara116_non_atg.py`](audit_compara116_non_atg.py) | called | Record annotation and N-terminal evidence for selected non-ATG cyno forms. | — |
 | [`audit_domestication_barcodes.py`](audit_domestication_barcodes.py) | called | Audit two design steps across the whole L1 library: domestication and barcodes. | `l1_domestication_barcode_audit.json`, `l1_domestication_edits.tsv`, `l1_insert_audit.tsv` |
@@ -329,4 +330,4 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`write_panels_of_record.py`](write_panels_of_record.py) | called | Write the L1 panel tables of record from the panels as applied on 2026-11-22. | — |
 | [`write_structure_baseline.py`](write_structure_baseline.py) | documented | Regenerate the structure-coverage baseline the repo tests assert against. | `structure_coverage_baseline.json` |
 
-Totals: called 185, documented 33, one-off 31, stage 30, test 6
+Totals: called 185, documented 34, one-off 31, stage 30, test 6
