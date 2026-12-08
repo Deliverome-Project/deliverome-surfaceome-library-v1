@@ -102,9 +102,9 @@ def default_metadata(version: str, *, access_right: str = "closed") -> dict[str,
         "publication_date": date.today().isoformat(),
         "description": (
             "Self-contained offline reproducibility archive for the Deliverome v1 "
-            "surface-protein ORF library (2,397 genes, 2,743 built CDSs, 3,388 constructs, "
-            "36 plates; 2026-12-06-pre-freeze-i5): full exported review repository git bundle, "
-            "SHA-256-pinned offline replay input bundle (3,341 files, 31/31 stages verified), "
+            "surface-protein ORF library (2,397 genes, 2,743 built CDSs, 3,386 constructs, "
+            "36 plates; 2026-12-08-pre-freeze-i8): full exported review repository git bundle, "
+            "SHA-256-pinned offline replay input bundle (3,348 files, 30/30 stages verified), "
             "pinned upstream external release tar (282 files), RERUN.md instructions, and "
             "SHA256SUMS manifest. Companion to the GitHub review repository archive "
             "(DOI 10.5281/zenodo.24570263)."
@@ -124,11 +124,6 @@ def default_metadata(version: str, *, access_right: str = "closed") -> dict[str,
                 "name": "ter Weele, Maria A.",
                 "affiliation": "Deliverome Bio, Inc.",
                 "orcid": "0000-0002-4747-2166",
-            },
-            {
-                "name": "Hollingsworth, L. Robert",
-                "affiliation": "Deliverome Bio, Inc.",
-                "orcid": "0000-0002-4130-3580",
             },
         ],
         "access_right": access_right,

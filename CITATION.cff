@@ -24,11 +24,6 @@ authors:
     affiliation: Deliverome Bio, Inc.
     email: maria@deliverome.org
     orcid: 'https://orcid.org/0000-0002-4747-2166'
-  - given-names: L. Robert
-    family-names: Hollingsworth
-    affiliation: Deliverome Bio, Inc.
-    email: bobby@deliverome.org
-    orcid: 'https://orcid.org/0000-0002-4130-3580'
 repository-code: >-
   https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1
 url: 'https://surfaceome.deliverome.org/v1-review/'
@@ -47,7 +42,7 @@ abstract: >-
   genes and 2,743 active cell-surface protein CDSs (2,393 human
   reference proteins, 150 human isoforms, and 200 mouse and cynomolgus
   orthologs stratified across all six membrane classes; 2,743 built CDSs
-  and 3,389 ordered constructs across 36 plates, 0 Not Accepted), each carrying
+  and 3,386 ordered constructs across 36 plates, 0 Not Accepted), each carrying
   a 51-aa extracellular SpyTag003 and ALFA dual-epitope tag cassette and
   a 20-nt barcode compatible with FACS, optical pooled screening, and
   10x Genomics Feature Barcoding.
@@ -61,8 +56,8 @@ keywords:
   - protein tagging
   - bioinformatics
 license: MIT
-version: 1.0.8-review
-date-released: '2026-12-07'
+version: 1.0.11-review
+date-released: '2026-12-08'
 references:
   - type: article
     title: The accessible human surfaceome
