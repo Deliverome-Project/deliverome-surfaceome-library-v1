@@ -8,7 +8,7 @@ The Deliverome **v1 surface-protein ORF library** (**L1** in construct IDs and t
 
 ### Quick start for reviewers: how to inspect plasmids, sequences, and leave feedback
 
-> **Review deadline: January 15, 2027.** We are awarding **\$500 each to the three most useful reviews** across **all valid review channels**: construct-level verdicts on the interactive viewer ([surfaceome.deliverome.org/v1-review/](https://surfaceome.deliverome.org/v1-review/)), comments or suggestions on the Google Doc, [GitHub issues](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/issues), or emails to [becca@deliverome.org](mailto:becca@deliverome.org).
+> **Review deadline: January 15, 2027.** We are awarding **\$500 each to the three most useful reviews** across **all valid review channels**: construct-level verdicts on the interactive viewer ([surfaceome.deliverome.org/v1-review/](https://surfaceome.deliverome.org/v1-review/)), inline comments and replies on the hosted design brief ([deliverome.org/review/v1-library/](https://deliverome.org/review/v1-library/), no account needed), [GitHub issues](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/issues), or emails to [becca@deliverome.org](mailto:becca@deliverome.org).
 
 | What you want to inspect | Where to find it |
 |---|---|

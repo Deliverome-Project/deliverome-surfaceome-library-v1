@@ -10,14 +10,16 @@ every cell carries one construct, the tag reports display and uptake, and a 20-n
 says which protein the cell expressed.
 
 This repository holds the library's design for external review, and the code and frozen inputs
-to rerun every design decision offline. Explore all 2,743 members interactively at
+to rerun every design decision offline. Read and comment inline on the hosted design brief at
+[deliverome.org/review/v1-library](https://deliverome.org/review/v1-library/) (no account needed),
+and explore all 2,743 members interactively at
 [surfaceome.deliverome.org/v1-review](https://surfaceome.deliverome.org/v1-review/).
 
 ## Where to start
 
 | Read | What it gives you |
 |---|---|
-| [Design brief](library/l1/orf-design/reviewer-package/BRIEF.md) | the design as one argument: which genes, which protein form of each, where the tag goes and why, the construct and vector, barcodes and readout, and the 4 open decisions we would like reviewers to weigh in on |
+| [Design brief](library/l1/orf-design/reviewer-package/BRIEF.md) ([hosted review page](https://deliverome.org/review/v1-library/)) | the design as one argument: which genes, which protein form of each, where the tag goes and why, the construct and vector, barcodes and readout, and the 4 open decisions we would like reviewers to weigh in on |
 | [Flat construct catalog](library/l1/orf-design/reviewer-package/l1_order_catalog.tsv.gz) ([data dictionary](library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md)) | single plate-ordered TSV of all **3,386** planned constructs across **2,743** built CDSs and **36** plates, with gene/species/topology/tag-site metadata, assigned 20-nt barcodes (`0` `N` bases), ColabFold refold metrics, `decided_by`/`reason`, protein sequences, and synthesis-recoded DNA inserts |
 | [Provenance & versions](library/l1/orf-design/reviewer-package/PROVENANCE_VERSIONS.md) | exact pinned container digests, Python lockfile, ColabFold/DeepTMHMM/SignalP 6/NetGPI/ProDomino versions and weight checksums, and upstream database releases |
 | [Data & code licensing](LICENSING.md) | per-source upstream licences, attribution, and why each dataset lives on public R2, in this repo, at its upstream host, or in the private release |
@@ -26,7 +28,7 @@ to rerun every design decision offline. Explore all 2,743 members interactively 
 | [Alternative layout map](library/l1/orf-design/l1_example_AXL_sv40_puro.gb) | the same insert with PuroR from its own SV40 promoter, the layout we did not use (GenBank) |
 | [Decision log](library/l1/orf-design/reviewer-package/DECISION_LOG.md) | every design decision, dated, with who made it and why |
 
-Comments are welcome as issues on this repository, or as comments on the brief.
+Comments are welcome directly on the [hosted design brief](https://deliverome.org/review/v1-library/) (no account needed — highlight any text to comment inline), on the [3D viewer](https://surfaceome.deliverome.org/v1-review/), or as issues on this repository.
 
 ## Rerun the design
 
