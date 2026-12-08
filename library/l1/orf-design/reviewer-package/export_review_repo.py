@@ -188,6 +188,7 @@ PINNED_GIT_SNAPSHOTS: tuple[tuple[str, str], ...] = (
     ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_cterm.tsv"),
     ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/candidate_manifest_tranches.tsv"),
     ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("a237905d3286d47b80d749b0cc81b972f0a5ae2b", f"{_S4E9}/synthesis_recodes.tsv"),
     ("603b1234a0a03c16f036717c890a208041d2a1e6", f"{_S4E9}/synthesis_recodes.tsv"),
     # reviewer-package/fold_order_check.py
     ("90f4466f", f"{_S4E9}/tag_refold_structures.tsv"),

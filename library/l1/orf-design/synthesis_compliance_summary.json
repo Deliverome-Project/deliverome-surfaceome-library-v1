@@ -46,8 +46,8 @@
     "High": 24
   },
   "cassette_end_windows_over_margin": {
-    "before": 203,
-    "after": 203
+    "before": 246,
+    "after": 246
   },
   "codons_recoded": 847,
   "inserts_recoded": 252,
@@ -67,6 +67,6 @@
   "barcode_n_bases_in_order": 0,
   "provisional_barcodes_inside_an_insert": 0,
   "recode_log_sha256": "612b26672067e29aee7ab072b5346280e792185f739da43d8eb8175aac4a239b",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta",
-  "recoded_fasta_sha256": "89d3c41f8e64a507247717fcf3146f685afe7cacec959bae4be8622b846c47e8"
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-08-pre-freeze-i8/l1_order_inserts_recoded.fasta",
+  "recoded_fasta_sha256": "04fc45463a2a1aec7d360e43d9ee9dcc8c284f4a2b1c3af66a43846c30916f8b"
 }

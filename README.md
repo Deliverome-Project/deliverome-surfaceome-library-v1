@@ -34,13 +34,13 @@ Comments are welcome directly on the [hosted design brief](https://deliverome.or
 
 You need [uv](https://docs.astral.sh/uv/) and the frozen input bundle, attached to this
 repository's release
-[`bundle-2026-12-07b`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-07b)
+[`bundle-2026-12-08`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-08)
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
-which indexes **3,629 files**: **3,347** `read_by_replay=yes` files [3.28 GB uncompressed]
+which indexes **3,630 files**: **3,348** `read_by_replay=yes` files [3.28 GB uncompressed]
 and **282** `read_by_replay=no` supplement files [1.97 GB uncompressed].
-For `bundle-2026-12-07b`: `l1-reviewer-bundle-2026-12-07b.tar.gz` holds the replay files
-(1.53 GB compressed, SHA-256 `13e2100a89c52f2262cd4fcc451125c853b378d71e0cfc11cf8366d1c6e61ce5`)
-and `l1-pinned-releases-2026-12-07b.tar` holds the supplement files for inspection only
+For `bundle-2026-12-08`: `l1-reviewer-bundle-2026-12-08.tar.gz` holds the replay files
+(1.52 GB compressed, SHA-256 `032fc96a268433b70bf4c7367bd212ae3961828e30218f31cf0a98869d304e48`)
+and `l1-pinned-releases-2026-12-08.tar` holds the supplement files for inspection only
 (1.97 GB, SHA-256 `cc7e716d324a38a5fae9cf2483da725e021b8bff6cef7fb3120539395ee1aa35`).
 After the download, no credentials or network access are used.
 
@@ -52,23 +52,23 @@ and a test fails if any file of the bundle is missing from it:
 |---|---|---|
 | public bucket / upstream source | the public releases whose terms allow redistribution: Ensembl 115/116 and Compara, the AlphaFold DB models, UniProt, APPRIS (CC BY-NC-ND 4.0 unmodified, non-commercial), Pfam-A, HPA v23, GTEx v10, and the accessible-surfaceome release (**2,960** files on public R2 [3.54 GB], **0** upstream-only files; each row names its license) | anyone, no account: <https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev/> + the `location` column, or `uv run --locked python public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
 | this repository | small tables (≤ 5 MB), **215** files (0.09 GB) | already here, under `data/<bucket>/<key>` |
-| release | everything else (**454** files, 1.59 GB): our own predictions and records, and public sources whose redistribution terms are unclear or restricted (PeptideAtlas, OpenProt, ARCHS4, the Tedman et al. tables, and private `accessible-surfaceome` repo snapshots) | the release tarballs above, which also hold the complete bundle |
+| release | everything else (**455** files, 1.61 GB): our own predictions and records, and public sources whose redistribution terms are unclear or restricted (PeptideAtlas, OpenProt, ARCHS4, the Tedman et al. tables, and private `accessible-surfaceome` repo snapshots) | the release tarballs above, which also hold the complete bundle |
 
 The release tarballs alone are enough to rerun everything; the public bucket and `data/` are
 for reading or citing individual files without them.
 
 ```bash
-gh release download bundle-2026-12-07b --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..
+gh release download bundle-2026-12-08 --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..
 ```
 
 ```bash
-mkdir -p ../l1-reviewer-bundle && tar -xf ../l1-reviewer-bundle-2026-12-07b.tar.gz -C ../l1-reviewer-bundle
+mkdir -p ../l1-reviewer-bundle && tar -xf ../l1-reviewer-bundle-2026-12-08.tar.gz -C ../l1-reviewer-bundle
 ```
 
 To inspect the full releases as well, unpack the second tarball into the same folder:
 
 ```bash
-tar -xf ../l1-pinned-releases-2026-12-07b.tar -C ../l1-reviewer-bundle
+tar -xf ../l1-pinned-releases-2026-12-08.tar -C ../l1-reviewer-bundle
 ```
 
 ```bash

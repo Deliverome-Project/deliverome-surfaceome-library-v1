@@ -1,8 +1,7 @@
 # L1 library reviewer package
 
 A self-contained way to rerun the L1 ORF library's design decisions without Deliverome
-credentials. Read [`BRIEF.md`](BRIEF.md) (or the [hosted review page](https://deliverome.org/review/v1-library/)
-with inline commenting) first: it is the design argument, and every number in it is
+credentials. Read [`BRIEF.md`](BRIEF.md) first: it is the design argument, and every number in it is
 checked by this package.
 
 N-terminal tag placement behind a signal peptide has its own companion package and brief,
@@ -13,7 +12,7 @@ in [`nterm/`](nterm/README.md).
 | Item | Notes |
 |---|---|
 | This repository, with its git history (or an exported review repo with `historical/`) | a clone, or a `git bundle` of the branch. Exported review repos ship `historical/` tarballs and `historical/git-snapshots/` so all 30 stages run with zero git history. |
-| The frozen input bundle | a folder (or tarballs) holding `s3/external/...` and `s3/processed/...`: [`bundle_manifest.tsv`](bundle_manifest.tsv) currently indexes **3,629** files (**3,347** `read_by_replay=yes`, ~3.26 GB uncompressed; plus **282** `read_by_replay=no` supplement files, ~1.97 GB uncompressed, for inspection only) |
+| The frozen input bundle | a folder (or tarballs) holding `s3/external/...` and `s3/processed/...`: [`bundle_manifest.tsv`](bundle_manifest.tsv) currently indexes **3,630** files (**3,348** `read_by_replay=yes`, ~3.28 GB uncompressed; plus **282** `read_by_replay=no` supplement files, ~1.97 GB uncompressed, for inspection only) |
 | [uv](https://docs.astral.sh/uv/) | installs the locked Python environment from `uv.lock` |
 | ~10 GB free disk, ~5 minutes | the whole run is offline |
 
@@ -99,13 +98,13 @@ or active record constant pins is missing.
 | `public_release` | 2,885 | 36 | byte-identical to a named public release (AlphaFold DB v6 archive, Ensembl 115 and 116 including Compara homology dumps, UniProt, APPRIS, OpenProt 2.2, Pfam 39.0, HPA v23, GTEx v10, surfaceome 1.3.0 on Zenodo, GENCODE Ribo-seq ORFs, the published GPCR screen table) |
 | `public_derived` | 23 | 47 | public data, as queried by us (PeptideAtlas build 607, ARCHS4 v2.5, MyGene.info, UniProt keyword and accession queries) |
 | `surfaceome_repo` | 15 | 1 | files of the accessible-surfaceome repository at commit f9c73691 |
-| `deliverome_curation` | 357 | 54 | internal inputs: curation calls, the compiled expression table, the vector backbone map, DeepTMHMM and NetGPI predictions, ColabFold structures, the ortholog draw inputs, and the audited S5E13 tag-site positives the brief cites |
-| `deliverome_record` | 65 | 144 | published library records: what the replay is compared with, the Compara 116 ortholog draw and its verification, the ortholog correspondence review, and the Section 8 confirmed-site ranker benchmark tables |
+| `deliverome_curation` | 359 | 54 | internal inputs: curation calls, the compiled expression table, the vector backbone map, DeepTMHMM and NetGPI predictions, ColabFold structures, the ortholog draw inputs, and the audited S5E13 tag-site positives the brief cites |
+| `deliverome_record` | 66 | 144 | published library records: what the replay is compared with, the Compara 116 ortholog draw and its verification, the ortholog correspondence review, and the Section 8 confirmed-site ranker benchmark tables |
 
-Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,629 files: **2,960**
+Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,630 files: **2,960**
 public files on R2 (including Pfam-A, GTEx v10, and APPRIS under CC BY-NC-ND 4.0 unmodified; **0**
 upstream-only files; 3.54 GB total), **215** small tables committed in the review repo (`data/`,
-0.09 GB), and **454** files in the release tarballs (1.59 GB). Reviewers receive the full bundle, all five
+0.09 GB), and **455** files in the release tarballs (1.61 GB). Reviewers receive the full bundle, all five
 classes (Becca, 2026-11-04). A bundle can still be packed without a class
 (`bundle.py pack --exclude-class ...`); the stages that read the missing files then fail with a
 message naming the absent key.
@@ -152,14 +151,14 @@ generated from this one by `export_review_repo.py`. It contains:
 - in `historical/`, the old script versions that stages 4 and 5 rerun.
 
 The latest published GitHub release on that repository is
-[`bundle-2026-12-07`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-07)
-as two tarballs: `l1-reviewer-bundle-2026-12-07.tar.gz` (3,345 replay files, 1.52 GB compressed,
-SHA-256 `ca3ef7c6b4ed9ec42f81a621c4e67b4a7552ac3919a8d38a1bf6568a9a6ab19a`; gzipped to stay under
-GitHub's 2 GiB asset limit) and `l1-pinned-releases-2026-12-07.tar` (the rest of every pinned
-release and every S3 file the brief cites, 282 files, 1.97 GB, SHA-256
-`6704ee3840c712613846989f34ef98f746e87b95ef87e7290542b6f1c22ba3ff`). The working
-[`bundle_manifest.tsv`](bundle_manifest.tsv) indexes those exact **3,627** files (**3,345** replay /
-**282** supplement) matching order of record `2026-12-07-pre-freeze-i6`.
+[`bundle-2026-11-26b`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-11-26b)
+as two tarballs: `l1-reviewer-bundle-2026-11-26b.tar.gz` (3,310 replay files, 1.46 GB compressed,
+SHA-256 `a18660e48f6accf9ae10a2530abad6c8cbd07c4b0172707a9d0818dcdda3a3ae`; gzipped to stay under
+GitHub's 2 GiB asset limit) and `l1-pinned-releases-2026-11-26b.tar` (the rest of every pinned
+release and every S3 file the brief cites, 281 files, 1.96 GB, SHA-256
+`a86c270e2fc2b53315d4f7ceaa2a63dd94bc600bdd4a2f6e0b785818af9cde80`). The working
+[`bundle_manifest.tsv`](bundle_manifest.tsv) indexes those exact **3,591** files (**3,310** replay /
+**281** supplement) matching order of record `2026-11-25-pre-freeze-e`.
 `tar -xf` reads both.
 A rebuilt bundle goes on a new release with a new date, never over an existing one; earlier
 releases are `bundle-2026-11-02` (before l1-p2740..2742), `bundle-2026-11-05` (before the

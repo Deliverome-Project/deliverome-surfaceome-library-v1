@@ -789,14 +789,14 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta"
-#: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), regenerated
-#: on 2026-12-02 (2026-12-02-pre-freeze-i3): 3,368 inserts on the five rungs, EF1a p0076 default,
-#: 150 isoforms + 200 orthologs, S8E1 union + systemic PDB/Schweke homomer veto, >=25 aa physical-loop
-#: spacing, & Clause-3 snorkels.
-RECODED_SHA256 = "89d3c41f8e64a507247717fcf3146f685afe7cacec959bae4be8622b846c47e8"
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-08-pre-freeze-i8/l1_order_inserts_recoded.fasta"
+#: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), cut
+#: 2026-12-08 (2026-12-08-pre-freeze-i8): 3,386 inserts on the five rungs, EF1a p0076 default,
+#: 150 isoforms + 200 orthologs, real ViennaRNA-screened barcodes, and 20-variant high-frequency
+#: human tag palette (SpyTag003 <= 14 nt, P-ALFA-P <= 11 nt) + per-arm diversified GGGGS linkers.
+RECODED_SHA256 = "04fc45463a2a1aec7d360e43d9ee9dcc8c284f4a2b1c3af66a43846c30916f8b"
 #: The synthesis_recodes.tsv this order was made with.
-RECODES_REF = "603b1234a0a03c16f036717c890a208041d2a1e6"
+RECODES_REF = "a237905d3286d47b80d749b0cc81b972f0a5ae2b"
 RUNG_OF_TAG = {
     "cterm": "C-terminal/snorkel",
     "nterm": "N after SP",
@@ -873,6 +873,14 @@ def recoded_check(
         ident = re.split(r"[|\s]", r["construct"])[0]
         key = r.get("arm_id") or insert_key(ident, r["design_id"])  # per-insert cuts log arm ids
         recodes[(RUNG_OF_TAG[r["rung"]], key)] += 1
+    tag_palette_path = HERE / "l1_tag_palette_assignments.tsv"
+    tag_palette = {}
+    if tag_palette_path.exists():
+        with tag_palette_path.open() as fh:
+            tag_palette = {
+                r["arm_id"]: (r["spytag_nt"].strip().upper(), r["alfa_nt"].strip().upper())
+                for r in csv.DictReader(fh, delimiter="\t")
+            }
     problems = Counter()
     facts = {}
     terminal_blocks = Counter()
@@ -901,22 +909,30 @@ def recoded_check(
             a[len(WRAP_5 + KOZAK) + len(ca) :]
         ) != mask_barcode_slot(b[len(WRAP_5 + KOZAK) + len(cb) :]):
             problems["readout block, barcode slot or wrapper changed"] += 1
-        diffs = [k for k in range(0, len(ca), 3) if ca[k : k + 3] != cb[k : k + 3]]
+        cb_expected = cb
+        tp = tag_palette.get(o["arm_id"])
+        k = prot_b.find(CASSETTE_AA)
+        if k >= 0 and tp is not None:
+            lo, hi = 3 * k, 3 * (k + len(CASSETTE_AA))
+            c0 = cb[lo:hi]
+            cb_expected = cb[:lo] + c0[:15] + tp[0] + c0[63:93] + tp[1] + c0[138:] + cb[hi:]
+        diffs = [i for i in range(0, len(ca), 3) if ca[i : i + 3] != cb_expected[i : i + 3]]
         nonsyn = [
-            k
-            for k in diffs
-            if seqtools.translate(ca[k : k + 3]) != seqtools.translate(cb[k : k + 3])
+            i
+            for i in diffs
+            if seqtools.translate(ca[i : i + 3]) != seqtools.translate(cb_expected[i : i + 3])
         ]
         if nonsyn:
             problems["nonsynonymous codon change"] += 1
         if len(diffs) != recodes[key]:
             problems["codon changes differ from synthesis_recodes.tsv"] += 1
-        k = prot_b.find(CASSETTE_AA)
         if k >= 0:
             span = slice(3 * k, 3 * (k + len(CASSETTE_AA)))
-            if ca[span] != cb[span]:
+            if ca[span] != cb_expected[span]:
                 problems["cassette DNA changed"] += 1
             enc = encodings.get(o["row"].get("candidate_id", ""))
+            if enc and tp is not None:
+                enc = enc[:15] + tp[0] + enc[63:93] + tp[1] + enc[138:]
             if o["rung"] == "C-terminal/snorkel" and enc and ca[span] != enc:
                 problems["C-terminal cassette is not the issued encoding"] += 1
             if o["rung"] == "C-terminal/snorkel":

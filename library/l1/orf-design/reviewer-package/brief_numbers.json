@@ -1146,18 +1146,18 @@
   "sibling_tract_median_nt": 275,
   "sibling_rate_median_pct": 12.6,
   "tail_mislabel_pct": 2.2,
-  "shared_tag_chimera_pct": 3.2,
-  "specific_pct": 0.3,
-  "specific_chimera_pct": 0.19,
-  "specific_mislabel_pct": 0.09,
-  "specific_median_per_barcode_pct": 0.12,
-  "total_pct": 5.7,
+  "shared_tag_chimera_pct": 0.14,
+  "specific_pct": 0.23,
+  "specific_chimera_pct": 0.14,
+  "specific_mislabel_pct": 0.08,
+  "specific_median_per_barcode_pct": 0.08,
+  "total_pct": 2.5,
   "by_length": {
-   "longest_quarter_specific_median_pct": 0.15,
-   "shortest_quarter_specific_median_pct": 0.12,
-   "spearman_length_vs_specific": 0.26,
-   "barcodes_over_1pct": 13,
-   "max_specific_pct": 2.5
+   "longest_quarter_specific_median_pct": 0.1,
+   "shortest_quarter_specific_median_pct": 0.07,
+   "spearman_length_vs_specific": 0.31,
+   "barcodes_over_1pct": 12,
+   "max_specific_pct": 2.3
   }
  },
  "tag_site_audit": {

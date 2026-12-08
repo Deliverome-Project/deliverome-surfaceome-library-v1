@@ -6,7 +6,7 @@
   "pool_share_1_over": 11922,
   "min_block_nt": 20,
   "background_partners_sampled_per_barcode": 96,
-  "specific_pairs": 114237,
+  "specific_pairs": 111184,
   "same_cds_pairs": {
     "pairs": 862,
     "suffix_tract_median_nt": 275.0,
@@ -18,78 +18,78 @@
     "suffix_tract_nt_in_native_cds_median_fraction": 0.84
   },
   "different_cds_specific_pairs": {
-    "pairs_over_50_nt_written": 2148,
-    "over_gate": 486
+    "pairs_over_50_nt_written": 2147,
+    "over_gate": 485
   },
   "library_fraction_wrong_protein": {
-    "specific_mislabel": 0.0008760344546952848,
-    "specific_chimera": 0.001908911586002454,
-    "background_mislabel": 0.021792748833143947,
-    "background_chimera": 0.03223385209030574,
-    "total": 0.056811546964147426,
-    "not_counted_leader_swap": 0.019103342888980798,
-    "total_including_leader_swap": 0.07591488985312822
+    "specific_mislabel": 0.0008456064167088643,
+    "specific_chimera": 0.0014252183732951095,
+    "background_mislabel": 0.021551778399271367,
+    "background_chimera": 0.0014496271242876318,
+    "total": 0.02527223031356297,
+    "not_counted_leader_swap": 0.0009615626862280395,
+    "total_including_leader_swap": 0.026233792999791013
   },
   "per_barcode_impurity": {
-    "median": 0.046513141555707134,
-    "max": 0.09661594174580965,
-    "specific_part_median": 0.001205377334499847,
-    "specific_part_max": 0.024881271611953252,
+    "median": 0.02384657170870328,
+    "max": 0.04751020077935853,
+    "specific_part_median": 0.0007536467515181284,
+    "specific_part_max": 0.023167167851664915,
     "by_rung_median": {
       "nterm": {
         "inserts": 1312,
-        "impurity": 0.042975244064758084,
-        "mislabel": 0.02214133579402338,
-        "chimera": 0.02090499648723993,
-        "leader_swap": 0.03193395200275584
+        "impurity": 0.023217899248604013,
+        "mislabel": 0.022147170986266142,
+        "chimera": 0.001140494303491401,
+        "leader_swap": 0.0015949214137708336
       },
       "cterm": {
         "inserts": 394,
-        "impurity": 0.07483268375790303,
-        "mislabel": 0.025755306337182357,
-        "chimera": 0.049082051725532976,
+        "impurity": 0.024952734280279748,
+        "mislabel": 0.022258639019965408,
+        "chimera": 0.0026352480428493827,
         "leader_swap": 0.0
       },
       "type3": {
         "inserts": 41,
-        "impurity": 0.04291370910419585,
-        "mislabel": 0.02215348936495706,
-        "chimera": 0.020996006925152497,
-        "leader_swap": 0.02844927505825859
+        "impurity": 0.023143131477156024,
+        "mislabel": 0.022140839222593453,
+        "chimera": 0.0010320854000281797,
+        "leader_swap": 0.0014729719074959944
       },
       "internal": {
         "inserts": 1080,
-        "impurity": 0.07492509470605606,
-        "mislabel": 0.02218904868446158,
-        "chimera": 0.05279975189562937,
+        "impurity": 0.02490427572076933,
+        "mislabel": 0.022192807947275503,
+        "chimera": 0.0027743877083096806,
         "leader_swap": 0.0
       },
       "multipass": {
         "inserts": 559,
-        "impurity": 0.04248614665645231,
-        "mislabel": 0.02213340186976423,
-        "chimera": 0.02038963676965234,
-        "leader_swap": 0.028423193882074805
+        "impurity": 0.023100394775729678,
+        "mislabel": 0.02212943340617413,
+        "chimera": 0.0009790895445688818,
+        "leader_swap": 0.001411082777947539
       }
     }
   },
   "specific_impurity_by_insert_length": {
     "median_by_length_quartile": {
-      "1": 0.0011720552637827229,
-      "2": 0.0008188948481089873,
-      "3": 0.00139384318870478,
-      "4": 0.0014942699010490207
+      "1": 0.0007095642541123074,
+      "2": 0.0005952745352739471,
+      "3": 0.0008219689048589516,
+      "4": 0.000967557386870502
     },
     "quartile_upper_bounds_nt": [
       1316.0,
       1775.0,
       2564.0
     ],
-    "spearman_vs_insert_length": 0.2595277391493868,
+    "spearman_vs_insert_length": 0.3101229680302869,
     "barcodes_over_cut": {
       "cut": 0.01,
-      "count": 13,
-      "max": 0.024881271611953252,
+      "count": 12,
+      "max": 0.023167167851664915,
       "insert_nt_range": [
         4289,
         4823
@@ -106,20 +106,20 @@
     }
   },
   "wrong_protein_by_block_region": {
-    "background|chimera|native CDS": 3.097075918758966e-05,
-    "background|chimera|tag cassette": 0.032202881331118136,
-    "background|leader swap|native CDS": 7.049250069200629e-06,
-    "background|leader swap|tag cassette": 0.018624841447447655,
-    "background|mislabel|3' tail": 0.021524078181385572,
-    "background|mislabel|native CDS": 3.313943501222288e-06,
-    "background|mislabel|tag cassette": 0.00026535670825714804,
-    "specific|chimera|native CDS": 0.001167982741184489,
-    "specific|chimera|tag cassette": 0.0007409288448179932,
-    "specific|leader swap|native CDS": 3.7763612339270084e-06,
-    "specific|leader swap|tag cassette": 0.00046767583023000976,
-    "specific|mislabel|3' tail": 0.0004836433421682663,
-    "specific|mislabel|native CDS": 0.0003734250236493028,
-    "specific|mislabel|tag cassette": 1.8966088877709474e-05
+    "background|chimera|native CDS": 3.114832861373629e-05,
+    "background|chimera|tag cassette": 0.0014184787956738939,
+    "background|leader swap|native CDS": 5.426148417119527e-06,
+    "background|leader swap|tag cassette": 0.0008152297275392159,
+    "background|mislabel|3' tail": 0.02154005238368738,
+    "background|mislabel|native CDS": 2.4244189312793843e-06,
+    "background|mislabel|tag cassette": 9.301596652705922e-06,
+    "specific|chimera|native CDS": 0.001168039062661646,
+    "specific|chimera|tag cassette": 0.0002571793106334674,
+    "specific|leader swap|native CDS": 3.7766717460647806e-06,
+    "specific|leader swap|tag cassette": 0.0001371301385256389,
+    "specific|mislabel|3' tail": 0.0004702195999429815,
+    "specific|mislabel|native CDS": 0.00037336107400113254,
+    "specific|mislabel|tag cassette": 2.025742764750193e-06
   },
   "rate_at_gate": 0.05028767596203798,
   "rate_at_cassette_153": 0.07485593055013168

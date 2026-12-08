@@ -92,6 +92,7 @@ ARM_ENCODINGS = HERE / "l1_arm_cassette_encodings.tsv"
 CTERM_ENCODINGS = HERE / "l1_cassette_encodings.tsv"
 COMPLETENESS = HERE / "l1_completeness.tsv"
 BARCODE_ASSIGNMENTS = HERE / "l1_barcode_assignments.tsv"
+TAG_PALETTE_ASSIGNMENTS = HERE / "l1_tag_palette_assignments.tsv"
 OUT_TSV = HERE / "l1_pool_qc.tsv"
 OUT_JSON = HERE / "l1_pool_qc_summary.json"
 
@@ -303,6 +304,7 @@ def spec_for(
     by_arm: dict[str, str],
     by_cid: dict[str, str],
     barcode: str = BARCODE_SLOT,
+    tag_pair: tuple[str, str] | None = None,
 ) -> qc.Spec:
     # The per-arm table keys a single-arm rung (nterm, multipass, type3) by its design id and
     # an internal arm by its arm id; try both, then the row's own id.
@@ -316,15 +318,19 @@ def spec_for(
     )
     if cassette is None and ins["rung"] == "cterm":
         cassette = by_cid.get(ins["candidate_id"])
+    cas_nt = cassette or qc.P003_CASSETTE_NT
+    if tag_pair is not None:
+        spy_nt, alfa_nt = tag_pair
+        cas_nt = cas_nt[:15] + spy_nt + cas_nt[63:93] + alfa_nt + cas_nt[138:]
     spec = qc.Spec(
         plasmid=ins["arm_id"],
         gene=ins["gene"],
         designed_insert=ins["insert"],
         backbone=bb,
         barcode=barcode,
-        cassette_nt=cassette or qc.P003_CASSETTE_NT,
+        cassette_nt=cas_nt,
         cassette_peptide=qc.P003_CASSETTE_PEPTIDE,
-        require_p003_tag_codons=True,
+        require_p003_tag_codons=tag_pair is None,
         backbone_features=feats,
         # the L1 readout region (Becca, 2026-11-22): pad + T7 + 5' handle; Feldman's 3' flank
         after_stop=qc.L1_BEFORE_BARCODE[len(qc.STOP) :],
@@ -489,12 +495,19 @@ def run(order: Path | None = None) -> tuple[list[dict], dict]:
         barcode_by_arm = {
             r["arm_id"]: r["barcode"].strip().upper() for r in read_tsv(BARCODE_ASSIGNMENTS)
         }
+    tag_by_arm: dict[str, tuple[str, str]] = {}
+    if order is not None and TAG_PALETTE_ASSIGNMENTS.exists():
+        tag_by_arm = {
+            r["arm_id"]: (r["spytag_nt"].strip().upper(), r["alfa_nt"].strip().upper())
+            for r in read_tsv(TAG_PALETTE_ASSIGNMENTS)
+        }
 
     rows: list[dict] = []
     findings_of: dict[str, list[qc.Finding]] = {}
     for ins in inserts:
         bc = barcode_by_arm.get(ins["arm_id"], BARCODE_SLOT) if order is not None else BARCODE_SLOT
-        spec = spec_for(ins, bb, feats, natives, by_arm, by_cid, barcode=bc)
+        tp = tag_by_arm.get(ins["arm_id"]) if order is not None else None
+        spec = spec_for(ins, bb, feats, natives, by_arm, by_cid, barcode=bc, tag_pair=tp)
         found = qc.check_plasmid(assemble(bb, ins["insert"]), spec)
         found += extra_findings(
             ins, natives.get(ins["candidate_id"], ""), barcode=bc, forbid_n=order is not None

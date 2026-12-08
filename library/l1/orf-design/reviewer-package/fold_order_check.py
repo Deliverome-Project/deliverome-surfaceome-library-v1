@@ -45,8 +45,8 @@ REPO = EXP.parents[2]
 EXP_REL = "library/l1/orf-design"
 
 #: The order of record (synthesis_compliance.FASTA_KEY), pinned by SHA-256.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta"
-FASTA_SHA256 = "89d3c41f"  # prefix; superseded: 2026-12-02-pre-freeze-h2/ (4516ec90), 2026-11-30-pre-freeze-g2/ (f4d026ea)
+FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-08-pre-freeze-i8/l1_order_inserts_recoded.fasta"
+FASTA_SHA256 = "04fc4546"  # prefix; superseded: 2026-12-07-pre-freeze-i7/ (89d3c41f), 2026-12-02-pre-freeze-h2/ (4516ec90)
 #: l1-tag-refold's structure table (PR #301) at the commit checked.
 REFOLD_COMMIT = (
     "90f4466f"  # pre-freeze-i2 cut (2026-12-02 homomer upgrade + >=25 aa physical-loop spacing)

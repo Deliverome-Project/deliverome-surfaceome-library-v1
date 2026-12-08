@@ -361,8 +361,8 @@ def measure() -> dict:
         "sibling_tract_median_nt": int(pool["same_cds_pairs"]["suffix_tract_median_nt"]),
         "sibling_rate_median_pct": pct(pool["same_cds_pairs"]["per_pair_rate_median"]),
         "tail_mislabel_pct": pct(frac["background_mislabel"]),
-        "shared_tag_chimera_pct": pct(frac["background_chimera"]),
-        "specific_pct": pct(frac["specific_mislabel"] + frac["specific_chimera"]),
+        "shared_tag_chimera_pct": round(100 * frac["background_chimera"], 2),
+        "specific_pct": round(100 * (frac["specific_mislabel"] + frac["specific_chimera"]), 2),
         "specific_chimera_pct": round(100 * frac["specific_chimera"], 2),
         "specific_mislabel_pct": round(100 * frac["specific_mislabel"], 2),
         "specific_median_per_barcode_pct": round(

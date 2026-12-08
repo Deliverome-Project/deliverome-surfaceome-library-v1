@@ -100,9 +100,10 @@ INSERT_NUMBERING = HERE / "l1_insert_numbering.tsv"
 RECODES = HERE / "synthesis_recodes.tsv"
 SUMMARY = HERE / "synthesis_compliance_summary.json"
 #: The order of record. Versioned by date: a new run writes a new key, never over an old one.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta"
+FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-08-pre-freeze-i8/l1_order_inserts_recoded.fasta"
 DOMESTICATION_EDITS = HERE / "l1_domestication_edits.tsv"
-#: Superseded orders of record, kept unchanged: 2026-11-21-arm-linkers (sha256 8b1c4ed3…, the
+#: Superseded orders of record, kept unchanged: 2026-12-07-pre-freeze-i7 (sha256 89d3c41f…, real
+#: barcodes, linkers diversified, p003 tag codons); 2026-11-21-arm-linkers (sha256 8b1c4ed3…, the
 #: same inserts with the 109 snorkel arms on one shared module encoding); 2026-11-15-final-e (sha256 20e8f275…, the same
 #: 3,255 inserts with the 2,942 upstream arms on p003's one shared cassette encoding); 2026-11-13 (sha256 d1257f0a…, 2,716 inserts
 #: including the 25 retired rescue arms and 23 tag-alone GPCR references); 2026-11-13-one-arm
@@ -112,6 +113,7 @@ DOMESTICATION_EDITS = HERE / "l1_domestication_edits.tsv"
 BARCODE_BLOCK = HERE / "l1_barcode_block_provisional.tsv"
 BARCODE_EXTENSION = HERE / "l1_barcode_block_extension_2026-11-15.tsv"
 BARCODE_ASSIGNMENTS = HERE / "l1_barcode_assignments.tsv"
+TAG_PALETTE_ASSIGNMENTS = HERE / "l1_tag_palette_assignments.tsv"
 
 ME = "CTGTCTCTTATACACATCT"  # Tn5 mosaic end
 ME_MAX_REFUSED = 3
@@ -353,6 +355,13 @@ def load_inserts() -> tuple[list[dict], dict[str, str]]:
                 r["arm_id"]: r["barcode"].strip().upper()
                 for r in csv.DictReader(fh, delimiter="\t")
             }
+    tag_palette_of_arm: dict[str, tuple[str, str]] = {}
+    if TAG_PALETTE_ASSIGNMENTS.exists():
+        with TAG_PALETTE_ASSIGNMENTS.open() as fh:
+            tag_palette_of_arm = {
+                r["arm_id"]: (r["spytag_nt"].strip().upper(), r["alfa_nt"].strip().upper())
+                for r in csv.DictReader(fh, delimiter="\t")
+            }
     out, shas = [], {}
     for rung in RUNGS:
         fa_text = git_show(f"{REL}/constructs_l1_{rung}.fasta", RUNG_REFS[rung])
@@ -374,6 +383,23 @@ def load_inserts() -> tuple[list[dict], dict[str, str]]:
             if not did.startswith("l1-p"):
                 did = design_of_member.get(row["candidate_id"], did)
             arm = arm_ids.arm_id_for(rung, row, did, decisions)
+            if tag_palette_of_arm:
+                assert arm in tag_palette_of_arm, (
+                    f"{arm}: missing from {TAG_PALETTE_ASSIGNMENTS.name}"
+                )
+                spy_nt, alfa_nt = tag_palette_of_arm[arm]
+                c_aa = prot.find(P003_CASSETTE_PEPTIDE)
+                assert c_aa >= 0, f"{arm}: cassette peptide missing"
+                lo, hi = 3 * c_aa, 3 * (c_aa + len(P003_CASSETTE_PEPTIDE))
+                cas0 = orf[lo:hi]
+                cas1 = cas0[:15] + spy_nt + cas0[63:93] + alfa_nt + cas0[138:]
+                assert seqtools.translate(cas1) == P003_CASSETTE_PEPTIDE, (
+                    f"{arm}: tag palette altered cassette peptide"
+                )
+                orf = orf[:lo] + cas1 + orf[hi:]
+                assert seqtools.translate(orf).rstrip("*") == prot, (
+                    f"{arm}: tag palette altered protein"
+                )
             bc = barcode_of_arm.get(arm, "")
             if barcode_of_arm:
                 assert len(bc) == 20 and not (set(bc) - {"A", "C", "G", "T"}), (

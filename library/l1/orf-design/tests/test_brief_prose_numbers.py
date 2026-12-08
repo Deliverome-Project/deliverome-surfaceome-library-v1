@@ -240,19 +240,17 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "**{}%** in the planned L1 design with diversified `GGGGS` linkers",
+        "to **{}%** (`2.53%` exact;",
         ["swap_pool.total_pct"],
     ),
     (
-        "| the tag (wrong-protein fusions) | every pair | 4.6% | {}% (the two tags only) |",
-        ["swap_pool.shared_tag_chimera_pct"],
+        "| the tag (wrong-protein fusions) | every pair | 4.72% | 3.22% | **{}%** |",
+        [lambda n: f"{n['swap_pool']['shared_tag_chimera_pct']:.2f}"],
     ),
     (
         "{}% library-wide ({}% chimeras, {}% mislabels) and {}% median per barcode",
         [
-            lambda n: (
-                f"{n['swap_pool']['specific_chimera_pct'] + n['swap_pool']['specific_mislabel_pct']:.2f}"
-            ),
+            "swap_pool.specific_pct",
             "swap_pool.specific_chimera_pct",
             "swap_pool.specific_mislabel_pct",
             "swap_pool.specific_median_per_barcode_pct",

@@ -1,7 +1,7 @@
 {
   "inserts": 3386,
-  "inserts_source": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-07-pre-freeze-i7/l1_order_inserts_recoded.fasta",
-  "inserts_sha256": "db9779bbf1b844cb54e531aacbbf2882bcfc41dd636a684eee10561821e68c8b",
+  "inserts_source": "l1_order_inserts_recoded_i8.fasta",
+  "inserts_sha256": "333deda5d7bddf941f24dbbb890ae2af15ce1b606bbd12eb729fd37bc440a6aa",
   "cassette_encodings": "l1_arm_cassette_encodings.tsv",
   "checks": {
     "backbone": {
@@ -35,7 +35,7 @@
       "pass": 3386
     },
     "tag_codons": {
-      "pass": 3386
+      "skip": 3386
     },
     "linkers_not_shared": {
       "pass": 3359,
@@ -74,8 +74,8 @@
       "pass": 3386
     },
     "cassette_region_tract": {
-      "pass": 2736,
-      "warn": 650
+      "pass": 2741,
+      "warn": 645
     }
   },
   "pool_checks": {
@@ -88,11 +88,11 @@
   "cassette_dna_variants": 3386,
   "largest_shared_cassette_group": 1,
   "cassette_region_tract_nt": {
-    "median": 74.0,
-    "p90": 123.0,
-    "max": 169,
-    "max_insert": "l1-p1360-a1",
-    "over_swap_gate_other_gene": 650,
+    "median": 68.0,
+    "p90": 111.5,
+    "max": 162,
+    "max_insert": "l1-p3120-a1",
+    "over_swap_gate_other_gene": 645,
     "window": "cassette \u00b1 150 nt, cut at the barcode slot"
   },
   "backbone": "p0076_EF1a_IRES_puro_backbone.gb",
@@ -113,8 +113,8 @@
     "ori"
   ],
   "runtime_s": {
-    "total": 50.9,
-    "tract": 28.9
+    "total": 24.4,
+    "tract": 15.0
   },
   "decided_by": "Becca, 2026-11-21 (\"we want the plasmid qc to run on the pool\")",
   "implemented_by": "Claude Code session l1-review-export-scope (pool QC fork)"

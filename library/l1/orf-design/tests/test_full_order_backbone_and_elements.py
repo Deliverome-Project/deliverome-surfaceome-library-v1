@@ -46,6 +46,8 @@ IGK_LISTS = RP / "igk_lists"
 BARCODES_TSV = S4E9 / "l1_barcode_block_provisional.tsv"
 BARCODES_EXT_TSV = S4E9 / "l1_barcode_block_extension_2026-11-15.tsv"
 BARCODE_ASSIGNMENTS_TSV = S4E9 / "l1_barcode_assignments.tsv"
+TAG_PALETTE_TSV = S4E9 / "l1_tag_palette.tsv"
+TAG_PALETTE_ASSIGNMENTS_TSV = S4E9 / "l1_tag_palette_assignments.tsv"
 POOL_QC_JSON = S4E9 / "l1_pool_qc_summary.json"
 RECODES_TSV = S4E9 / "synthesis_recodes.tsv"
 
@@ -199,6 +201,16 @@ def test_all_3386_order_inserts_igk_cassette_and_snorkel_elements() -> None:
     rows = _catalog()
     igk_ids = _igk_design_ids()
     assert len(igk_ids) == 851
+    with TAG_PALETTE_TSV.open() as fh:
+        pal_rows = list(csv.DictReader(fh, delimiter="\t"))
+    valid_spy = {r["tag_nt"] for r in pal_rows if r["tag"] == "SpyTag003"}
+    valid_alfa = {r["tag_nt"] for r in pal_rows if r["tag"] == "P-ALFA-P"}
+    assert len(valid_spy) == 20 and SPYTAG_NT in valid_spy
+    assert len(valid_alfa) == 20 and PALFAP_NT in valid_alfa
+    with TAG_PALETTE_ASSIGNMENTS_TSV.open() as fh:
+        assigned_tags = {
+            r["arm_id"]: (r["spytag_nt"], r["alfa_nt"]) for r in csv.DictReader(fh, delimiter="\t")
+        }
 
     prefix = qc.ESP3I_5 + qc.KOZAK
     igk_expected_nt = qc.IGK_LEADER_NT + qc.IGK_PLUS1_NT
@@ -227,15 +239,18 @@ def test_all_3386_order_inserts_igk_cassette_and_snorkel_elements() -> None:
             if has_igk_dna or has_igk_aa:
                 igk_bad.append(f"{arm} ({r['gene_symbol']}): unexpected Igκ+D")
 
-        # Every construct carries exactly one 51-aa SpyTag003-ALFA cassette with p003 tag codons
-        # and a globally unique diversified linker encoding.
+        # Every construct carries exactly one 51-aa SpyTag003-ALFA cassette drawn from the
+        # 20-variant high-frequency human tag palette + a globally unique diversified linker encoding.
         cas_idx = prot.find(qc.P003_CASSETTE_PEPTIDE)
         if cas_idx < 0 or prot.count(qc.P003_CASSETTE_PEPTIDE) != 1:
             cassette_bad.append(f"{arm}: cassette AA count != 1")
             continue
         cas_nt = coding[cas_idx * 3 : (cas_idx + len(qc.P003_CASSETTE_PEPTIDE)) * 3]
-        if SPYTAG_NT not in cas_nt or PALFAP_NT not in cas_nt:
-            cassette_bad.append(f"{arm}: missing p003 SpyTag003/P-ALFA-P codons")
+        spy_got, alfa_got = cas_nt[15:63], cas_nt[93:138]
+        if spy_got not in valid_spy or alfa_got not in valid_alfa:
+            cassette_bad.append(f"{arm}: tag codons outside 20-variant palette")
+        if assigned_tags.get(arm) != (spy_got, alfa_got):
+            cassette_bad.append(f"{arm}: tag codons do not match l1_tag_palette_assignments.tsv")
         if cas_nt == qc.P003_CASSETTE_NT:
             cassette_bad.append(f"{arm}: un-diversified p003 cassette DNA")
         seen_cassettes.add(cas_nt)
