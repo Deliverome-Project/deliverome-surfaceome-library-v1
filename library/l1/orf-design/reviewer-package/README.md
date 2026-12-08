@@ -1,7 +1,8 @@
 # L1 library reviewer package
 
 A self-contained way to rerun the L1 ORF library's design decisions without Deliverome
-credentials. Read [`BRIEF.md`](BRIEF.md) first: it is the design argument, and every number in it is
+credentials. Read [`BRIEF.md`](BRIEF.md) (or the [hosted review page](https://deliverome.org/review/v1-library/)
+with inline commenting) first: it is the design argument, and every number in it is
 checked by this package.
 
 N-terminal tag placement behind a signal peptide has its own companion package and brief,
