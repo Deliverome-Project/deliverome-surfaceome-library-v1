@@ -1,6 +1,7 @@
 # Deliverome surfaceome library v1
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570263.svg)](https://doi.org/10.5281/zenodo.24570263)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24570263.svg)](https://doi.org/10.5281/zenodo.24570263)
+[![Data Bundle DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24910923.svg)](https://doi.org/10.5281/zenodo.24910923)
 
 The Deliverome surfaceome library v1 (L1 in the code) is a pooled, barcoded lentiviral library of
 human cell-surface proteins, each expressed from its own open reading frame (ORF) with an
@@ -35,6 +36,8 @@ Comments are welcome directly on the [hosted design brief](https://deliverome.or
 You need [uv](https://docs.astral.sh/uv/) and the frozen input bundle, attached to this
 repository's release
 [`bundle-2026-12-08`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-08)
+(and permanently archived as a self-contained open-access Zenodo dataset at Concept DOI
+[`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923))
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
 which indexes **3,630 files**: **3,348** `read_by_replay=yes` files [3.28 GB uncompressed]
 and **282** `read_by_replay=no` supplement files [1.97 GB uncompressed].
