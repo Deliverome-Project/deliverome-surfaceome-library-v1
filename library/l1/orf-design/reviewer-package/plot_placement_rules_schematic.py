@@ -46,6 +46,13 @@ def load_counts() -> dict[str, object]:
     ct_all = list(csv.DictReader((S4E9 / "constructs_l1_cterm.tsv").open(), delimiter="\t"))
     ct = [r for r in ct_all if "snorkel" not in r.get("placement", "").lower()]
     intl = list(csv.DictReader((S4E9 / "constructs_l1_internal.tsv").open(), delimiter="\t"))
+    gpi_genes = {
+        r["gene_symbol"]
+        for r in csv.DictReader((S4E9 / "gpi_set.tsv").open(), delimiter="\t")
+        if r.get("gpi_anchored") == "1"
+    }
+    ct_native = sum(1 for r in ct if r.get("placement") == "C-terminal")
+    ct_moved = len(ct) - ct_native
 
     def _by_set(rows: list[dict[str, str]]) -> dict[str, int]:
         seen: dict[str, str] = {}
@@ -63,12 +70,15 @@ def load_counts() -> dict[str, object]:
         "nterm_built": len(nterm),
         "nterm_native": sum(1 for r in nterm if r.get("arm") == "native_site"),
         "nterm_igk": sum(1 for r in nterm if r.get("arm") == "igk_swap"),
+        "nterm_gpi": sum(1 for r in nterm if r.get("gene_symbol") in gpi_genes),
         "mp_built": len(mp),
         "mp_igk": sum(1 for r in mp if r.get("design") == "igk_tag"),
         "t3_built": len(t3),
         "t3_alone": sum(1 for r in t3 if r.get("design") == "tag_alone"),
         "t3_igk": sum(1 for r in t3 if r.get("design") == "igk_tag"),
         "ct_built": len(ct),
+        "ct_native": ct_native,
+        "ct_moved": ct_moved,
         "int_built_cds": len({r["design_id"] for r in intl}),
         "int_loops": len(intl),
         "snorkels": sum(1 for r in ct_all if "snorkel" in r.get("placement", "").lower()),
@@ -204,7 +214,7 @@ def _draw_n_after_sp(ax, c: dict[str, int]) -> None:
         ax,
         "1. N after SP",
         f"{c['nterm_built']:,} built CDSs",
-        f"Native SP ({c['nterm_native']:,}) or Igκ ({c['nterm_igk']})\nIncludes 186 GPI CDSs",
+        f"Native SP ({c['nterm_native']:,}) or Igκ ({c['nterm_igk']})\nIncludes {c['nterm_gpi']:,} GPI CDSs",
     )
     draw_helix(ax, 0.42)
     ax.plot([0.42, 0.42, -0.30], [0.78, 1.36, 1.36], color=PROTEIN, lw=2.4, zorder=3)
@@ -378,7 +388,7 @@ def main() -> int:
         ax4,
         "4. C-terminal",
         f"{c['ct_built']} built CDSs",
-        f"Native C-terminus ({c['ct_built'] - 3})\n3 stalk / pre-furin moves",
+        f"Native C-terminus ({c['ct_native']:,})\n{c['ct_moved']:,} stalk / pre-furin moves",
     )
     draw_helix(ax4, -0.15)
     ax4.plot([-0.15, -0.15, -0.78], [-0.78, -1.24, -1.24], color=PROTEIN, lw=2.4, zorder=3)

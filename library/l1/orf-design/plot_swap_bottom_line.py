@@ -32,18 +32,23 @@ from deliverome_analysis.core.plotting import (
 
 HERE = Path(__file__).resolve().parent
 OUT_DIR = HERE / "reviewer-package" / "figures"
-SCENARIOS = (  # top to bottom
-    ("No codon diversification", "swap_nothing_diversified_scenario.json"),
-    ("Linkers diversified only\n(fixed p003 tag codons)", "swap_linkers_only_scenario.json"),
-    (
-        "Linkers + 20-variant tag palette\n(order of record)",
-        "l1_swap_pool_model_summary.json",
-    ),
-    (
-        "All 3,386 tags recoded\n(not chosen: untested codons)",
-        "swap_tags_recoded_scenario.json",
-    ),
-)
+def _n_inserts() -> int:
+    return int(json.loads((HERE / "l1_swap_pool_model_summary.json").read_text())["inserts"])
+
+
+def _scenarios(n_inserts: int) -> tuple[tuple[str, str], ...]:
+    return (  # top to bottom
+        ("No codon diversification", "swap_nothing_diversified_scenario.json"),
+        ("Linkers diversified only\n(fixed p003 tag codons)", "swap_linkers_only_scenario.json"),
+        (
+            "Linkers + 20-variant tag palette\n(order of record)",
+            "l1_swap_pool_model_summary.json",
+        ),
+        (
+            f"All {n_inserts:,} tags recoded\n(not chosen: untested codons)",
+            "swap_tags_recoded_scenario.json",
+        ),
+    )
 TEAL = SEQUENTIAL_PALETTES["teal"][3]
 RED = COLORS["primary"]
 RED_MID = SEQUENTIAL_PALETTES["maroon"][4]
@@ -240,7 +245,7 @@ def _draw_insert_bar(ax) -> None:
     )
 
 
-def _draw_cassette_zoom(ax) -> None:
+def _draw_cassette_zoom(ax, n_inserts: int) -> None:
     zx0, zx1 = 0.235, 0.50
     ax.plot([0.145, zx0], [0.76, 0.52], color=DIV_HATCH, lw=0.9, ls=":", zorder=2)
     ax.plot([0.365, zx1], [0.76, 0.52], color=DIV_HATCH, lw=0.9, ls=":", zorder=2)
@@ -266,7 +271,7 @@ def _draw_cassette_zoom(ax) -> None:
             "1/20 match (≤14 / ≤11 nt)",
             0.145,
         ),
-        ("All 3,386 tags recoded", ("D", "D", "D", "D", "D"), "0 nt shared", 0.01),
+        (f"All {n_inserts:,} tags recoded", ("D", "D", "D", "D", "D"), "0 nt shared", 0.01),
     )
     rh = 0.10
     for rlabel, modes, summary, ry in rows:
@@ -365,7 +370,7 @@ def _draw_cassette_zoom(ax) -> None:
     )
 
 
-def _draw_schematic_panel(ax) -> None:
+def _draw_schematic_panel(ax, n_inserts: int) -> None:
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1.04)
     ax.axis("off")
@@ -380,10 +385,10 @@ def _draw_schematic_panel(ax) -> None:
         color=COLORS["dark"],
     )
     _draw_insert_bar(ax)
-    _draw_cassette_zoom(ax)
+    _draw_cassette_zoom(ax, n_inserts)
 
 
-def _draw_bars_panel(ax, data: list[tuple[str, dict[str, float]]]) -> None:
+def _draw_bars_panel(ax, data: list[tuple[str, dict[str, float]]], n_inserts: int) -> None:
     ys = list(range(len(data)))[::-1]
     xmax = max(v["total"] for _n, v in data)
     for y, (name, v) in zip(ys, data, strict=True):
@@ -440,7 +445,7 @@ def _draw_bars_panel(ax, data: list[tuple[str, dict[str, float]]]) -> None:
     ax.text(
         -0.31,
         1.27,
-        "B  Modeled wrong-protein integrants across the 3,386-construct pool (%)",
+        f"B  Modeled wrong-protein integrants across the {n_inserts:,}-construct pool (%)",
         ha="left",
         va="top",
         fontsize=11.5,
@@ -463,14 +468,15 @@ def _draw_bars_panel(ax, data: list[tuple[str, dict[str, float]]]) -> None:
 
 def main() -> int:
     setup_plotting_style()
-    data = [(name, load(f)) for name, f in SCENARIOS]
+    n_inserts = _n_inserts()
+    data = [(name, load(f)) for name, f in _scenarios(n_inserts)]
     fig = create_figure(figsize=(10.6, 7.4))[0]
     fig.clf()
     gs = gridspec.GridSpec(2, 1, height_ratios=[1.28, 1.15], hspace=0.38, figure=fig)
     ax_top = fig.add_subplot(gs[0])
     ax_bot = fig.add_subplot(gs[1])
-    _draw_schematic_panel(ax_top)
-    _draw_bars_panel(ax_bot, data)
+    _draw_schematic_panel(ax_top, n_inserts)
+    _draw_bars_panel(ax_bot, data, n_inserts)
     fig.subplots_adjust(left=0.25, right=0.97, top=0.96, bottom=0.09)
     pos_top = ax_top.get_position()
     ax_top.set_position([0.025, pos_top.y0, 0.95, pos_top.height])
