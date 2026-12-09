@@ -611,7 +611,7 @@
   "library/l1/orf-design/plot_selection_cassettes.py": "a614d3203c5227cd486703432d3040fa75d8d7ddb200000766428b162f5e5cbb",
   "library/l1/orf-design/plot_slc9a3_junction_sweep.py": "dd4a875dce93acc9efbc1daee707b47f038c95e13148e871391c1fc4bdc4499f",
   "library/l1/orf-design/plot_snorkel_schematic.py": "9a7fae8380f8cc7bb9b71730fc37df9b3ad8d7f12850ec4d2d7a35938d8ff122",
-  "library/l1/orf-design/plot_swap_bottom_line.py": "c53a65e9fd907fb5573e603d50b164274cea2f93be95e751bb5ec0e7639a9216",
+  "library/l1/orf-design/plot_swap_bottom_line.py": "1cc202d81f0d64f07a5409ede532d96d2c0bfb8eb94bdf23c7fad9e7ebca6137",
   "library/l1/orf-design/plot_swap_risk.py": "3f0a0b5fdd69eefd6b6ab69dbe7ea62f2899d20a93c88a7203189077b004ba9c",
   "library/l1/orf-design/plot_vector_maps.py": "bb68ddba9cd4d48177bd79cfc0c0f997069e6263874e79978075e81077de0aee",
   "library/l1/orf-design/predicted_structures/fold_summary.tsv": "d839604cf0ad058ed1a9743bb31c1f1aabb0ed6a4029d96fb697560e5c5b9091",

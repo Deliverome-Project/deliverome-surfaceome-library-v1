@@ -32,6 +32,8 @@ from deliverome_analysis.core.plotting import (
 
 HERE = Path(__file__).resolve().parent
 OUT_DIR = HERE / "reviewer-package" / "figures"
+
+
 def _n_inserts() -> int:
     return int(json.loads((HERE / "l1_swap_pool_model_summary.json").read_text())["inserts"])
 
@@ -49,6 +51,8 @@ def _scenarios(n_inserts: int) -> tuple[tuple[str, str], ...]:
             "swap_tags_recoded_scenario.json",
         ),
     )
+
+
 TEAL = SEQUENTIAL_PALETTES["teal"][3]
 RED = COLORS["primary"]
 RED_MID = SEQUENTIAL_PALETTES["maroon"][4]
