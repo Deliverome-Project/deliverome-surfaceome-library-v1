@@ -397,6 +397,8 @@ def figure(rows: list[dict]) -> None:
     # Panel A: Why calibrate slope first — expected library skew vs. ideal (true slope = 3.5x/kb)
     equimolar_rel = [FACTOR ** (-(x - med_kb)) for x in lengths_kb]
     overcorr_rel = [(FACTOR / 2.0) ** (x - med_kb) for x in lengths_kb]
+    equimolar_span = round(max(equimolar_rel) / min(equimolar_rel))
+    overcorr_span = round(max(overcorr_rel) / min(overcorr_rel))
     k2_ratios = _subpool_ratios(2, FACTOR)
 
     ax1.axhline(1.0, color="#6f5d5a", ls="--", lw=1.1, zorder=1)
@@ -406,7 +408,7 @@ def figure(rows: list[dict]) -> None:
         equimolar_rel,
         color="#b83b4a",
         lw=2.3,
-        label="No length weighting (equimolar; 495\u00d7 span)",
+        label=f"No length weighting (equimolar; {equimolar_span:,}\u00d7 span)",
         zorder=2,
     )
     ax1.plot(
@@ -415,7 +417,7 @@ def figure(rows: list[dict]) -> None:
         color="#d48a29",
         lw=2.1,
         ls="--",
-        label="Uncalibrated 3.5\u00d7/kb if true slope is 2.0\u00d7/kb (16\u00d7 overcorrection)",
+        label=f"Uncalibrated {FACTOR:.1f}\u00d7/kb if true slope is 2.0\u00d7/kb ({overcorr_span:,}\u00d7 overcorrection)",
         zorder=3,
     )
     ax1.scatter(
