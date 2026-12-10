@@ -86,36 +86,24 @@ stages in `library_pipeline.py` offline and reports whether each reproduces its 
 then recomputes every number in the brief. It takes about three minutes. The package README beside
 the brief describes each stage and the bundle's contents.
 
-## Pinned releases
+## Pinned upstream releases
 
-Every release the design rests on is in the bundle whole (bundle object paths under `s3/` retain their original archival keys so SHA-256 manifests replay verbatim). Each file's release, version,
-source URL and SHA-256 are in `bundle_manifest.tsv` beside the brief.
+Every upstream dataset the design rests on — along with Deliverome's own bundled DeepTMHMM/NetGPI predictions, compiled expression tables, and ortholog draw records — is included whole inside the two release tarballs above (and on Zenodo at [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)). Unpack both tarballs using the commands above to get every file offline; exact per-file paths, licenses, source URLs, and SHA-256 checksums are listed in [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv).
 
-| Release | Version | Files | Size | In the bundle | Source |
-|---|---|---:|---:|---|---|
-| ARCHS4 (cell-line panel consensus) | 2.5 | 3 | 9 MB | `s3/external/archs4/v2.5/cell-line-panel-consensus/2026-09-04/` | https://archs4.org/ |
-| Human Protein Atlas | 23.0 | 1 | 206 MB | `s3/external/human-protein-atlas/2023-05/` | https://v23.proteinatlas.org/about/download |
-| Human Protein Atlas | 23.0 | 2 | 206 MB | `s3/external/hpa/v23/` | https://v23.proteinatlas.org/about/download |
-| Ensembl | 115 | 18 | 491 MB | `s3/external/ensembl/release-115/` | https://ftp.ensembl.org/pub/release-115/ |
-| Ensembl | 116 | 14 | 531 MB | `s3/external/ensembl/release-116/` | https://ftp.ensembl.org/pub/release-116/ |
-| APPRIS principal isoforms | e115v50 (snapshot 2026_06.v50) | 3 | 8 MB | `s3/external/appris/e115v50/` | https://apprisws.bioinfo.cnio.es/pub/releases/2026_06.v50/ |
-| APPRIS full annotations, incl. TRIFID scores | 2026_06.v50 (e115v50) | 1 | 41 MB | `s3/external/appris/2026_06.v50/` | https://apprisws.bioinfo.cnio.es/pub/releases/2026_06.v50/ |
-| APPRIS principal isoforms, mouse | 2026_08.v50 (e116v50) | 2 | 6 MB | `s3/external/appris/2026_08.v50/` | https://apprisws.bioinfo.cnio.es/pub/releases/2026_08.v50/ |
-| UniProtKB | 2026_03 (downloaded 2026-10-11) | 4 | 41 MB | `s3/external/uniprot/2026-10-11/` | https://rest.uniprot.org/ |
-| UniProtKB REST queries | 2026_03 | 2 | 761 kB | `s3/external/uniprot/2026_03/` | https://rest.uniprot.org/ |
-| UniProtKB REST queries | 2026_04 | 40 | 9 MB | `s3/external/uniprot/2026_04/` | https://rest.uniprot.org/ |
-| OpenProt | 2.2 | 1 | 231 MB | `s3/external/openprot/2.2/` | https://www.openprot.org/ |
-| PeptideAtlas human build, replayed queries | build 607 | 10 | 33 MB | `s3/external/peptideatlas/build-607/` | https://peptideatlas.org/ |
-| Pfam | 39.0 | 4 | 659 MB | `s3/external/pfam/39.0/` | https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam39.0/ |
-| accessible-surfaceome catalog | 1.3.0 | 3 | 221 MB | `s3/external/accessible-surfaceome/release-1.3.0/` | https://doi.org/10.5281/zenodo.23445521 |
-| accessible-surfaceome repository files | commit f9c73691 | 10 | 10 MB | `s3/external/accessible-surfaceome/f9c73691/` | https://github.com/Deliverome-Project/accessible-surfaceome |
-| DeepTMHMM topology snapshots (Deliverome runs) | 15 dated snapshots (`2026-10-14` through `2026-12-02-isoform-150-refill`) | 15 | 166 MB | `s3/external/accessible-surfaceome/topology/` | Deliverome DeepTMHMM v1.0.24 runs (bundled) |
-| Expression TPM, GTEx v10 / HPA / TCGA (Deliverome-compiled) | rederived-2026-08-04 | 3 | 7 MB | `s3/external/expression-tpm/` | Deliverome-compiled GTEx v10 / HPA / TCGA (bundled) |
-| Tedman et al. 2026 GPCR surface screen, supplementary table | 2025-09-19 download | 2 | 909 kB | `s3/external/tedman-gpcr-surface-screen/` | https://doi.org/10.1038/s41467-026-76564-7 |
-| Compara 116 ortholog CDS-eligibility draw (final-v2) and its verification | 2026-11-05 | 123 | 123 MB | `s3/processed/sprint4/s4e9-orf-design-fg-panel/library-design/ortholog-cds-eligibility/2026-11-05/` | Deliverome Ensembl Compara 116 draw (bundled) |
-| DeepTMHMM v1 and NetGPI 1.1 predictions for the ortholog draw | 2026-11-05 | 43 | 21 MB | `s3/processed/sprint4/s4e9-orf-design-fg-panel/ortholog-cds-policy-predictions-2026-11-05/` | Deliverome DeepTMHMM v1 / NetGPI 1.1 runs (bundled) |
-| Ortholog rebuild input snapshot | 2026-11-05 | 4 | 15 MB | `s3/processed/sprint4/s4e9-orf-design-fg-panel/library-design/ortholog-rebuild-inputs/2026-11-05/` | Deliverome ortholog draw inputs (bundled) |
-| Ortholog correspondence review | 2026-11-07 | 6 | 534 kB | `s3/processed/sprint4/s4e9-orf-design-fg-panel/ortholog-correspondence-review/2026-11-07/` | Deliverome ortholog QC review (bundled) |
+| Dataset | Version | Files | Size | Source |
+|---|---|---:|---:|---|
+| ARCHS4 (cell-line panel consensus) | 2.5 | 3 | 9 MB | https://archs4.org/ |
+| Human Protein Atlas | 23.0 | 3 | 412 MB | https://v23.proteinatlas.org/about/download |
+| Ensembl | 115 | 18 | 491 MB | https://ftp.ensembl.org/pub/release-115/ |
+| Ensembl | 116 | 14 | 531 MB | https://ftp.ensembl.org/pub/release-116/ |
+| APPRIS principal isoforms & TRIFID scores (human) | e115v50 (`2026_06.v50`) | 4 | 49 MB | https://apprisws.bioinfo.cnio.es/pub/releases/2026_06.v50/ |
+| APPRIS principal isoforms (mouse) | e116v50 (`2026_08.v50`) | 2 | 6 MB | https://apprisws.bioinfo.cnio.es/pub/releases/2026_08.v50/ |
+| UniProtKB & REST snapshots | `2026_03` / `2026_04` | 46 | 51 MB | https://rest.uniprot.org/ |
+| OpenProt | 2.2 | 1 | 231 MB | https://www.openprot.org/ |
+| PeptideAtlas human build | build 607 | 10 | 33 MB | https://peptideatlas.org/ |
+| Pfam-A | 39.0 | 4 | 659 MB | https://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam39.0/ |
+| accessible-surfaceome catalog | 1.3.0 | 3 | 221 MB | https://doi.org/10.5281/zenodo.23445521 |
+| Tedman et al. 2026 GPCR surface screen | supplementary table | 2 | 909 kB | https://doi.org/10.1038/s41467-026-76564-7 |
 
 ## Layout
 
