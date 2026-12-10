@@ -19,7 +19,7 @@ The Deliverome **v1 surface-protein ORF library** (**L1** in construct IDs and t
 
 ![Interactive v1-review viewer showing MS4A1 (CD20)](figures/v1_review_viewer_preview.png)
 
-*Interactive viewer preview ([surfaceome.deliverome.org/v1-review/](https://surfaceome.deliverome.org/v1-review/?m=l1-p1249), showing `MS4A1`/CD20, `l1-p1249`). Search or filter all 2,743 members, toggle tagged vs. native 3D AlphaFold refolds and verdicts, inspect PDB contacts, alternative loops, and each site card's `rationale, scores and source` drawer (including web-verified agent dossier review calls and PMIDs), or click any residue on the topology bar or 3D structure to submit a verdict.*
+*Interactive viewer preview ([surfaceome.deliverome.org/v1-review/](https://surfaceome.deliverome.org/v1-review/?m=l1-p1249), showing `MS4A1`/CD20, `l1-p1249`). Search or filter all 2,743 members, toggle or overlay tagged ColabFold refolds against native 3D structures, inspect PDB/literature contacts, validated tag sites, alternative loops, FASTA sequences, and each site card's assessment, refold QC metrics, and `Details, scores & citations` drawer (including PMIDs), or click any residue on the topology bar or 3D structure to submit a verdict.*
 
 Every number in this brief is computed directly from the library's tables ([`brief_numbers.py`](brief_numbers.py)) and verified offline from pinned inputs ([section 11](#11-reproducibility-and-provenance)).
 
