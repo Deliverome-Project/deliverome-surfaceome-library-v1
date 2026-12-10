@@ -77,7 +77,7 @@ KNOWN_UNMASKED_AUDIT_FAILS: dict[tuple[str, int], str] = {
 }
 
 VALID_REFOLD_DISPOSITIONS = frozenset({"pass", "fail_flagged", "pending"})
-FORBIDDEN_MASK_STATES = frozenset({"m", "c"})
+FORBIDDEN_MASK_STATES = frozenset({"m", "c", "x"})
 LOOP_BOUNDARY_STATES = frozenset({"M", ".", "c"})
 
 

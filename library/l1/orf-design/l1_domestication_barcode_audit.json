@@ -1,12 +1,12 @@
 {
-  "integration_ref": "90f4466fdfdbfa3ef342f0270068a011dba6120b",
-  "inserts": 3386,
+  "integration_ref": "1003e44c364042291258cf96b5041cab63628d5e",
+  "inserts": 3341,
   "by_rung": {
-    "C-terminal/snorkel": 394,
+    "C-terminal/snorkel": 387,
     "N after SP": 1312,
     "N at residue 1, multipass": 559,
     "N at residue 1, type III": 41,
-    "internal": 1080
+    "internal": 1042
   },
   "insert_checks_failed": {
     "wrapper_only": [],
@@ -15,17 +15,17 @@
     "protein_matches_table": []
   },
   "extra_type_iis_reported": {
-    "SapI": 3386,
-    "AarI": 1513,
-    "BtgZI": 1431,
-    "PaqCI": 1513
+    "SapI": 3341,
+    "AarI": 1491,
+    "BtgZI": 1409,
+    "PaqCI": 1491
   },
   "barcode_slots_not_one": [],
   "native_nt_not_verbatim": {
-    "inserts_with_any": 10,
+    "inserts_with_any": 11,
     "by_rung": {
-      "N at residue 1, type III": 7,
-      "internal": 3
+      "N at residue 1, type III": 9,
+      "internal": 2
     }
   },
   "domestication": {
@@ -38,22 +38,22 @@
     "edits_new_polya": 2
   },
   "swap_tract_final_dna": {
-    "inserts_measured": 3386,
+    "inserts_measured": 3341,
     "median_nt": 50.0,
     "max_nt": 3856,
-    "over_80": 341,
-    "over_100": 312
+    "over_80": 338,
+    "over_100": 311
   },
   "swap_tract_same_member": {
-    "pairs": 862,
-    "members": 424,
-    "inserts_in_multi_arm_members": 1067,
-    "fraction_of_inserts": 0.3151,
-    "tract_nt_median": 275.0,
+    "pairs": 782,
+    "members": 414,
+    "inserts_in_multi_arm_members": 1012,
+    "fraction_of_inserts": 0.3029,
+    "tract_nt_median": 282.5,
     "tract_nt_min": 41,
     "tract_nt_max": 3290,
-    "pairs_over_100": 557,
-    "modelled_swap_median": 0.1264,
+    "pairs_over_100": 497,
+    "modelled_swap_median": 0.1294,
     "modelled_swap_max": 0.4847,
     "modelled_swap_at_100_nt_gate": 0.0503
   },
@@ -83,24 +83,24 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-08-pre-freeze-i8/l1_order_inserts_recoded.fasta",
-    "recoded_inserts": 3386,
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11c/l1_order_inserts_recoded.fasta",
+    "recoded_inserts": 3341,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
     "not_in_original_set": 0,
-    "inserts_recoded": 252,
-    "codons_recoded": 847,
+    "inserts_recoded": 249,
+    "codons_recoded": 844,
     "problems": {
-      "new unscreened Type IIS site (AarI/PaqCI/BtgZI/SapI)": 31
+      "new unscreened Type IIS site (AarI/PaqCI/BtgZI/SapI)": 39
     },
     "cterm_terminal_linker_blocks_shared": 0,
     "swap_tract_recoded_dna": {
       "median_nt": 50.0,
       "max_nt": 3856,
-      "over_100": 312,
+      "over_100": 311,
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "04fc45463a2a1aec7d360e43d9ee9dcc8c284f4a2b1c3af66a43846c30916f8b"
+    "recoded_fasta_sha256": "767caa19772a3bffcea9ad170763170e41f149395dc4b4e57dbd570673bab708"
   }
 }

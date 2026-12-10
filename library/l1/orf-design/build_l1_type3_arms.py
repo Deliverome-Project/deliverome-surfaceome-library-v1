@@ -120,9 +120,19 @@ PROPEPTIDE_TRIM = {
     "l1-p1320": 19,  # NRG1 human ref: trim 1-19 -> Igk-tag-S20 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
     "l1-p2472": 19,  # NRG1 human iso: trim 1-19 -> Igk-tag-S20 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
     "l1-p2591": 19,  # NRG1 cyno: trim 1-19 -> Igk-tag-S20 (Opus 5, SignalP6 p=0.9998, ColabFold pass)
+    "l1-p0181": 13,  # BMPR1B: replace annotated SP 1-13 with Igk-tag-K14 (SignalP6 p=0.9998 @20, ColabFold pass, lDDT 0.936)
+    "l1-p0906": 38,  # IGSF5: replace N-terminal 1-38 with Igk-tag-N39 (SignalP6 p=0.9998 @20, ColabFold pass, lDDT 0.984)
+    "l1-p1003": 1,  # KCNE4: drop internal Met1 after Igk+Asp so tag directly precedes L2 (SignalP6 p=0.9998 @20, ColabFold pass, lDDT 1.000)
+    "l1-p1004": 1,  # KCNE5: drop internal Met1 after Igk+Asp so tag directly precedes N2 (SignalP6 p=0.9998 @20, ColabFold pass, lDDT 0.980)
+}
+PROPEPTIDE_TRIM_REASONS = {
+    "l1-p0181": "Igk leader + tag replaces annotated N-terminal signal peptide 1-13 (mature start K14; SignalP 6 SP@20 p=0.982, ColabFold pass, core lDDT 0.936)",
+    "l1-p0906": "Igk leader + tag replaces N-terminal 1-38 ahead of the conserved mature ectodomain N39 (SignalP 6 SP@20 p=0.982, ColabFold pass, core lDDT 0.984)",
+    "l1-p1003": "Igk leader + tag directly precedes native L2 (dropping internal Met1 resolves the SpyTag003 refold flag; SignalP 6 SP@20 p=0.982, ColabFold pass, core lDDT 1.000)",
+    "l1-p1004": "Igk leader + tag directly precedes native N2 (dropping internal Met1 resolves the SpyTag003 refold flag; SignalP 6 SP@20 p=0.982, ColabFold pass, core lDDT 0.980)",
 }
 PROPEPTIDE_TRIM_DECIDED = (
-    "Becca Carlson, 2026-12-06 (r3 dossier review: propeptide trim on Type III Gla-domain proteins)"
+    "Becca Carlson, 2026-12-09 (Type III N-terminal trim / Igk leader polish, pre-freeze-i10)"
 )
 
 #: Refold verdicts from session l1-tag-refold (AF2 model_1_ptm, 3 recycles, no relax; tag_alone
@@ -243,10 +253,14 @@ def design_for(row: dict) -> tuple[str, str, str]:
     cid, sub = row["design_id"], row["subgroup"]
     if cid in PROPEPTIDE_TRIM:
         trim = PROPEPTIDE_TRIM[cid]
+        reason = PROPEPTIDE_TRIM_REASONS.get(
+            cid,
+            f"propeptide-trimmed igk_tag (trim native 1..{trim}): Igk leader + Asp + cassette replaces cleaved N-terminal propeptide/SP so tag survives on the mature N-terminus",
+        )
         return (
             "igk_tag",
             PROPEPTIDE_TRIM_DECIDED,
-            f"propeptide-trimmed igk_tag (trim native 1..{trim}): Igk leader + Asp + cassette replaces cleaved Gla-domain propeptide so tag survives on the mature N-terminus",
+            reason,
         )
     if cid in REVIEW:
         design, reason = REVIEW[cid]

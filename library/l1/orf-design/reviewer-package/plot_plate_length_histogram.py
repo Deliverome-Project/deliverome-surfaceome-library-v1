@@ -29,16 +29,16 @@ FACTOR = (
     3.5  # fold titer drop per kb assumed by order_plan.py; used only to label within-plate spread
 )
 BIN_NT = 25
-LABELLED_PLATES = (1, 34, 35, 36)  # widest windows; the brief's section 10 names these
-BRACKETED_PLATES = (31, 32, 33, 34, 35, 36)  # tail plates whose length windows panel A brackets
 
 
 def main(plan_tsv: str | Path = DEFAULT_PLAN) -> None:
     plan = pd.read_csv(plan_tsv, sep="\t")
-    n_plates = int(plan["plate"].nunique())
-    assert len(plan) > 0 and n_plates == 36
-
     plates = np.sort(plan["plate"].unique())
+    n_plates = len(plates)
+    assert len(plan) > 0 and n_plates >= 5
+    last_plate = int(plates[-1])
+    labelled_plates = (int(plates[0]), last_plate - 2, last_plate - 1, last_plate)
+    bracketed_plates = tuple(int(p) for p in plates[-5:])
     # Plate number runs with length, so a ramp across brand hues keeps neighbours distinct
     # while the long-insert plates read as the warm end.
     ramp = sns.blend_palette(
@@ -64,10 +64,10 @@ def main(plan_tsv: str | Path = DEFAULT_PLAN) -> None:
     )
     # Dotted brackets mark each tail plate's length window above its bars.
     counts, _ = np.histogram(plan["insert_nt"], bins=bins)
-    tail = span.loc[list(BRACKETED_PLATES)]
+    tail = span.loc[list(bracketed_plates)]
     in_tail = (bins[:-1] + BIN_NT > tail["min"].min()) & (bins[:-1] < tail["max"].max())
     y_bracket = counts[in_tail].max() + 12
-    for p in BRACKETED_PLATES:
+    for p in bracketed_plates:
         # Adjacent plates share boundary lengths; a 12-nt inset keeps neighbouring brackets apart.
         lo, hi = span.at[p, "min"] + 12, span.at[p, "max"] - 12
         ax_a.plot(
@@ -93,7 +93,12 @@ def main(plan_tsv: str | Path = DEFAULT_PLAN) -> None:
     cmap = ListedColormap(ramp)
     norm = BoundaryNorm(np.arange(0.5, len(plates) + 1.5), cmap.N)
     cbar = fig.colorbar(ScalarMappable(norm=norm, cmap=cmap), ax=ax_a, pad=0.01, aspect=30)
-    cbar.set_ticks([1, 6, 12, 18, 24, 30, 36])
+    base_ticks = [1, *range(6, last_plate, 6)]
+    if last_plate - base_ticks[-1] >= 3:
+        base_ticks.append(last_plate)
+    else:
+        base_ticks[-1] = last_plate
+    cbar.set_ticks(base_ticks)
     cbar.set_label("Stock plate (shortest first)")
     ax_a.text(-0.06, 1.02, "A", transform=ax_a.transAxes, fontweight="bold")
 
@@ -103,7 +108,7 @@ def main(plan_tsv: str | Path = DEFAULT_PLAN) -> None:
         x = p + rng.uniform(-0.28, 0.28, len(y))
         ax_b.scatter(x, y, s=6, color=color[p], alpha=0.7, linewidths=0, rasterized=True)
         ax_b.vlines(p, span.at[p, "min"], span.at[p, "max"], color=COLORS["dark"], lw=0.8, zorder=0)
-    for p in LABELLED_PLATES:
+    for p in labelled_plates:
         nt = span.at[p, "nt"]
         fold = FACTOR ** (nt / 1000)
         n = span.at[p, "size"]
@@ -117,22 +122,23 @@ def main(plan_tsv: str | Path = DEFAULT_PLAN) -> None:
             va="bottom",
             fontsize="x-small",
         )
-    last_n = int(span.at[n_plates, "size"])
+    last_n = int(span.at[last_plate, "size"])
     ax_b.set_xlim(0.2, len(plates) + 0.8)
     ax_b.set_ylim(top=plan["insert_nt"].max() + 900)
-    ax_b.set_xticks([1, 6, 12, 18, 24, 30, 34, 35, 36])
-    ax_b.set_xlabel(f"Stock plate (96 wells; Plate {n_plates} holds {last_n})")
+    x_ticks = sorted({1, *range(6, last_plate - 2, 6), last_plate - 1, last_plate})
+    ax_b.set_xticks(x_ticks)
+    ax_b.set_xlabel(f"Stock plate (96 wells; Plate {last_plate} holds {last_n})")
     ax_b.set_ylabel("Ordered insert length (nt)")
     ax_b.text(-0.06, 1.02, "B", transform=ax_b.transAxes, fontweight="bold")
 
     save_figure(fig, "l1_insert_length_by_plate", output_dir=HERE / "figures")
 
     print(span.to_string())
-    bulk = span.loc[2:33, "nt"]
+    bulk = span.loc[2 : last_plate - 2, "nt"]
     print(
-        f"Plates 2-33 window: median {bulk.median():.0f} nt, max {bulk.max()} nt (plate {bulk.idxmax()})"
+        f"Plates 2-{last_plate - 2} window: median {bulk.median():.0f} nt, max {bulk.max()} nt (plate {bulk.idxmax()})"
     )
-    for p in LABELLED_PLATES:
+    for p in labelled_plates:
         print(
             f"Plate {p}: {span.at[p, 'nt']} nt, {FACTOR ** (span.at[p, 'nt'] / 1000):.2f}x molar weight spread"
         )

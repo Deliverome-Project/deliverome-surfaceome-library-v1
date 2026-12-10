@@ -35,6 +35,12 @@ BUNDLE_PREFIX = "sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/"
 RUNGS = ("nterm", "multipass", "type3", "internal", "cterm")
 #: commit -> what was made from it
 COMMITS = {
+    "1003e44c364042291258cf96b5041cab63628d5e": "order of record 2026-12-09-pre-freeze-i11c (TMDET & SYGQ-clean geometry & biology cleanup: 3,341 inserts, 0 sequon splits, 0 O|M boundaries, 0 long-loop TM edges, 0 mask m/c/x violations)",
+    "942344d212442beaab8fd67d1a19649a2bea9e66": "order of record 2026-12-09-pre-freeze-i11b (TMDET-clean geometry & biology cleanup: 3,341 inserts, 0 sequon splits, 0 O|M boundaries, 0 long-loop TM edges, 0 TMDET m violations)",
+    "c329410c295db635375961fdc940ef87b6c5c903": "order of record 2026-12-09-pre-freeze-i11 (objective geometry & biology cleanup: 0 sequon splits, 0 O|M boundaries, 0 long-loop TM edges, 62 loop upgrades + 13 redundant drops)",
+    "1b67fb25fea5ae9b51f0d0d3ba80a9c8a177f2bf": "order of record 2026-12-09-pre-freeze-i10 (Bucket 1-3 upgrades: 76 refold-verified improvements, TNFSF13B C-term revert, CD52 mature peptide protection, clean Option 2 reasons)",
+    "9b816b39186cb8988a8e6bf3b63b48e313a05e25": "order of record 2026-12-09-pre-freeze-i9b (28 drops, 118 >=25aa-spaced internal replaces, 13 N-term fixes, 1 C-term stalk)",
+    "d34ff8ca3b4d3cdf8293643c1a4f650d5402c3f3": "order of record 2026-12-09-pre-freeze-i9 (Option 2 dossier concern triage: 28 drops, 126 internal replaces, 13 N-term fixes, 1 C-term stalk)",
     "90f4466fdfdbfa3ef342f0270068a011dba6120b": "order of record 2026-12-07-pre-freeze-i7 (cut in its PR)",
     "73504a5e12d9a64341a222d60c710a43e4510b64": "order of record 2026-12-07-pre-freeze-i6 (cut in its PR)",
     "821e6be075ce243ee3815d8f92fa0966ea90d056": "order of record 2026-12-06-pre-freeze-i5 (cut in its PR)",

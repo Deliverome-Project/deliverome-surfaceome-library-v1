@@ -2,14 +2,14 @@
   "tranche": "l1",
   "rung": "N after SP",
   "decisions": {
-    "igk_swap": 254,
-    "native_site": 1058,
+    "igk_swap": 276,
+    "native_site": 1036,
     "routed_internal": 3
   },
   "built": 1312,
   "built_by_arm": {
-    "igk_swap": 254,
-    "native_site": 1058
+    "igk_swap": 276,
+    "native_site": 1036
   },
   "built_inside_predicted_fold": 523,
   "seam_failures": [],

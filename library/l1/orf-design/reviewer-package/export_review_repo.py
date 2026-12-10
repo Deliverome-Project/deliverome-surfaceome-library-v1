@@ -175,6 +175,22 @@ _S1E3 = "library/l1/surface-filters"
 #: ``historical/git-snapshots/<commit>/<path>`` with ``SHA256SUMS.json`` so exported
 #: repos and Zenodo archives replay offline with zero ``.git`` history.
 PINNED_GIT_SNAPSHOTS: tuple[tuple[str, str], ...] = (
+    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-09-pre-freeze-i11c)
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_nterm.fasta"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_nterm.tsv"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_multipass.fasta"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_multipass.tsv"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_type3.fasta"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_type3.tsv"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_internal.fasta"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_internal.tsv"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_cterm.fasta"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/candidate_manifest_tranches.tsv"),
+    ("1003e44c364042291258cf96b5041cab63628d5e", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("7e0e9c954df2a3ff9b242359ddd65b01d8baa1f6", f"{_S4E9}/synthesis_recodes.tsv"),
+    # reviewer-package/fold_order_check.py (2026-12-09-pre-freeze-i11c)
+    ("1003e44c", f"{_S4E9}/tag_refold_structures.tsv"),
     # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-07-pre-freeze-i7)
     ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_nterm.fasta"),
     ("90f4466fdfdbfa3ef342f0270068a011dba6120b", f"{_S4E9}/constructs_l1_nterm.tsv"),

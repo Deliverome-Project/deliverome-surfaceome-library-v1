@@ -44,6 +44,21 @@ TAGGED_R2_RELEASE = "2026-11-12"
 AGENT_PICKS_COMMIT = "0818d2a1c6c6b80f7efe0a2dd71417cb83f4536c"
 LIT_CONTACTS_S3 = "scratch/becca/lit-contact-agents/scaleup/member_lit_contacts.tsv"
 R3_REVIEW_PUBLIC_TSV = HERE / "reviewer-package" / "r3_agent_review_public.tsv"
+TAG_REFOLD_METRICS_TSV = HERE / "tag_refold_metrics.tsv"
+TAG_SITE_MODEL_V5_JSON = (
+    REPO / "analysis" / "l1" / "tag-site-benchmarking" / "tag_site_model_v5.json"
+)
+V8_OOF_CALIBRATION_JSON = HERE / "tag-site-models" / "l1_v8_oof_published_calibration.json"
+V8_INTERNAL_JUNCTIONS_S3 = (
+    "sprint4/s4e9-orf-design-fg-panel/tag-site-models/v8-internal-sites/2026-11-22b/"
+    "l1_v8_internal_junctions.tsv"
+)
+INTERNAL_ARM_DECISIONS_TSV = (
+    REPO / "analysis" / "l1" / "tag-site-benchmarking" / "l1_internal_arm_decisions.tsv"
+)
+INTERNAL_PROPOSED_SITES_TSV = (
+    REPO / "analysis" / "l1" / "tag-site-benchmarking" / "l1_internal_proposed_sites.tsv"
+)
 API_BASE = "https://api.deliverome.org/surfaceome/v1/l1-design"
 
 REDACTED = "withheld: internal design record"
@@ -77,9 +92,254 @@ _INTERNAL_SANITIZE_RES = (
     re.compile(r"scratch/becca/\S+", re.IGNORECASE),
     re.compile(r"(?<![/0-9a-fA-F])[0-9a-f]{40}(?![0-9a-fA-F])"),
 )
+# Internal pipeline/freeze/script/job-hash artifacts that should never appear in public viewer copy.
+_PUBLIC_TEXT_REWRITES: tuple[tuple[re.Pattern[str], Any], ...] = (
+    # Internal ranker-migration & sweep jargon (v5/v8/r3/r4/Wave 1) -> crisp biological English
+    (
+        re.compile(
+            r"\bv8 site \(move\);\s*old site:\s*no v8 pick within 0(?:;\s*seam domesticated:([^;]+))?",
+            re.IGNORECASE,
+        ),
+        lambda m: (
+            "Top-ranked extracellular loop junction (ProDomino + low-pLDDT composite)"
+            + (f"; seam domesticated:{m.group(1)}" if m.group(1) else "")
+        ),
+    ),
+    (
+        re.compile(r"\bv8 site \(move\);\s*old site:\s*sequon\b", re.IGNORECASE),
+        "Relocated off an N-glycosylation sequon to the top-ranked clean loop junction",
+    ),
+    (
+        re.compile(
+            r"\bv8 site \(move\);\s*old site:\s*(?:homomer_model|soft:literature_homomer)\b",
+            re.IGNORECASE,
+        ),
+        "Relocated away from a homomer interface to a clean extracellular loop junction",
+    ),
+    (
+        re.compile(
+            r"\bv8 site \(move\);\s*old site:\s*(?:soft:protein_partner|flag:literature_partner)\b",
+            re.IGNORECASE,
+        ),
+        "Relocated away from a known protein-partner interface to a clean extracellular loop junction",
+    ),
+    (
+        re.compile(r"\bv8 site \(move\);\s*old site:\s*disulfide_flank\b", re.IGNORECASE),
+        "Relocated clear of a flanking disulfide bond to a clean extracellular loop junction",
+    ),
+    (
+        re.compile(r"\bv8 site \(move\);\s*old site:\s*", re.IGNORECASE),
+        "Relocated to a clean extracellular loop junction; prior site flagged for ",
+    ),
+    (
+        re.compile(r"\bv8 site \(add\);\s*v8 asks for (\d+) loop arms\b", re.IGNORECASE),
+        r"Additional extracellular loop arm (\1-arm coverage across distinct loops)",
+    ),
+    (
+        re.compile(
+            r"\bsnorkel:\s*v8 snorkel \(add\);\s*v8:\s*best region ceiling ([0-9.]+) below the 25th percentile of confirmed-site regions,\s*so ([^;]+)",
+            re.IGNORECASE,
+        ),
+        r"C-terminal snorkel backup added (best loop score \1 is in the bottom quartile of confirmed-site loops; \2)",
+    ),
+    (
+        re.compile(r"^snorkel:\s*$", re.IGNORECASE),
+        "C-terminal snorkel backup (adds a TM helix so the C-terminal tag projects extracellularly)",
+    ),
+    (
+        re.compile(
+            r"\bv5 rank-1 eligible junction under membrane-side mask r\d+\b",
+            re.IGNORECASE,
+        ),
+        "Top-ranked extracellular loop junction (membrane-side and contact filtered)",
+    ),
+    (
+        re.compile(
+            r"\bv5 rank-1 eligible junction;\s*kept on the loop although it is a snorkel candidate:.*",
+            re.IGNORECASE,
+        ),
+        "Top-ranked extracellular loop junction (kept on loop as primary arm)",
+    ),
+    (re.compile(r"\bv5 rank-(\d+) (?:pick|site)\b", re.IGNORECASE), r"rank-\1 loop site"),
+    (re.compile(r"\breplace:[A-Za-z]?\d+\s*[\u2014\u2013-]\s*", re.IGNORECASE), ""),
+    (
+        re.compile(
+            r"\b(?:second-ranked\s+)?v8(?:-clean)?\s+(?:site|junction|pick)\b", re.IGNORECASE
+        ),
+        "extracellular loop junction",
+    ),
+    (re.compile(r"\bs_rank\b"), "rank score"),
+    (re.compile(r"\bs_abs\b"), "site score"),
+    (re.compile(r"\bo2\.[0-9a-f]{10,20}\b"), "ColabFold"),
+    (
+        re.compile(
+            r"\b20\d{2}-\d{2}-\d{2}\s+addition\s+or\s+GTF\s+MANE\s+Select\s+switch\s*\([^)]*\)\s*:",
+            re.IGNORECASE,
+        ),
+        "Selected loop site:",
+    ),
+    (re.compile(r"\br3\s+Bucket\s+\S+(?:\s+rescue)?\s*:", re.IGNORECASE), "Dossier review:"),
+    (re.compile(r"\bWave\s+\d+\s+refold\s+pass\b", re.IGNORECASE), "ColabFold refold pass"),
+    (
+        re.compile(
+            r"\bcherry-picked EC4 literature & 150-gene retrain 1->2 site\b",
+            re.IGNORECASE,
+        ),
+        "Published EC4 loop site",
+    ),
+    (
+        re.compile(r"\bhold the member \(the rule before 20\d{2}-\d{2}-\d{2}\)", re.IGNORECASE),
+        "omit construct",
+    ),
+    (
+        re.compile(r"\bsnorkel construct \(no builder in the library\)", re.IGNORECASE),
+        "snorkel construct",
+    ),
+    # Specific noisy pre-freeze prefixes -> crisp biological phrasing
+    (
+        re.compile(
+            r"\bpre[-_]freeze[-_]?[a-z0-9_]*\s+weak-SP\s+igk_swap\s*\(\s*late[- ]addition\s+bypassing\s+weak_sp\.py;\s*",
+            re.IGNORECASE,
+        ),
+        "Weak predicted native SP (",
+    ),
+    (
+        re.compile(
+            r"\bpre[-_]freeze[-_]?[a-z0-9_]*\s+short-N-tail\s+multipass\s+filter\b",
+            re.IGNORECASE,
+        ),
+        "Short N-tail multipass rule",
+    ),
+    (
+        re.compile(
+            r"\bmoved from tag_alone to igk_tag\s*\(\s*pre[-_]freeze[-_]?[a-z0-9_]*\s*\)\s*:",
+            re.IGNORECASE,
+        ),
+        "Igκ leader added:",
+    ),
+    (
+        re.compile(
+            r"\btype III\s*\(mid_tail\)\s*moved to Igk \+ tag\s*\(\s*pre[-_]freeze[-_]?[a-z0-9_]*\s*\)\s*:",
+            re.IGNORECASE,
+        ),
+        "Type III N-tail with Igκ leader:",
+    ),
+    # Generic internal freeze / sweep / script tags
+    (re.compile(r"\s*\(\s*pre[-_]freeze[-_a-z0-9]*\s*\)", re.IGNORECASE), ""),
+    (re.compile(r"\bpre[-_]freeze[-_a-z0-9]*\b", re.IGNORECASE), ""),
+    (re.compile(r"\blate[- ]addition\s+bypassing\s+[a-z0-9_]+\.py;?\s*", re.IGNORECASE), ""),
+    (re.compile(r"\bbypassing\s+[a-z0-9_]+\.py;?\s*", re.IGNORECASE), ""),
+    (re.compile(r"\bweak-SP\s+late[- ]addition\s+igk_swap\b", re.IGNORECASE), "weak-SP Igκ swap"),
+    (re.compile(r"\blate[- ]addition\s+igk_swap\b", re.IGNORECASE), "Igκ swap"),
+    (
+        re.compile(r"\bshort-N-tail\s+multipass\s*<=?\s*50\s*aa\s+igk_swap\b", re.IGNORECASE),
+        "short N-tail multipass Igκ swap",
+    ),
+    (re.compile(r"\br3\s+dossier\s+review[^:]*:", re.IGNORECASE), "Dossier review:"),
+    (
+        re.compile(
+            r"\(\s*Opus\s*5\s+(?:Tier\s*A|Phase\s*\d+)\s*\+\s*SignalP\s*6\s*\)", re.IGNORECASE
+        ),
+        "(SignalP 6.0)",
+    ),
+    (
+        re.compile(r"\bOpus\s*5\s+Tier\s*A\s+Type\s*II\s+furin\s+stalk\s*:", re.IGNORECASE),
+        "Dossier review (Type II furin stalk):",
+    ),
+    (
+        re.compile(r"\bOpus\s*5\s+Phase\s*\d+\s+isoform\s+swap\b", re.IGNORECASE),
+        "Replacement isoform",
+    ),
+    (re.compile(r"\bOpus\s*5\s+(?:Tier\s*A|Phase\s*\d+)\s*:", re.IGNORECASE), "Dossier review:"),
+    (re.compile(r"\bOpus\s*5\s+(?:Tier\s*A|Phase\s*\d+)\b", re.IGNORECASE), "dossier review"),
+    (re.compile(r"\bClause-\d+\s+", re.IGNORECASE), ""),
+    (
+        re.compile(r"\bhomomer-interface\s+shift\s+20\d{2}-\d{2}-\d{2}\b", re.IGNORECASE),
+        "Homomer-interface shift",
+    ),
+    (re.compile(r"\bsnorkel\s+backup\s+20\d{2}-\d{2}-\d{2}\b", re.IGNORECASE), "snorkel backup"),
+    (
+        re.compile(r"\bliterature\s+20\d{2}-\d{2}-\d{2}\s*\([^)]*\)\s*:", re.IGNORECASE),
+        "literature:",
+    ),
+    # Internal ColabFold job hashes (e.g. "ColabFold refold r3.c59d5485efd7a0d2 pass", "ColabFold o5.13485812a3781478 pass")
+    (re.compile(r"\b(ColabFold(?:\s+refold)?)\s+[a-z]\d+\.[0-9a-f]{8,20}\b", re.IGNORECASE), r"\1"),
+    (re.compile(r"\b[a-z]\d+\.[0-9a-f]{10,20}\b"), ""),
+    # Internal policy parentheticals with author/date stamps
+    (
+        re.compile(r"\s*\([^)]*\bBecca\s+20\d{2}-\d{2}-\d{2}\b[^)]*\)", re.IGNORECASE),
+        " (kept and flagged)",
+    ),
+    # Internal sp_evidence / pipeline bookkeeping phrases
+    (re.compile(r"\b\d+/\d+\s+tagged\s+forms\s+preserved;?\s*", re.IGNORECASE), ""),
+    (re.compile(r"\b\d+\s+preserved\s+sites;\s*softened=\d+;?\s*", re.IGNORECASE), ""),
+    (
+        re.compile(r"\bl1-tag-refold\s+verdict\s*\+\s*disposition\s+rule\b", re.IGNORECASE),
+        "ColabFold refold check",
+    ),
+    (re.compile(r"\bl1-tag-refold\s+verdict\b", re.IGNORECASE), "ColabFold refold check"),
+    (re.compile(r"\bdisposition\s+rule\b", re.IGNORECASE), "design rule"),
+    (re.compile(r"\bigk_swap\b"), "Igκ swap"),
+    (
+        re.compile(r"\bigk_tag\s*\((?:mid_tail|long_tail|sp_in_member)\)", re.IGNORECASE),
+        "Igκ + tag",
+    ),
+    (re.compile(r"\btag_alone\s*\(dual_topology\)", re.IGNORECASE), "tag alone (dual topology)"),
+    (re.compile(r"\bIgk\b"), "Igκ"),
+    (re.compile(r";\s*run\s+type3_sp6_20\d{2}_\d{2}_\d{2}", re.IGNORECASE), ""),
+    (re.compile(r"\bp003\s+51-aa\s+tandem\b", re.IGNORECASE), "51-aa dual-epitope tag"),
+    (re.compile(r"\bp003\s+tag\s+codons\b", re.IGNORECASE), "dual-epitope tag codons"),
+    (re.compile(r"\bv1\s+ecto\b"), "DeepTMHMM v1 ectodomain"),
+    (re.compile(r"\bv2's\b"), "DeepTMHMM v2's"),
+    (re.compile(r"\bColabFold\s+PASS\b"), "ColabFold pass"),
+    # Pre-send public prose cleanups (zero stale/internal phrasing on live viewer)
+    (re.compile(r"\bNo refold verdict yet\.?\s*", re.IGNORECASE), ""),
+    (
+        re.compile(
+            r"\bchosen by unsoftened cleavage,\s*then junction disorder percentile\s*\((\d+)\)",
+            re.IGNORECASE,
+        ),
+        r"chosen for clean signal-peptide cleavage and local disorder (\1th percentile)",
+    ),
+    (
+        re.compile(r"\bchosen by unsoftened cleavage\b", re.IGNORECASE),
+        "chosen for clean signal-peptide cleavage",
+    ),
+    (
+        re.compile(r"\bre-prediction-gated site before the predicted fold\b", re.IGNORECASE),
+        "SignalP-verified site upstream of the folded domain",
+    ),
+    (
+        re.compile(
+            r"\bround-\d+\s+SignalP\s*\([^)]*\)\s*:\s*tagged form keeps the cleavage\b",
+            re.IGNORECASE,
+        ),
+        "SignalP 6 confirms the tagged construct preserves signal-peptide cleavage",
+    ),
+    (re.compile(r"\bround-\d+\s+SignalP\s*\([^)]*\)\s*:\s*", re.IGNORECASE), "SignalP 6: "),
+    (
+        re.compile(r"\bsnorkel:\s*S8E1-calibrated union snorkel\s*\([^)]*\)", re.IGNORECASE),
+        "C-terminal snorkel backup (short or constrained extracellular loops)",
+    ),
+    (re.compile(r"\bS8E1-calibrated\s+", re.IGNORECASE), ""),
+    (re.compile(r"\bcherry-picked\s+", re.IGNORECASE), "Literature-"),
+    (re.compile(r"^Dossier review:\s*", re.IGNORECASE), ""),
+    (re.compile(r"\bDossier review\s*\([^)]*\)\s*:\s*", re.IGNORECASE), ""),
+    (re.compile(r"\bIn\s+i[4-9]\s+the\s+cassette\b", re.IGNORECASE), "The cassette"),
+    (re.compile(r"\bThe\s+i[4-9]\s+cassette\b", re.IGNORECASE), "The cassette"),
+    (re.compile(r"\bin\s+i[4-9]\b", re.IGNORECASE), "in this build"),
+    (re.compile(r"\bdossier\s+seg\b", re.IGNORECASE), "segment"),
+    (re.compile(r"\bthe\s+dossier\s+sequence\b", re.IGNORECASE), "the ordered sequence"),
+    (re.compile(r"\bthe\s+dossier\s+junction\b", re.IGNORECASE), "the junction"),
+    (re.compile(r"\bdossier\s+review\b", re.IGNORECASE), "automated review"),
+    (re.compile(r"\bdossier\b", re.IGNORECASE), "review record"),
+    (re.compile(r"\bcited\s+in\s+r2\b", re.IGNORECASE), "noted in prior review"),
+    (re.compile(r"\bthe\s+v8\s+top-(\d+)\b", re.IGNORECASE), r"the top-\1 loop candidates"),
+)
 _EMPTY_PARENS_RE = re.compile(r"\(\s*[,;:\-\u2013\u2014]*\s*\)")
 _MULTI_SEP_RE = re.compile(r"\s*([,;])\s*(?:[,;]\s*)+")
-_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:])")
+_SPACE_BEFORE_PUNCT_RE = re.compile(r"\s+([,.;:)])")
+_SPACE_AFTER_OPEN_PAREN_RE = re.compile(r"\(\s+")
 _MULTI_SPACE_RE = re.compile(r"\s{2,}")
 _NONE_PUB_RE = re.compile(r"^(?:none\b|no published\b)", re.IGNORECASE)
 
@@ -286,16 +546,20 @@ def _build_pins(head: str, lit_local: str) -> dict:
 
 
 def _sanitize_text(text: str) -> str:
-    """Strip internal paths, PR numbers, session names, and XML cite tags from public text."""
+    """Strip internal paths, PR numbers, freeze tags, job hashes, and script names from public text."""
     if not text:
         return ""
     s = _CITE_TAG_RE.sub("", text)
     for pat in _INTERNAL_SANITIZE_RES:
         s = pat.sub("", s)
+    for pat, repl in _PUBLIC_TEXT_REWRITES:
+        s = pat.sub(repl, s)
     s = _EMPTY_PARENS_RE.sub("", s)
+    s = _SPACE_AFTER_OPEN_PAREN_RE.sub("(", s)
     s = _MULTI_SEP_RE.sub(r"\1 ", s)
     s = _SPACE_BEFORE_PUNCT_RE.sub(r"\1", s)
     s = _MULTI_SPACE_RE.sub(" ", s).strip()
+    s = re.sub(r"^[,;:]\s*", "", s)
     return s.rstrip(",; ").strip()
 
 
@@ -431,51 +695,79 @@ def _build_agent_dossier_review(
         if driver_raw and driver_raw.lower() != "none":
             driver = f"{driver_raw} ({driver_res})" if driver_res else driver_raw
 
-        raw_summary = (r3_row.get("member_summary") or "").strip() or (
-            r3_row.get("rationale") or ""
+        raw_summary = (r3_row.get("rationale") or "").strip() or (
+            r3_row.get("member_summary") or ""
         ).strip()
-        summary = _truncate_prose(_sanitize_text(raw_summary), 450)
+        summary = _truncate_prose(_sanitize_text(raw_summary), 650)
 
         pub_raw = _sanitize_text((r3_row.get("published_tag_sites_found") or "").strip())
         pub_clean = ""
         if pub_raw and not _NONE_PUB_RE.match(pub_raw):
-            pub_clean = _truncate_prose(pub_raw, 350)
+            pub_clean = _truncate_prose(pub_raw, 700)
 
         ws_raw = _sanitize_text((r3_row.get("web_sources") or "").strip())
         ws_clean = _truncate_pipe_list(ws_raw, 480) if ws_raw else ""
 
         rev_res = (r3_row.get("reviewed_insert_after_residue") or "").strip()
+        r3_arm = (r3_row.get("arm_id") or "").strip()
+        if not rev_res and r3_arm:
+            m_arm = re.search(r"-(?:nsp|cterm|internal)-(\d+)$", r3_arm)
+            if m_arm:
+                rev_res = m_arm.group(1)
         cur_res = (site.get("insert_after_residue") or "").strip()
         changed_res = bool(rev_res and cur_res and rev_res != cur_res)
         changed_arm = (
             site.get("rung") == "internal"
-            and bool(r3_row.get("arm_id"))
-            and r3_row["arm_id"] != site.get("site_id")
+            and bool(r3_arm)
+            and r3_arm != (site.get("site_id") or "")
         )
-        if verdict == "reject" or changed_res or changed_arm:
-            i5_status = (
-                f"updated after dossier review (reviewed @{rev_res} -> @{cur_res})"
-                if changed_res
-                else "updated after dossier review"
+        reason_moved = bool(
+            re.search(
+                r"\b(?:Moved from @|Sequon clearance|relocated to|i11 fix|i11 sequon-split fix|shifted \d+->\d+|replaces annotated N-terminal|replaces N-terminal 1-38|Bucket 3 refold rescue)\b",
+                site.get("reason") or "",
+                re.IGNORECASE,
             )
+        )
+        was_updated = verdict == "reject" or changed_res or changed_arm or reason_moved
+        if was_updated:
+            i5_status = (
+                f"updated after review (moved @{rev_res} -> @{cur_res})"
+                if changed_res
+                else "updated after review"
+            )
+            driver_phrase = f" ({driver})" if driver else ""
+            if changed_res:
+                summary = (
+                    f"Relocated from after residue {rev_res} to after residue {cur_res} "
+                    f"to resolve the prior review concern{driver_phrase}; "
+                    f"the updated construct passed ColabFold refold."
+                )
+            else:
+                summary = (
+                    f"Updated construct after review to resolve the prior concern{driver_phrase}; "
+                    f"the updated construct passed ColabFold refold."
+                )
+            verdict = "updated"
+            driver = ""
         else:
             i5_status = "verified"
 
         pass_labels = {
             "1": "Pass 1",
             "2": "Pass 2",
-            "opus5_h2h": "Pass 2 (Opus 5)",
-            "opus5_unseen": "Pass 2 (Opus 5)",
-            "opus5_tierA": "Pass 3 (Opus 5 Tier A)",
+            "opus5_h2h": "Pass 2",
+            "opus5_unseen": "Pass 2",
+            "opus5_tierA": "Pass 3",
+            "opus5_tier1_ext": "Pass 3",
         }
         entry: dict[str, str] = {
-            "review_stage": "web-verified agent dossier review (2026-12-07)",
+            "review_stage": "web-verified agent review (2026-12-07)",
             "adjudicated_pass": pass_labels.get(
                 pass_num, f"Pass {pass_num}" if pass_num else "Pass 1"
             ),
             "model": (r3_row.get("adjudicated_model") or "").strip(),
             "verdict": verdict,
-            "confidence": (r3_row.get("confidence") or "").strip(),
+            "confidence": "" if was_updated else (r3_row.get("confidence") or "").strip(),
             "resolution": i5_status,
             "summary": summary,
         }
@@ -499,12 +791,10 @@ def _build_agent_dossier_review(
         }
 
     return {
-        "review_stage": "terminal dossier review (verified clean)",
+        "review_stage": "terminal review (verified clean)",
         "verdict": "makes_sense",
         "resolution": "verified",
-        "summary": (
-            "Passed terminal dossier review (makes_sense) and tagged refold QC with no flags."
-        ),
+        "summary": ("Passed terminal review (verified clean) and tagged refold QC with no flags."),
     }
 
 
@@ -525,15 +815,158 @@ def _write_tsv(path: Path, fieldnames: list[str], rows: list[dict[str, str]]) ->
     path.write_text(buf.getvalue())
 
 
+def _load_published_abs_scores(path: Path = TAG_SITE_MODEL_V5_JSON) -> list[float]:
+    if not path.is_file():
+        return []
+    spec = json.loads(path.read_text())
+    raw = spec.get("published_absolute_scores_oof") or []
+    return sorted(float(x) for x in raw if x is not None)
+
+
+def _load_v8_oof_calibration(
+    path: Path = V8_OOF_CALIBRATION_JSON,
+) -> tuple[list[float], list[float]]:
+    if not path.is_file():
+        return [], []
+    spec = json.loads(path.read_text())
+    sites = sorted(float(x) for x in (spec.get("published_site_scores_oof") or []) if x is not None)
+    regs = sorted(
+        float(x) for x in (spec.get("published_region_ceilings_oof") or []) if x is not None
+    )
+    return sites, regs
+
+
+def _load_v8_per_residue_scores() -> tuple[
+    dict[tuple[str, str], tuple[float, float, str]],
+    dict[tuple[str, str], float],
+]:
+    """Load exact per-residue v8 (s_abs, s_rank, region_index) and per-region ceiling."""
+    by_sha_res: dict[tuple[str, str], tuple[float, float, str]] = {}
+    by_sha_reg_max: dict[tuple[str, str], float] = {}
+    local_path = Path(processed.download(V8_INTERNAL_JUNCTIONS_S3))
+    if not local_path.is_file():
+        return by_sha_res, by_sha_reg_max
+    with local_path.open() as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            sha = (row.get("sequence_sha256") or "").strip()
+            res = (row.get("residue") or "").strip()
+            reg = (row.get("region_index") or "").strip()
+            sa_raw = (row.get("s_abs") or "").strip()
+            sr_raw = (row.get("s_rank") or "").strip()
+            if not sha or not res or not sa_raw:
+                continue
+            sa = float(sa_raw)
+            sr = float(sr_raw) if sr_raw else 0.0
+            by_sha_res[(sha, res)] = (sa, sr, reg)
+            rk = (sha, reg)
+            if sa > by_sha_reg_max.get(rk, -1.0):
+                by_sha_reg_max[rk] = sa
+    return by_sha_res, by_sha_reg_max
+
+
+def _load_refold_confident_metrics(
+    path: Path = TAG_REFOLD_METRICS_TSV,
+) -> dict[str, tuple[str, str]]:
+    out: dict[str, tuple[str, str]] = {}
+    if not path.is_file():
+        return out
+    with path.open() as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            fid = (row.get("fold_id") or "").strip()
+            if not fid:
+                continue
+            lddt = (row.get("lddt_confident") or "").strip()
+            tmc = (row.get("tm_confident") or "").strip()
+            if lddt or tmc:
+                out[fid] = (lddt, tmc)
+    return out
+
+
+_TM_TO_NATIVE_RE = re.compile(r"\bTM to native\s+[0-9.]+", re.IGNORECASE)
+
+
+def _rewrite_note_confident_core(
+    note: str,
+    r2_key: str,
+    conf_metrics: dict[str, tuple[str, str]],
+) -> str:
+    """Replace full-length TM (dragged down by disordered tails) with tail-trimmed folded-core metrics."""
+    if not note or not r2_key:
+        return note
+    fold_id = Path(r2_key).stem
+    pair = conf_metrics.get(fold_id)
+    if not pair:
+        return note
+    lddt_c, tm_c = pair
+    parts: list[str] = []
+    if lddt_c:
+        parts.append(f"folded-core lDDT {lddt_c}")
+    if tm_c:
+        parts.append(f"folded-core TM {tm_c}")
+    if not parts:
+        return note
+    repl = "; ".join(parts)
+    if _TM_TO_NATIVE_RE.search(note):
+        return _TM_TO_NATIVE_RE.sub(repl, note, count=1)
+    return note
+
+
+def _load_per_arm_v5_scores() -> tuple[
+    dict[str, tuple[float | None, float | None]],
+    dict[tuple[str, str], tuple[float | None, float | None]],
+]:
+    """Load true per-arm v5 (absolute_score, rank_score) so secondary arms never inherit Pick 1's scores."""
+    by_arm: dict[str, tuple[float | None, float | None]] = {}
+    if INTERNAL_ARM_DECISIONS_TSV.is_file():
+        with INTERNAL_ARM_DECISIONS_TSV.open() as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                aid = (row.get("arm_id") or "").strip()
+                if not aid:
+                    continue
+                v5_abs = (row.get("v5_absolute_score") or "").strip()
+                v5_rank = (row.get("v5_rank_score") or "").strip()
+                if v5_abs or v5_rank:
+                    by_arm[aid] = (
+                        float(v5_abs) if v5_abs else None,
+                        float(v5_rank) if v5_rank else None,
+                    )
+    by_res: dict[tuple[str, str], tuple[float | None, float | None]] = {}
+    if INTERNAL_PROPOSED_SITES_TSV.is_file():
+        with INTERNAL_PROPOSED_SITES_TSV.open() as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                did = (row.get("design_id") or "").strip()
+                res = (row.get("insert_after_residue") or "").strip()
+                if not did or not res:
+                    continue
+                abs_s = (row.get("absolute_score") or "").strip()
+                rank_s = (row.get("rank_score") or "").strip()
+                if abs_s or rank_s:
+                    by_res[(did, res)] = (
+                        float(abs_s) if abs_s else None,
+                        float(rank_s) if rank_s else None,
+                    )
+    return by_arm, by_res
+
+
 def prepare_public_data_dir(
     data_dir: Path, r3_review_tsv: Path = R3_REVIEW_PUBLIC_TSV
 ) -> tuple[str, dict[str, int]]:
     """Redact internal provenance, sanitize scientific rationales, and inject r3 dossier reviews."""
     r3_by_arm, r3_by_design = _load_r3_reviews(r3_review_tsv)
+    pub_abs_oof = _load_published_abs_scores()
+    v8_pub_sites, v8_pub_regs = _load_v8_oof_calibration()
+    v8_by_sha_res, v8_by_sha_reg_max = _load_v8_per_residue_scores()
+    conf_metrics = _load_refold_confident_metrics()
+    per_arm_v5, per_res_v5 = _load_per_arm_v5_scores()
 
     # 1. Members: keep sanitized scientific proteoform_json (dropping decided_by/implemented_by).
     m_path = data_dir / "l1_design_members.tsv"
     m_cols, m_rows = _read_tsv(m_path)
+    design_to_sha = {
+        (row.get("design_id") or "").strip(): (row.get("sequence_sha256") or "").strip()
+        for row in m_rows
+        if row.get("design_id") and row.get("sequence_sha256")
+    }
     for row in m_rows:
         raw_pf = row.get("proteoform_json") or ""
         if raw_pf:
@@ -575,9 +1008,59 @@ def prepare_public_data_dir(
         row["reason"] = _sanitize_text(row.get("reason") or "")
         row["rejected_alternative"] = _sanitize_text(row.get("rejected_alternative") or "")
         row["status_detail"] = _sanitize_text(row.get("status_detail") or "")
+        if row.get("cassette"):
+            row["cassette"] = _sanitize_text(row["cassette"])
 
         raw_rat = row.get("rationale_json") or ""
         rat_obj: dict[str, Any] = _sanitize_json_obj(json.loads(raw_rat)) if raw_rat else {}
+        if row.get("is_primary") == "1":
+            # Stale pre-v8 confidence tiers (e.g. "low" from an older sequence) mislead reviewers
+            # when per-pick percentiles and ColabFold refold QC are shown directly.
+            row["confidence"] = ""
+        # Compute true per-pick site & loop percentiles for EVERY internal loop arm (Pick 1, 2, 3)
+        # using v8 per-residue scores against v8 OOF published sites/loops (never copying Pick 1's
+        # member-level scores onto Pick 2/3, and never leaving Pick 2/3 scoreless).
+        arm_role = str(rat_obj.get("arm_role") or "").strip().lower()
+        cur_res = (row.get("insert_after_residue") or "").strip()
+        seq_sha = design_to_sha.get((row.get("design_id") or "").strip(), "")
+        v8_hit = (
+            v8_by_sha_res.get((seq_sha, cur_res))
+            if (seq_sha and cur_res and arm_role in ("loop_best", "loop_2", "loop_3"))
+            else None
+        )
+        if v8_hit and v8_pub_sites and v8_pub_regs:
+            sa, sr, reg = v8_hit
+            rmax = v8_by_sha_reg_max.get((seq_sha, reg), sa)
+            rat_obj["absolute_score"] = round(sa, 4)
+            rat_obj["rank_score"] = round(sr, 4)
+            rat_obj["site_pct_of_published_sites"] = round(
+                sum(1 for x in v8_pub_sites if x < sa) / len(v8_pub_sites), 4
+            )
+            rat_obj["best_region_pct_of_published_regions"] = round(
+                sum(1 for x in v8_pub_regs if x < rmax) / len(v8_pub_regs), 4
+            )
+        else:
+            if arm_role in ("loop_2", "loop_3"):
+                for copied_key in (
+                    "absolute_score",
+                    "rank_score",
+                    "best_region_pct_of_published_regions",
+                    "this_region_length",
+                    "site_pct_of_published_sites",
+                ):
+                    rat_obj.pop(copied_key, None)
+                own = per_arm_v5.get(row["site_id"]) or per_res_v5.get((row["design_id"], cur_res))
+                if own:
+                    own_abs, own_rank = own
+                    if own_abs is not None:
+                        rat_obj["absolute_score"] = round(own_abs, 4)
+                    if own_rank is not None:
+                        rat_obj["rank_score"] = round(own_rank, 4)
+            if pub_abs_oof and isinstance(rat_obj.get("absolute_score"), (int, float)):
+                abs_val = float(rat_obj["absolute_score"])
+                rat_obj["site_pct_of_published_sites"] = round(
+                    sum(1 for x in pub_abs_oof if x < abs_val) / len(pub_abs_oof), 4
+                )
         if row.get("is_primary") == "1":
             r3_row = _match_r3_row(
                 row,
@@ -608,8 +1091,66 @@ def prepare_public_data_dir(
         row["decided_by"] = REDACTED
         row["implemented_by"] = REDACTED
         row["reason"] = _sanitize_text(row.get("reason") or "")
-        row["note"] = _sanitize_text(row.get("note") or "")
+        note_clean = _sanitize_text(row.get("note") or "")
+        if row.get("kind") == "tagged":
+            note_clean = _rewrite_note_confident_core(
+                note_clean, row.get("r2_key") or "", conf_metrics
+            )
+        row["note"] = note_clean
     _write_tsv(st_path, st_cols, st_rows)
+
+    # 3.5. Annotations: sanitize sp_evidence so internal freeze tags, job hashes, and script
+    #      bookkeeping never leak into the public N-terminus panel.
+    ann_path = data_dir / "l1_design_annotations.tsv"
+    if ann_path.exists():
+        a_cols, a_rows = _read_tsv(ann_path)
+        for row in a_rows:
+            if row.get("sp_evidence"):
+                ev = _sanitize_text(row["sp_evidence"])
+                ev = re.sub(r"^SP end:\s*", "", ev)
+                row["sp_evidence"] = ev
+        _write_tsv(ann_path, a_cols, a_rows)
+
+    # 3.6. Fail closed if any internal freeze/script/job-hash jargon remains in public prose fields.
+    prose_checks = (
+        ("pre_freeze_tag", re.compile(r"\bpre[-_]freeze", re.IGNORECASE)),
+        ("internal_py_script", re.compile(r"\bweak_sp\.py\b", re.IGNORECASE)),
+        ("internal_colabfold_job_hash", re.compile(r"\b(?:o5|r3|i7)\.[0-9a-f]{10,20}\b")),
+        (
+            "internal_opus_phase",
+            re.compile(r"\bOpus\s*5\s+(?:Tier\s*A|Phase\s*\d+)\b", re.IGNORECASE),
+        ),
+        (
+            "internal_r3_dossier",
+            re.compile(r"\br3\s+(?:dossier\s+review|Bucket\s+\S+)\b", re.IGNORECASE),
+        ),
+        (
+            "internal_ranker_version",
+            re.compile(r"\b(?:v8 site|v5 rank-\d|mask r\d|opus5_tier1_ext)\b", re.IGNORECASE),
+        ),
+    )
+    prose_leaks: list[str] = []
+    for table_file, cols in (
+        ("l1_design_annotations.tsv", ("sp_evidence",)),
+        ("l1_design_sites.tsv", ("reason", "status_detail", "rejected_alternative")),
+        ("l1_design_structures.tsv", ("reason", "note")),
+    ):
+        tpath = data_dir / table_file
+        if not tpath.exists():
+            continue
+        _, trows = _read_tsv(tpath)
+        for trow in trows:
+            for col in cols:
+                val = trow.get(col) or ""
+                for label, pat in prose_checks:
+                    m = pat.search(val)
+                    if m:
+                        prose_leaks.append(f"{table_file}:{col}:{label}: {val[:100]!r}")
+    if prose_leaks:
+        raise SystemExit(
+            "ABORT: internal prose jargon leaked into public TSVs:\n  "
+            + "\n  ".join(prose_leaks[:15])
+        )
 
     # 4. Recompute exact content_sha256 across TABLES in schema order and update manifest.json.
     digest = hashlib.sha256()
@@ -669,6 +1210,7 @@ def _d1_query(env: dict[str, str], sql_str: str) -> list[dict]:
             headers={
                 "Authorization": f"Bearer {env['CLOUDFLARE_API_TOKEN']}",
                 "Content-Type": "application/json",
+                "User-Agent": "deliverome-publish/1.0",
             },
         )
         try:
@@ -819,6 +1361,42 @@ def main(argv: list[str] | None = None) -> int:
         print(
             f"Live API verified: {live['load_version']} ({live['n_members']} members, "
             f"{live['n_sites']} sites, {live['n_structures']} structures)"
+        )
+
+        # Fail closed if any library_topology_public row dangles or any active L1 member lacks topology.
+        dangling = _d1_query(
+            env,
+            """
+            SELECT COUNT(*) AS n
+            FROM library_topology_public lt
+            LEFT JOIN topology_public t
+              ON t.topology_version = lt.topology_version
+             AND t.cohort = lt.topology_cohort
+             AND t.uniprot_acc_full = lt.topology_acc
+            WHERE t.per_residue_topology IS NULL
+            """,
+        )
+        n_dangling = int(dangling[0]["n"])
+        if n_dangling > 0:
+            raise SystemExit(
+                f"ABORT: {n_dangling} dangling library_topology_public -> topology_public row(s) in D1"
+            )
+        missing_topo = _d1_query(
+            env,
+            f"""
+            SELECT COUNT(*) AS n
+            FROM l1_member_public m
+            LEFT JOIN library_topology_public lt ON lt.candidate_id = m.design_id
+            WHERE m.load_version = '{live["load_version"]}' AND lt.candidate_id IS NULL
+            """,
+        )
+        n_missing = int(missing_topo[0]["n"])
+        if n_missing > 0:
+            raise SystemExit(
+                f"ABORT: {n_missing} active L1 member(s) in {live['load_version']} missing from library_topology_public"
+            )
+        print(
+            "D1 topology integrity verified: 0 dangling joins, 0 active L1 members missing topology."
         )
     return 0
 

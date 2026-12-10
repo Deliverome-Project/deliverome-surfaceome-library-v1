@@ -34,7 +34,7 @@ identifiers:
     description: Concept DOI for the review repository (always resolves to the latest Zenodo release)
   - type: doi
     value: 10.5281/zenodo.24910923
-    description: Concept DOI for the standalone 3.67 GB offline reproducibility bundle (v1.0.11-review version DOI 10.5281/zenodo.24984534)
+    description: Concept DOI for the standalone offline reproducibility bundle (always resolves to the latest Zenodo release)
 abstract: >-
   Design pipeline, construct tables, verification tests, and external
   review brief for the Deliverome v1 pooled, barcoded lentiviral
@@ -42,7 +42,7 @@ abstract: >-
   genes and 2,743 active cell-surface protein CDSs (2,393 human
   reference proteins, 150 human isoforms, and 200 mouse and cynomolgus
   orthologs stratified across all six membrane classes; 2,743 built CDSs
-  and 3,386 ordered constructs across 36 plates, 0 Not Accepted), each carrying
+  and 3,341 ordered constructs across 35 plates, 0 Not Accepted), each carrying
   a 51-aa extracellular SpyTag003 and ALFA dual-epitope tag cassette and
   a 20-nt barcode compatible with FACS, optical pooled screening, and
   10x Genomics Feature Barcoding.
@@ -56,8 +56,8 @@ keywords:
   - protein tagging
   - bioinformatics
 license: MIT
-version: 1.0.11-review
-date-released: '2026-12-08'
+version: 1.0.12-review
+date-released: '2026-12-09'
 references:
   - type: article
     title: The accessible human surfaceome

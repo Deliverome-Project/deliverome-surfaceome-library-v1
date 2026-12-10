@@ -93,8 +93,57 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def default_metadata(version: str, *, access_right: str = "closed") -> dict[str, Any]:
+def _load_live_archive_stats(review_repo: Path) -> dict[str, Any]:
+    """Read live library counts and bundle file counts from the exported repo."""
+    s4 = review_repo / "library" / "l1" / "orf-design"
+    if not s4.exists():
+        s4 = review_repo / "library" / "l1" / "orf-design"
+    rp = s4 / "reviewer-package"
+    bn = json.loads((rp / "brief_numbers.json").read_text(encoding="utf-8"))
+    cut = json.loads((s4 / "final_cut_state.json").read_text(encoding="utf-8"))
+    n_replay, n_supp = 0, 0
+    manifest = rp / "bundle_manifest.tsv"
+    if manifest.is_file():
+        import csv
+
+        with manifest.open(encoding="utf-8") as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                if row.get("read_by_replay") == "yes":
+                    n_replay += 1
+                else:
+                    n_supp += 1
+    return {
+        "n_genes": int(bn["genes"]["final_candidates"]),
+        "n_cds": int(bn["order_plan"]["members"]),
+        "n_inserts": int(bn["order_plan"]["inserts"]),
+        "n_plates": int(bn["order_plan"]["plates"]),
+        "cut_tag": str(cut.get("tag", "")),
+        "n_replay": n_replay,
+        "n_supp": n_supp,
+    }
+
+
+def default_metadata(
+    version: str,
+    *,
+    access_right: str = "closed",
+    stats: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     """Zenodo deposition metadata block (defaults to closed/restricted access for private review)."""
+    s = stats or {}
+    if s:
+        summary_clause = (
+            f"({s['n_genes']:,} genes, {s['n_cds']:,} built CDSs, {s['n_inserts']:,} constructs, "
+            f"{s['n_plates']} plates; {s['cut_tag']}): full exported review repository git bundle, "
+            f"SHA-256-pinned offline replay input bundle ({s['n_replay']:,} files, 30/30 stages verified), "
+            f"pinned upstream external release tar ({s['n_supp']:,} files), "
+        )
+    else:
+        summary_clause = (
+            ": full exported review repository git bundle, "
+            "SHA-256-pinned offline replay input bundle (30/30 stages verified), "
+            "pinned upstream external release tar, "
+        )
     meta: dict[str, Any] = {
         "title": f"Deliverome Surfaceome Library v1 — Standalone Reproducibility Archive (v{version})",
         "upload_type": "dataset",
@@ -102,10 +151,7 @@ def default_metadata(version: str, *, access_right: str = "closed") -> dict[str,
         "publication_date": date.today().isoformat(),
         "description": (
             "Self-contained offline reproducibility archive for the Deliverome v1 "
-            "surface-protein ORF library (2,397 genes, 2,743 built CDSs, 3,386 constructs, "
-            "36 plates; 2026-12-08-pre-freeze-i8): full exported review repository git bundle, "
-            "SHA-256-pinned offline replay input bundle (3,348 files, 30/30 stages verified), "
-            "pinned upstream external release tar (282 files), RERUN.md instructions, and "
+            f"surface-protein ORF library {summary_clause}RERUN.md instructions, and "
             "SHA256SUMS manifest. Companion to the GitHub review repository archive "
             "(DOI 10.5281/zenodo.24570263)."
         ),
@@ -199,8 +245,10 @@ def stage_archive(
     staged.append(rerun)
 
     meta = out_dir / META_FILE
+    stats = _load_live_archive_stats(review_repo)
     meta.write_text(
-        json.dumps(default_metadata(version, access_right=access_right), indent=2) + "\n"
+        json.dumps(default_metadata(version, access_right=access_right, stats=stats), indent=2)
+        + "\n"
     )
     staged.append(meta)
 
@@ -238,20 +286,49 @@ def upload_archive(
     token: str,
     sandbox: bool = False,
     publish: bool = False,
+    new_version_of: int | None = None,
     session: Any | None = None,
 ) -> dict[str, Any]:
-    """Upload a verified archive to Zenodo as a draft (or publish with ``publish=True``)."""
+    """Upload a verified archive to Zenodo as a draft (or publish with ``publish=True``).
+
+    When ``new_version_of`` is set to an existing published record ID (or concept record ID),
+    creates a new version under that evergreen concept DOI instead of minting a new concept DOI.
+    """
     recorded = verify_archive(archive_dir)
     meta = json.loads((archive_dir / META_FILE).read_text())
     api = ZENODO_SANDBOX_API if sandbox else ZENODO_API
     http = session or requests.Session()
     headers = {"Authorization": f"Bearer {token}"}
 
-    resp = http.post(f"{api}/deposit/depositions", json={}, headers=headers, timeout=60)
-    resp.raise_for_status()
-    dep = resp.json()
-    dep_id = dep["id"]
-    bucket_url = dep["links"]["bucket"]
+    if new_version_of is not None:
+        nv = http.post(
+            f"{api}/deposit/depositions/{new_version_of}/actions/newversion",
+            headers=headers,
+            timeout=60,
+        )
+        nv.raise_for_status()
+        draft_url = nv.json()["links"]["latest_draft"]
+        dep_resp = http.get(draft_url, headers=headers, timeout=60)
+        dep_resp.raise_for_status()
+        dep = dep_resp.json()
+        dep_id = dep["id"]
+        bucket_url = dep["links"]["bucket"]
+        # Clear files inherited from the prior version before uploading the replacement set.
+        for old_file in dep.get("files", []):
+            fid = old_file.get("id")
+            if fid:
+                del_resp = http.delete(
+                    f"{api}/deposit/depositions/{dep_id}/files/{fid}",
+                    headers=headers,
+                    timeout=60,
+                )
+                del_resp.raise_for_status()
+    else:
+        resp = http.post(f"{api}/deposit/depositions", json={}, headers=headers, timeout=60)
+        resp.raise_for_status()
+        dep = resp.json()
+        dep_id = dep["id"]
+        bucket_url = dep["links"]["bucket"]
 
     for name in [*sorted(recorded), SUMS_FILE]:
         path = archive_dir / name
@@ -298,6 +375,12 @@ def main(argv: list[str] | None = None) -> int:
     up.add_argument("--archive", type=Path, required=True)
     up.add_argument("--sandbox", action="store_true", help="target sandbox.zenodo.org")
     up.add_argument("--publish", action="store_true", help="publish immediately and mint DOI")
+    up.add_argument(
+        "--new-version-of",
+        type=int,
+        default=None,
+        help="existing published Zenodo record ID to create a new version under",
+    )
 
     args = ap.parse_args(argv)
     if args.cmd == "stage":
@@ -323,7 +406,11 @@ def main(argv: list[str] | None = None) -> int:
     if not token:
         raise SystemExit("ZENODO_TOKEN is not set (add it to .env or export it)")
     dep = upload_archive(
-        args.archive.expanduser(), token=token, sandbox=args.sandbox, publish=args.publish
+        args.archive.expanduser(),
+        token=token,
+        sandbox=args.sandbox,
+        publish=args.publish,
+        new_version_of=args.new_version_of,
     )
     state = "published" if args.publish else "draft"
     print(

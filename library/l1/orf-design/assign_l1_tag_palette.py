@@ -295,7 +295,7 @@ def _context_ok(
 
 
 def _load_baseline_arms() -> list[dict]:
-    """Load all 3,386 baseline rung inserts at INPUT_REF (with pre-palette diversified linkers)."""
+    """Load all baseline rung inserts at INPUT_REF (with pre-palette diversified linkers)."""
     design_of_member = {
         r["candidate_id"]: r["design_id"]
         for r in csv.DictReader((HERE / "candidate_manifest_tranches.tsv").open(), delimiter="\t")

@@ -183,6 +183,10 @@ RELOCATED = {
         68,
         "SELNPQTE",
     ),  # TNFSF12 human ref (Opus 5 Tier A pre-furin stalk matching iso @68)
+    "l1-p0864": (
+        48,
+        "EPLYPVQV",
+    ),  # HPN (hepsin): stalk shifted 43->48 after Q48 for +4 aa clearance from TM 24-44 before SRCR ~51
 }
 RELOCATED_META = {
     "l1-p0976": (DECIDED_BY, IMPLEMENTED_BY, ITM2B_REASON),
@@ -231,6 +235,11 @@ RELOCATED_META = {
         OPUS5_DECIDED_BY,
         OPUS5_IMPLEMENTED_BY,
         "Opus 5 Tier A Type II furin stalk: constitutive furin cuts TNFSF12 human ref at RPRR90-93; cassette placed in the juxtamembrane stalk after P68 matching isoform l1-p3294 (ColabFold pass, lDDT 0.978, 0 contacts)",
+    ),
+    "l1-p0864": (
+        "Becca Carlson, 2026-12-09 (pre-freeze-i10 Bucket 1 polish)",
+        "Antigravity session, 2026-12-09",
+        "TM-clearance upgrade: shifted HPN stalk insertion from @43 to @48 (after Q48, clearing TM 24-44 before SRCR ~51; ColabFold pass, core lDDT 0.922, site lDDT 0.930)",
     ),
 }
 
@@ -555,7 +564,7 @@ def dispositions(
             rule = Disposition(action, "exception", reason=text, rule_action=rule.action)
         out[d] = rule
     assert set(RULE_EXCEPTIONS) <= set(out), "an exception names a member not on the rung"
-    unused = set(stalk_verdicts) - consulted
+    unused = set(stalk_verdicts) - consulted - set(RELOCATED)
     assert not unused, f"stalk-site verdicts the rule never read: {sorted(unused)}"
     return out
 

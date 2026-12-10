@@ -30,46 +30,38 @@
   "C-terminal": {
    "fail": 7,
    "pass": 197,
-   "pass (#301)": 9
+   "pass (#301)": 10
   },
   "N after SP": {
-   "fail": 5,
-   "fail: 10 epitope residues confidently packed on the native domain": 1,
-   "fail: 17 epitope residues confidently packed on the native domain": 1,
-   "fail: 5 epitope residues confidently packed on the native domain": 7,
-   "fail: 6 epitope residues confidently packed on the native domain": 1,
-   "fail: 7 epitope residues confidently packed on the native domain": 6,
-   "fail: 8 epitope residues confidently packed on the native domain": 3,
+   "fail": 1,
+   "fail: 5 epitope residues confidently packed on the native domain": 2,
+   "fail: 7 epitope residues confidently packed on the native domain": 1,
+   "fail: 8 epitope residues confidently packed on the native domain": 2,
    "fail: 9 epitope residues confidently packed on the native domain": 2,
    "fail: SpyTag003 buried (RSA 0.175); 10 epitope residues confidently packed on the native domain": 1,
    "fail: SpyTag003 buried (RSA 0.195)": 1,
-   "fail: lDDT within 15 of the site 0.634 < 0.7": 1,
-   "fail: lDDT within 15 of the site 0.644 < 0.7": 1,
-   "fail: lDDT within 15 of the site 0.698 < 0.7": 1,
    "fail: native-region lDDT 0.721 < 0.85; lDDT within 15 of the site 0.642 < 0.7": 1,
    "fail: native-region lDDT 0.726 < 0.85": 1,
    "fail: native-region lDDT 0.744 < 0.85": 1,
    "fail: native-region lDDT 0.756 < 0.85": 1,
    "fail: native-region lDDT 0.775 < 0.85": 1,
    "fail: native-region lDDT 0.782 < 0.85": 1,
-   "fail: native-region lDDT 0.799 < 0.85": 2,
-   "fail: native-region lDDT 0.825 < 0.85": 1,
-   "fail: native-region lDDT 0.83 < 0.85": 1,
-   "pass": 1271
+   "fail: native-region lDDT 0.799 < 0.85": 1,
+   "pass": 1295
   },
   "N at residue 1, multipass": {
    "fail (kept as built)": 68,
    "pass": 491
   },
   "N at residue 1, single-pass (type III)": {
-   "fail": 3,
-   "pass": 38
+   "fail": 1,
+   "pass": 40
   },
   "internal": {
-   "fail": 40,
+   "fail": 32,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 1040,
-   "pass (#301)": 177
+   "pass": 1010,
+   "pass (#301)": 170
   }
  },
  "arm_tables_missing": [],

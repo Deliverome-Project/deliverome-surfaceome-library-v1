@@ -178,6 +178,11 @@ NTERM_RULES = {
                 "Disulfide-split fix",
                 "Opus 5 ",
                 "N-glyc sequon fix",
+                "Dossier review",
+                "Sequon clearance",
+                "Shifted native SP",
+                "GAG-site clearance",
+                "Cleavage clearance",
             )
         )
     ),
@@ -190,6 +195,9 @@ NTERM_RULES = {
                 "Opus 5 ",
                 "N-glyc sequon fix",
                 "SignalP 6 post-tag LOST_SP fix",
+                "Dossier review",
+                "Sequon clearance",
+                "Igk leader swap",
             )
         )
     ),
@@ -262,7 +270,8 @@ TYPE3_RULES = {
         and r["reason"].startswith(("moved from tag_alone to igk_tag", "type III ("))
     ),
     "igk: propeptide-trimmed igk_tag (Gla-domain propeptide; PRRG1/PRRG3, Becca 2026-12-06)": lambda r: (
-        r["design"] == "igk_tag" and r["reason"].startswith("propeptide-trimmed igk_tag")
+        r["design"] == "igk_tag"
+        and r["reason"].startswith(("propeptide-trimmed igk_tag", "Igk leader + tag "))
     ),
     "tag alone: obligate dual-topology dimer (MRAP/MRAP2)": lambda r: r["design"] == "tag_alone",
 }

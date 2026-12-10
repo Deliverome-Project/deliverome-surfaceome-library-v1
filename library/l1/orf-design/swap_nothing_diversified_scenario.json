@@ -1,10 +1,10 @@
 {
   "scenario": "no codon diversification: every cassette on p003's single encoding (build_constructs.CASSETTE), every snorkel module on l1_snorkel.PREFIX_DNA",
-  "order_of_record": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-08-pre-freeze-i8/l1_order_inserts_recoded.fasta",
-  "order_of_record_sha256": "04fc45463a2a1aec7d360e43d9ee9dcc8c284f4a2b1c3af66a43846c30916f8b",
-  "inserts": 3386,
-  "inserts_changed": 3386,
-  "snorkel_modules_replaced": 179,
+  "order_of_record": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11c/l1_order_inserts_recoded.fasta",
+  "order_of_record_sha256": "767caa19772a3bffcea9ad170763170e41f149395dc4b4e57dbd570673bab708",
+  "inserts": 3341,
+  "inserts_changed": 3341,
+  "snorkel_modules_replaced": 172,
   "protein_unchanged": true,
   "type_iis_sites_unchanged": true,
   "longest_shared_cassette_nt": {
@@ -12,35 +12,35 @@
     "nothing_diversified": 153
   },
   "library_fraction_wrong_protein": {
-    "specific_mislabel": 0.0007060776319424704,
-    "specific_chimera": 0.001784920899914452,
-    "background_mislabel": 0.02211791111311765,
-    "background_chimera": 0.047204550148981166,
-    "total": 0.07181345979395574,
-    "not_counted_leader_swap": 0.02727850342097501,
-    "total_including_leader_swap": 0.09909196321493074
+    "specific_mislabel": 0.0006753373570136925,
+    "specific_chimera": 0.0015693874308466064,
+    "background_mislabel": 0.022112470424904645,
+    "background_chimera": 0.0460801618385477,
+    "total": 0.07043735705131264,
+    "not_counted_leader_swap": 0.02843849653307991,
+    "total_including_leader_swap": 0.09887585358439255
   },
   "wrong_protein_by_block_region": {
-    "background|chimera|native CDS": 2.892859787566801e-05,
-    "background|chimera|tag cassette": 0.04717562155110549,
-    "background|leader swap|native CDS": 6.110303065672136e-06,
-    "background|leader swap|tag cassette": 0.026782643030976237,
-    "background|mislabel|3' tail": 0.021563467870046028,
-    "background|mislabel|native CDS": 1.637635935535502e-06,
-    "background|mislabel|tag cassette": 0.0005528056071361178,
-    "specific|chimera|native CDS": 0.0011677450999321788,
-    "specific|chimera|tag cassette": 0.0006171757999822964,
-    "specific|leader swap|native CDS": 3.4792236610980884e-06,
-    "specific|leader swap|tag cassette": 0.0004862708632720159,
-    "specific|mislabel|3' tail": 0.0003160153497322956,
-    "specific|mislabel|native CDS": 0.00037196880512523794,
-    "specific|mislabel|tag cassette": 1.809347708493539e-05
+    "background|chimera|native CDS": 2.602838066635e-05,
+    "background|chimera|tag cassette": 0.046054133457881334,
+    "background|leader swap|native CDS": 1.6275983037474325e-05,
+    "background|leader swap|tag cassette": 0.027917643464345734,
+    "background|mislabel|3' tail": 0.021565292614889934,
+    "background|mislabel|native CDS": 8.197709766954328e-07,
+    "background|mislabel|tag cassette": 0.0005463580390380107,
+    "specific|chimera|native CDS": 0.0009841271811942762,
+    "specific|chimera|tag cassette": 0.000585260249652324,
+    "specific|leader swap|native CDS": 3.5881408662820135e-06,
+    "specific|leader swap|tag cassette": 0.0005009889448303946,
+    "specific|mislabel|3' tail": 0.0003112353752320408,
+    "specific|mislabel|native CDS": 0.00034596306381350854,
+    "specific|mislabel|tag cassette": 1.8138917968143893e-05
   },
   "per_barcode_impurity": {
-    "median": 0.05767258162049609,
-    "max": 0.11960552776918752,
-    "specific_part_median": 0.0007579013588800362,
-    "specific_part_max": 0.025229768539800305
+    "median": 0.05642336652145378,
+    "max": 0.11865126037960418,
+    "specific_part_median": 0.0007523070570603102,
+    "specific_part_max": 0.01602391826009854
   },
   "model": "l1_swap_pool_model.main() unchanged, on the spliced inserts"
 }

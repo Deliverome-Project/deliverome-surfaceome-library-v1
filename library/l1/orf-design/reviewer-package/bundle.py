@@ -387,7 +387,7 @@ SOURCES: list[tuple[str, str, str]] = [
     ),
     (
         r"processed/sprint4/s4e9-orf-design-fg-panel/(predicted-structures|membrane-side-gate|"
-        r"reprediction|reviewer-package/nterm|triage)/",
+        r"reprediction|reviewer-package/nterm|tag-site-models|triage)/",
         "deliverome_curation",
         "Deliverome predictions and gate inputs (ColabFold, SignalP re-prediction, gate bundle)",
     ),

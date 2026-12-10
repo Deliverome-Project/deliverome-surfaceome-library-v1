@@ -6,9 +6,9 @@ pooled Walton et al. (2024) model (``l1_swap_pool_model.py``, T7 promoter includ
 
 * no codon diversification: ``swap_nothing_diversified_scenario.json``;
 * linkers diversified only (p003 tag codons): ``swap_linkers_only_scenario.json``;
-* linkers + 20-variant high-frequency human tag palette (order of record ``i8``):
+* linkers + 20-variant high-frequency human tag palette (order of record):
   ``l1_swap_pool_model_summary.json``;
-* linkers + all 3,386 tags recoded (not chosen: untested per-construct codons):
+* linkers + all tags recoded (not chosen: untested per-construct codons):
   ``swap_tags_recoded_scenario.json``.
 
     uv run --locked python plot_swap_bottom_line.py
@@ -143,7 +143,7 @@ def _box(
     ax.add_patch(patch)
 
 
-def _draw_insert_bar(ax) -> None:
+def _draw_insert_bar(ax, order_vals: dict[str, float]) -> None:
     y0, bh = 0.76, 0.165
     ax.plot([0.01, 0.99], [y0 + bh / 2, y0 + bh / 2], color=WARM_LINE, lw=1.6, zorder=1)
     _box(ax, 0.015, y0, 0.115, bh, LAVENDER_BG, edgecolor=LAVENDER_BORDER, lw=1.2, linestyle="--")
@@ -226,8 +226,10 @@ def _draw_insert_bar(ax) -> None:
         color=LAVENDER_TEXT,
         arrowprops={"arrowstyle": "->", "color": LAVENDER_BORDER, "lw": 0.9},
     )
+    spec_pct = order_vals["Specific partners (siblings, isoforms, orthologs)"]
+    tail_pct = order_vals["Constant pre-barcode tail (41 nt, T7 included)"]
     ax.annotate(
-        "Specific partners only\n(0.23% library-wide)",
+        f"Specific partners only\n({spec_pct:.2f}% library-wide)",
         xy=(0.6395, y0),
         xytext=(0.655, 0.61),
         ha="center",
@@ -237,7 +239,7 @@ def _draw_insert_bar(ax) -> None:
         arrowprops={"arrowstyle": "->", "color": AMBER, "lw": 0.9},
     )
     ax.annotate(
-        "Constant in every construct\n(2.2% floor unless T7 cut)",
+        f"Constant in every construct\n({tail_pct:.1f}% floor unless T7 cut)",
         xy=(0.7975, y0),
         xytext=(0.84, 0.61),
         ha="center",
@@ -374,7 +376,7 @@ def _draw_cassette_zoom(ax, n_inserts: int) -> None:
     )
 
 
-def _draw_schematic_panel(ax, n_inserts: int) -> None:
+def _draw_schematic_panel(ax, n_inserts: int, order_vals: dict[str, float]) -> None:
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1.04)
     ax.axis("off")
@@ -388,7 +390,7 @@ def _draw_schematic_panel(ax, n_inserts: int) -> None:
         fontweight="bold",
         color=COLORS["dark"],
     )
-    _draw_insert_bar(ax)
+    _draw_insert_bar(ax, order_vals)
     _draw_cassette_zoom(ax, n_inserts)
 
 
@@ -479,7 +481,8 @@ def main() -> int:
     gs = gridspec.GridSpec(2, 1, height_ratios=[1.28, 1.15], hspace=0.38, figure=fig)
     ax_top = fig.add_subplot(gs[0])
     ax_bot = fig.add_subplot(gs[1])
-    _draw_schematic_panel(ax_top, n_inserts)
+    order_vals = next(v for name, v in data if "order of record" in name)
+    _draw_schematic_panel(ax_top, n_inserts, order_vals)
     _draw_bars_panel(ax_bot, data, n_inserts)
     fig.subplots_adjust(left=0.25, right=0.97, top=0.96, bottom=0.09)
     pos_top = ax_top.get_position()
