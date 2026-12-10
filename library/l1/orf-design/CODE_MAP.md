@@ -233,7 +233,6 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`reviewer-package/check_brief_links.py`](reviewer-package/check_brief_links.py) | one-off | Verify that every hyperlink in BRIEF.md or a live Google Doc resolves cleanly. | — |
 | [`reviewer-package/compute_l1_order_refold_covariates.py`](reviewer-package/compute_l1_order_refold_covariates.py) | documented | Compute pre-registered continuous ColabFold refold & steric-clash covariates for all 3,352 L1 constructs. | — |
 | [`reviewer-package/export_review_repo.py`](reviewer-package/export_review_repo.py) | called | Export the L1 review repository from a commit of this one. | — |
-| [`reviewer-package/export_twist_draft.py`](reviewer-package/export_twist_draft.py) | one-off | Write the L1 draft library as full p0039 plasmids, in plate order, for a vendor quote. | — |
 | [`reviewer-package/fold_order_check.py`](reviewer-package/fold_order_check.py) | called | Independent check that every L1 fold is the protein in the order of record. | `fold_order_check.tsv`, `fold_order_check_summary.json` |
 | [`reviewer-package/gate_lists.py`](reviewer-package/gate_lists.py) | called | Per-gate gene lists for reviewers: who passed and who failed each L1 gene-list gate, and why. | `gene_gate_outcomes.tsv` |
 | [`reviewer-package/igk_leader_lists.py`](reviewer-package/igk_leader_lists.py) | documented | Gene lists for the Igκ-leader table of the brief ("Signal peptides and the Igκ leader"). | — |

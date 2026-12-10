@@ -789,12 +789,12 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11c/l1_order_inserts_recoded.fasta"
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11d/l1_order_inserts_recoded.fasta"
 #: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), cut
-#: 2026-12-09 (2026-12-09-pre-freeze-i11c): 3,341 inserts on the five rungs (35 plates), EF1a p0076
+#: 2026-12-09 (2026-12-09-pre-freeze-i11d): 3,341 inserts on the five rungs (35 plates), EF1a p0076
 #: default, 150 isoforms + 200 orthologs, real ViennaRNA-screened barcodes, 20-variant high-frequency
 #: human tag palette + per-arm diversified GGGGS linkers, and TMDET + SYGQ-clean i11 cleanup.
-RECODED_SHA256 = "767caa19772a3bffcea9ad170763170e41f149395dc4b4e57dbd570673bab708"
+RECODED_SHA256 = "6b5d93c232fb444f1250298d7b22654e73494ab7c40ae01d2453096a57d94bbb"
 #: The synthesis_recodes.tsv this order was made with.
 RECODES_REF = "7e0e9c954df2a3ff9b242359ddd65b01d8baa1f6"
 RUNG_OF_TAG = {

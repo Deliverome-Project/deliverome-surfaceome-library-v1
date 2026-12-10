@@ -730,6 +730,12 @@ def pack(bundle: Path, out: Path, exclude: list[str], part: str = "all") -> int:
             for r in csv.DictReader(fh, delimiter="\t")
             if r["class"] not in exclude and r.get("read_by_replay", "yes") in keep
         ]
+    hist_dir = bundle / "historical"
+    hist_files = (
+        sorted(p for p in hist_dir.rglob("*") if p.is_file())
+        if part in ("all", "replay") and hist_dir.is_dir()
+        else []
+    )
     # ``.tar.gz`` compresses: the replay part holds ~2,700 AlphaFold DB PDB text files, which
     # left it at 2.76 GB uncompressed on 2026-11-14, over the asset limit. ``tar -xf`` reads both.
     # Use parallel pigz when available, otherwise gzip level 6 (~3x faster than default level 9).
@@ -744,6 +750,8 @@ def pack(bundle: Path, out: Path, exclude: list[str], part: str = "all") -> int:
                         bundle / "s3" / r["bucket"] / r["key"],
                         arcname=f"s3/{r['bucket']}/{r['key']}",
                     )
+                for hp in hist_files:
+                    tar.add(hp, arcname=f"historical/{hp.relative_to(hist_dir).as_posix()}")
             proc.stdin.close()
             if proc.wait() != 0:
                 raise SystemExit(f"pigz failed with exit code {proc.returncode}")
@@ -757,6 +765,8 @@ def pack(bundle: Path, out: Path, exclude: list[str], part: str = "all") -> int:
                     bundle / "s3" / r["bucket"] / r["key"],
                     arcname=f"s3/{r['bucket']}/{r['key']}",
                 )
+            for hp in hist_files:
+                tar.add(hp, arcname=f"historical/{hp.relative_to(hist_dir).as_posix()}")
     size = out.stat().st_size
     print(f"wrote {out}: {len(rows)} files, {size / 1e9:.2f} GB"
           + (f" (excluded {exclude})" if exclude else ""))  # fmt: skip

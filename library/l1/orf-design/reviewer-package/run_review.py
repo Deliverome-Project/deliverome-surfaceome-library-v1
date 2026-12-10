@@ -115,10 +115,14 @@ def offline_env(bundle: Path, home: Path) -> dict[str, str]:
             "PYTHONHASHSEED": "0",
         }
     )
+    if (bundle / "historical").is_dir():
+        env["DELIVEROME_HISTORICAL_DIR"] = str(bundle / "historical")
     return env
 
 
-def has_history(commit: str) -> bool:
+def has_history(commit: str, bundle: Path | None = None) -> bool:
+    if bundle is not None and (bundle / "historical" / f"{commit}.tar").is_file():
+        return True
     if (REPO / "historical" / f"{commit}.tar").is_file():
         return True
     try:
@@ -131,7 +135,9 @@ def has_history(commit: str) -> bool:
 
 
 def run_stage(stage: str, env: dict[str, str]) -> tuple[str, str, float]:
-    if stage in NEEDS_HISTORY and not has_history(NEEDS_HISTORY[stage]):
+    hist_env = env.get("DELIVEROME_HISTORICAL_DIR", "").strip()
+    bundle_dir = Path(hist_env).parent if hist_env else None
+    if stage in NEEDS_HISTORY and not has_history(NEEDS_HISTORY[stage], bundle_dir):
         return "SKIP", f"needs git history (commit {NEEDS_HISTORY[stage]} not in this checkout)", 0
     t0 = time.time()
     proc = subprocess.run(

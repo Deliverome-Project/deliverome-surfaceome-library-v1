@@ -7,7 +7,6 @@
     "l1-p0464": "COL23A1: cassette after residue 80 (before the furin site)",
     "l1-p0465": "COL25A1: cassette after residue 80 (before the furin site)",
     "l1-p0539": "EDA: cassette after residue 108 (before the furin site)",
-    "l1-p0864": "HPN: cassette after residue 48 (before the furin site)",
     "l1-p0976": "ITM2B: cassette after residue 235 (before the furin site)",
     "l1-p2245": "TNFSF12: cassette after residue 68 (before the furin site)",
     "l1-p2435": "EDA: cassette after residue 108 (before the furin site)",
@@ -17,6 +16,7 @@
     "l1-p3294": "TNFSF12: cassette after residue 68 (before the furin site)"
   },
   "refold_moves": {
+    "l1-p0864": "HPN: cassette after stalk residue 48",
     "l1-p1070": "KLRF1: cassette after stalk residue 84"
   },
   "by_set": {

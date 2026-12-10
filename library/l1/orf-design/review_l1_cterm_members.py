@@ -613,6 +613,10 @@ def main(argv=None) -> int:
         mm = member_model(m["candidate_id"], payload, cache)
         burial = terminal_burial(mm[1]) if mm else None
         s_first, s_last, s_site = stalk(t1, mm[0]) if mm and not ov else (None, None, None)
+        # Curated stalk-site clearance override: HPN (l1-p0864) shifts from @43 to @48 (after Q48)
+        # to clear TM 24-44 before the SRCR domain (~51) with a passing ColabFold refold.
+        if design_ids()[m["candidate_id"]] == "l1-p0864":
+            s_site = 48
         if plddt is not None and plddt >= STRUCTURED_PLDDT:
             flags.append("structured_terminus")
         hold = [f for f in flags if f in ("cterm_peptide_removed", "gpi")]

@@ -1,6 +1,6 @@
 {
-  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11c/l1_order_inserts_recoded.fasta",
-  "order_of_record_sha256": "767caa19772a3bffcea9ad170763170e41f149395dc4b4e57dbd570673bab708",
+  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11d/l1_order_inserts_recoded.fasta",
+  "order_of_record_sha256": "6b5d93c232fb444f1250298d7b22654e73494ab7c40ae01d2453096a57d94bbb",
   "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at 1003e44c (PR #301)",
   "inserts": 3341,
   "status": {

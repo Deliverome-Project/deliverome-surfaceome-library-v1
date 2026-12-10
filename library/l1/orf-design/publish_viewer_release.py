@@ -948,6 +948,62 @@ def _load_per_arm_v5_scores() -> tuple[
     return by_arm, by_res
 
 
+def _populate_site_percentiles(
+    row: dict[str, str],
+    rat_obj: dict[str, Any],
+    design_to_sha: dict[str, str],
+    v8_by_sha_res: dict[tuple[str, str], tuple[float, float, str]],
+    v8_by_sha_reg_max: dict[tuple[str, str], float],
+    v8_pub_sites: list[float],
+    v8_pub_regs: list[float],
+    pub_abs_oof: list[float],
+    per_arm_v5: dict[str, tuple[float | None, float | None]],
+    per_res_v5: dict[tuple[str, str], tuple[float | None, float | None]],
+) -> None:
+    """Compute true per-pick site & loop percentiles for internal loop arms (Pick 1, 2, 3)."""
+    arm_role = str(rat_obj.get("arm_role") or "").strip().lower()
+    cur_res = (row.get("insert_after_residue") or "").strip()
+    seq_sha = design_to_sha.get((row.get("design_id") or "").strip(), "")
+    v8_hit = (
+        v8_by_sha_res.get((seq_sha, cur_res))
+        if (seq_sha and cur_res and arm_role in ("loop_best", "loop_2", "loop_3"))
+        else None
+    )
+    if v8_hit and v8_pub_sites and v8_pub_regs:
+        sa, sr, reg = v8_hit
+        rmax = v8_by_sha_reg_max.get((seq_sha, reg), sa)
+        rat_obj["absolute_score"] = round(sa, 4)
+        rat_obj["rank_score"] = round(sr, 4)
+        rat_obj["site_pct_of_published_sites"] = round(
+            sum(1 for x in v8_pub_sites if x < sa) / len(v8_pub_sites), 4
+        )
+        rat_obj["best_region_pct_of_published_regions"] = round(
+            sum(1 for x in v8_pub_regs if x < rmax) / len(v8_pub_regs), 4
+        )
+        return
+    if arm_role in ("loop_2", "loop_3"):
+        for copied_key in (
+            "absolute_score",
+            "rank_score",
+            "best_region_pct_of_published_regions",
+            "this_region_length",
+            "site_pct_of_published_sites",
+        ):
+            rat_obj.pop(copied_key, None)
+        own = per_arm_v5.get(row["site_id"]) or per_res_v5.get((row["design_id"], cur_res))
+        if own:
+            own_abs, own_rank = own
+            if own_abs is not None:
+                rat_obj["absolute_score"] = round(own_abs, 4)
+            if own_rank is not None:
+                rat_obj["rank_score"] = round(own_rank, 4)
+    if pub_abs_oof and isinstance(rat_obj.get("absolute_score"), (int, float)):
+        abs_val = float(rat_obj["absolute_score"])
+        rat_obj["site_pct_of_published_sites"] = round(
+            sum(1 for x in pub_abs_oof if x < abs_val) / len(pub_abs_oof), 4
+        )
+
+
 def prepare_public_data_dir(
     data_dir: Path, r3_review_tsv: Path = R3_REVIEW_PUBLIC_TSV
 ) -> tuple[str, dict[str, int]]:
@@ -1017,50 +1073,18 @@ def prepare_public_data_dir(
             # Stale pre-v8 confidence tiers (e.g. "low" from an older sequence) mislead reviewers
             # when per-pick percentiles and ColabFold refold QC are shown directly.
             row["confidence"] = ""
-        # Compute true per-pick site & loop percentiles for EVERY internal loop arm (Pick 1, 2, 3)
-        # using v8 per-residue scores against v8 OOF published sites/loops (never copying Pick 1's
-        # member-level scores onto Pick 2/3, and never leaving Pick 2/3 scoreless).
-        arm_role = str(rat_obj.get("arm_role") or "").strip().lower()
-        cur_res = (row.get("insert_after_residue") or "").strip()
-        seq_sha = design_to_sha.get((row.get("design_id") or "").strip(), "")
-        v8_hit = (
-            v8_by_sha_res.get((seq_sha, cur_res))
-            if (seq_sha and cur_res and arm_role in ("loop_best", "loop_2", "loop_3"))
-            else None
+        _populate_site_percentiles(
+            row,
+            rat_obj,
+            design_to_sha,
+            v8_by_sha_res,
+            v8_by_sha_reg_max,
+            v8_pub_sites,
+            v8_pub_regs,
+            pub_abs_oof,
+            per_arm_v5,
+            per_res_v5,
         )
-        if v8_hit and v8_pub_sites and v8_pub_regs:
-            sa, sr, reg = v8_hit
-            rmax = v8_by_sha_reg_max.get((seq_sha, reg), sa)
-            rat_obj["absolute_score"] = round(sa, 4)
-            rat_obj["rank_score"] = round(sr, 4)
-            rat_obj["site_pct_of_published_sites"] = round(
-                sum(1 for x in v8_pub_sites if x < sa) / len(v8_pub_sites), 4
-            )
-            rat_obj["best_region_pct_of_published_regions"] = round(
-                sum(1 for x in v8_pub_regs if x < rmax) / len(v8_pub_regs), 4
-            )
-        else:
-            if arm_role in ("loop_2", "loop_3"):
-                for copied_key in (
-                    "absolute_score",
-                    "rank_score",
-                    "best_region_pct_of_published_regions",
-                    "this_region_length",
-                    "site_pct_of_published_sites",
-                ):
-                    rat_obj.pop(copied_key, None)
-                own = per_arm_v5.get(row["site_id"]) or per_res_v5.get((row["design_id"], cur_res))
-                if own:
-                    own_abs, own_rank = own
-                    if own_abs is not None:
-                        rat_obj["absolute_score"] = round(own_abs, 4)
-                    if own_rank is not None:
-                        rat_obj["rank_score"] = round(own_rank, 4)
-            if pub_abs_oof and isinstance(rat_obj.get("absolute_score"), (int, float)):
-                abs_val = float(rat_obj["absolute_score"])
-                rat_obj["site_pct_of_published_sites"] = round(
-                    sum(1 for x in pub_abs_oof if x < abs_val) / len(pub_abs_oof), 4
-                )
         if row.get("is_primary") == "1":
             r3_row = _match_r3_row(
                 row,
@@ -1112,6 +1136,13 @@ def prepare_public_data_dir(
         _write_tsv(ann_path, a_cols, a_rows)
 
     # 3.6. Fail closed if any internal freeze/script/job-hash jargon remains in public prose fields.
+    _assert_no_public_prose_leaks(data_dir)
+    load_version = _finalize_public_manifest(data_dir, len(s_rows), len(st_rows))
+    return load_version, dict(sorted(review_counts.items()))
+
+
+def _assert_no_public_prose_leaks(data_dir: Path) -> None:
+    """Fail closed if any internal freeze/script/job-hash jargon remains in public prose fields."""
     prose_checks = (
         ("pre_freeze_tag", re.compile(r"\bpre[-_]freeze", re.IGNORECASE)),
         ("internal_py_script", re.compile(r"\bweak_sp\.py\b", re.IGNORECASE)),
@@ -1143,8 +1174,7 @@ def prepare_public_data_dir(
             for col in cols:
                 val = trow.get(col) or ""
                 for label, pat in prose_checks:
-                    m = pat.search(val)
-                    if m:
+                    if pat.search(val):
                         prose_leaks.append(f"{table_file}:{col}:{label}: {val[:100]!r}")
     if prose_leaks:
         raise SystemExit(
@@ -1152,7 +1182,9 @@ def prepare_public_data_dir(
             + "\n  ".join(prose_leaks[:15])
         )
 
-    # 4. Recompute exact content_sha256 across TABLES in schema order and update manifest.json.
+
+def _finalize_public_manifest(data_dir: Path, n_sites: int, n_structures: int) -> str:
+    """Recompute exact content_sha256 across TABLES in schema order and update manifest.json."""
     digest = hashlib.sha256()
     for name in TABLE_ORDER:
         tpath = data_dir / f"l1_design_{name}.tsv"
@@ -1164,14 +1196,14 @@ def prepare_public_data_dir(
 
     manifest_path = data_dir / "manifest.json"
     manifest = json.loads(manifest_path.read_text())
-    manifest["counts"]["sites"] = len(s_rows)
-    manifest["counts"]["structures"] = len(st_rows)
+    manifest["counts"]["sites"] = n_sites
+    manifest["counts"]["structures"] = n_structures
     manifest["inputs"] = _public_inputs(manifest["inputs"])
     manifest["implemented_by"] = REDACTED
     manifest["content_sha256"] = content_sha256
     manifest["load_version"] = load_version
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
-    return load_version, dict(sorted(review_counts.items()))
+    return load_version
 
 
 def _assert_no_public_leaks(sql_text: str) -> None:
@@ -1363,42 +1395,44 @@ def main(argv: list[str] | None = None) -> int:
             f"{live['n_sites']} sites, {live['n_structures']} structures)"
         )
 
-        # Fail closed if any library_topology_public row dangles or any active L1 member lacks topology.
-        dangling = _d1_query(
-            env,
-            """
-            SELECT COUNT(*) AS n
-            FROM library_topology_public lt
-            LEFT JOIN topology_public t
-              ON t.topology_version = lt.topology_version
-             AND t.cohort = lt.topology_cohort
-             AND t.uniprot_acc_full = lt.topology_acc
-            WHERE t.per_residue_topology IS NULL
-            """,
-        )
-        n_dangling = int(dangling[0]["n"])
-        if n_dangling > 0:
-            raise SystemExit(
-                f"ABORT: {n_dangling} dangling library_topology_public -> topology_public row(s) in D1"
-            )
-        missing_topo = _d1_query(
-            env,
-            f"""
-            SELECT COUNT(*) AS n
-            FROM l1_member_public m
-            LEFT JOIN library_topology_public lt ON lt.candidate_id = m.design_id
-            WHERE m.load_version = '{live["load_version"]}' AND lt.candidate_id IS NULL
-            """,
-        )
-        n_missing = int(missing_topo[0]["n"])
-        if n_missing > 0:
-            raise SystemExit(
-                f"ABORT: {n_missing} active L1 member(s) in {live['load_version']} missing from library_topology_public"
-            )
-        print(
-            "D1 topology integrity verified: 0 dangling joins, 0 active L1 members missing topology."
-        )
+        _verify_d1_topology_integrity(env, live["load_version"])
     return 0
+
+
+def _verify_d1_topology_integrity(env: dict[str, str], load_version: str) -> None:
+    """Fail closed if any library_topology_public row dangles or any active L1 member lacks topology."""
+    dangling = _d1_query(
+        env,
+        """
+        SELECT COUNT(*) AS n
+        FROM library_topology_public lt
+        LEFT JOIN topology_public t
+          ON t.topology_version = lt.topology_version
+         AND t.cohort = lt.topology_cohort
+         AND t.uniprot_acc_full = lt.topology_acc
+        WHERE t.per_residue_topology IS NULL
+        """,
+    )
+    n_dangling = int(dangling[0]["n"])
+    if n_dangling > 0:
+        raise SystemExit(
+            f"ABORT: {n_dangling} dangling library_topology_public -> topology_public row(s) in D1"
+        )
+    missing_topo = _d1_query(
+        env,
+        f"""
+        SELECT COUNT(*) AS n
+        FROM l1_member_public m
+        LEFT JOIN library_topology_public lt ON lt.candidate_id = m.design_id
+        WHERE m.load_version = '{load_version}' AND lt.candidate_id IS NULL
+        """,
+    )
+    n_missing = int(missing_topo[0]["n"])
+    if n_missing > 0:
+        raise SystemExit(
+            f"ABORT: {n_missing} active L1 member(s) in {load_version} missing from library_topology_public"
+        )
+    print("D1 topology integrity verified: 0 dangling joins, 0 active L1 members missing topology.")
 
 
 if __name__ == "__main__":

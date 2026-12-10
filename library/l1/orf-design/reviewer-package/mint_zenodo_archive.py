@@ -99,8 +99,12 @@ def _load_live_archive_stats(review_repo: Path) -> dict[str, Any]:
     if not s4.exists():
         s4 = review_repo / "library" / "l1" / "orf-design"
     rp = s4 / "reviewer-package"
-    bn = json.loads((rp / "brief_numbers.json").read_text(encoding="utf-8"))
-    cut = json.loads((s4 / "final_cut_state.json").read_text(encoding="utf-8"))
+    bn_path = rp / "brief_numbers.json"
+    cut_path = s4 / "final_cut_state.json"
+    if not bn_path.is_file() or not cut_path.is_file():
+        return {}
+    bn = json.loads(bn_path.read_text(encoding="utf-8"))
+    cut = json.loads(cut_path.read_text(encoding="utf-8"))
     n_replay, n_supp = 0, 0
     manifest = rp / "bundle_manifest.tsv"
     if manifest.is_file():

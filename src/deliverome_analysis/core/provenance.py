@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import subprocess
 import sys
 from collections.abc import Mapping, Sequence
@@ -90,6 +91,19 @@ def _repo_root(repo: Path | None) -> Path:
     return _PKG_DIR.parents[1]
 
 
+def _candidate_snapshot_roots(root: Path) -> list[Path]:
+    """Return candidate directories holding materialized ``git-snapshots/``."""
+    roots: list[Path] = []
+    hist_env = os.environ.get("DELIVEROME_HISTORICAL_DIR", "").strip()
+    if hist_env:
+        roots.append(Path(hist_env) / "git-snapshots")
+    mirror_env = os.environ.get("DELIVEROME_S3_MIRROR", "").strip()
+    if mirror_env:
+        roots.append(Path(mirror_env).parent / "historical" / "git-snapshots")
+    roots.append(root / PINNED_SNAPSHOT_DIR)
+    return roots
+
+
 def read_pinned_bytes(
     commit: str,
     rel_path: str,
@@ -100,14 +114,22 @@ def read_pinned_bytes(
     """Read a file pinned at ``commit`` without requiring git history in exported archives.
 
     Resolution order:
-    1. Materialized snapshot at ``<repo>/historical/git-snapshots/<commit>/<rel_path>``,
-       verified against ``SHA256SUMS.json`` when present.
+    1. Materialized snapshot under ``$DELIVEROME_HISTORICAL_DIR/git-snapshots``,
+       ``$DELIVEROME_S3_MIRROR/../historical/git-snapshots``, or
+       ``<repo>/historical/git-snapshots/<commit>/<rel_path>``, verified against
+       ``SHA256SUMS.json`` when present.
     2. Fallback to ``git -C <repo> show <commit>:<rel_path>`` inside a live git checkout.
     """
     root = _repo_root(repo)
     norm_rel = rel_path.lstrip("/")
     snap_root = root / PINNED_SNAPSHOT_DIR
     snap_file = snap_root / commit / norm_rel
+    for cand_root in _candidate_snapshot_roots(root):
+        cand_file = cand_root / commit / norm_rel
+        if cand_file.is_file():
+            snap_root = cand_root
+            snap_file = cand_file
+            break
     if snap_file.is_file():
         data = snap_file.read_bytes()
         manifest_path = snap_root / PINNED_MANIFEST_NAME

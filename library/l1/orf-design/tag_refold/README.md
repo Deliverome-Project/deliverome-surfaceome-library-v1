@@ -169,8 +169,6 @@ now stops if a local model differs from its published copy.
 | [`tag_refold_order_check.tsv`](../tag_refold_order_check.tsv) | insert in the order of record: cassette check, live fold, verdict |
 | [`tag_refold_held_calibration.tsv`](../tag_refold_held_calibration.tsv) | held internal member: untagged control lDDT, its control-relative bar, best arm, arms passing under the rule |
 | [`tag_refold_control_relative.tsv`](../tag_refold_control_relative.tsv) | tagged arm of a calibrated member: original verdict beside the control-relative one |
-| [`figures/s4e9_tag_refold_lddt.png`](../figures/s4e9_tag_refold_lddt.png) | native-region and site lDDT by rung, beside the controls |
-| [`figures/s4e9_tag_refold_epitopes.png`](../figures/s4e9_tag_refold_epitopes.png) | SpyTag003 vs ALFA exposure |
 
 Models are under `processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-11-12/`
 (`<fold_id>.pdb`, pLDDT in the B-factor column; `<fold_id>.scores.json.gz` with PAE and pTM), with

@@ -102,7 +102,62 @@ GENERATED = {
     ".github/workflows/ci.yml": "ci.yml",
 }
 #: Never exported, even if a trace opened them.
-EXCLUDE_PREFIXES = (".env", ".venv/", ".git/", "historical/")
+EXCLUDE_PREFIXES = (".env", ".venv/", ".git/", ".claude/", ".codex/", ".cursor/", "historical/")
+
+#: Internal agent handoff notes, scratch docs, dated draft figures, and unreferenced
+#: queue/scratch files stripped from clean public review-repo exports.
+CLEAN_PUBLIC_EXCLUDE_PATTERNS: tuple[re.Pattern[str], ...] = (
+    re.compile(r"^library/l1/orf-design/AGENT_HANDOFF\.md$"),
+    re.compile(r"^library/l1/orf-design/NOTES\.md$"),
+    re.compile(r"^library/l1/orf-design/CODE_REVIEW_20\d{2}-\d{2}-\d{2}\.md$"),
+    re.compile(r"^library/l1/orf-design/PREORDER_DETERMINISTIC_CHECKS_ROADMAP\.md$"),
+    re.compile(r"^library/l1/orf-design/PANEL_REDRAW_20\d{2}-\d{2}-\d{2}\.md$"),
+    re.compile(r"^library/l1/orf-design/PROTEOFORM_REVIEW_20\d{2}-\d{2}-\d{2}\.md$"),
+    re.compile(r"^library/l1/orf-design/CDS_AUDIT\.md$"),
+    re.compile(r"^library/l1/orf-design/PROTEOFORM_AUDIT\.md$"),
+    re.compile(r"^library/l1/orf-design/PROVENANCE_AUDIT\.md$"),
+    re.compile(r"^library/l1/orf-design/ortholog_accession_replay\.md$"),
+    re.compile(r"^library/l1/orf-design/p0039_AXL_vector_feldman3p_DRAFT\.gb$"),
+    re.compile(r"^library/l1/orf-design/tag_refold_queue_.*\.tsv$"),
+    re.compile(r"^library/l1/orf-design/figures/s4e9_.*\.png$"),
+    re.compile(r"^library/l1/vector-design/figures/.*_notion\.svg$"),
+    re.compile(r"^library/l1/orf-design/reviewer-package/export_twist_draft\.py$"),
+    re.compile(r"^library/l1/orf-design/reviewer-package/nterm/overnight.*$"),
+    re.compile(
+        r"^library/l1/orf-design/constructs_(?:loop|nterm|tag_arms)_shuttle\.(?:tsv|fasta)$"
+    ),
+    re.compile(r"^library/l1/orf-design/isoform_panel_redraw_20\d{2}-\d{2}-\d{2}_per_stratum.*$"),
+    re.compile(r"^library/l1/orf-design/isoform_panel_redraw_20\d{2}-\d{2}-23\.tsv$"),
+    re.compile(r"^library/l1/orf-design/l1_membership_and_modal_queue_2026_11_23\.tsv$"),
+    re.compile(r"^library/l1/orf-design/l1_tag_site_swaps_2026_11_23\.tsv$"),
+    re.compile(r"^library/l1/orf-design/l2_deeptmhmm_v1_topology_gap\.tsv$"),
+    re.compile(r"^library/l1/orf-design/skipped_cterm\.json$"),
+    re.compile(r"^library/l1/orf-design/library_completeness_archive\.json$"),
+    re.compile(r"^library/l1/orf-design/cds_boundary_review_manifest\.json$"),
+    re.compile(r"^library/l1/orf-design/candidate_manifest_compara116_review\.tsv$"),
+    re.compile(r"^library/l1/orf-design/library_cds_engineered_audit_summary\.json$"),
+    re.compile(r"^library/l1/orf-design/ortholog_appris_.*\.json$"),
+    re.compile(r"^library/l1/orf-design/ortholog_cds_before_after\.tsv$"),
+    re.compile(
+        r"^library/l1/orf-design/ortholog_cds_"
+        r"(?:eligibility_(?:archive|inputs|v2_summary)|final_scoring_summary|panel_summary|scoring_summary)\.json$"
+    ),
+    re.compile(r"^library/l1/orf-design/ortholog_gene_v2_eligibility\.tsv$"),
+    re.compile(r"^library/l1/orf-design/ortholog_gpi_source_expansion\.json$"),
+    re.compile(r"^library/l1/orf-design/ortholog_pool_compara116.*$"),
+    re.compile(r"^library/l1/orf-design/ortholog_prediction_runs\.json$"),
+    re.compile(r"^library/l1/orf-design/p0039_AXL_vector\.fasta$"),
+    re.compile(r"^library/l1/orf-design/p0076_EF1a_IRES_puro_backbone\.fasta$"),
+    re.compile(
+        r"^library/l1/orf-design/refold_check_validation_(?:metrics_afdb_ref|within_protein)\.tsv$"
+    ),
+)
+
+
+def _is_clean_public_excluded(rel: str) -> bool:
+    return any(p.match(rel) for p in CLEAN_PUBLIC_EXCLUDE_PATTERNS)
+
+
 #: Clean 3-level directory mapping for the exported review repository so reviewers never see
 #: internal sprint/experiment IDs (``s4e9``, ``s5e13``, ``s1e2``, ``s1e3``, ``s3e8``) or
 #: personal ``scratch/<name>/`` folders. Every target preserves the 3-level depth so
@@ -661,6 +716,26 @@ def _remap_tar_paths(blob: bytes) -> bytes:
     return buf.getvalue()
 
 
+def collect_historical(ref: str, *, clean_paths: bool = False) -> dict[str, bytes]:
+    """Collect ``historical/<commit>.tar`` archives and ``historical/git-snapshots/*``."""
+    out: dict[str, bytes] = {}
+    commits = historical_commits()
+    import reproduce_isoform_universe as riu
+
+    for commit in commits:
+        tar_blob = git(
+            "archive",
+            commit,
+            riu.AP,
+            "library/l1/tag-site-architecture/library_members.json",
+        )
+        if clean_paths:
+            tar_blob = _remap_tar_paths(tar_blob)
+        out[f"historical/{commit}.tar"] = tar_blob
+    out.update(pinned_git_snapshots(clean_paths=clean_paths))
+    return out
+
+
 def collect(
     ref: str, *, clean_paths: bool = False, include_historical: bool = True
 ) -> dict[str, bytes]:
@@ -669,28 +744,15 @@ def collect(
     out = archive(ref, wanted)
     out.update(sibling_modules(ref, out))
     out.update(package_modules(ref, out))
-    if include_historical:
-        commits = historical_commits()
-        import reproduce_isoform_universe as riu
-
-        for commit in commits:
-            tar_blob = git(
-                "archive",
-                commit,
-                riu.AP,
-                "library/l1/tag-site-architecture/library_members.json",
-            )
-            if clean_paths:
-                tar_blob = _remap_tar_paths(tar_blob)
-            out[f"historical/{commit}.tar"] = tar_blob
     gen_items = list(GENERATED.items())
     gen_specs = [f"{ref}:{(TEMPLATES / tpl).relative_to(REPO).as_posix()}" for _, tpl in gen_items]
     for (dest, _), data in zip(gen_items, git_cat_batch(gen_specs), strict=True):
         out[dest] = data
     if clean_paths:
         out = apply_clean_paths(out)
+        out = {k: v for k, v in out.items() if not _is_clean_public_excluded(k)}
     if include_historical:
-        out.update(pinned_git_snapshots(clean_paths=clean_paths))
+        out.update(collect_historical(ref, clean_paths=clean_paths))
     return out
 
 
@@ -786,6 +848,21 @@ def export(
     return 0
 
 
+def write_historical_bundle(dest: Path, ref: str, *, clean_paths: bool = True) -> int:
+    """Write ``historical/*.tar`` and ``historical/git-snapshots/*`` into ``dest`` (inside the bundle)."""
+    commit = git("rev-parse", ref).decode().strip()
+    hist = collect_historical(commit, clean_paths=clean_paths)
+    if dest.exists():
+        shutil.rmtree(dest)
+    for rel, data in sorted(hist.items()):
+        sub = rel.removeprefix("historical/")
+        target = dest / sub
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    print(f"wrote {len(hist)} historical replay files from {commit[:10]} to {dest}")
+    return len(hist)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--dest", type=Path)
@@ -796,6 +873,16 @@ def main(argv=None) -> int:
         help="the collected bundle folder; its small tables are copied to data/ (public_data.py)",
     )
     ap.add_argument("--overwrite-edited", action="store_true")
+    ap.add_argument(
+        "--no-historical",
+        action="store_true",
+        help="omit historical/ from the exported git repo (ship it inside the offline bundle instead)",
+    )
+    ap.add_argument(
+        "--historical-out",
+        type=Path,
+        help="write historical/*.tar and historical/git-snapshots/ to this directory (e.g. <bundle>/historical)",
+    )
     ap.add_argument(
         "--keep-internal-paths",
         action="store_true",
@@ -808,12 +895,16 @@ def main(argv=None) -> int:
     if not a.dest:
         ap.error("--dest is required")
     bundle = a.bundle.expanduser() if a.bundle else None
+    clean_paths = not a.keep_internal_paths
+    if a.historical_out:
+        write_historical_bundle(a.historical_out.expanduser(), a.ref, clean_paths=clean_paths)
     return export(
         a.dest.expanduser(),
         a.ref,
         a.overwrite_edited,
         bundle,
-        clean_paths=not a.keep_internal_paths,
+        clean_paths=clean_paths,
+        include_historical=not a.no_historical,
     )
 
 

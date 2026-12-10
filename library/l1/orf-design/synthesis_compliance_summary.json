@@ -67,6 +67,6 @@
   "barcode_n_bases_in_order": 0,
   "provisional_barcodes_inside_an_insert": 0,
   "recode_log_sha256": "802ce6757e233a26b9eb92102df46cfd56807fe6a25f03c0092b7572b44465b6",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11c/l1_order_inserts_recoded.fasta",
-  "recoded_fasta_sha256": "767caa19772a3bffcea9ad170763170e41f149395dc4b4e57dbd570673bab708"
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11d/l1_order_inserts_recoded.fasta",
+  "recoded_fasta_sha256": "6b5d93c232fb444f1250298d7b22654e73494ab7c40ae01d2453096a57d94bbb"
 }

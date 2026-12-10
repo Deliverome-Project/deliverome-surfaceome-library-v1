@@ -1,6 +1,5 @@
 # s4e9 — orf-design-fg-panel
 
-For continuation of the ortholog CDS work, start with the [agent handoff](AGENT_HANDOFF.md).
 It identifies merged work, durable artifacts, remaining adoption decisions, and compute approvals.
 
 ## Notion page

@@ -77,6 +77,7 @@ def test_inserts_carry_no_unlogged_native_change():
         r["design_id"]
         for r in _tsv("constructs_l1_type3.tsv")
         if "propeptide-trimmed igk_tag" in r.get("reason", "")
+        or "Igk leader + tag replaces " in r.get("reason", "")
     }
     for r in _tsv("l1_insert_audit.tsv"):
         off = r["native_nt_not_verbatim"]

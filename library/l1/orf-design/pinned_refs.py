@@ -108,6 +108,23 @@ def _is_exported_review_repo() -> bool:
     return (REPO / "EXPORT_MANIFEST.json").is_file()
 
 
+def _find_exported_snap_root() -> Path | None:
+    import os
+
+    candidates: list[Path] = []
+    hist_env = os.environ.get("DELIVEROME_HISTORICAL_DIR", "").strip()
+    if hist_env:
+        candidates.append(Path(hist_env) / "git-snapshots")
+    mirror_env = os.environ.get("DELIVEROME_S3_MIRROR", "").strip()
+    if mirror_env:
+        candidates.append(Path(mirror_env).parent / "historical" / "git-snapshots")
+    candidates.append(REPO / "historical" / "git-snapshots")
+    for cand in candidates:
+        if (cand / "SHA256SUMS.json").is_file():
+            return cand
+    return None
+
+
 def _check_exported_snapshots() -> str:
     """Verify materialized pinned snapshots in an exported review repo (no git history needed)."""
     branches = branch_refs()
@@ -116,13 +133,13 @@ def _check_exported_snapshots() -> str:
         raise SystemExit(
             f"scripts read a session branch by name: {[(b, branches[b]) for b in new]}"
         )
-    snap_root = REPO / "historical" / "git-snapshots"
-    manifest_path = snap_root / "SHA256SUMS.json"
-    if not manifest_path.is_file():
-        raise SystemExit(
-            f"exported review repo is missing {manifest_path.relative_to(REPO)}; "
-            "re-export with historical git snapshots enabled"
+    snap_root = _find_exported_snap_root()
+    if snap_root is None:
+        return (
+            "exported review repo: no branch refs; materialized git snapshots ship in "
+            "the offline replay bundle (verified during run_review.py --bundle)"
         )
+    manifest_path = snap_root / "SHA256SUMS.json"
     manifest: dict[str, str] = json.loads(manifest_path.read_text())
     if not manifest:
         raise SystemExit(f"{manifest_path.relative_to(REPO)} is empty")

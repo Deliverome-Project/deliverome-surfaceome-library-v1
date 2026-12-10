@@ -49,7 +49,8 @@ LOCATIONS = HERE / "data_locations.tsv"
 
 BUCKET = "l1-review-public-data"
 PUBLIC_BASE = "https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev"
-REPO_MAX_BYTES = 5_000_000
+# Keep raw S3 mirror tables out of the public git repo (they ship cleanly inside the release bundle & Zenodo).
+REPO_MAX_BYTES = 0
 #: r2.dev refuses the default Python-urllib User-Agent (HTTP 403); a plain client name is enough.
 USER_AGENT = "l1-review-data/1.0"
 TABULAR = re.compile(r"\.(tsv|csv|json|jsonl|txt|fasta|fa)(\.gz)?$")
@@ -128,7 +129,7 @@ def home_of(row: dict[str, str]) -> tuple[str, str]:
     for pattern, license_ in PUBLIC_SOURCES:
         if re.match(pattern, loc):
             return ("public_source" if loc in PUBLIC_SOURCE_URLS else "public_r2"), license_
-    if TABULAR.search(row["key"]) and int(row["bytes"]) <= REPO_MAX_BYTES:
+    if REPO_MAX_BYTES > 0 and TABULAR.search(row["key"]) and int(row["bytes"]) <= REPO_MAX_BYTES:
         return "review_repo", ""
     return "private_release", ""
 
