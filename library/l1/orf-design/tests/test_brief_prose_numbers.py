@@ -47,15 +47,15 @@ CLAIMS = [
         ],
     ),
     (
-        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or moved to a passing stalk site after failing C-terminal structure refold ([`HPN`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [`KLRF1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070)) ({}) or upstream of a constitutive C-terminal furin cleavage site ([`ITM2B`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [`COL23A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [`COL25A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [`EDA`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [`TNFSF12`](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p3294)]) ({}; {} relocated) | **{}** |",
+        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or relocated ({} total): moved to a passing stalk site after failing C-terminal structure refold ([`HPN`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [`KLRF1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070); {}) or upstream of a constitutive C-terminal furin cleavage site ([`ITM2B`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [`COL23A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [`COL25A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [`EDA`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [`TNFSF12`](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p3294)]; {}) | **{}** |",
         [
             "rungs.cterm.built_arms_by_placement.C-terminal",
-            "rungs.cterm.built_arms_by_placement.internal, stalk (refold)",
-            "rungs.cterm.built_arms_by_placement.internal, before furin site",
             lambda n: (
                 n["rungs"]["cterm"]["built_arms_by_placement"]["internal, stalk (refold)"]
                 + n["rungs"]["cterm"]["built_arms_by_placement"]["internal, before furin site"]
             ),
+            "rungs.cterm.built_arms_by_placement.internal, stalk (refold)",
+            "rungs.cterm.built_arms_by_placement.internal, before furin site",
             "rungs.cterm.members",
         ],
     ),
