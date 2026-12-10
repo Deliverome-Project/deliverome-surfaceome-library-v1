@@ -1,6 +1,6 @@
 """End-to-end offline CI verification of the full L1 order, p0076 (EF1a) backbone, and all elements.
 
-Independently checks every one of the 3,400 synthesis-recoded ordered constructs in
+Independently checks every one of the 3,341 synthesis-recoded ordered constructs in
 ``reviewer-package/l1_order_catalog.tsv.gz`` and their full circular assembly into
 ``p0076_EF1a_IRES_puro_backbone.gb``:
 
@@ -12,10 +12,10 @@ Independently checks every one of the 3,400 synthesis-recoded ordered constructs
 3. Every ordered insert: exact 5' Esp3I+Kozak+ATG, exact 3' stop+pad+T7+JT-832+20-N+T9A+CS1+Esp3I
    readout block, exact SHA-256 and length, exact translation to ``tagged_protein_aa`` with 0
    premature stops, and exact 2 Esp3I / 0 BbsI / 0 BsaI.
-4. Every element: exact Igκ leader DNA + ``+1 Asp`` on all 839 Igκ CDSs (and absent on all 1,906
-   non-Igκ CDSs), exact 51-aa SpyTag003-ALFA cassette with p003 tag codons and 3,400 unique linker
-   encodings, and 179 snorkels.
-5. Full circular Golden Gate assembly of all 3,400 recoded inserts into ``p0076``: exact
+4. Every element: exact Igκ leader DNA + ``+1 Asp`` on all 873 Igκ CDSs (and absent on all 1,870
+   non-Igκ CDSs), exact 51-aa SpyTag003-ALFA cassette drawn from the 20-variant human tag palette
+   with 3,341 unique diversified linker encodings, and 172 snorkels.
+5. Full circular Golden Gate assembly of all 3,341 recoded inserts into ``p0076``: exact
    ``vector_bp`` parity with catalog and order plan, zero spurious junction Type IIS sites, and
    single-copy preservation of every required backbone feature.
 6. Committed ``l1_pool_qc_summary.json`` freshness on ``p0076`` and Kazusa >= 10% codon usage on
