@@ -47,7 +47,7 @@ CLAIMS = [
         ],
     ),
     (
-        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or relocated ({} total): moved to a passing stalk site after failing C-terminal structure refold ([`HPN`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [`KLRF1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070); {}) or upstream of a constitutive C-terminal furin cleavage site ([`ITM2B`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [`COL23A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [`COL25A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [`EDA`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [`TNFSF12`](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p3294)]; {}) | **{}** |",
+        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or relocated ({} total): moved to a passing stalk site after failing C-terminal structure refold ([HPN](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [KLRF1](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070); {}) or upstream of a constitutive C-terminal furin cleavage site ([ITM2B](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [COL23A1](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [COL25A1](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [EDA](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [TNFSF12](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p3294)]; {}) | **{}** |",
         [
             "rungs.cterm.built_arms_by_placement.C-terminal",
             lambda n: (
@@ -60,7 +60,7 @@ CLAIMS = [
         ],
     ),
     (
-        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI [`BST2`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0188), or terminal fallback) | 1–3 ranked extracellular loop sites ({} loop constructs) + C-terminal snorkel companions ({}; capped at ≤ 3 constructs/protein) | **{}** |",
+        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI [BST2](https://surfaceome.deliverome.org/v1-review/?m=l1-p0188), or terminal fallback) | 1–3 ranked extracellular loop sites ({} loop constructs) + C-terminal snorkel companions ({}; capped at ≤ 3 constructs/protein) | **{}** |",
         [
             lambda n: sum(n["refold"]["by_group"]["internal"].values()),
             "rungs.snorkel.built_arms",
@@ -103,7 +103,7 @@ CLAIMS = [
     ),
     # internal and snorkel
     (
-        "The order carries {} snorkel constructs, {} of which\npass",
+        "The order carries {} snorkel constructs, {} of which pass",
         [
             "rungs.snorkel.built_arms",
             "refold.by_group.cterm: snorkel (TM module, then cassette).pass",
@@ -111,7 +111,7 @@ CLAIMS = [
     ),
     # section 8 and the order
     ("| **All with a tag path** | **{}** | **{}** |", ["tag_paths.members", "order_plan.members"]),
-    ("**{} constructs: {} pass, {} fail, ", ["refold.inserts", "refold.pass", "refold.fail"]),
+    ("**{} constructs: {} pass, {} fail (", ["refold.inserts", "refold.pass", "refold.fail"]),
     ("translates each of the {} constructs", ["refold.inserts"]),
     (
         "All {} folded constructs match residue for residue, {} of them as the mature chain",
@@ -331,7 +331,7 @@ CLAIMS = [
         ],
     ),
     (
-        "and **{}** swap to Igκ ({} post-tag cleavage loss/supplemental/refold, {} weak SignalP 6, {} DeepTMHMM v1-only SP, {} short-N-tail multipass ≤ 50 aa",
+        "The other **{}** swap to Igκ ({} post-tag cleavage loss/supplemental/refold, {} weak SignalP 6, {} DeepTMHMM v1-only SP, {} short-N-tail multipass ≤ 50 aa",
         [
             "rungs.n_after_sp.arm.igk_swap",
             lambda n: (
@@ -362,7 +362,7 @@ CLAIMS = [
         ],
     ),
     (
-        "and {} dossier-review / 3D disulfide / post-tag SignalP 6 / N-glyc swaps).",
+        "and {} literature-review / 3D disulfide / post-tag SignalP 6 / N-glyc swaps).",
         [
             lambda n: n["rungs"]["n_after_sp"]["by_rule"][
                 "igk: r3 dossier review Igκ swap (Becca 2026-12-06)"
