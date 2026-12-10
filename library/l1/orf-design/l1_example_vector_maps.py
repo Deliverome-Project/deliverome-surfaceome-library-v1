@@ -113,8 +113,19 @@ def member_insert() -> tuple[str, str, str]:
     return wrapped[len(UPSTREAM) : -len(DOWNSTREAM)], rows[0]["protein_sha256"], bc
 
 
-def refine(rec, protein_sha: str, barcode: str):
-    """Split and rename the insert's readout labels; add one translated CDS for the ORF."""
+def refine(
+    rec,
+    protein_sha: str,
+    barcode: str,
+    gene: str = GENE,
+    member: str = MEMBER,
+    placement: str = "N after signal peptide",
+):
+    """Split and rename the insert's readout labels; add one translated CDS for the ORF.
+
+    ``gene``/``member``/``placement`` default to the AXL example; ``build_full_vectors.py``
+    passes each order construct's own so every full-vector map is annotated the same way.
+    """
     seq = str(rec.seq).upper()
     feats = []
     for f in rec.features:
@@ -149,15 +160,15 @@ def refine(rec, protein_sha: str, barcode: str):
     assert protein.endswith("*") and protein.count("*") == 1, "ORF is not one clean frame"
     got = hashlib.sha256(protein.rstrip("*").encode()).hexdigest()
     if got != protein_sha:
-        raise SystemExit(f"{MEMBER}: translated ORF hashes to {got}, record says {protein_sha}")
+        raise SystemExit(f"{member}: translated ORF hashes to {got}, record says {protein_sha}")
     rec.features.append(
         SeqFeature(
             FeatureLocation(a, b, 1),
             type="CDS",
             qualifiers={
-                "label": [f"{GENE} (tagged, N after signal peptide)"],
+                "label": [f"{gene} (tagged, {placement})"],
                 "translation": [protein.rstrip("*")],
-                "note": [f"L1 member {MEMBER}; protein_sha256 {protein_sha}"],
+                "note": [f"L1 member {member}; protein_sha256 {protein_sha}"],
             },
         )
     )
@@ -178,7 +189,9 @@ def merge_puro(rec) -> None:
     rec.features.sort(key=lambda f: int(f.location.start))
 
 
-def check(rec, protein: str, barcode: str, n_esp3i_expected: int = 2) -> list[str]:
+def check(
+    rec, protein: str, barcode: str, n_esp3i_expected: int = 2, gene: str = GENE
+) -> list[str]:
     """Checks shared by both maps; returns human-readable lines, raises on failure."""
     seq = str(rec.seq).upper()
     assert "N" not in seq, "ambiguous N base found in assembled example plasmid"
@@ -206,9 +219,9 @@ def check(rec, protein: str, barcode: str, n_esp3i_expected: int = 2) -> list[st
         "readout: stop | CC | T7 | 5' handle (JT832) | barcode | padlock | RT site (T9A) | CS1, abutting  ok"
     )
 
-    cds = next(f for f in rec.features if label(f).startswith(f"{GENE} (tagged"))
+    cds = next(f for f in rec.features if label(f).startswith(f"{gene} (tagged"))
     assert str(cds.extract(rec.seq).translate()).rstrip("*") == protein, "protein changed"
-    lines.append(f"{GENE} protein {len(protein)} aa, identical to the member record  ok")
+    lines.append(f"{gene} protein {len(protein)} aa, identical to the member record  ok")
 
     esp = [f for f in rec.features if label(f) == "Esp3I (shuttle out)"]
     circ = seq + seq[:20]

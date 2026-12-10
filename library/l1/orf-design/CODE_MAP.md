@@ -78,6 +78,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`build_compara116_constructs.py`](build_compara116_constructs.py) | called | Build pre-tag p0039 intermediates for the selected Compara116 ortholog forms. | — |
 | [`build_constructs.py`](build_constructs.py) | called | Assemble the nine non-Tedman ORFs into the p003 cassette format. | — |
 | [`build_fold_inputs.py`](build_fold_inputs.py) | called | Sequences for the Library-1 members AlphaFold DB has no model for. | — |
+| [`build_full_vectors.py`](build_full_vectors.py) | documented | Build the full plasmid sequence of every L1 order construct: p0076 + its insert. | — |
 | [`build_gpcr_rescue_arms.py`](build_gpcr_rescue_arms.py) | called | Paired N-terminal arms for the panel's weak GPCR expressors: leader-free vs Igk leader. | — |
 | [`build_gpi_set.py`](build_gpi_set.py) | stage | The authoritative GPI-anchored gene set, from NetGPI 1.1 plus curation. | — |
 | [`build_homomer_contacts.py`](build_homomer_contacts.py) | documented | Build per-residue structural homomer interface distances for L1 internal CDSs. | — |
