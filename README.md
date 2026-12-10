@@ -24,6 +24,7 @@ and explore all 2,743 members interactively at
 | [Flat construct catalog](library/l1/orf-design/reviewer-package/l1_order_catalog.tsv.gz) ([data dictionary](library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md)) | single plate-ordered TSV of all **3,341** planned constructs across **2,743** built CDSs and **35** plates, with gene/species/topology/tag-site metadata, assigned 20-nt barcodes (`0` `N` bases), ColabFold refold metrics, `decided_by`/`reason`, protein sequences, and synthesis-recoded DNA inserts |
 | [Provenance & versions](library/l1/orf-design/reviewer-package/PROVENANCE_VERSIONS.md) | exact pinned container digests, Python lockfile, ColabFold/DeepTMHMM/SignalP 6/NetGPI/ProDomino versions and weight checksums, and upstream database releases |
 | [Data & code licensing](LICENSING.md) | per-source upstream licenses, attribution, and which datasets are mirrored on public R2 vs. included in the release tarballs |
+| [Full plasmid sequences](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/full-vectors-2026-12-09) ([build script](library/l1/orf-design/build_full_vectors.py)) | every one of the **3,341** order inserts placed in `p0076`: one FASTA of complete circular plasmids, an annotated GenBank map per plasmid, and a manifest with plate, well, barcode, length and SHA-256 |
 | [Destination backbone map](library/l1/orf-design/p0076_EF1a_IRES_puro_backbone.gb) | insert-agnostic `p0076` (`EF1α – IRES2 – PuroR`) destination backbone (GenBank) |
 | [Library layout map](library/l1/orf-design/l1_example_AXL_ires_puro.gb) | one complete construct (AXL as the example ORF) in the library vector, `EF1α – ORF – IRES2 – PuroR`, annotated element by element (GenBank) |
 | [Alternative layout map](library/l1/orf-design/l1_example_AXL_sv40_puro.gb) | the same insert with PuroR from its own SV40 promoter, the layout we did not use (GenBank) |
@@ -119,7 +120,7 @@ Every upstream dataset the design rests on — along with Deliverome's own bundl
 | `library/l1/tag-site-architecture/`, `tag-site-benchmarking/`, `tag-site-corpus-audit/` | tag-site architecture rules, published-site benchmarks, and corpus audit |
 | `library/l1/vector-design/`, `proteomics-gap/`, `figures/` | lentiviral vector design, proteomics-gap analysis, and brief figure scripts |
 | `src/deliverome_analysis/` | shared Python utilities imported by the pipeline (offline S3 mirror, sequence tools, topology, plotting) |
-| `tests/`, `library/l1/orf-design/tests/` | automated offline test suite (package tests in `tests/`; 37 construct, biological-invariant, barcode, synthesis, and brief-integrity test suites in `library/l1/orf-design/tests/`) |
+| `tests/`, `library/l1/orf-design/tests/` | automated offline test suite (package tests in `tests/`; 38 construct, biological-invariant, barcode, synthesis, and brief-integrity test suites in `library/l1/orf-design/tests/`) |
 | `EXPORT_MANIFEST.json` | per-file SHA-256 manifest of the exported review package |
 
 ## License and citation
