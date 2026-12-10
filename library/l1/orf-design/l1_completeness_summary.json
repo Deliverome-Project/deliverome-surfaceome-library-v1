@@ -30,7 +30,7 @@
   "C-terminal": {
    "fail": 7,
    "pass": 197,
-   "pass (#301)": 10
+   "pass (#301)": 9
   },
   "N after SP": {
    "fail": 1,

@@ -113,10 +113,10 @@ def _load_live_archive_stats(review_repo: Path) -> dict[str, Any]:
                 else:
                     n_supp += 1
     return {
-        "n_genes": int(bn["genes"]["final_candidates"]),
+        "n_genes": int(bn["gene_list"]["library_genes"]),
         "n_cds": int(bn["order_plan"]["members"]),
         "n_inserts": int(bn["order_plan"]["inserts"]),
-        "n_plates": int(bn["order_plan"]["plates"]),
+        "n_plates": int(bn["order_plan"]["plates_per_set"]),
         "cut_tag": str(cut.get("tag", "")),
         "n_replay": n_replay,
         "n_supp": n_supp,
