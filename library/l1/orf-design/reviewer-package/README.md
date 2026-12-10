@@ -11,7 +11,7 @@ in [`nterm/`](nterm/README.md).
 
 | Item | Notes |
 |---|---|
-| This repository, with its git history (or an exported review repo with `historical/`) | a clone, or a `git bundle` of the branch. Exported review repos ship `historical/` tarballs and `historical/git-snapshots/` so all 30 stages run with zero git history. |
+| This repository | a clone (or git bundle); historical replay snapshots (`historical/` tarballs and `historical/git-snapshots/`) live inside the unpacked input bundle so all 30 stages run offline without full monorepo history |
 | The frozen input bundle | a folder (or tarballs) holding `s3/external/...` and `s3/processed/...`: [`bundle_manifest.tsv`](bundle_manifest.tsv) currently indexes **3,639** files (**3,356** `read_by_replay=yes`, ~3.34 GB uncompressed; plus **283** `read_by_replay=no` supplement files, ~1.98 GB uncompressed, for inspection only) |
 | [uv](https://docs.astral.sh/uv/) | installs the locked Python environment from `uv.lock` |
 | ~10 GB free disk, ~5 minutes | the whole run is offline |
@@ -71,14 +71,14 @@ uv run --locked python run_review.py --bundle /path/to/bundle --stage reference
 | 24 | `consistency` | protein, cassette, layout, fold, and completeness across all built arms | `l1_consistency.py --check`, `l1_completeness.py --check` |
 | 25 | `synthesis_compliance` | vendor synthesis check and minimal synonymous recodes | `synthesis_compliance.py --check` |
 | 26 | `saved_inputs` | SHA-256 of every S3 object recorded in `library_pipeline_inputs_saved.tsv` | `pipeline_input_manifest.py` |
-| 27 | `pinned_refs` | every pinned git ref is an ancestor of `HEAD` (or materialized in `historical/git-snapshots/` in exported repos) | `pinned_refs.py` |
+| 27 | `pinned_refs` | every pinned git ref is an ancestor of `HEAD` (or materialized in `<bundle>/historical/git-snapshots/`) | `pinned_refs.py` |
 | 28 | `structure_models` | every AlphaFold DB v6 model read by the design is archived with its SHA-256/size | `pin_structure_models.py` |
 | 29 | `rung_builds` | five rung builds per cut saved on S3 | `save_rung_builds.py` |
 | 30 | `external_inputs` | every external source has a saved copy or recorded tool identity | `external_inputs.py` |
 
-Stages 4 and 5 rerun scripts at the commits that produced their records, reading from this
-repository's git history or from `historical/<commit>.tar` in an exported review repo; without
-either, the runner reports them as skipped, never as passed.
+Stages 4 and 5 rerun scripts at the commits that produced their records, reading from git history
+or from `<bundle>/historical/<commit>.tar` in the unpacked input bundle; without either, the runner
+reports them as skipped, never as passed.
 
 DeepTMHMM and NetGPI are not rerun: their predictions are inputs, pinned as committed
 outputs and in the bundle's topology snapshot. Stage 17 checks that every member has a
@@ -102,11 +102,11 @@ or active record constant pins is missing.
 | `deliverome_record` | 87 | 128 | published library records: what the replay is compared with, the Compara 116 ortholog draw and its verification, the ortholog correspondence review, and the Section 8 confirmed-site ranker benchmark tables |
 
 Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,639 files: **2,960**
-public files on R2 (including Pfam-A, GTEx v10, and APPRIS under CC BY-NC-ND 4.0 unmodified; **0**
-upstream-only files; 3.54 GB total) and **679** files in the release tarballs (1.78 GB; `0` raw S3 mirror files committed to git). Reviewers receive the full bundle, all five
-classes (Becca, 2026-11-04). A bundle can still be packed without a class
-(`bundle.py pack --exclude-class ...`); the stages that read the missing files then fail with a
-message naming the absent key.
+public files on R2 (including Pfam-A, GTEx v10, and APPRIS under CC BY-NC-ND 4.0 unmodified;
+3.54 GB total; direct HTTPS URLs in the `location` column) and **679** files in the release
+tarballs (1.78 GB). Reviewers receive the full bundle, all five classes. A bundle can still be
+packed without a class (`bundle.py pack --exclude-class ...`); the stages that read the missing
+files then fail with a message naming the absent key.
 
 ## Building the bundle (lab side)
 
@@ -136,45 +136,27 @@ each file an input manifest pins against its SHA-256. The two parts are packed s
 stay under GitHub's 2 GiB limit per release asset. `stage` uploads a tarball under this
 experiment's `processed://` prefix; nothing in the package publishes anywhere else.
 
-## The review repository
+## Release bundles and repository structure
 
-Reviewers get the code from the public review repository,
-[Deliverome-Project/deliverome-surfaceome-library-v1](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1),
-generated from this one by `export_review_repo.py`. It contains:
+The public review repository
+[Deliverome-Project/deliverome-surfaceome-library-v1](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1)
+contains:
 
-- the library's folders whole (`library/l1/orf-design`, `library/l1/surface-filters`,
-  `library/l1/proteoform-selection`, `library/l1/tag-site-architecture`);
-- every other file the replay opens (listed in `review_repo_files.txt`, found by tracing a
-  replay);
-- the complete `deliverome_analysis` package, `pyproject.toml` and `uv.lock`;
-- in `historical/`, the old script versions that stages 4 and 5 rerun.
+- the library's folders (`library/l1/orf-design`, `library/l1/surface-filters`,
+  `library/l1/proteoform-selection`, `library/l1/tag-site-architecture`,
+  `library/l1/tag-site-benchmarking`, `library/l1/tag-site-corpus-audit`,
+  `library/l1/vector-design`, `library/l1/proteomics-gap`, `library/l1/figures`);
+- the shared `src/deliverome_analysis/` package, `tests/`, `pyproject.toml`, and `uv.lock`;
+- `EXPORT_MANIFEST.json`, recording a SHA-256 checksum per exported file.
+
+Historical script snapshots needed by stages 4, 5, and 27 (`historical/<commit>.tar` and
+`historical/git-snapshots/`) are bundled inside `l1-reviewer-bundle-<date>.tar.gz` rather than
+committed to git.
 
 The latest published GitHub release on that repository is linked from the top-level
 [repository README](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1#rerun-the-design)
 and archived on Zenodo at Concept DOI [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)
 as two tarballs matching [`bundle_manifest.tsv`](bundle_manifest.tsv): `l1-reviewer-bundle-<date>.tar.gz`
-(the replay inputs, gzipped to stay under GitHub's 2 GiB asset limit) and
+(the replay inputs and historical replay snapshots, gzipped to stay under GitHub's 2 GiB asset limit) and
 `l1-pinned-releases-<date>.tar` (the rest of every pinned upstream release and every file cited in
 the brief). `tar -xf` reads both.
-A rebuilt bundle goes on a new release with a new date, never over an existing one; earlier
-releases are `bundle-2026-11-02` (before l1-p2740..2742), `bundle-2026-11-05` (before the
-audited tag-site positives were added), `bundle-2026-11-05-r2` (before the stop-codon fix of 13
-designed CDS and the extended audit), `bundle-2026-11-05-r3` (before the tag-site gold
-standard), `bundle-2026-11-05-r4` (before the final audit refresh), `bundle-2026-11-05-r5`
-(before the universe-coverage stage and its Compara dumps), `bundle-2026-11-05-r6` (before
-the Compara 116 ortholog panel was adopted and every pinned release was bundled whole),
-`bundle-2026-11-10` (before the 2026-11-14 order of record and the files the brief cites),
-`bundle-2026-11-20` (3,120 replay / 246 supplement files),
-`bundle-2026-11-21b` (3,125 replay / 251 supplement files), and
-`bundle-2026-11-26` (3,286 replay / 284 supplement files, prior to 30/30 offline replay hardening).
-
-`EXPORT_MANIFEST.json` there records the source commit and a SHA-256 per managed file. To
-update it after changes here:
-
-```bash
-uv run --locked python export_review_repo.py --dest ~/git/deliverome-surfaceome-library-v1
-```
-
-A re-export never touches files added in the review repo. A managed file that was edited there is left in place and listed,
-so the edit can be carried back here by hand. If a new script is needed by the replay,
-rebuild the list from a traced run (`--trace`) before exporting.
