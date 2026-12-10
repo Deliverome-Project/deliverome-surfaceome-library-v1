@@ -304,6 +304,138 @@ CLAIMS = [
         "holds all **{}** constructs across **{}** built CDSs",
         ["order_plan.inserts", "order_plan.members"],
     ),
+    # section 1 & appendix regression guards (added after 2026-12-10 pre-launch audit)
+    (
+        "; {} inserts exceed 4,300 nt)",
+        ["order_plan.inserts_over_threshold"],
+    ),
+    (
+        "**{}** keep their native SP ({} before fold, {} inside predicted fold, and {} across shifted-cleavage",
+        [
+            "rungs.n_after_sp.arm.native_site",
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: re-prediction-gated site before the predicted fold (rule 1, Becca 2026-11-11)"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: only preserved sites lie inside the predicted fold (rule 2)"
+            ],
+            lambda n: (
+                n["rungs"]["n_after_sp"]["arm"]["native_site"]
+                - n["rungs"]["n_after_sp"]["by_rule"][
+                    "native: re-prediction-gated site before the predicted fold (rule 1, Becca 2026-11-11)"
+                ]
+                - n["rungs"]["n_after_sp"]["by_rule"][
+                    "native: only preserved sites lie inside the predicted fold (rule 2)"
+                ]
+            ),
+        ],
+    ),
+    (
+        "and **{}** swap to Igκ ({} post-tag cleavage loss/supplemental/refold, {} weak SignalP 6, {} DeepTMHMM v1-only SP, {} short-N-tail multipass ≤ 50 aa",
+        [
+            "rungs.n_after_sp.arm.igk_swap",
+            lambda n: (
+                n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: native signal peptide fails at every site (rule 4)"
+                ]
+                + n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: round-2 SignalP, Igκ form keeps the leader's cleavage"
+                ]
+                + n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: next SignalP-passing form after a failed refold"
+                ]
+            ),
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "igk: weak predicted signal peptide (cleavage-site probability < 0.5; Becca 2026-11-14)"
+            ],
+            lambda n: (
+                n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: only DeepTMHMM v1 calls the signal peptide; a second source confirms it"
+                ]
+                + n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: only DeepTMHMM v1 calls it; a second source places the cleavage elsewhere"
+                ]
+            ),
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "igk: short-N-tail multipass (n_tm >= 2, mature N-tail <= 50 aa; Becca 2026-11-30)"
+            ],
+        ],
+    ),
+    (
+        "and {} dossier-review / 3D disulfide / post-tag SignalP 6 / N-glyc swaps).",
+        [
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "igk: r3 dossier review Igκ swap (Becca 2026-12-06)"
+            ],
+        ],
+    ),
+    (
+        "cleavage preserved before the fold ({}), at the most disordered\n"
+        "  cleavage-keeping site inside the predicted fold ({}), slightly shifted but still upstream of\n"
+        "  the tag ({}), verified in ortholog/supplemental SignalP 6 runs ({}: {} ortholog + {}\n"
+        "  supplemental), placed past an annotated UniProt N-terminal propeptide ({}), moved to the next\n"
+        "  SignalP-passing site after an initial refold flag ({}), dossier-review, 3D disulfide-clearance &\n"
+        "  N-glyc sequon relocations ({}:",
+        [
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: re-prediction-gated site before the predicted fold (rule 1, Becca 2026-11-11)"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: only preserved sites lie inside the predicted fold (rule 2)"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: cleavage shifts but stays upstream of the cassette (rule 3)"
+            ],
+            lambda n: (
+                n["rungs"]["n_after_sp"]["by_rule"][
+                    "native: ortholog SignalP release admitted (rule 5)"
+                ]
+                + n["rungs"]["n_after_sp"]["by_rule"][
+                    "native: round-2 SignalP on members with no prior call"
+                ]
+            ),
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: ortholog SignalP release admitted (rule 5)"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: round-2 SignalP on members with no prior call"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: moved past a UniProt N-terminal pro-peptide"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: next SignalP-passing site after a failed refold"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "native: r3 dossier review relocation or isoform swap (Becca 2026-12-06)"
+            ],
+        ],
+    ),
+    (
+        "Native cleavage lost at every tagged candidate site* ({}: {} rule 4 + {} supplemental + {}",
+        [
+            lambda n: (
+                n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: native signal peptide fails at every site (rule 4)"
+                ]
+                + n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: round-2 SignalP, Igκ form keeps the leader's cleavage"
+                ]
+                + n["rungs"]["n_after_sp"]["by_rule"][
+                    "igk: next SignalP-passing form after a failed refold"
+                ]
+            ),
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "igk: native signal peptide fails at every site (rule 4)"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "igk: round-2 SignalP, Igκ form keeps the leader's cleavage"
+            ],
+            lambda n: n["rungs"]["n_after_sp"]["by_rule"][
+                "igk: next SignalP-passing form after a failed refold"
+            ],
+        ],
+    ),
 ]
 
 
@@ -329,3 +461,22 @@ def fmt(v, path="") -> str:
 def test_brief_states_the_measured_number(fragment, paths):
     expected = fragment.format(*(fmt(get(p), p) for p in paths))
     assert expected in BRIEF, f"brief should say: {expected!r}"
+
+
+def test_brief_active_overrides_and_ladder_lengths():
+    import csv
+    import gzip
+
+    with gzip.open(RP / "l1_order_catalog.tsv.gz", "rt") as fh:
+        rows = list(csv.DictReader(fh, delimiter="\t"))
+    active_members = {r["design_id"] for r in rows}
+
+    with (RP.parent / "lane_overrides.tsv").open() as fh:
+        ov = list(csv.DictReader(fh, delimiter="\t"))
+    active_ov = sum(1 for r in ov if r["design_id"] in active_members)
+    assert f"(**{active_ov}** active overrides total;" in BRIEF
+
+    by_member = {r["design_id"]: int(r["vector_bp"]) for r in rows}
+    for gene, mid in (("FOLR1", "l1-p0654"), ("TFRC", "l1-p2131"), ("PTPRC", "l1-p1709")):
+        bp = by_member[mid]
+        assert f"/ {bp:,} bp" in BRIEF, f"{gene} ({mid}) vector_bp {bp:,} missing from BRIEF.md"
