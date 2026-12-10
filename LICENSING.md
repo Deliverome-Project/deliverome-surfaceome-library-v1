@@ -8,7 +8,7 @@ This repository (`deliverome-surfaceome-library-v1`) publishes the Deliverome v1
 Every input file has one declared home in [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv), checked by automated tests:
 
 - **Public Cloudflare R2 bucket** (`home=public_r2`, `https://pub-e53f37f6fe6b4745829c2066350fe26f.r2.dev/`): unmodified files from public releases whose upstream terms explicitly permit redistribution (2,960 bundle files + UCSC Xena Toil RSEM, 4.86 GB total; exact direct HTTPS URL in the `location` column of `data_locations.tsv`).
-- **Release tarballs** (`home=private_release`, attached to the GitHub bundle release and archived on Zenodo): internal predictions/records, historical replay snapshots, and third-party datasets whose redistribution terms are non-commercial, restricted, or not independently verified for standalone public R2 mirroring (679 files, 1.78 GB). Derived design tables and scripts live in this repository under `library/l1/`.
+- **Release tarballs** (`home=private_release`, attached to the GitHub bundle release and archived on Zenodo): complete offline replay bundle including Deliverome's predictions, curation tables, historical replay snapshots, and pinned upstream inputs not mirrored individually on public R2 (679 files, 1.78 GB). Derived design tables and scripts live in this repository under `library/l1/`.
 
 ## Per-source licensing & redistribution table
 

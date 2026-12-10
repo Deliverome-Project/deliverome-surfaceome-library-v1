@@ -32,10 +32,12 @@ Comments are welcome directly on the [hosted design brief](https://deliverome.or
 
 ## Rerun the design
 
+**The two release tarballs alone are enough to rerun all 30 pipeline stages offline** (no credentials or network access are used after download); the public R2 bucket is for fetching or citing individual upstream files directly.
+
 You need [uv](https://docs.astral.sh/uv/) and the frozen input bundle, attached to this
 repository's release
 [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09)
-(and permanently archived as a self-contained open-access Zenodo dataset at Concept DOI
+(and archived on Zenodo at Concept DOI
 [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923))
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
 which indexes **3,639 files**: **3,356** `read_by_replay=yes` files [3.34 GB uncompressed]
@@ -44,20 +46,16 @@ For `bundle-2026-12-09`: `l1-reviewer-bundle-2026-12-09.tar.gz` holds the replay
 (1.56 GB compressed, SHA-256 `a3299fa18bb614a8a762b3f004fb38fda807d0b1df6a90430a39d63f9614c647`)
 and `l1-pinned-releases-2026-12-09.tar` holds the supplement files for inspection only
 (1.98 GB, SHA-256 `9b751480b6d8761652d50e21e70ac198bc8ebab39e8540b00911227e91ec51db`).
-After the download, no credentials or network access are used.
 
-**Where the data lives.** Every bundle file has one declared home in
+**Where the data lives.** Every bundle file is indexed in
 [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv)
 (columns: `bucket`, `key`, `bytes`, `sha256`, `home`, `license`, `location`),
 checked by automated tests:
 
-| Home | What | How to get it |
+| Source | What | How to get it |
 |---|---|---|
-| Public R2 bucket (`home=public_r2`) | public releases whose terms allow redistribution: Ensembl 115/116 and Compara, AlphaFold DB v6, UniProt, APPRIS (CC BY-NC-ND 4.0 unmodified, non-commercial), Pfam-A, HPA v23, GTEx v10, and the accessible-surfaceome release (**2,960** files, 3.54 GB) | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
-| Release tarballs (`home=private_release`) | everything else (**679** files, 1.78 GB): our own predictions, tables, and records, historical replay snapshots, and public sources whose redistribution terms are restricted or unverified for standalone R2 mirroring (PeptideAtlas, OpenProt, ARCHS4, the Tedman et al. tables, and pinned `accessible-surfaceome` repository snapshots) | unpack the two release tarballs above (or the Zenodo archive), which together contain the complete offline replay bundle |
-
-The release tarballs alone are enough to rerun all 30 pipeline stages offline; the public bucket is
-for fetching or citing individual upstream files directly.
+| Release tarballs (complete offline bundle) | all **3,639** input files (5.32 GB uncompressed): Deliverome's predictions, curation tables, and historical replay snapshots alongside the pinned upstream reference releases | unpack the two tarballs from release [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09) (or Zenodo [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)) using the commands below |
+| Public R2 bucket (`home=public_r2`) | individually addressable copies of **2,960** upstream release files (3.54 GB): AlphaFold DB v6, Ensembl 115/116 & Compara, UniProt, Pfam-A, HPA v23, GTEx v10, APPRIS, and accessible-surfaceome 1.3.0 | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
 
 ```bash
 gh release download bundle-2026-12-09 --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..
