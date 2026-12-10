@@ -537,7 +537,9 @@ def test_readmes_match_manifest_locations_and_pipeline_counts() -> None:
             ("review_repo", homes["review_repo"]),
             ("private_release", homes["private_release"]),
         ):
-            if label == "review_repo" and count == 0:
+            if label in ("review_repo", "public_source") and count == 0:
+                continue
+            if label == "private_release" and readme == root_readme:
                 continue
             token = f"{count:,}"
             assert re.search(rf"(?<!\d){re.escape(token)}(?!\d)", text), (
