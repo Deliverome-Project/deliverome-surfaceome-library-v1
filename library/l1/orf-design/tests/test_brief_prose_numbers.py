@@ -38,7 +38,7 @@ def _ordered_extra_ug(slope: str) -> Callable[[dict], str]:
 CLAIMS = [
     # section 7 placements
     (
-        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 184 of {} GPI CDSs; the other 6 route to internal loops) | Between SP cleavage and fold onset ([metapredict](https://pubmed.ncbi.nlm.nih.gov/34480923/), [NetSurfP-3.0](https://pubmed.ncbi.nlm.nih.gov/35648435/), [AlphaFold pLDDT](https://pubmed.ncbi.nlm.nih.gov/34293799/)), re-verified by SignalP 6 with tag in place: native SP (`{}`) or Igκ swap (`{}`) | **{}** |",
+        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 184 of {} GPI CDSs; the other 6 route to internal loops) | Between SP cleavage and fold onset ([metapredict](https://pubmed.ncbi.nlm.nih.gov/34480923/), [NetSurfP-3.0](https://pubmed.ncbi.nlm.nih.gov/35648435/), [AlphaFold pLDDT](https://pubmed.ncbi.nlm.nih.gov/34293799/)), re-verified by SignalP 6 with tag in place: native SP ({}) or Igκ swap ({}) | **{}** |",
         [
             "gpi.l1_gpi_members",
             "rungs.n_after_sp.arm.native_site",
@@ -47,7 +47,7 @@ CLAIMS = [
         ],
     ),
     (
-        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus (`{}`), or moved to a passing stalk site after failing C-terminal structure refold ([`HPN`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [`KLRF1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070)) (`{}`) or upstream of a constitutive C-terminal furin cleavage site ([`ITM2B`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [`COL23A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [`COL25A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [`EDA`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [`TNFSF12`](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p3294)]) (`{}`; `{}` relocated) | **{}** |",
+        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or moved to a passing stalk site after failing C-terminal structure refold ([`HPN`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [`KLRF1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070)) ({}) or upstream of a constitutive C-terminal furin cleavage site ([`ITM2B`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [`COL23A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [`COL25A1`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [`EDA`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [`TNFSF12`](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p3294)]) ({}; {} relocated) | **{}** |",
         [
             "rungs.cterm.built_arms_by_placement.C-terminal",
             "rungs.cterm.built_arms_by_placement.internal, stalk (refold)",
@@ -60,7 +60,7 @@ CLAIMS = [
         ],
     ),
     (
-        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI [`BST2`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0188), or terminal fallback) | 1–3 ranked extracellular loop sites (`{}` loop constructs) + C-terminal snorkel companions (`{}`; capped at `≤ 3` constructs/protein) | **{}** |",
+        "| **5. Internal loops (+ snorkels)** | Neither terminus freely extracellular (both ends cytoplasmic, C-GPI [`BST2`](https://surfaceome.deliverome.org/v1-review/?m=l1-p0188), or terminal fallback) | 1–3 ranked extracellular loop sites ({} loop constructs) + C-terminal snorkel companions ({}; capped at ≤ 3 constructs/protein) | **{}** |",
         [
             lambda n: sum(n["refold"]["by_group"]["internal"].values()),
             "rungs.snorkel.built_arms",
@@ -94,7 +94,7 @@ CLAIMS = [
         ["rungs.igk.native_confidence.no_candidate_preserved_native_ge_0_9"],
     ),
     (
-        "preserves cleavage for **{} / 1,064** CDSs, versus `{}` at `cleavage + 1` and `{}` at the most disordered site within 20 aa",
+        "preserves cleavage for **{} / 1,064** CDSs, versus {} at `cleavage + 1` and {} at the most disordered site within 20 aa",
         [
             "rungs.igk.rule_comparison.preserved_reprediction_gated",
             "rungs.igk.rule_comparison.preserved_cleavage_plus_1",
@@ -169,7 +169,7 @@ CLAIMS = [
     # not the audit's pinned-pool query (which covered only some genes).
     (
         "querying PeptideAtlas build 607 across all {} reviewed UniProt accessions of {} differing genes\n"
-        "  (`{}` peptides only for our form, `{}` only for canonical, `{}` both, `{}` neither)",
+        "  ({} peptides only for our form, {} only for canonical, {} both, {} neither)",
         [
             "proteoform_review.accessions_queried",
             "proteoform_review.reviewed",
@@ -240,7 +240,7 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "to **{}%** (`2.50%` exact;",
+        "to **{}%** (2.50% exact;",
         ["swap_pool.total_pct"],
     ),
     (
