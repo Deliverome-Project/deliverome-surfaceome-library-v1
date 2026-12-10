@@ -1,6 +1,6 @@
 {
  "source_repository": "Deliverome-Project/deliverome-analysis",
- "source_commit": "0e57436fe19b7d5d847d2817064590b80eb04992",
+ "source_commit": "9c75caa68b9305550530192ad04d5e04d87ccb8c",
  "source_ref": "HEAD",
  "files": {
   ".dockerignore": "b0ef20cc0ea717b6500dfefd4291a944d8f65a63047753c57eacafd71ecc000b",
@@ -563,7 +563,7 @@
   "library/l1/orf-design/review_l1_cterm_members.py": "49e671f19b3ad81dcbd3f46b6f8a06ec5dd5d4a0df89aef4ea9727e9f7982dfd",
   "library/l1/orf-design/review_ortholog_correspondence.py": "5de3f30186076adf620ce3e192da5b0938c4ee006111495f0eb25c8bb8a66023",
   "library/l1/orf-design/review_priority_cds_forms.py": "1eef36fdefcdc54cc77c3298e6a3b7ca2ed5c072823864bbae3c3155cf985d20",
-  "library/l1/orf-design/reviewer-package/BRIEF.md": "33f6c3a1b48eb729c8989239efcfe51caeea007cce669ebfabf99977776ba76d",
+  "library/l1/orf-design/reviewer-package/BRIEF.md": "a4dad732a5b841dd6790b6146c96fb0e75902c2be81823d4449488a34a27fed0",
   "library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md": "d70f039fd68549ca939196ac1e2cd6d7ce20fe4263f3cc4353068b8006c733cd",
   "library/l1/orf-design/reviewer-package/DECISION_LOG.md": "530c11c6064f8319e08f7d07fb48a4f72e49ddaa77682c2aec1b3c57095ee30f",
   "library/l1/orf-design/reviewer-package/DESIGN.md": "921fe61caabb79b8bf089824ffc55c137f144e71a2d00d7961281747d0b02d4e",
