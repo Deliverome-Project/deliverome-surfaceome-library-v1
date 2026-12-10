@@ -119,7 +119,7 @@ Every upstream dataset the design rests on — along with Deliverome's own bundl
 | `library/l1/tag-site-architecture/`, `tag-site-benchmarking/`, `tag-site-corpus-audit/` | tag-site architecture rules, published-site benchmarks, and corpus audit |
 | `library/l1/vector-design/`, `proteomics-gap/`, `figures/` | lentiviral vector design, proteomics-gap analysis, and brief figure scripts |
 | `src/deliverome_analysis/` | shared Python utilities imported by the pipeline (offline S3 mirror, sequence tools, topology, plotting) |
-| `tests/` | automated offline test suite (unit, schema, hygiene, and manifest integrity checks) |
+| `tests/`, `library/l1/orf-design/tests/` | automated offline test suite (package tests in `tests/`; 37 construct, biological-invariant, barcode, synthesis, and brief-integrity test suites in `library/l1/orf-design/tests/`) |
 | `EXPORT_MANIFEST.json` | per-file SHA-256 manifest of the exported review package |
 
 ## License and citation

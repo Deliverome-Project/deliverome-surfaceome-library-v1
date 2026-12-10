@@ -54,6 +54,30 @@ def test_brief_relative_links_exist_on_disk():
     assert not missing, f"BRIEF.md has broken relative links: {missing}"
 
 
+def test_brief_github_main_links_exist_and_are_clean():
+    """Every absolute GitHub blob/tree/main link in BRIEF.md must resolve on disk and avoid sprint/scratch paths."""
+    repo_root = HERE.parents[3]
+    text = BRIEF.read_text()
+    broken = []
+    dirty = []
+    for url in re.findall(
+        r"\]\((https://github\.com/Deliverome-Project/deliverome-surfaceome-library-v1/[^)#\s]+)",
+        text,
+    ):
+        if any(tok in url for tok in ("sprint4", "s4e9", "/scratch/")):
+            dirty.append(url)
+        m = re.search(r"/deliverome-surfaceome-library-v1/(?:blob|tree)/main/(.+)", url)
+        if m:
+            rel = m.group(1)
+            # In the monorepo, library/l1/... links are rewritten on export; check in exported review repo.
+            if (repo_root / "EXPORT_MANIFEST.json").exists() and not (repo_root / rel).exists():
+                broken.append(url)
+            elif not (repo_root / "EXPORT_MANIFEST.json").exists() and rel.startswith("data/"):
+                broken.append(url)
+    assert not dirty, f"BRIEF.md has internal sprint/scratch GitHub URLs: {dirty}"
+    assert not broken, f"BRIEF.md has broken GitHub main URLs: {broken}"
+
+
 def test_no_malformed_or_stale_pre_freeze_github_urls():
     """Catch auto-linked bare filenames (http://LICENSING.md) or stale pre-freeze paths."""
     hrefs = _rendered_hrefs()
