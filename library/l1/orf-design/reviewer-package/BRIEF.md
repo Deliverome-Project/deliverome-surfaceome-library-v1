@@ -171,7 +171,7 @@ Genes start from the 5,332-gene accessible-surfaceome catalog, release 1.3.0 ([C
 
 *(Gates execute in numbered order (`gate_lists/01`–09), filtering sequentially from 5,332 → 3,035 → 2,673 → 2,532 → 2,414 → 2,333 → 2,318 → 2,217 → 2,167.)*
 
-**Gate inputs and Gate 5 co-receptor rule.** Gates evaluate UniProtKB 2026_03 canonical sequences ([UniProt Consortium, 2025](https://pubmed.ncbi.nlm.nih.gov/39552041/)) against SHA-256-pinned HPA v23, ARCHS4 v2.5, GTEx v10, and TCGA tables ([`GATE_METHODS.md`](../GATE_METHODS.md), [`data_locations.tsv`](data_locations.tsv), [`coreceptor_host_line_genes.tsv`](../coreceptor_host_line_genes.tsv)). Applying the 42-line ARCHS4 v2.5 rule uniformly inside Gate 5 admits 42 obligate heteromers whose required partners are expressed (`≥ 10 CPM` in ≥ 2 of the 42 screening cell lines) past Gate 5: **33** pass Gates 6–9 cleanly into the core (32 screening-line heteromers plus `CATSPERG`, which moves from the little-studied UniProt tier into core; 31/32 screening-line heteromers lack their partner in K562 and are flagged outside the K562 denominator), while **8** `stable_complex_partner` genes fail Gate 7 (`localization`) and **1** oversized gene (`NALCN`, 5,217 nt) fails Gate 8 (`ORF size`). The 11 MHC class II chains (`HLA-D*`, obligate α/β pairing and >200-nt homologous swap risk) and Jurkat-only TCR–CD3 (`CD3D/E/G`, `CD247`; expressed in 1/42 lines) stay excluded at Gate 5.
+**Gate inputs and Gate 5 co-receptor rule.** Gates evaluate UniProtKB 2026_03 canonical sequences ([UniProt Consortium, 2025](https://pubmed.ncbi.nlm.nih.gov/39552041/)) against SHA-256-pinned HPA v23, ARCHS4 v2.5, GTEx v10, and TCGA tables ([`GATE_METHODS.md`](../GATE_METHODS.md), [`data_locations.tsv`](data_locations.tsv), [`coreceptor_host_line_genes.tsv`](../coreceptor_host_line_genes.tsv)). Applying the 42-line ARCHS4 v2.5 rule uniformly inside Gate 5 admits 42 obligate heteromers whose required partners are expressed (`≥ 10 CPM` in ≥ 2 of the 42 screening cell lines) past Gate 5: **33** pass Gates 6–9 cleanly into the core (32 screening-line heteromers plus `CATSPERG`, which moves from the little-studied UniProt tier into core), while **8** `stable_complex_partner` genes fail Gate 7 (`localization`) and **1** oversized gene (`NALCN`, 5,217 nt) fails Gate 8 (`ORF size`). The 11 MHC class II chains (`HLA-D*`, obligate α/β pairing and >200-nt homologous swap risk) and Jurkat-only TCR–CD3 (`CD3D/E/G`, `CD247`; expressed in 1/42 lines) stay excluded at Gate 5.
 
 **The ORF cap.** Our [EF1α backbone vector](../p0076_EF1a_IRES_puro_backbone.gb) adds **5,054 bp** between LTRs ([`l1_example_AXL_ires_puro.gb`](../l1_example_AXL_ires_puro.gb)) plus ~310–370 bp for tag/barcode, so a 5,000-nt ORF packages at **~10.4 kb unspliced** (library range **5.6–10.5 kb**). Titer falls ~2–3.5×/kb and drops sharply above ~10 kb ([Kumar et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11589831/); [Sweeney & Vink, 2021](https://pubmed.ncbi.nlm.nih.gov/34095341/); [Moon et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42031729/)); `ERBB2` (3,765 nt CDS; tested in our EFS backbone at **~8.2 kb** unspliced, vs. **~9.1 kb** in EF1α) is our longest tested ORF so far. This **5,000-nt cap** excludes [101 oversized genes](gate_lists/08_orf_size_excluded.tsv) (1,682–14,507 aa) for future truncated constructs. Because filtering precedes proteoform selection ([section 5](#5-proteoforms-one-reference-protein-per-gene)), one built CDS — `NRXN2` α (5,139 nt; 10,504 nt packaged) — slightly exceeds 5,000 nt ([`orf_size_cap.py`](../orf_size_cap.py), [`orf_size_cap_genes.tsv`](../orf_size_cap_genes.tsv)).
 
@@ -189,7 +189,7 @@ Genes start from the 5,332-gene accessible-surfaceome catalog, release 1.3.0 ([C
 
 ### Independent validation against published surface proteomics
 
-To independently validate our library, Deliverome assembled a cross-method survey of published human cell-surface proteomics (currently **357 datasets across 230 papers**, with **109 intact-cell surface-labeling arms across 88 publications** passing quality review on the [surface-proteomics viewer](https://surfaceome.deliverome.org/surface-proteomics/); we are seeking confirmation from study authors and will share full details in a forthcoming blog post). Using the pinned snapshot for this build (**102 counted intact-cell surface-labeling arms across 87 publications** vs. **78 unlabeled membrane-fractionation controls across 75 publications**; [surface-proteomics audit table](../s3e8_gap_gate_reasons.tsv)), we restricted to membrane-anchored proteins (≥ 1 TM helix or a GPI anchor, matching Gate 4) and devised two complementary rules flagging proteins consistently enriched in surface labeling over membrane-fractionation controls broadly across cell lines or within a single lineage. Among hits passing all deterministic buildability filters (membrane-anchored, ORF ≤ 5,000 nt, ≥ 30-aa ectodomain, non-obligate-partner, plasma-membrane), our gated library already captured **95.0%** (284/299) of broad and **95.4%** (104/109) of lineage-specific hits, and we added the remaining **18 unique buildable candidate surface proteins** (15 broad, 5 lineage, 2 in both) to v1. Separately, **217 of 2,743 active v1 CDSs (7.9%)** depend on K562-absent trafficking accessory factors (190 ORs / `RTP1/2`, 22 TAS2Rs / `RTP3/4`, 4 GABA-A α / β subunit, and `CHRNA7` / `NACHO`) and are flagged for separate analysis. Full rules, the 46-gene exclusion table, background-control diagnostic (Figure S1), and K562 accessory factors are in [Appendix B](#appendix-b-surface-proteomics-gap-audit-and-k562-accessory-factors).
+To independently validate our library, Deliverome assembled a cross-method survey of published human cell-surface proteomics (currently **357 datasets across 230 papers**, with **109 intact-cell surface-labeling arms across 88 publications** passing quality review on the [surface-proteomics viewer](https://surfaceome.deliverome.org/surface-proteomics/); we are seeking confirmation from study authors and will share full details in a forthcoming blog post). Using the pinned snapshot for this build (**102 counted intact-cell surface-labeling arms across 87 publications** vs. **78 unlabeled membrane-fractionation controls across 75 publications**; [surface-proteomics audit table](../s3e8_gap_gate_reasons.tsv)), we restricted to membrane-anchored proteins (≥ 1 TM helix or a GPI anchor, matching Gate 4) and devised two complementary rules flagging proteins consistently enriched in surface labeling over membrane-fractionation controls broadly across cell lines or within a single lineage. Among hits passing all deterministic buildability filters (membrane-anchored, ORF ≤ 5,000 nt, ≥ 30-aa ectodomain, non-obligate-partner, plasma-membrane), our gated library already captured **95.0%** (284/299) of broad and **95.4%** (104/109) of lineage-specific hits, and we added the remaining **18 unique buildable candidate surface proteins** (15 broad, 5 lineage, 2 in both) to v1. Full rules, the 46-gene exclusion table, background-control diagnostic (Figure S1), and trafficking accessory factors are in [Appendix B](#appendix-b-surface-proteomics-gap-audit-and-trafficking-accessory-factors).
 
 ## 5. Proteoforms: one reference protein per gene
 
@@ -511,7 +511,7 @@ Referenced in [section 3](#3-barcode-swapping-in-the-pool) (Figure 5). Exact mod
 
 *\*The 2.21% → 2.18% → 2.15% → 2.17% drop comes from C-terminal-tagged constructs: recombination inside a C-terminal tag transfers an intact upstream ORF onto another barcode (counted as a mislabel rather than a chimera), contributing 0.055% without diversification, 0.025% with diversified `GGGGS` linkers alone, 0.0008% with our 20-variant tag palette, and 0.0002% when all 3,341 tags are recoded.*
 
-## Appendix B: Surface-proteomics gap audit and K562 accessory factors
+## Appendix B: Surface-proteomics gap audit and trafficking accessory factors
 
 Referenced in [section 4](#4-genes-from-the-surfaceome-universe-to-2397-candidates).
 
@@ -586,11 +586,11 @@ surface proteins from non-v1 intracellular proteins under membrane fractionation
 overlap under whole-lysate glycoproteomes (C). Generated by
 [`surface_proteomics_logodds_compare.py`](../surface_proteomics_logodds_compare.py).*
 
-**Host trafficking accessory factors in K562.** Unlike obligate co-receptors, trafficking chaperones
-are rarely annotated in the catalog, so four families in v1 depend on factors that K562 lacks (< 1 TPM
-in HPA v23):
+**Host trafficking accessory factors.** Unlike obligate co-receptors, trafficking chaperones
+are rarely annotated in the catalog, so four receptor families in v1 depend on cell-type-specific
+accessory factors absent in many standard screening lines:
 
-| Family in v1 | Factor K562 lacks | What the factor does | CDSs (Core / Low-lit / Screen-val) | Factor-free HEK293T ≥ 1,000 / < 1,000 / unmeasured |
+| Family in v1 | Accessory factor | What the factor does | CDSs (Core / Low-lit / Screen-val) | Factor-free HEK293T ≥ 1,000 / < 1,000 / unmeasured |
 |---|---|---|---:|---:|
 | Odorant receptors (OR) | RTP1/2 (REEP1 weaker) | Promotes OR ER exit and surface trafficking ([Saito et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15550249/); [Zhuang & Matsunami, 2007](https://pubmed.ncbi.nlm.nih.gov/17387175/); some ORs traffic independently, [Sharma et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28262096/)) | 190 (55 / 58 / 77) | 84 / 100 / 6 |
 | Bitter taste receptors (TAS2R) | RTP3/4 | Improves surface localization for some TAS2Rs ([Behrens et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16720576/)) | 22 (21 / 1 / 0) | 2 / 19 / 1 |
@@ -598,11 +598,11 @@ in HPA v23):
 | `CHRNA7` | NACHO (`TMEM35A`) | Promotes α7 pentamer folding and surface expression ([Gu et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26875622/)) | 1 (1 / 0 / 0) | — / — / 1 |
 | **Total** | | | **217 (81 / 59 / 77)** | **86 / 119 / 12** |
 
-In total, **217 of the 2,743 active v1 CDSs (7.9%)** depend on a factor absent in K562 (all listed
-factors are `< 1 TPM` in K562, well below the script's `5 TPM` presence threshold; of 205
-measured in factor-free HEK293T in [Tedman et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42736269/), 86 still displayed at ≥ 1,000 a.u. and 119
-fell below). These CDSs remain in the library and are flagged for separate analysis in K562
-([`accessory_factor_dependence.py`](../accessory_factor_dependence.py),
+In total, **217 of the 2,743 active v1 CDSs (7.9%)** belong to these four accessory-factor-dependent
+families (of 205 measured in factor-free HEK293T in
+[Tedman et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42736269/), 86 still displayed at ≥ 1,000 a.u.
+and 119 fell below); they remain in the library for cell-type-appropriate or
+chaperone-complemented screens ([`accessory_factor_dependence.py`](../accessory_factor_dependence.py),
 [`accessory_factor_dependence.tsv`](../accessory_factor_dependence.tsv)).
 
 ## Appendix C: Per-gene reference overrides and GRCh38 allele restorations
@@ -677,7 +677,7 @@ genes: **none of the five has an intact patch copy**. All five are restored by r
 | `FCGR2C` | primary only (`ENST00000466542`, no patch copy): stop at codon 57 | **Built** | Single-base edit `TAG → CAG` at codon 57 restores the functional human *FCGR2C-ORF* allele ([van der Heijden et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22198951/); [Li et al., 2013](https://pubmed.ncbi.nlm.nih.gov/24353158/)); matches UniProt `P31995` except 1 common SNP (`Q83P`). |
 | `OR10AC1` | primary + `HG708_PATCH`: both carry 1-bp insertion at CDS nt 264–267 (codon 88–89; stop at codon 125) | **Built** | Single 1-bp deletion in a 4-G run (`rs34333193`; **73%** intact allele in gnomAD v4) restores UniProt `Q8NH08` **100% identically** (0 residue diffs). |
 | `OR8J2` | primary + 2 patch/novel copies (`HG142_HG150_NOVEL_TEST`, `HG2568_PATCH`): **all three** carry stop at codon 64 | **Built** | Single-base stop repair (`rs55684887`, `TGA → CGA` at codon 64, ~6% intact allele) restores UniProt `Q8NGG1` **100% identically** (0 residue diffs). |
-| `SIGLEC16` | primary only (`ENST00000602139`, no patch copy): 4-bp `TTCT` null deletion (*SIGLEC16P*) | **Built (DAP12-dependent)** | Intact human functional *SIGLEC16* allele (~22% global / ~40–50% European carriers; [Cao et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18629938/)) restores UniProt `A6NMB1` (481 aa) **100% identically** (0 residue diffs); flagged outside K562 denominator for DAP12 dependence. |
+| `SIGLEC16` | primary only (`ENST00000602139`, no patch copy): 4-bp `TTCT` null deletion (*SIGLEC16P*) | **Built (DAP12-dependent)** | Intact human functional *SIGLEC16* allele (~22% global / ~40–50% European carriers; [Cao et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18629938/)) restores UniProt `A6NMB1` (481 aa) **100% identically** (0 residue diffs; requires DAP12 for surface display). |
 | `OR52P1` | primary only (`ENST00000438474`, **no patch copy**): double frameshift (3 stops) | **Built (from UniProt `Q8NH57`)** | Fixes both GRCh38 frameshifts (`rs34463490` del `T` + `rs10627966` ins `GAGC`; ~60% intact allele) plus 5 coding substitutions to encode UniProt `Q8NH57` (321 aa) **100% identically** (0 residue diffs) while keeping all other GRCh38 codons unchanged. |
 
 *(Note: 8 of the 14 genes above are olfactory receptors, and 6 are described as segregating
