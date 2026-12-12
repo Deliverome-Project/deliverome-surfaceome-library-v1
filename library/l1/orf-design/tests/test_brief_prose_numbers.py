@@ -240,11 +240,11 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "to **{}%** (2.50% exact;",
+        "to **{}%** (2.51% exact;",
         ["swap_pool.total_pct"],
     ),
     (
-        "| the tag (wrong-protein fusions) | every pair | 4.61% | 3.14% | **{}%** |",
+        "| the tag (wrong-protein fusions) | every pair | 4.64% | 3.14% | **{}%** |",
         [lambda n: f"{n['swap_pool']['shared_tag_chimera_pct']:.2f}"],
     ),
     (

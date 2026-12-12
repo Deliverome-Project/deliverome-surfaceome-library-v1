@@ -1,12 +1,12 @@
 {
-  "integration_ref": "1003e44c364042291258cf96b5041cab63628d5e",
-  "inserts": 3341,
+  "integration_ref": "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1",
+  "inserts": 3368,
   "by_rung": {
-    "C-terminal/snorkel": 387,
-    "N after SP": 1312,
+    "C-terminal/snorkel": 392,
+    "N after SP": 1321,
     "N at residue 1, multipass": 559,
     "N at residue 1, type III": 41,
-    "internal": 1042
+    "internal": 1055
   },
   "insert_checks_failed": {
     "wrapper_only": [],
@@ -15,10 +15,10 @@
     "protein_matches_table": []
   },
   "extra_type_iis_reported": {
-    "SapI": 3341,
-    "AarI": 1491,
-    "BtgZI": 1409,
-    "PaqCI": 1491
+    "SapI": 3368,
+    "AarI": 1503,
+    "BtgZI": 1418,
+    "PaqCI": 1503
   },
   "barcode_slots_not_one": [],
   "native_nt_not_verbatim": {
@@ -29,30 +29,30 @@
     }
   },
   "domestication": {
-    "members": 2743,
-    "members_edited": 2428,
-    "codons_edited": 8432,
+    "members": 2761,
+    "members_edited": 2445,
+    "codons_edited": 8494,
     "nonsynonymous": 0,
-    "edits_new_atg": 479,
+    "edits_new_atg": 480,
     "edits_new_splice_donor": 52,
     "edits_new_polya": 2
   },
   "swap_tract_final_dna": {
-    "inserts_measured": 3341,
+    "inserts_measured": 3368,
     "median_nt": 50.0,
     "max_nt": 3856,
     "over_80": 338,
     "over_100": 311
   },
   "swap_tract_same_member": {
-    "pairs": 782,
-    "members": 414,
-    "inserts_in_multi_arm_members": 1012,
-    "fraction_of_inserts": 0.3029,
+    "pairs": 794,
+    "members": 420,
+    "inserts_in_multi_arm_members": 1027,
+    "fraction_of_inserts": 0.3049,
     "tract_nt_median": 282.5,
     "tract_nt_min": 41,
     "tract_nt_max": 3290,
-    "pairs_over_100": 497,
+    "pairs_over_100": 503,
     "modelled_swap_median": 0.1294,
     "modelled_swap_max": 0.4847,
     "modelled_swap_at_100_nt_gate": 0.0503
@@ -83,8 +83,8 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11c/l1_order_inserts_recoded.fasta",
-    "recoded_inserts": 3341,
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-12-s3e8-18/l1_order_inserts_recoded.fasta",
+    "recoded_inserts": 3368,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
     "not_in_original_set": 0,
@@ -101,6 +101,6 @@
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "767caa19772a3bffcea9ad170763170e41f149395dc4b4e57dbd570673bab708"
+    "recoded_fasta_sha256": "b2b2c8ca70d18c93bfe9d668d6a07f6e2d14d5319a79d7fab720cc549513d17f"
   }
 }

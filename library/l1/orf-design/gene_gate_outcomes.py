@@ -57,6 +57,7 @@ def main(argv=None) -> int:
         "LL": "little-studied UniProt tier",
         "SV": "GPCR screen tier",
         "OE": "overexpression tier",
+        "S3E8": "S3E8 surface-proteomics rescue",
     }
     entered_by = {g: entry.get(t, "core") for g, t in F._lib_tier.items()}
     gate_names = [name for name, _pred in F.GATES]

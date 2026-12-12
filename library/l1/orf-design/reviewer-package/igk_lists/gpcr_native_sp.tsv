@@ -96,5 +96,6 @@ l1-p3059	TM7SF3	ortholog	mouse	native_site	nterm_native	7	19	24	N-glyc sequon fi
 l1-p2173	TMEM145	library_reference	human	native_site	nterm_native	7	29	31	refold of native_site after 30 failed (6 epitope residues confidently packed on the native domain); next SignalP-passing form
 l1-p2200	TMEM67	library_reference	human	native_site	nterm_native	7	36	38	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (91)
 l1-p3297	TMEM67	ortholog	cyno	native_site	nterm_native	7	26	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3365	TMEM87A	library_reference	human	native_site	nterm_native	7	21	41	re-prediction-gated site before the predicted fold (onset 51; SignalP 6 SP@21 p=0.9902; also downstream of DeepTMHMM v2 SP 1-36)
 l1-p2324	VIPR1	library_reference	human	native_site	nterm_native	7	28	31	re-prediction-gated site before the predicted fold
 l1-p2325	VIPR2	library_reference	human	native_site	nterm_native	7	20	21	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)

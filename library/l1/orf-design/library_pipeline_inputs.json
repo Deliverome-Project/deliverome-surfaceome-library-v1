@@ -78,9 +78,9 @@
    "origin": "library/l1/proteoform-selection/ (committed)"
   },
   "peptideatlas_build607_pools.json": {
-   "source": "external:peptideatlas/build-607/queries-2026-11-26-pre-freeze-e/peptideatlas_build607_pools.json",
-   "sha256": "b68344e0b00a49e6d74c885081a7659795a88fe04220e22f12f8f1794fc628c6",
-   "origin": "PeptideAtlas GetPeptides CGI, atlas_build_id 607 (Human 2026-01): the queries-2026-11-22-mane-gtf queries (sha256 15ad736a…) unchanged, plus 1 accession(s) queried 2026-11-26 by select_reference.fetch_peptides for the genes added to the list (Q9BZA7)"
+   "source": "external:peptideatlas/build-607/queries-2026-12-12-s3e8-18/peptideatlas_build607_pools.json",
+   "sha256": "2cf2e6a520b9ee08bf6f9c8346eb1aab8684bb88f117c5f2b9ce067f127edd83",
+   "origin": "PeptideAtlas GetPeptides CGI, atlas_build_id 607 (Human 2026-01): the queries-2026-11-26-pre-freeze-e queries (sha256 b68344e0…) unchanged, plus 3 accession(s) queried 2026-12-12 by select_reference.fetch_peptides for the genes added to the list (O43736, P30511, P49281)"
   },
   "reference_overrides.tsv": {
    "source": "processed:sprint4/s4e9-orf-design-fg-panel/library-design/pipeline-inputs/2026-11-23-pre-freeze/reference_overrides.tsv",

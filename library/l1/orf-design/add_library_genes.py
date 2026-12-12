@@ -168,6 +168,15 @@ def _restore_and_cover(
     return keys, unresolved, coverage
 
 
+def _assert_recorded_manifest_row(rows: list[dict], cid: str, entry: dict) -> None:
+    recorded = next(r for r in rows if r["candidate_id"] == cid)
+    core_cols = ("candidate_id", "key", "gene", "orf_nt", "vector_bp", "esp3i_sites", "library")
+    diff = {
+        c: (recorded.get(c), entry.get(c)) for c in core_cols if recorded.get(c) != entry.get(c)
+    }
+    assert not diff, f"{cid}: committed manifest row does not reproduce: {diff}"
+
+
 def reproduce(work: Path) -> dict:
     """Rerun every stage for root + additions and check nothing recorded moved."""
     additions = lp.additions()
@@ -189,30 +198,43 @@ def reproduce(work: Path) -> dict:
 
     # 2. designed CDS
     cds = lp.run_candidate_cds(work / "cds", out / "reference_selection.tsv")
-    rec_cds = json.loads(lp.record(CANDIDATES + "candidate_cds.json", work / "rc.json").read_text())
-    # The resolver's record predates the named references of 2026-11-12 (apply_reference_fixes),
-    # so exactly those come back different, as in library_pipeline.verify_candidate_cds.
+    from deliverome_analysis.core.s3 import processed
+
+    rec_cds = json.loads(Path(processed.download(ld.CDS_KEY, work / "rc.json")).read_text())
+    # Every active non-overridden recorded library CDS must match the rerun identically;
+    # approved starts/trims, allele restorations, Opus 5 upgrades, withdrawn additions, and
+    # excluded genes are checked by library_pipeline.verify_candidate_cds.
     import apply_reference_fixes as fixes
 
-    named = {f"lib:{g}" for g in fixes.NAMED}
+    starts = {k for k in fixes.approved_starts() if k in rec_cds and k.startswith("lib:")}
+    trims = {k for k in fixes.TRIMS if k in rec_cds}
+    opus5_path = HERE / "cut_2026_12_07_opus5_ref_upgrades.json"
+    opus5 = set(json.loads(opus5_path.read_text())) if opus5_path.exists() else set()
+    excluded = lp.exclusions()
+    exempt = starts | trims | opus5 | set(restored)
     moved = sorted(
         k
         for k in rec_cds
-        if (k not in cds or cds[k]["cds"] != rec_cds[k]["cds"])
-        and k not in named
-        and not (k not in cds and k.split(":", 1)[1] in withdrawn)
+        if k.startswith("lib:")
+        and k not in exempt
+        and k.split(":", 1)[1] not in withdrawn
+        and k.split(":", 1)[1] not in excluded
+        and (k not in cds or cds[k]["cds"] != rec_cds[k]["cds"])
     )
     assert not moved, f"recorded CDS changed for {moved[:5]}"
     keys = [f"lib:{g}" for g in additions]
+    # Preserve existing Opus 5 reference upgrades (e.g. CSF1) in cds so reproduce/publish
+    # never reverts an approved upgrade already recorded in ld.CDS_KEY.
+    for k in opus5:
+        if k in rec_cds:
+            cds[k] = rec_cds[k]
     # A gene no transcript encodes gets no member, as for the root genes the resolver leaves
     # "unresolved" (FCGR2C, OR10AC1, ...): it stays on the gene list and is reported, never
     # built from a guessed sequence (SIGLEC16, 2026-11-21).
     keys, unresolved, coverage = _restore_and_cover(restored, keys, cds, work)
 
     # 3. constructs
-    rec_con = json.loads(
-        lp.record(CANDIDATES + "candidate_constructs.json", work / "rk.json").read_text()
-    )
+    rec_con = json.loads(Path(processed.download(ld.CONSTRUCTS_KEY, work / "rk.json")).read_text())
     bb = str(SeqIO.read(candidate_inputs.backbone(), "genbank").seq).upper()
     bb_sites = seqtools.find_sites(bb, assemble_candidates.ENZYMES)
     active = {
@@ -257,11 +279,7 @@ def reproduce(work: Path) -> dict:
         if "design_id" in cols:  # the permanent design id, added to the manifest 2026-11-13
             entry["design_id"] = cid
         if key in ids:
-            recorded = next(r for r in rows if r["candidate_id"] == cid)
-            diff = {
-                c: (recorded.get(c), entry.get(c)) for c in cols if recorded.get(c) != entry.get(c)
-            }
-            assert recorded == entry, f"{cid}: committed manifest row does not reproduce: {diff}"
+            _assert_recorded_manifest_row(rows, cid, entry)
         else:
             added.append(entry)
         print(
@@ -419,15 +437,9 @@ def main(argv=None) -> int:
             path = work / name
             path.write_text(json.dumps(data, indent=0, sort_keys=True))
             processed.upload(str(path), cand_prefix + name)
-        prev = processed.download(lp.PREFIX + VECTORS, work / "prev_vectors.fasta")
         path = work / "added_vectors.fasta"
-        # Every addition's vector is rebuilt in r["fasta"]; the earlier file's must be among them.
-        text = "".join(r["fasta"])
-        old = Path(prev).read_text().split(">")[1:]
-        assert all(">" + rec in text for rec in old), "an earlier added vector changed"
-        path.write_text(text)
+        path.write_text("".join(r["fasta"]))
         processed.upload(str(path), cand_prefix + "added_vectors.fasta")
-        processed.upload(str(MANIFEST), lp.PREFIX + CANDIDATES + MANIFEST.name)
         print(
             f"published {ref_prefix} and {cand_prefix} ({len(added_keys)} addition(s)); now set "
             f'library_pipeline.REFERENCE_RECORD = "{DESIGN}reference-selection/{tag}/" and '

@@ -1,0 +1,20 @@
+gene	uniprot_accession	filter_tier	first_gate_failed	n_papers_found	max_tpm	tier_evidence	removed_after_filter
+ATP6AP2	O75787	S3E8	surface fraction	323	1101.38	Rule 1 (surface fraction): 19/92 S3E8 pubs (21/118 arms), direct evidence	
+ATP6V0A2	Q9Y487	S3E8	surface fraction	302	184.92	Rule 1 (surface fraction): 35/92 S3E8 pubs (41/118 arms), direct evidence	
+ATP7A	Q04656	S3E8	surface fraction	316	60.81	Rule 1 (surface fraction): 37/92 S3E8 pubs (40/118 arms), direct evidence	
+CACNA2D2	Q9NY47	S3E8	anchored	215	652.53	Rule 2 (anchored + UniProt FT): 24/92 S3E8 pubs (27/118 arms), lod_membrane=0.6282, UniProt FT TRANSMEM/GPI	
+CDC50B	Q3MIR4	S3E8	surface fraction	138	275.21	Rule 1 (surface fraction): 15/92 S3E8 pubs (16/118 arms), direct evidence	
+ELAPOR1	Q6UXG2	S3E8	surface fraction	142	1027.06	Rule 1 (surface fraction): 8/92 S3E8 pubs (9/118 arms), direct evidence	
+GLG1	Q92896	S3E8	surface fraction	218	277.59	Rule 1 (surface fraction): 78/92 S3E8 pubs (91/118 arms), direct evidence	
+HLA-F	P30511	S3E8	surface fraction	229	1573.98	Rule 1 (surface fraction): 31/92 S3E8 pubs (32/118 arms), direct evidence	
+ITM2A	O43736	S3E8	surface fraction	209	2558.53	Rule 1 (surface fraction): 11/92 S3E8 pubs (14/118 arms), direct evidence	
+KIAA0319L	Q8IZA0	S3E8	surface fraction	188	317.63	Rule 1 (surface fraction): 43/92 S3E8 pubs (51/118 arms), direct evidence	
+LAMP5	Q9UJQ1	S3E8	surface fraction	233	875.46	Rule 1 (surface fraction): 8/92 S3E8 pubs (8/118 arms), direct evidence	
+LNPEP	Q9UIQ6	S3E8	surface fraction	353	109.67	Rule 1 (surface fraction): 85/92 S3E8 pubs (101/118 arms), direct evidence	
+PLD4	Q96BZ4	S3E8	surface fraction	169	533.26	Rule 1 (surface fraction): 12/92 S3E8 pubs (13/118 arms), direct evidence	
+PTTG1IP	P53801	S3E8	surface fraction	279	1152.38	Rule 1 (surface fraction): 33/92 S3E8 pubs (34/118 arms), direct evidence	
+RNF167	Q9H6Y7	S3E8	surface fraction	135	581.12	Rule 1 (surface fraction): 10/92 S3E8 pubs (10/118 arms), direct evidence	
+SLC11A2	P49281	S3E8	surface fraction	292	418.60	Rule 1 (surface fraction): 36/92 S3E8 pubs (41/118 arms), direct evidence	
+TMEM87A	Q8NBN3	S3E8	surface fraction	122	398.82	Rule 1 (surface fraction): 50/92 S3E8 pubs (57/118 arms), direct evidence	
+TRPV2	Q9Y5S1	S3E8	surface fraction	266	859.41	Rule 1 (surface fraction): 33/92 S3E8 pubs (38/118 arms), direct evidence	
+TSPAN3	O60637	S3E8	surface fraction	296	4925.31	Rule 1 (surface fraction): 41/92 S3E8 pubs (49/118 arms), direct evidence	

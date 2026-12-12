@@ -2742,3 +2742,21 @@ l1-p3360	l1-p3360	GFRA4	isoform	human	N after SP	built	1	built:1	#254
 l1-p3361	l1-p3361	CRB3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3362	l1-p3362	SLC12A6	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3363	l1-p3363	SUSD3	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3364	l1-p3364	GLG1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3365	l1-p3365	TMEM87A	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3366	l1-p3366	KIAA0319L	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3367	l1-p3367	TSPAN3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3368	l1-p3368	ATP7A	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3369	l1-p3369	SLC11A2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3370	l1-p3370	ATP6V0A2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3371	l1-p3371	PTTG1IP	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3372	l1-p3372	TRPV2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3373	l1-p3373	HLA-F	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3374	l1-p3374	ATP6AP2	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3375	l1-p3375	CDC50B	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3376	l1-p3376	PLD4	library_reference	human	C-terminal	built	1	built:1	#284		
+l1-p3377	l1-p3377	ITM2A	library_reference	human	C-terminal	built	1	built:1	#284		
+l1-p3378	l1-p3378	RNF167	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3379	l1-p3379	ELAPOR1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3380	l1-p3380	LAMP5	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3381	l1-p3381	CACNA2D2	library_reference	human	N after SP	built	1	built:1	#254		

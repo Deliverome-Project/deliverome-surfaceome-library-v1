@@ -35,6 +35,7 @@ BUNDLE_PREFIX = "sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/"
 RUNGS = ("nterm", "multipass", "type3", "internal", "cterm")
 #: commit -> what was made from it
 COMMITS = {
+    "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1": "order of record 2026-12-12-s3e8-18 (cut in its PR)",
     "1003e44c364042291258cf96b5041cab63628d5e": "order of record 2026-12-09-pre-freeze-i11c (TMDET & SYGQ-clean geometry & biology cleanup: 3,341 inserts, 0 sequon splits, 0 O|M boundaries, 0 long-loop TM edges, 0 mask m/c/x violations)",
     "942344d212442beaab8fd67d1a19649a2bea9e66": "order of record 2026-12-09-pre-freeze-i11b (TMDET-clean geometry & biology cleanup: 3,341 inserts, 0 sequon splits, 0 O|M boundaries, 0 long-loop TM edges, 0 TMDET m violations)",
     "c329410c295db635375961fdc940ef87b6c5c903": "order of record 2026-12-09-pre-freeze-i11 (objective geometry & biology cleanup: 0 sequon splits, 0 O|M boundaries, 0 long-loop TM edges, 62 loop upgrades + 13 redundant drops)",
@@ -112,11 +113,15 @@ def pack(files: dict[str, bytes]) -> bytes:
 def save() -> int:
     from deliverome_analysis.core.s3 import processed
 
+    existing = json.loads(RECORD.read_text()).get("bundles", {}) if RECORD.exists() else {}
     record = {"bundles": {}}
     for commit, what in COMMITS.items():
+        key = f"{BUNDLE_PREFIX}{commit[:8]}/rung_builds.tar"
+        if commit in existing and processed.exists(key):
+            record["bundles"][commit] = existing[commit]
+            continue
         files = files_at(commit)
         data = pack(files)
-        key = f"{BUNDLE_PREFIX}{commit[:8]}/rung_builds.tar"
         if not processed.exists(key):
             with tempfile.TemporaryDirectory() as tmp:
                 path = Path(tmp) / "rung_builds.tar"

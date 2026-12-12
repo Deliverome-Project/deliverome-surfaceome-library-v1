@@ -39,6 +39,7 @@ ADDITIONS = HERE / "gene_list_additions.tsv"
 EXCLUSIONS = HERE / "gene_list_exclusions.tsv"
 CORECEPTOR_ADDITIONS = HERE / "coreceptor_rule_additions_proposed.tsv"
 CORECEPTOR_HOST_LINE_GENES = HERE / "coreceptor_host_line_genes.tsv"
+S3E8_RESCUE_INPUTS = HERE / "s3e8_rescue_inputs.tsv"
 GAP_ADDITIONS = HERE / "gap_gene_additions_proposed.tsv"
 S1E3 = REPO / "library/l1/surface-filters"
 PREFIX = "sprint4/s4e9-orf-design-fg-panel/"
@@ -50,7 +51,8 @@ PREFIX = "sprint4/s4e9-orf-design-fg-panel/"
 #: 2026-11-25-pre-freeze-e: minus the 20 <30 aa LL-tier exclusions, plus LNPEP and PCDH11X
 #: (2,399 library genes; every shared gene's row unchanged from 2026-11-23-pre-freeze).
 #: 2026-12-06-pre-freeze-i5: minus FRMD3 and LMLN (2,397 library genes; r3 dossier review).
-REFERENCE_RECORD = "library-design/reference-selection/2026-12-06-pre-freeze-i5/"
+#: 2026-12-12-s3e8-18: plus 18 S3E8 Rule 1 (17) + Rule 2 (CACNA2D2) rescues (2,415 library genes).
+REFERENCE_RECORD = "library-design/reference-selection/2026-12-12-s3e8-18/"
 
 
 def sha256(path: Path) -> str:
@@ -152,6 +154,8 @@ def run_gene_filter(work: Path, *, use_screening_line_coreceptor: bool = True) -
             shutil.copy(got[name], s1 / rel)
     if use_screening_line_coreceptor:
         shutil.copy(CORECEPTOR_HOST_LINE_GENES, s1 / CORECEPTOR_HOST_LINE_GENES.name)
+    if S3E8_RESCUE_INPUTS.exists():
+        shutil.copy(S3E8_RESCUE_INPUTS, s1 / S3E8_RESCUE_INPUTS.name)
     rel_dir = work / "release"
     with tarfile.open(got["deep_dives_1.3.0.tar.gz"]) as tar:
         tar.extractall(

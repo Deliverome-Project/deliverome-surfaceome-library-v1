@@ -1,7 +1,7 @@
 {
- "members_checked": 2743,
+ "members_checked": 2761,
  "by_set_species": {
-  "library_reference:human": 2393,
+  "library_reference:human": 2411,
   "isoform:human": 150,
   "ortholog:cyno": 100,
   "ortholog:mouse": 100
@@ -19,16 +19,16 @@
   "l1-p3310 SIGLEC16: source biotype protein_coding_LoF"
  ],
  "ensembl_release_of_source": {
-  "115": 2738,
+  "115": 2756,
   "116": 5
  },
  "source_transcript_biotype": {
-  "protein_coding": 2735,
+  "protein_coding": 2753,
   "protein_coding_LoF": 7,
   "nonsense_mediated_decay": 1
  },
  "cds_vs_source_transcript": {
-  "identical": 2728,
+  "identical": 2746,
   "differs by recorded edit: trimmed_upstream_codons": 4,
   "differs by recorded edit: stop_added": 3,
   "differs by recorded edit: start_codon_replaced": 3,
@@ -51,19 +51,19 @@
   "l1-p2742 OR5AL1 HG2568_PATCH",
   "l1-p3213 OR4Q2 HG2526_HG2573_PATCH"
  ],
- "human_members": 2543,
- "human_members_identical_to_a_uniprot_reviewed_sequence": 2417,
+ "human_members": 2561,
+ "human_members_identical_to_a_uniprot_reviewed_sequence": 2436,
  "human_members_variant_residues_vs_uniprot": {
-  "0": 2537,
+  "0": 2555,
   "3": 1,
   "1": 5
  },
- "references": 2393,
- "references_equal_gene_uniprot_canonical": 2205,
- "library_genes": 2397,
+ "references": 2411,
+ "references_equal_gene_uniprot_canonical": 2219,
+ "library_genes": 2415,
  "genes_with_primary_LoF_transcript": 12,
  "genes_by_primary_status": {
-  "intact protein_coding copy": 2376,
+  "intact protein_coding copy": 2394,
   "translates intact, but labeled protein_coding_LoF": 2,
   "no intact copy": 10,
   "absent from primary assembly": 9
@@ -93,8 +93,8 @@
  ],
  "inputs": {
   "manifest": "library_manifest_l1.tsv",
-  "designed_cds": "processed://sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-05-ortho-6class/candidate_cds.json",
-  "reference_selection": "processed://sprint4/s4e9-orf-design-fg-panel/library-design/reference-selection/2026-12-06-pre-freeze-i5/reference_selection.tsv",
+  "designed_cds": "processed://sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-12-s3e8-18/candidate_cds.json",
+  "reference_selection": "processed://sprint4/s4e9-orf-design-fg-panel/library-design/reference-selection/2026-12-12-s3e8-18/reference_selection.tsv",
   "allele_restorations": "allele_restorations.tsv",
   "ensembl_release": "115",
   "uniprot_snapshot": "2026-10-11",

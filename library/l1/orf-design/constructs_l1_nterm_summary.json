@@ -2,21 +2,21 @@
   "tranche": "l1",
   "rung": "N after SP",
   "decisions": {
-    "igk_swap": 276,
-    "native_site": 1036,
+    "igk_swap": 281,
+    "native_site": 1040,
     "routed_internal": 3
   },
-  "built": 1312,
+  "built": 1321,
   "built_by_arm": {
-    "igk_swap": 276,
-    "native_site": 1036
+    "igk_swap": 281,
+    "native_site": 1040
   },
   "built_inside_predicted_fold": 523,
   "seam_failures": [],
   "no_nterm_arm": [],
   "by_set": {
     "isoform": 87,
-    "library_reference": 1132,
+    "library_reference": 1141,
     "ortholog": 93
   },
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
