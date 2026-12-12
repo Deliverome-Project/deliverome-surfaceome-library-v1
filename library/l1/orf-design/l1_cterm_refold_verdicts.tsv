@@ -242,3 +242,5 @@ l1-p3336	ECE1	f77322ba56e758e48edad8f88a760f7cbfa24d78a99c09c4c7ad2e38bda784e1	p
 l1-p3339	ATP1B3	c8921246d0cc7e5e13edae2dd236fe5dfb4c89b3a6f38d13c06b062e790414ad	pass		0.999	0.995	0.989	0.63	38.9	0.722	0.645	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-11-23-natives/native.54b41c61efdd.pdb
 l1-p3342	FAP	df58b8253cb6cdcb284c9a30bdfe4f0394c2b91cc997395784a896047083ff29	pass		1.0	0.991	1.0	0.19	25.4	0.772	0.331	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-12-02-natives/l1-p3342.native.pdb
 l1-p3349	SLC38A12	c3823e783867b70cea07485d24fb156057e4654fae9a111db886914dbef0ac4d	pass		0.985	0.952	0.996	0.44	33.5	0.663	0.708	0	AFDB AF-Q3TB48-F1-model_v6
+l1-p3376	PLD4	71bed3bbc6eef5deceeb646810cbf0e02a5a1d46f2d2eda86af476ded9c98447	pass		0.996	0.973	0.98	2.83	29.8	0.453	0.642	0	AFDB AF-Q96BZ4-F1-model_v6
+l1-p3377	ITM2A	7c8070649bf44658b59cccaece9f3b25d4bb840cb823d463f875b61db4381cf5	pass		0.969	0.97	0.908	2.02	36.3	0.495	0.583	0	AFDB AF-O43736-F1-model_v6

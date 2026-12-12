@@ -52,18 +52,18 @@
   "l1-p3213 OR4Q2 HG2526_HG2573_PATCH"
  ],
  "human_members": 2543,
- "human_members_identical_to_a_uniprot_reviewed_sequence": 2417,
+ "human_members_identical_to_a_uniprot_reviewed_sequence": 2418,
  "human_members_variant_residues_vs_uniprot": {
   "0": 2537,
   "3": 1,
   "1": 5
  },
  "references": 2393,
- "references_equal_gene_uniprot_canonical": 2205,
- "library_genes": 2397,
+ "references_equal_gene_uniprot_canonical": 2204,
+ "library_genes": 2415,
  "genes_with_primary_LoF_transcript": 12,
  "genes_by_primary_status": {
-  "intact protein_coding copy": 2376,
+  "intact protein_coding copy": 2394,
   "translates intact, but labeled protein_coding_LoF": 2,
   "no intact copy": 10,
   "absent from primary assembly": 9
@@ -93,8 +93,8 @@
  ],
  "inputs": {
   "manifest": "library_manifest_l1.tsv",
-  "designed_cds": "processed://sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-05-ortho-6class/candidate_cds.json",
-  "reference_selection": "processed://sprint4/s4e9-orf-design-fg-panel/library-design/reference-selection/2026-12-06-pre-freeze-i5/reference_selection.tsv",
+  "designed_cds": "processed://sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-12-s3e8-18/candidate_cds.json",
+  "reference_selection": "processed://sprint4/s4e9-orf-design-fg-panel/library-design/reference-selection/2026-12-12-s3e8-18/reference_selection.tsv",
   "allele_restorations": "allele_restorations.tsv",
   "ensembl_release": "115",
   "uniprot_snapshot": "2026-10-11",

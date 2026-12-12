@@ -11,6 +11,7 @@ import os
 
 import build_library as B  # reuse arch_risk, topology_status, is_olf_taste, NONSURFACE_REASONS, membership
 from coreceptor_rules import integral_complex_ok, reviewed_partner_ok
+from s3e8_rescue_rules import passes_s3e8_rule1, passes_s3e8_rule2
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 recs = [json.loads(l) for l in open(os.path.join(HERE, "cohort.jsonl"))]
@@ -480,6 +481,46 @@ for g in _oe:
     a["orth_genes"] += no > 0
 
 
+# --- S3E8 surface-proteomics rescues (tier S3E8; 2026-12-12-abundance-v16, zero dependency
+# on oe_calls_136.tsv):
+#   Rule 1: surface-fraction-only failures passing every other deterministic gate, >= 5 S3E8
+#           admitted pubs, direct evidence grade, non-(ER/lysosome/mito/nucleus/cytosol/secreted)
+#           compartment, surface_call_reason != lysosomal_exocytosis, and not (Golgi + enzyme).
+#   Rule 2: anchored-only failures passing every other deterministic gate, S3E8 Rule B
+#           (>= 20 pubs, lod_membrane > 0.5), and reviewed UniProt FT TRANSMEM or GPI-anchor. ---
+_s3e8_rescue_inputs = {}
+_s3e8_rescue_rule = {}
+_s3e8_path = os.path.join(HERE, "s3e8_rescue_inputs.tsv")
+if os.path.exists(_s3e8_path):
+    for _row in csv.DictReader(open(_s3e8_path), delimiter="\t"):
+        _s3e8_rescue_inputs[_row["gene"]] = _row
+    for r in recs:
+        g = r["gene"]
+        if g in _lib_tier:
+            continue
+        _fg = first_failing_gate(r)
+        if _fg not in ("surface fraction", "anchored"):
+            continue
+        _s3_row = _s3e8_rescue_inputs.get(g)
+        if not _s3_row:
+            continue
+        _other_ok = all(ok(r) for name, ok in GATES if name != _fg)
+        if passes_s3e8_rule1(r, _s3_row, failing_gate=_fg, passes_other_gates=_other_ok):
+            _s3e8_rescue_rule[g] = "rule1_surface_fraction"
+        elif passes_s3e8_rule2(_s3_row, failing_gate=_fg, passes_other_gates=_other_ok):
+            _s3e8_rescue_rule[g] = "rule2_anchored_uniprot_ft"
+        else:
+            continue
+        _lib_tier[g] = "S3E8"
+        a = agg["S3E8"]
+        a["genes"] += 1
+        ni, no = n_surface_isoforms(r), n_surface_orthologs(r)
+        a["iso"] += ni
+        a["orth"] += no
+        a["iso_genes"] += ni > 0
+        a["orth_genes"] += no > 0
+
+
 # --- Oversized (>5 kb ORF): clears every gate EXCEPT the ORF cap. NOT in the library
 # (handled separately as truncated constructs) but tracked as a distinct bar for reference. ---
 def _passes_except_orf(r):
@@ -506,17 +547,24 @@ for r in recs:
         a["iso_genes"] += ni > 0
         a["orth_genes"] += no > 0
 
-_total = len(passing) + agg["LL"]["genes"] + agg["SV"]["genes"] + agg["OE"]["genes"]
+_total = (
+    len(passing)
+    + agg["LL"]["genes"]
+    + agg["SV"]["genes"]
+    + agg["OE"]["genes"]
+    + agg["S3E8"]["genes"]
+)
 print(
     f"TOTAL: {len(passing)} core + {agg['LL']['genes']} low-lit/UniProt "
     f"+ {agg['SV']['genes']} screen-validated GPCR + {agg['OE']['genes']} overexpr-rescue "
+    f"+ {agg['S3E8']['genes']} s3e8-rescue "
     f"= {_total} genes (+{len(_sv_iso)} screen-validated isoform variants)\n"
 )
 print(
     f"{'tier':6}{'genes':>8}{'surf_isoforms':>15}{'(genes w/iso)':>15}{'surf_orthologs':>16}{'(genes w/orth)':>16}"
 )
 tot = {"genes": 0, "iso": 0, "iso_genes": 0, "orth": 0, "orth_genes": 0}
-for t in ("T1", "T2", "T3", "LL", "SV", "OE"):
+for t in ("T1", "T2", "T3", "LL", "SV", "OE", "S3E8"):
     a = agg[t]
     for k in tot:
         tot[k] += a[k]
@@ -529,7 +577,7 @@ print(
 print(
     f"{'OV':6}{agg['OV']['genes']:>8}{agg['OV']['iso']:>15}{agg['OV']['iso_genes']:>15}{agg['OV']['orth']:>16}{agg['OV']['orth_genes']:>16}  (oversized >5kb — NOT in library, truncation list)"
 )
-_counts = {t: dict(agg[t]) for t in ("T1", "T2", "T3", "LL", "SV", "OE")}
+_counts = {t: dict(agg[t]) for t in ("T1", "T2", "T3", "LL", "SV", "OE", "S3E8")}
 _counts["ALL"] = dict(tot)
 _counts["OV"] = dict(agg["OV"])  # oversized, tracked separately (not summed into ALL)
 json.dump(_counts, open(os.path.join(HERE, "tier_counts.json"), "w"), indent=1)

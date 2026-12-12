@@ -32,6 +32,8 @@ DeepTMHMM v1 (1.0.24) on the UniProt canonical sequence, as recorded in the rele
 | [`11_tier_low_literature_uniprot.tsv`](11_tier_low_literature_uniprot.tsv) | low-literature UniProt surface tier | 118 |
 | [`12_tier_screen_validated_gpcr.tsv`](12_tier_screen_validated_gpcr.tsv) | screen-validated GPCR tier (Tedman et al., 2026) | 85 |
 | [`13_tier_overexpression_surface.tsv`](13_tier_overexpression_surface.tsv) | overexpression-surface tier | 12 |
+| [`13b_tier_s3e8_rescue.tsv`](13b_tier_s3e8_rescue.tsv) | S3E8 surface-proteomics rescue tier (2026-12-12 Rule 1 + Rule 2) | 19 |
 
-The filter passes 2,382 genes (core 2,167 plus the three tiers); 3 removed afterwards ([`gene_list_exclusions.tsv`](../../gene_list_exclusions.tsv): EPPIN, FRMD3, LMLN) leaves 2,379 filter-derived library genes. Cohort: 5,332 genes.
-[`14_library_genes.tsv`](14_library_genes.tsv) lists all 2,397 library genes: the 2,379 filter-derived genes above and 18 surface-proteomics dated additions ([`gene_list_additions.tsv`](../../gene_list_additions.tsv); the 32 screening-line co-receptor rescues and release 1.3.0 `SLC67A1` are passed directly by the filter).
+The filter passes 2,401 genes (core 2,167 plus the three tiers); 3 removed afterwards ([`gene_list_exclusions.tsv`](../../gene_list_exclusions.tsv): EPPIN, FRMD3, LMLN) leaves 2,398 filter-derived library genes. Cohort: 5,332 genes.
+[`14_library_genes.tsv`](14_library_genes.tsv) lists all 2,415 library genes: the 2,398 filter-derived genes above and 17 surface-proteomics dated additions ([`gene_list_additions.tsv`](../../gene_list_additions.tsv); the 32 screening-line co-receptor rescues and release 1.3.0 `SLC67A1` are passed directly by the filter).
+

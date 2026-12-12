@@ -1,7 +1,7 @@
 placement	members	with_experimental_call	via_exact_sequence	concordant	discordant	discordant_wrong_side	discordant_site_inside_helix	discordant_pct	discordant_pct_95ci	concordant_but_site_at_helix_end	conflicting_evidence	evidence_entry_but_no_call_at_site	no_evidence_entry	no_tagged_site	n_terminus_with_call	n_terminus_v1_disagrees	c_terminus_with_call	c_terminus_v1_disagrees
-N after SP	1312	551	416	549	2	2	0	0.4	0.1-1.3	0	0	15	746	0	544	2	164	8
+N after SP	1321	559	423	557	2	2	0	0.4	0.1-1.3	0	0	15	747	0	552	2	166	8
 N at residue 1, multipass	559	204	180	204	0	0	0	0.0	0.0-1.8	0	0	16	339	0	205	1	205	1
 N at residue 1, single-pass (type III)	41	10	6	9	1	1	0	10.0	1.8-40.4	0	0	1	30	0	10	1	4	0
-C-terminal	215	82	61	82	0	0	0	0.0	0.0-4.5	0	0	5	128	0	20	1	82	1
-internal	616	275	209	273	2	0	2	0.7	0.2-2.6	7	0	19	322	0	211	1	207	1
-all	2743	1122	872	1117	5	3	2	0.4	0.2-1.0	7	0	56	1565	0	990	6	662	11
+C-terminal	217	82	61	82	0	0	0	0.0	0.0-4.5	0	0	5	130	0	20	1	82	1
+internal	623	280	211	278	2	0	2	0.7	0.2-2.6	7	0	19	324	0	215	1	210	1
+all	2761	1135	881	1130	5	3	2	0.4	0.2-1.0	7	0	56	1570	0	1002	6	667	11
