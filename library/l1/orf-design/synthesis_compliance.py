@@ -100,7 +100,9 @@ INSERT_NUMBERING = HERE / "l1_insert_numbering.tsv"
 RECODES = HERE / "synthesis_recodes.tsv"
 SUMMARY = HERE / "synthesis_compliance_summary.json"
 #: The order of record. Versioned by date: a new run writes a new key, never over an old one.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-12-s3e8-18/l1_order_inserts_recoded.fasta"
+FASTA_KEY = (
+    "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-12-s3e8-18/l1_order_inserts_recoded.fasta"
+)
 DOMESTICATION_EDITS = HERE / "l1_domestication_edits.tsv"
 #: Superseded orders of record, kept unchanged: 2026-12-07-pre-freeze-i7 (sha256 89d3c41f…, real
 #: barcodes, linkers diversified, p003 tag codons); 2026-11-21-arm-linkers (sha256 8b1c4ed3…, the

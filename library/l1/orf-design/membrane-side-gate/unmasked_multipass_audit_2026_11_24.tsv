@@ -166,3 +166,15 @@ l1-p3251	KCNN1	l1-p3251-a8	337	18.00	75.0	pass	True	helix_axis	6
 l1-p3273	SLC16A7	l1-p3273-a8	48	18.00	75.0	pass	True	helix_axis	12
 l1-p3276	SLC22A5	l1-p3276-a7	120	18.00	75.0	pass	True	helix_axis	12
 l1-p3348	GJA4	l1-p3348-a4	49	18.00	75.0	pass	True	helix_axis	4
+l1-p3367	TSPAN3	l1-p3367-a1	43	34.39	46.4	pass	True	helix_axis	4
+l1-p3367	TSPAN3	l1-p3367-a2	164	45.33	88.7	pass	True	helix_axis	4
+l1-p3368	ATP7A	l1-p3368-a1	978	21.09	65.6	pass	True	helix_axis	8
+l1-p3368	ATP7A	l1-p3368-a2	682	18.88	54.2	pass	True	helix_axis	8
+l1-p3369	SLC11A2	l1-p3369-a1	343	23.68	78.4	pass	True	helix_axis	12
+l1-p3369	SLC11A2	l1-p3369-a2	234	18.14	89.6	pass	True	helix_axis	12
+l1-p3370	ATP6V0A2	l1-p3370-a1	496	40.33	64.4	pass	True	helix_axis	8
+l1-p3370	ATP6V0A2	l1-p3370-a2	638	25.85	63.1	pass	True	helix_axis	8
+l1-p3372	TRPV2	l1-p3372-a1	421	27.27	38.8	pass	True	helix_axis	6
+l1-p3372	TRPV2	l1-p3372-a2	579	27.72	30.8	pass	True	helix_axis	6
+l1-p3375	CDC50B	l1-p3375-a1	86	46.66	67.4	pass	True	helix_axis	2
+l1-p3375	CDC50B	l1-p3375-a2	182	49.52	86.8	pass	True	helix_axis	2

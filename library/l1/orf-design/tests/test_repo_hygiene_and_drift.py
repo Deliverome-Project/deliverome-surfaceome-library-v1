@@ -359,8 +359,8 @@ def test_isoform_architecture_classes_matches_panel_and_gate() -> None:
 
     lib_sum = sum(int(r["library_genes"]) for r in iac_rows)
     unclassified = next(int(r["library_genes"]) for r in iac_rows if r["class"] == "unclassified")
-    assert lib_sum == 2393 and unclassified == 0, (
-        f"library_genes sum ({lib_sum}) != 2393 or unclassified ({unclassified}) != 0"
+    assert lib_sum == 2411 and unclassified == 0, (
+        f"library_genes sum ({lib_sum}) != 2411 or unclassified ({unclassified}) != 0"
     )
 
     panel_sum = sum(int(r["panel_forms"]) for r in iac_rows)

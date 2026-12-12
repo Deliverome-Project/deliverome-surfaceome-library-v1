@@ -1,14 +1,14 @@
 {
- "active_members": 2743,
+ "active_members": 2761,
  "status": {
-  "built": 2743
+  "built": 2761
  },
  "by_placement": {
   "C-terminal": {
-   "built": 215
+   "built": 217
   },
   "N after SP": {
-   "built": 1312
+   "built": 1321
   },
   "N at residue 1, multipass": {
    "built": 559
@@ -17,7 +17,7 @@
    "built": 41
   },
   "internal": {
-   "built": 616
+   "built": 623
   }
  },
  "stale_member_id": 0,
@@ -29,7 +29,7 @@
  "refold_verdicts_by_placement": {
   "C-terminal": {
    "fail": 7,
-   "pass": 197,
+   "pass": 199,
    "pass (#301)": 9
   },
   "N after SP": {
@@ -47,7 +47,7 @@
    "fail: native-region lDDT 0.775 < 0.85": 1,
    "fail: native-region lDDT 0.782 < 0.85": 1,
    "fail: native-region lDDT 0.799 < 0.85": 1,
-   "pass": 1295
+   "pass": 1304
   },
   "N at residue 1, multipass": {
    "fail (kept as built)": 68,
@@ -60,8 +60,8 @@
   "internal": {
    "fail": 32,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 1010,
-   "pass (#301)": 170
+   "pass": 1023,
+   "pass (#301)": 173
   }
  },
  "arm_tables_missing": [],

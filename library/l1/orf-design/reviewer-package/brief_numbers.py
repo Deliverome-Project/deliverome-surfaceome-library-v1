@@ -521,7 +521,7 @@ def measure() -> dict:
         "by_class": panel["by_class"],
         "classes": {
             c: {
-                k: int(r[k]) if r[k].isdigit() else float(r[k])
+                k: None if r[k] == "" else (int(r[k]) if r[k].isdigit() else float(r[k]))
                 for k in (
                     "library_genes",
                     "cohort_forms",

@@ -168,6 +168,15 @@ def _restore_and_cover(
     return keys, unresolved, coverage
 
 
+def _assert_recorded_manifest_row(rows: list[dict], cid: str, entry: dict) -> None:
+    recorded = next(r for r in rows if r["candidate_id"] == cid)
+    core_cols = ("candidate_id", "key", "gene", "orf_nt", "vector_bp", "esp3i_sites", "library")
+    diff = {
+        c: (recorded.get(c), entry.get(c)) for c in core_cols if recorded.get(c) != entry.get(c)
+    }
+    assert not diff, f"{cid}: committed manifest row does not reproduce: {diff}"
+
+
 def reproduce(work: Path) -> dict:
     """Rerun every stage for root + additions and check nothing recorded moved."""
     additions = lp.additions()
@@ -270,22 +279,7 @@ def reproduce(work: Path) -> dict:
         if "design_id" in cols:  # the permanent design id, added to the manifest 2026-11-13
             entry["design_id"] = cid
         if key in ids:
-            recorded = next(r for r in rows if r["candidate_id"] == cid)
-            core_cols = [
-                "candidate_id",
-                "key",
-                "gene",
-                "orf_nt",
-                "vector_bp",
-                "esp3i_sites",
-                "library",
-            ]
-            diff = {
-                c: (recorded.get(c), entry.get(c))
-                for c in core_cols
-                if recorded.get(c) != entry.get(c)
-            }
-            assert not diff, f"{cid}: committed manifest row does not reproduce: {diff}"
+            _assert_recorded_manifest_row(rows, cid, entry)
         else:
             added.append(entry)
         print(

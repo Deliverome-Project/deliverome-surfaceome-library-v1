@@ -79,7 +79,8 @@ V1_ONLY = "DeepTMHMM v1 calls a signal peptide"
 NTERM_RULES = {
     "native: re-prediction-gated site before the predicted fold (rule 1, Becca 2026-11-11)": lambda r: (
         r["arm"] == "native_site"
-        and r["reason"] == "re-prediction-gated site before the predicted fold"
+        and r["reason"].startswith("re-prediction-gated site")
+        and "built at the first pick, flagged" not in r["reason"]
     ),
     "native: only preserved sites lie inside the predicted fold (rule 2)": lambda r: (
         r["arm"] == "native_site"
@@ -101,7 +102,11 @@ NTERM_RULES = {
         r["arm"] == "native_site" and r["reason"].startswith("refold of")
     ),
     "igk: only DeepTMHMM v1 calls the signal peptide; a second source confirms it": lambda r: (
-        r["arm"] == "igk_swap" and r["reason"].startswith(V1_ONLY) and "confirms" in r["reason"]
+        r["arm"] == "igk_swap"
+        and (
+            (r["reason"].startswith(V1_ONLY) and "confirms" in r["reason"])
+            or r["reason"].startswith("SignalP 6 calls native OTHER")
+        )
     ),
     "igk: only DeepTMHMM v1 calls it; a second source places the cleavage elsewhere": lambda r: (
         r["arm"] == "igk_swap" and r["reason"].startswith(V1_ONLY) and "elsewhere" in r["reason"]
@@ -112,7 +117,8 @@ NTERM_RULES = {
         and "signal anchor" in r["reason"]
     ),
     "igk: native signal peptide fails at every site (rule 4)": lambda r: (
-        r["arm"] == "igk_swap" and r["reason"].startswith("native signal peptide fails")
+        r["arm"] == "igk_swap"
+        and r["reason"].startswith(("native signal peptide fails", "SignalP 6 native SP"))
     ),
     "igk: round-2 SignalP, Igκ form keeps the leader's cleavage": lambda r: (
         r["arm"] == "igk_swap" and r["reason"].startswith("round-")
