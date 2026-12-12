@@ -1,24 +1,24 @@
 {
   "input_refs": {
-    "nterm": "1003e44c364042291258cf96b5041cab63628d5e",
-    "multipass": "1003e44c364042291258cf96b5041cab63628d5e",
-    "type3": "1003e44c364042291258cf96b5041cab63628d5e",
-    "internal": "1003e44c364042291258cf96b5041cab63628d5e",
-    "cterm": "1003e44c364042291258cf96b5041cab63628d5e"
+    "nterm": "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1",
+    "multipass": "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1",
+    "type3": "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1",
+    "internal": "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1",
+    "cterm": "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1"
   },
   "input_sha256": {
-    "constructs_l1_nterm.fasta": "c4913343ca2db91f7eb0dc20dae3a4431c80ae743af10387f4c7f69ae3451a55",
-    "constructs_l1_nterm.tsv": "62101f96932ae65b7a018bcc3fc9904965d5aa4c3a12b37d2cd93ea8de00cc44",
+    "constructs_l1_nterm.fasta": "c1f14d549a3cbfb3d3a115ce8275cc8bc7381bbfc5b60b764cf3235d4d92340a",
+    "constructs_l1_nterm.tsv": "81c2200b1775cf13a4bb1bc5551456aba1bb33daded498fcfdad0be78f577f99",
     "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
     "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
     "constructs_l1_type3.fasta": "e3a7aa83452455072c880c0a865aaefaf06bf536202e617955ae3013fc1d01f6",
     "constructs_l1_type3.tsv": "3fbeb883aa769bb391cb9039a30a6f488adf9a7db5a0ad3596fb53cf08d48190",
-    "constructs_l1_internal.fasta": "306734f126393c941fcacd6f2beacf0756555a761a0102cc9d411fb3f1d487d7",
-    "constructs_l1_internal.tsv": "65e7d484cbaa849cb939148bd85fae92569043297b5803f2c18783d28699f53c",
-    "constructs_l1_cterm.fasta": "404eaa3b971f88a23583bf08849f4e5713d943cd574cb0d73339673653d01e26",
-    "constructs_l1_cterm.tsv": "f08765c6a810b3ab81247f2af025aa0bfafd5a1ebb1950db942190d135435592"
+    "constructs_l1_internal.fasta": "d8e0fa449dde334370a8a8e800f51131f9fa32a8eb63785090525580232c5448",
+    "constructs_l1_internal.tsv": "6418b2e599c746ac463da4bbc08b381cacb3a87a8512b2db57844d0f0f773731",
+    "constructs_l1_cterm.fasta": "d1091d32d118385324c21e8f73dcfc57eee42635512321410d7ca540f5d1512d",
+    "constructs_l1_cterm.tsv": "d62d595c5449f489b341151df19a289953eaa6344797603ecfdbba1b8d53309e"
   },
-  "inserts": 3341,
+  "inserts": 3368,
   "rules": {
     "gc50_max": 0.8,
     "cassette_end_gc50_margin": 0.75,
@@ -30,29 +30,29 @@
     "min_codon_usage": 0.1
   },
   "status": {
-    "pass": 3076,
+    "pass": 3103,
     "fixed": 241,
     "not_fully_fixable": 24
   },
   "category_before": {
-    "Low": 2397,
-    "Medium": 720,
+    "Low": 2420,
+    "Medium": 724,
     "High": 179,
     "Not Accepted": 45
   },
   "category_after": {
-    "Low": 2410,
-    "Medium": 907,
+    "Low": 2433,
+    "Medium": 911,
     "High": 24
   },
   "cassette_end_windows_over_margin": {
-    "before": 260,
-    "after": 260
+    "before": 247,
+    "after": 247
   },
   "codons_recoded": 844,
   "inserts_recoded": 249,
   "members_recoded": 200,
-  "members": 2743,
+  "members": 2761,
   "recodes_by_reason": {
     "domestication_early_atg": 4,
     "gc50_high": 548,
@@ -63,10 +63,10 @@
     "tn5_me": 13
   },
   "provisional_barcodes_checked": 3644,
-  "barcodes_assigned": 3341,
+  "barcodes_assigned": 3368,
   "barcode_n_bases_in_order": 0,
   "provisional_barcodes_inside_an_insert": 0,
   "recode_log_sha256": "802ce6757e233a26b9eb92102df46cfd56807fe6a25f03c0092b7572b44465b6",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-09-pre-freeze-i11d/l1_order_inserts_recoded.fasta",
-  "recoded_fasta_sha256": "6b5d93c232fb444f1250298d7b22654e73494ab7c40ae01d2453096a57d94bbb"
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-12-s3e8-18/l1_order_inserts_recoded.fasta",
+  "recoded_fasta_sha256": "b2b2c8ca70d18c93bfe9d668d6a07f6e2d14d5319a79d7fab720cc549513d17f"
 }
