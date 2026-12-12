@@ -113,11 +113,15 @@ def pack(files: dict[str, bytes]) -> bytes:
 def save() -> int:
     from deliverome_analysis.core.s3 import processed
 
+    existing = json.loads(RECORD.read_text()).get("bundles", {}) if RECORD.exists() else {}
     record = {"bundles": {}}
     for commit, what in COMMITS.items():
+        key = f"{BUNDLE_PREFIX}{commit[:8]}/rung_builds.tar"
+        if commit in existing and processed.exists(key):
+            record["bundles"][commit] = existing[commit]
+            continue
         files = files_at(commit)
         data = pack(files)
-        key = f"{BUNDLE_PREFIX}{commit[:8]}/rung_builds.tar"
         if not processed.exists(key):
             with tempfile.TemporaryDirectory() as tmp:
                 path = Path(tmp) / "rung_builds.tar"
