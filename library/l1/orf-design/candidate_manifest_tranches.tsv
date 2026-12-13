@@ -7513,3 +7513,21 @@ l1-p3360	l1-p3360	iso:GFRA4:Q9GZZ7	isoform	human	ENST00000319242	named transcrip
 l1-p3361	l1-p3361	iso:CRB3:Q9BUF7-2	isoform	human	ENST00000356762	named transcript	0	372	7939	2	2	6	2	462	False	deferred	not reserved	l1	isoform_panel	l2-p0419		
 l1-p3362	l1-p3362	iso:SLC12A6:Q9UHW9-2	isoform	human	ENST00000290209	named transcript	0	3300	10867	7	9	6	2	3390	False	deferred	not reserved	l1	isoform_panel	l2-p1322		
 l1-p3363	l1-p3363	iso:SUSD3:Q96L08-2	isoform	human	ENST00000375469	named transcript	0	729	8296	3	5	6	2	819	False	deferred	not reserved	l1	isoform_panel	l2-p1551		
+l1-p3364	l1-p3364	lib:GLG1	library_reference	human	ENST00000422840	named transcript	0	3540	11107	9	11	6	2	3630	False	deferred	not reserved	l1		l1-p3364		
+l1-p3365	l1-p3365	lib:TMEM87A	library_reference	human	ENST00000389834	named transcript	0	1668	9235	2	2	6	2	1758	False	deferred	not reserved	l1		l1-p3365		
+l1-p3366	l1-p3366	lib:KIAA0319L	library_reference	human	ENST00000325722	named transcript	0	3150	10717	1	1	6	2	3240	False	deferred	not reserved	l1		l1-p3366		
+l1-p3367	l1-p3367	lib:TSPAN3	library_reference	human	ENST00000267970	named transcript	0	762	8329	1	1	6	2	852	False	deferred	not reserved	l1		l1-p3367		
+l1-p3368	l1-p3368	lib:ATP7A	library_reference	human	ENST00000341514	named transcript	0	4503	12070	4	5	6	2	4593	False	deferred	not reserved	l1		l1-p3368		
+l1-p3369	l1-p3369	lib:SLC11A2	library_reference	human	ENST00000262052	named transcript	0	1686	9253	1	1	6	2	1776	False	deferred	not reserved	l1		l1-p3369		
+l1-p3370	l1-p3370	lib:ATP6V0A2	library_reference	human	ENST00000330342	named transcript	0	2571	10138	3	4	6	2	2661	False	deferred	not reserved	l1		l1-p3370		
+l1-p3371	l1-p3371	lib:PTTG1IP	library_reference	human	ENST00000330938	named transcript	0	543	8110	2	3	6	2	633	False	deferred	not reserved	l1		l1-p3371		
+l1-p3372	l1-p3372	lib:TRPV2	library_reference	human	ENST00000338560	named transcript	0	2295	9862	3	4	6	2	2385	False	deferred	not reserved	l1		l1-p3372		
+l1-p3373	l1-p3373	lib:HLA-F	library_reference	human	ENST00000259951	named transcript	0	1329	8896	3	3	6	2	1419	False	deferred	not reserved	l1		l1-p3373		
+l1-p3374	l1-p3374	lib:ATP6AP2	library_reference	human	ENST00000636580	named transcript	0	1053	8620	4	4	6	2	1143	False	deferred	not reserved	l1		l1-p3374		
+l1-p3375	l1-p3375	lib:CDC50B	library_reference	human	ENST00000555868	named transcript	0	1056	8623	0	0	6	2	1146	False	deferred	not reserved	l1		l1-p3375		
+l1-p3376	l1-p3376	lib:PLD4	library_reference	human	ENST00000392593	named transcript	0	1521	9088	5	7	6	2	1611	False	deferred	not reserved	l1		l1-p3376		
+l1-p3377	l1-p3377	lib:ITM2A	library_reference	human	ENST00000373298	named transcript	0	792	8359	3	4	6	2	882	False	deferred	not reserved	l1		l1-p3377		
+l1-p3378	l1-p3378	lib:RNF167	library_reference	human	ENST00000262482	named transcript	0	1053	8620	3	3	6	2	1143	False	deferred	not reserved	l1		l1-p3378		
+l1-p3379	l1-p3379	lib:ELAPOR1	library_reference	human	ENST00000369939	named transcript	0	3042	10609	6	6	6	2	3132	False	deferred	not reserved	l1		l1-p3379		
+l1-p3380	l1-p3380	lib:LAMP5	library_reference	human	ENST00000246070	named transcript	0	843	8410	2	2	6	2	933	False	deferred	not reserved	l1		l1-p3380		
+l1-p3381	l1-p3381	lib:CACNA2D2	library_reference	human	ENST00000424201	named transcript	0	3432	10999	10	11	6	2	3522	False	deferred	not reserved	l1		l1-p3381		

@@ -33,10 +33,10 @@ ASPH	Q12797	fail	mostly_intracellular
 ATP2C2	O75185	fail	mostly_intracellular		
 ATP4A	P20648	fail	mostly_intracellular		
 ATP5F1B	P06576	fail	mostly_intracellular		
-ATP6AP2	O75787	fail	mostly_intracellular		
-ATP6V0A2	Q9Y487	fail	mostly_intracellular		
+ATP6AP2	O75787	fail	mostly_intracellular	S3E8	
+ATP6V0A2	Q9Y487	fail	mostly_intracellular	S3E8	
 ATP6V0D2	Q8N8Y2	fail	mostly_intracellular		
-ATP7A	Q04656	fail	mostly_intracellular		
+ATP7A	Q04656	fail	mostly_intracellular	S3E8	
 ATP8B1	O43520	fail	mostly_intracellular		
 ATRAID	Q6UW56	fail	mostly_intracellular		
 B4GALT1	P15291	fail	mostly_intracellular		
@@ -58,7 +58,7 @@ CAV2	P51636	fail	mostly_intracellular
 CCN2	P29279	fail	mostly_intracellular		
 CD63	P08962	fail	mostly_intracellular		
 CD68	P34810	fail	mostly_intracellular		
-CDC50B	Q3MIR4	fail	mostly_intracellular		
+CDC50B	Q3MIR4	fail	mostly_intracellular	S3E8	
 CEMIP	Q8WUJ3	fail	mostly_intracellular		
 CFP	P27918	fail	mostly_intracellular		
 CHGB	P05060	fail	mostly_intracellular		
@@ -88,7 +88,7 @@ DRAM2	Q6UX65	fail	mostly_intracellular
 DUOXA2	Q1HG44	fail	mostly_intracellular		
 DYSF	O75923	fail	mostly_intracellular		
 EDAR	Q9UNE0	fail	mostly_intracellular		
-ELAPOR1	Q6UXG2	fail	mostly_intracellular		
+ELAPOR1	Q6UXG2	fail	mostly_intracellular	S3E8	
 ENO1	P06733	fail	mostly_intracellular		
 ENPP2	Q13822	fail	mostly_intracellular		
 EPS8	Q12929	fail	mostly_intracellular		
@@ -103,7 +103,7 @@ FUCA2	Q9BTY2	fail	mostly_intracellular
 FURIN	P09958	fail	mostly_intracellular		
 FUT2	Q10981	fail	mostly_intracellular		
 GJC1	P36383	fail	mostly_intracellular		
-GLG1	Q92896	fail	mostly_intracellular		
+GLG1	Q92896	fail	mostly_intracellular	S3E8	
 GPER1	Q99527	fail	mostly_intracellular		
 GPI	P06744	fail	mostly_intracellular		
 GPR143	P51810	fail	mostly_intracellular		
@@ -117,7 +117,7 @@ H2BC26	Q8N257	fail	mostly_intracellular
 HLA-DMB	P28068	fail	mostly_intracellular		
 HLA-DOB	P13765	fail	mostly_intracellular		
 HLA-E	P13747	fail	mostly_intracellular	OE	
-HLA-F	P30511	fail	mostly_intracellular		
+HLA-F	P30511	fail	mostly_intracellular	S3E8	
 HMGB1	P09429	fail	mostly_intracellular		
 HMMR	O75330	fail	mostly_intracellular		
 HPSE	Q9Y251	fail	mostly_intracellular		
@@ -137,7 +137,7 @@ IFITM2	Q01629	fail	mostly_intracellular
 IFITM3	Q01628	fail	mostly_intracellular		
 IGF2R	P11717	fail	mostly_intracellular		
 ISM1	B1AKI9	fail	mostly_intracellular		
-ITM2A	O43736	fail	mostly_intracellular		
+ITM2A	O43736	fail	mostly_intracellular	S3E8	
 IYD	Q6PHW0	fail	mostly_intracellular		
 IZUMO1	Q8IYV9	fail	mostly_intracellular		
 KARS1	Q15046	fail	mostly_intracellular		
@@ -152,14 +152,14 @@ KCNMB4	Q86W47	fail	mostly_intracellular
 KCNS1	Q96KK3	fail	mostly_intracellular		
 KCNS2	Q9ULS6	fail	mostly_intracellular		
 KCNV1	Q6PIU1	fail	mostly_intracellular		
-KIAA0319L	Q8IZA0	fail	mostly_intracellular		
+KIAA0319L	Q8IZA0	fail	mostly_intracellular	S3E8	
 KIR2DL4	Q99706	fail	mostly_intracellular		
 KRT1	P04264	fail	mostly_intracellular		
 KRT8	P05787	fail	mostly_intracellular		
 LAMP1	P11279	fail	mostly_intracellular		
 LAMP2	P13473	fail	mostly_intracellular		
 LAMP3	Q9UQV4	fail	mostly_intracellular		
-LAMP5	Q9UJQ1	fail	mostly_intracellular		
+LAMP5	Q9UJQ1	fail	mostly_intracellular	S3E8	
 LAPTM4B	Q86VI4	fail	mostly_intracellular		
 LCP1	P13796	fail	mostly_intracellular		
 LGALS1	P09382	fail	mostly_intracellular		
@@ -172,7 +172,7 @@ LGALS8	O00214	fail	mostly_intracellular
 LGALS9	O00182	fail	mostly_intracellular		
 LGMN	Q99538	fail	mostly_intracellular		
 LMTK3	Q96Q04	fail	mostly_intracellular		
-LNPEP	Q9UIQ6	fail	mostly_intracellular		
+LNPEP	Q9UIQ6	fail	mostly_intracellular	S3E8	
 LRRFIP1	Q32MZ4	fail	mostly_intracellular		
 LTK	P29376	fail	mostly_intracellular		
 LYZL4	Q96KX0	fail	mostly_intracellular		
@@ -229,7 +229,7 @@ PGRMC1	O00264	fail	mostly_intracellular
 PHB1	P35232	fail	mostly_intracellular		
 PHB2	Q99623	fail	mostly_intracellular		
 PKD2	Q13563	fail	mostly_intracellular		
-PLD4	Q96BZ4	fail	mostly_intracellular		
+PLD4	Q96BZ4	fail	mostly_intracellular	S3E8	
 PLEC	Q15149	fail	mostly_intracellular		
 PLP1	P60201	fail	mostly_intracellular		
 PPIA	P62937	fail	mostly_intracellular		
@@ -242,7 +242,7 @@ PTP4A3	O75365	fail	mostly_intracellular
 PTPRN	Q16849	fail	mostly_intracellular		
 PTPRN2	Q92932	fail	mostly_intracellular		
 PTPRR	Q15256	fail	mostly_intracellular		
-PTTG1IP	P53801	fail	mostly_intracellular		
+PTTG1IP	P53801	fail	mostly_intracellular	S3E8	
 QSOX1	O00391	fail	mostly_intracellular		
 RAB44	Q7Z6P3	fail	mostly_intracellular		
 RCN1	Q15293	fail	mostly_intracellular		
@@ -251,7 +251,7 @@ RGMB	Q6NW40	fail	mostly_intracellular	OE
 RGR	P47804	fail	mostly_intracellular		
 RNASE2	P10153	fail	mostly_intracellular		
 RNF128	Q8TEB7	fail	mostly_intracellular		
-RNF167	Q9H6Y7	fail	mostly_intracellular		
+RNF167	Q9H6Y7	fail	mostly_intracellular	S3E8	
 RNLS	Q5VYX0	fail	mostly_intracellular		
 RO60	P10155	fail	mostly_intracellular		
 ROM1	Q03395	fail	mostly_intracellular		
@@ -272,7 +272,7 @@ SERPINA12	Q8IW75	fail	mostly_intracellular
 SERPINE1	P05121	fail	mostly_intracellular		
 SFTPC	P11686	fail	mostly_intracellular		
 SIDT1	Q9NXL6	fail	mostly_intracellular		
-SLC11A2	P49281	fail	mostly_intracellular		
+SLC11A2	P49281	fail	mostly_intracellular	S3E8	
 SLC12A1	Q13621	fail	mostly_intracellular		
 SLC16A11	Q8NCK7	fail	mostly_intracellular		
 SLC16A13	Q7RTY0	fail	mostly_intracellular		
@@ -342,7 +342,7 @@ TMEM215	Q68D42	fail	mostly_intracellular
 TMEM237	Q96Q45	fail	mostly_intracellular		
 TMEM25	Q86YD3	fail	mostly_intracellular		
 TMEM63A	O94886	fail	mostly_intracellular		
-TMEM87A	Q8NBN3	fail	mostly_intracellular		
+TMEM87A	Q8NBN3	fail	mostly_intracellular	S3E8	
 TMEM97	Q5BJF2	fail	mostly_intracellular		
 TMPRSS12	Q86WS5	fail	mostly_intracellular		
 TMX1	Q9H3N1	fail	mostly_intracellular		
@@ -353,8 +353,8 @@ TRARG1	Q8IXB3	fail	mostly_intracellular
 TREML1	Q86YW5	fail	mostly_intracellular		
 TRIM72	Q6ZMU5	fail	mostly_intracellular		
 TRPM1	Q7Z4N2	fail	mostly_intracellular		
-TRPV2	Q9Y5S1	fail	mostly_intracellular		
-TSPAN3	O60637	fail	mostly_intracellular		
+TRPV2	Q9Y5S1	fail	mostly_intracellular	S3E8	
+TSPAN3	O60637	fail	mostly_intracellular	S3E8	
 TYRP1	P17643	fail	mostly_intracellular		
 VAMP7	P51809	fail	mostly_intracellular		
 VIM	P08670	fail	mostly_intracellular		

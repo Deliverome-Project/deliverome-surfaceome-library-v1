@@ -119,7 +119,6 @@ C1QL3	Q5VWW1	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not
 C1orf56	Q9BUN1	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
 C3	P01024	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
 C9	P02748	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
-CACNA2D2	Q9NY47	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
 CATSPERT	Q53TS8	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
 CAV1	Q03135	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
 CAV3	P56539	excluded			anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2637,10 +2636,7 @@ ASPH	Q12797	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	n
 ATP2C2	O75185	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ATP4A	P20648	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ATP5F1B	P06576	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-ATP6AP2	O75787	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-ATP6V0A2	Q9Y487	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ATP6V0D2	Q8N8Y2	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-ATP7A	Q04656	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ATP8B1	O43520	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ATRAID	Q6UW56	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 B4GALT1	P15291	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2661,7 +2657,6 @@ CAV2	P51636	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	n
 CCN2	P29279	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 CD63	P08962	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 CD68	P34810	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-CDC50B	Q3MIR4	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 CEMIP	Q8WUJ3	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 CFP	P27918	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 CHGB	P05060	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2690,7 +2685,6 @@ DRAM2	Q6UX65	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	
 DUOXA2	Q1HG44	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 DYSF	O75923	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 EDAR	Q9UNE0	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-ELAPOR1	Q6UXG2	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ENO1	P06733	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ENPP2	Q13822	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 EPS8	Q12929	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2704,7 +2698,6 @@ FUCA2	Q9BTY2	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	
 FURIN	P09958	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 FUT2	Q10981	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 GJC1	P36383	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-GLG1	Q92896	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 GPER1	Q99527	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 GPI	P06744	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 GPR143	P51810	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2717,7 +2710,6 @@ GSDME	O60443	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	
 H2BC26	Q8N257	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 HLA-DMB	P28068	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 HLA-DOB	P13765	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-HLA-F	P30511	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 HMGB1	P09429	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 HMMR	O75330	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 HPSE	Q9Y251	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2737,7 +2729,6 @@ IFITM2	Q01629	excluded			surface fraction	pass	pass	fail	not_reached	not_reached
 IFITM3	Q01628	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 IGF2R	P11717	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ISM1	B1AKI9	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-ITM2A	O43736	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 IYD	Q6PHW0	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 IZUMO1	Q8IYV9	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KARS1	Q15046	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2751,14 +2742,12 @@ KCNMB4	Q86W47	excluded			surface fraction	pass	pass	fail	not_reached	not_reached
 KCNS1	Q96KK3	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KCNS2	Q9ULS6	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KCNV1	Q6PIU1	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-KIAA0319L	Q8IZA0	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KIR2DL4	Q99706	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KRT1	P04264	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KRT8	P05787	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LAMP1	P11279	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LAMP2	P13473	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LAMP3	Q9UQV4	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-LAMP5	Q9UJQ1	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LAPTM4B	Q86VI4	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LCP1	P13796	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LGALS1	P09382	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2771,7 +2760,6 @@ LGALS8	O00214	excluded			surface fraction	pass	pass	fail	not_reached	not_reached
 LGALS9	O00182	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LGMN	Q99538	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LMTK3	Q96Q04	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-LNPEP	Q9UIQ6	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LRRFIP1	Q32MZ4	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LTK	P29376	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 LYZL4	Q96KX0	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2824,7 +2812,6 @@ PGRMC1	O00264	excluded			surface fraction	pass	pass	fail	not_reached	not_reached
 PHB1	P35232	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PHB2	Q99623	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PKD2	Q13563	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-PLD4	Q96BZ4	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PLEC	Q15149	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PLP1	P60201	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PPIA	P62937	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2837,7 +2824,6 @@ PTP4A3	O75365	excluded			surface fraction	pass	pass	fail	not_reached	not_reached
 PTPRN	Q16849	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PTPRN2	Q92932	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 PTPRR	Q15256	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-PTTG1IP	P53801	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 QSOX1	O00391	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RAB44	Q7Z6P3	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RCN1	Q15293	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2845,7 +2831,6 @@ RFTN1	Q14699	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	
 RGR	P47804	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RNASE2	P10153	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RNF128	Q8TEB7	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-RNF167	Q9H6Y7	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RNLS	Q5VYX0	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RO60	P10155	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ROM1	Q03395	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2866,7 +2851,6 @@ SERPINA12	Q8IW75	excluded			surface fraction	pass	pass	fail	not_reached	not_reac
 SERPINE1	P05121	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SFTPC	P11686	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SIDT1	Q9NXL6	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-SLC11A2	P49281	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SLC12A1	Q13621	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SLC16A11	Q8NCK7	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SLC16A13	Q7RTY0	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2931,7 +2915,6 @@ TMEM215	Q68D42	excluded			surface fraction	pass	pass	fail	not_reached	not_reache
 TMEM237	Q96Q45	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TMEM25	Q86YD3	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TMEM63A	O94886	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-TMEM87A	Q8NBN3	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TMEM97	Q5BJF2	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TMPRSS12	Q86WS5	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TMX1	Q9H3N1	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -2941,8 +2924,6 @@ TRARG1	Q8IXB3	excluded			surface fraction	pass	pass	fail	not_reached	not_reached
 TREML1	Q86YW5	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TRIM72	Q6ZMU5	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TRPM1	Q7Z4N2	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-TRPV2	Q9Y5S1	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
-TSPAN3	O60637	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TYRP1	P17643	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 VAMP7	P51809	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 VIM	P08670	excluded			surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
@@ -5116,6 +5097,7 @@ ZP1	P60852	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ZP2	Q05996	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ZP3	P21754	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
 ZP4	Q12836	in_library	core	T1		pass	pass	pass	pass	pass	pass	pass	pass	pass
+CACNA2D2	Q9NY47	in_library	S3E8 surface-proteomics rescue		anchored	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached
 CALHM3	Q86XJ0	in_library	little-studied UniProt tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 CATSPERE	Q5SY80	in_library	little-studied UniProt tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
 OR4S2	Q8NH73	in_library	GPCR screen tier		co-receptor	pass	pass	pass	pass	fail	not_reached	not_reached	not_reached	not_reached
@@ -5315,19 +5297,37 @@ XKR7	Q5GH72	in_library	little-studied UniProt tier		surface evidence	fail	not_re
 ACKR2	O00590	in_library	GPCR screen tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 ADRA2C	P18825	in_library	GPCR screen tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 AQP2	P41181	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+ATP6AP2	O75787	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+ATP6V0A2	Q9Y487	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+ATP7A	Q04656	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 BACE1	P56817	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+CDC50B	Q3MIR4	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 DLL3	Q9NYJ7	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+ELAPOR1	Q6UXG2	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 FCGRT	P55899	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+GLG1	Q92896	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 HLA-E	P13747	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+HLA-F	P30511	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+ITM2A	O43736	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 KCNH5	Q8NCM2	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+KIAA0319L	Q8IZA0	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+LAMP5	Q9UJQ1	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+LNPEP	Q9UIQ6	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 M6PR	P20645	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 MR1	Q95460	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 OR10G7	Q8NGN6	in_library	little-studied UniProt tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 OXTR	P30559	in_library	GPCR screen tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+PLD4	Q96BZ4	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+PTTG1IP	P53801	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 RGMB	Q6NW40	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+RNF167	Q9H6Y7	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+SLC11A2	P49281	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SLC2A12	Q8TD20	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 SLC2A4	P14672	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TAAR1	Q96RJ0	in_library	GPCR screen tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TAAR2	Q9P1P5	in_library	GPCR screen tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TAS2R42	Q7RTR8	in_library	little-studied UniProt tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+TMEM87A	Q8NBN3	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
 TNFSF11	O14788	in_library	overexpression tier		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+TRPV2	Q9Y5S1	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached
+TSPAN3	O60637	in_library	S3E8 surface-proteomics rescue		surface fraction	pass	pass	fail	not_reached	not_reached	not_reached	not_reached	not_reached	not_reached

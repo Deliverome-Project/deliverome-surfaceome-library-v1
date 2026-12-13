@@ -162,6 +162,9 @@ ATP2B1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cyto
 ATP2B2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cytoplasmic	160
 ATP2B3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cytoplasmic	163
 ATP2B4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cytoplasmic	157
+ATP6AP2	type I	type I		1	16	extracellular	20
+ATP6V0A2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	48
+ATP7A	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	98
 ATRN	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	128
 ATRNL1	type I	type I		1	60	extracellular	127
 AVPR1A	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	67
@@ -217,6 +220,7 @@ CA4	GPI	GPI		0	19	extracellular
 CA9	type I	type I		1	37	extracellular	24
 CACHD1	type I	type I		1	35	extracellular	158
 CACNA2D1	GPI	GPI		1	24	extracellular	9
+CACNA2D2	no TM helix	no TM helix		0	60	extracellular	
 CACNA2D3	GPI	GPI		0	33	extracellular	
 CACNA2D4	GPI	GPI		0	60	extracellular	
 CACNG1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	18
@@ -331,6 +335,7 @@ CD96	type I	type I		1	21	extracellular	44
 CD99	type I	type I		1	20	extracellular	39
 CD99L2	type I	type I		1	25	extracellular	56
 CDC50A	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	15
+CDC50B	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	11
 CDCP1	type I	type I		1	29	extracellular	148
 CDH1	type I	type I		1	22	extracellular	152
 CDH10	type I	type I		1	22	extracellular	156
@@ -556,6 +561,7 @@ EFNB1	type I	type I		1	27	extracellular	83
 EFNB2	type I	type I		1	25	extracellular	83
 EFNB3	type I	type I		1	27	extracellular	92
 EGFR	type I	type I		1	24	extracellular	543
+ELAPOR1	type I	type I		1	41	extracellular	82
 ELFN1	type I	type I		1	27	extracellular	390
 ELFN2	type I	type I		1	22	extracellular	403
 EMB	type I	type I		1	32	extracellular	46
@@ -728,6 +734,7 @@ GJC3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytopla
 GJD3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	84
 GJD4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	153
 GJE1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	9
+GLG1	type I	type I		1	27	extracellular	13
 GLIPR1	type I	type I		1	21	extracellular	11
 GLIPR1L1	GPI	GPI		0	23	extracellular	
 GLP1R	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	23	extracellular	58
@@ -877,6 +884,7 @@ HLA-A	type I	type I		1	24	extracellular	33
 HLA-B	type I	type I		1	24	extracellular	31
 HLA-C	type I	type I		1	24	extracellular	34
 HLA-E	type I	type I		1	21	extracellular	29
+HLA-F	type I	type I		1	21	extracellular	113
 HLA-G	type I	type I		1	24	extracellular	6
 HPN	type II	type II		1	0	cytoplasmic	378
 HRH1	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	16
@@ -996,6 +1004,7 @@ ITGB5	type I	type I		1	24	extracellular	51
 ITGB6	type I	type I		1	21	extracellular	58
 ITGB7	type I	type I		1	17	extracellular	52
 ITGB8	type I	type I		1	42	extracellular	65
+ITM2A	type II	type II		1	0	cytoplasmic	189
 ITM2B	type II	type II		1	0	cytoplasmic	191
 IZUMO1R	GPI	GPI		0	19	extracellular	
 IZUMO2	type I	type I		1	20	extracellular	12
@@ -1071,6 +1080,7 @@ KCNU1	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	ex
 KDR	type I	type I		1	19	extracellular	571
 KEL	type II	type II		1	0	cytoplasmic	666
 KIAA0319	type I	type I		1	20	extracellular	94
+KIAA0319L	type I	type I		1	49	extracellular	97
 KIAA2013	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	20
 KIR2DL1	type I	type I		1	21	extracellular	84
 KIR2DL2	type I	type I		1	21	extracellular	84
@@ -1104,6 +1114,7 @@ KREMEN2	type I	type I		1	25	extracellular	75
 L1CAM	type I	type I		1	19	extracellular	114
 LAG3	type I	type I		1	19	extracellular	54
 LAIR1	type I	type I		1	21	extracellular	103
+LAMP5	type I	type I		1	29	extracellular	22
 LAX1	type III	type III		1	0	extracellular	340
 LAYN	type I	type I		1	24	extracellular	126
 LCTL	type I	type I		1	21	extracellular	5
@@ -1684,6 +1695,7 @@ PKD2L1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytop
 PLA2R1	type I	type I		1	20	extracellular	43
 PLAUR	GPI	GPI		0	22	extracellular	
 PLB1	type I	type I		1	21	extracellular	20
+PLD4	type II	type II		1	0	cytoplasmic	455
 PLET1	GPI	GPI		0	25	extracellular	
 PLLP	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	20
 PLPP1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	38
@@ -1751,6 +1763,7 @@ PTPRM	type I	type I		1	20	extracellular	688
 PTPRO	type I	type I		1	29	extracellular	373
 PTPRT	type I	type I		1	25	extracellular	673
 PTPRU	type I	type I		1	18	extracellular	666
+PTTG1IP	type I	type I		1	32	extracellular	62
 PTTG1IP2	type I	type I		1	30	extracellular	36
 PVR	type I	type I		1	27	extracellular	53
 PVRIG	type I	type I		1	19	extracellular	134
@@ -1773,6 +1786,7 @@ RHO	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extr
 RNF130	multipass N-out	multipass N-out	multipass, N-terminus extracellular	2	27	extracellular	14
 RNF149	type I	type I		1	32	extracellular	179
 RNF150	type I	type I		1	34	extracellular	209
+RNF167	type I	type I		1	24	extracellular	156
 RNF215	type I	type I		1	43	extracellular	106
 RNF43	type I	type I		1	33	extracellular	564
 RNFT2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	95
@@ -1868,6 +1882,7 @@ SLC10A1	multipass N-out	multipass N-out	multipass, N-terminus extracellular	9	0	
 SLC10A2	multipass N-out	multipass N-out	multipass, N-terminus extracellular	9	0	extracellular	41
 SLC10A5	multipass N-out	multipass N-out	multipass, N-terminus extracellular	9	19	extracellular	20
 SLC10A6	multipass N-out	multipass N-out	multipass, N-terminus extracellular	9	0	extracellular	69
+SLC11A2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	12	0	cytoplasmic	34
 SLC12A2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	12	0	cytoplasmic	461
 SLC12A3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	12	0	cytoplasmic	425
 SLC12A4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	12	0	cytoplasmic	431
@@ -2234,6 +2249,7 @@ TMEM47	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytop
 TMEM63B	multipass N-out	multipass N-out	multipass, N-terminus extracellular	11	10	extracellular	106
 TMEM67	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	36	extracellular	32
 TMEM81	type I	type I		1	24	extracellular	8
+TMEM87A	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	21	extracellular	95
 TMEM89	type I	type I		1	22	extracellular	77
 TMEM8B	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	47
 TMEM95	type I	type I		1	16	extracellular	11
@@ -2310,6 +2326,7 @@ TRPM4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytopl
 TRPM5	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	192
 TRPM8	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	130
 TRPV1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	152
+TRPV2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	123
 TRPV3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	109
 TRPV4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	149
 TRPV5	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	6	0	cytoplasmic	152
@@ -2326,6 +2343,7 @@ TSPAN16	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cyto
 TSPAN17	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	73
 TSPAN18	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	7
 TSPAN2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	10
+TSPAN3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	21
 TSPAN31	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	16
 TSPAN33	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	27
 TSPAN4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	14

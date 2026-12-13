@@ -161,6 +161,9 @@ ATP2B1	core		gene filter
 ATP2B2	core		gene filter
 ATP2B3	core		gene filter
 ATP2B4	core		gene filter
+ATP6AP2	S3E8 surface-proteomics rescue		gene filter
+ATP6V0A2	S3E8 surface-proteomics rescue		gene filter
+ATP7A	S3E8 surface-proteomics rescue		gene filter
 ATRN	core		gene filter
 ATRNL1	core		gene filter
 AVPR1A	core		gene filter
@@ -215,6 +218,7 @@ CA4	core		gene filter
 CA9	core		gene filter
 CACHD1	core		gene filter
 CACNA2D1	core		gene filter
+CACNA2D2	S3E8 surface-proteomics rescue		gene filter
 CACNA2D3	core		gene filter
 CACNA2D4	core		gene filter
 CACNG1	core		gene filter
@@ -329,6 +333,7 @@ CD96	core		gene filter
 CD99	core		gene filter
 CD99L2	core		gene filter
 CDC50A	core		gene filter
+CDC50B	S3E8 surface-proteomics rescue		gene filter
 CDCP1	core		gene filter
 CDH1	core		gene filter
 CDH10	core		gene filter
@@ -553,6 +558,7 @@ EFNB1	core		gene filter
 EFNB2	core		gene filter
 EFNB3	core		gene filter
 EGFR	core		gene filter
+ELAPOR1	S3E8 surface-proteomics rescue		gene filter
 ELFN1	core		gene filter
 ELFN2	core		gene filter
 EMB	core		gene filter
@@ -723,6 +729,7 @@ GJC3	core		gene filter
 GJD3	core		gene filter
 GJD4	core		gene filter
 GJE1	core		gene filter
+GLG1	S3E8 surface-proteomics rescue		gene filter
 GLIPR1	core		gene filter
 GLIPR1L1	core		gene filter
 GLP1R	core		gene filter
@@ -872,6 +879,7 @@ HLA-A	core		gene filter
 HLA-B	core		gene filter
 HLA-C	core		gene filter
 HLA-E	overexpression tier		gene filter
+HLA-F	S3E8 surface-proteomics rescue		gene filter
 HLA-G	core		gene filter
 HPN	core		gene filter
 HRH1	core		gene filter
@@ -991,6 +999,7 @@ ITGB5	core		gene filter
 ITGB6	core		gene filter
 ITGB7	core		gene filter
 ITGB8	core		gene filter
+ITM2A	S3E8 surface-proteomics rescue		gene filter
 ITM2B	core		gene filter
 IZUMO1R	core		gene filter
 IZUMO2	core		gene filter
@@ -1066,6 +1075,7 @@ KCNU1	core		gene filter
 KDR	core		gene filter
 KEL	core		gene filter
 KIAA0319	core		gene filter
+KIAA0319L	S3E8 surface-proteomics rescue		gene filter
 KIAA2013	little-studied UniProt tier		gene filter
 KIR2DL1	core		gene filter
 KIR2DL2	core		gene filter
@@ -1098,6 +1108,7 @@ KREMEN2	core		gene filter
 L1CAM	core		gene filter
 LAG3	core		gene filter
 LAIR1	core		gene filter
+LAMP5	S3E8 surface-proteomics rescue		gene filter
 LAX1	core		gene filter
 LAYN	core		gene filter
 LCTL	core		gene filter
@@ -1127,6 +1138,7 @@ LINGO3	core		gene filter
 LINGO4	little-studied UniProt tier		gene filter
 LMBR1L	core		gene filter
 LMBRD2	core		gene filter
+LNPEP	S3E8 surface-proteomics rescue		gene filter
 LPAR1	core		gene filter
 LPAR2	core		gene filter
 LPAR3	core		gene filter
@@ -1677,6 +1689,7 @@ PKD2L1	core		gene filter
 PLA2R1	core		gene filter
 PLAUR	core		gene filter
 PLB1	core		gene filter
+PLD4	S3E8 surface-proteomics rescue		gene filter
 PLET1	core		gene filter
 PLLP	core		gene filter
 PLPP1	core		gene filter
@@ -1744,6 +1757,7 @@ PTPRM	core		gene filter
 PTPRO	core		gene filter
 PTPRT	core		gene filter
 PTPRU	core		gene filter
+PTTG1IP	S3E8 surface-proteomics rescue		gene filter
 PTTG1IP2	little-studied UniProt tier		gene filter
 PVR	core		gene filter
 PVRIG	core		gene filter
@@ -1764,6 +1778,7 @@ RHBG	core		gene filter
 RHCG	core		gene filter
 RHO	core		gene filter
 RNF130	core		gene filter
+RNF167	S3E8 surface-proteomics rescue		gene filter
 RNF215	little-studied UniProt tier		gene filter
 RNF43	core		gene filter
 RNFT2	little-studied UniProt tier		gene filter
@@ -1859,6 +1874,7 @@ SLC10A1	core		gene filter
 SLC10A2	core		gene filter
 SLC10A5	core		gene filter
 SLC10A6	core		gene filter
+SLC11A2	S3E8 surface-proteomics rescue		gene filter
 SLC12A2	core		gene filter
 SLC12A3	core		gene filter
 SLC12A4	core		gene filter
@@ -2219,6 +2235,7 @@ TMEM47	core		gene filter
 TMEM63B	core		gene filter
 TMEM67	core		gene filter
 TMEM81	core		gene filter
+TMEM87A	S3E8 surface-proteomics rescue		gene filter
 TMEM89	little-studied UniProt tier		gene filter
 TMEM8B	core		gene filter
 TMEM95	core		gene filter
@@ -2295,6 +2312,7 @@ TRPM4	core		gene filter
 TRPM5	core		gene filter
 TRPM8	core		gene filter
 TRPV1	core		gene filter
+TRPV2	S3E8 surface-proteomics rescue		gene filter
 TRPV3	core		gene filter
 TRPV4	core		gene filter
 TRPV5	core		gene filter
@@ -2311,6 +2329,7 @@ TSPAN16	core		gene filter
 TSPAN17	core		gene filter
 TSPAN18	core		gene filter
 TSPAN2	core		gene filter
+TSPAN3	S3E8 surface-proteomics rescue		gene filter
 TSPAN31	core		gene filter
 TSPAN33	core		gene filter
 TSPAN4	core		gene filter
@@ -2382,7 +2401,6 @@ C1orf159	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-1
 CSF1	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
 FAM171B	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
 FAM234A	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
-LNPEP	dated addition	2026-11-25	PR #455 (01335bc) 2026-11-23-abundance-v8 surface-proteomics gap set (s3e8_gap_candidates.tsv)
 MFAP3	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
 MYORG	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)
 RNF149	dated addition	2026-11-22	reviewer-brief comments 2026-11-20 and 2026-11-22; surface_proteomics_gap_candidates.tsv (inputs pinned in surface_proteomics_inputs.json)

@@ -190,7 +190,7 @@ TJP1	Q07157	1748	5247	surface evidence	False	False	False	False	0
 COL5A3	P25940	1745	5238	surface evidence	False	False	False	False	0
 C4A	P0C0L4	1744	5235	surface evidence	False	False	False	False	0
 C4B_2	P0C0L5	1744	5235	surface evidence	False	False	False	False	0
-NALCN	Q8IZF0	1738	5217	co-receptor	False	False	False	False	0
+NALCN	Q8IZF0	1738	5217	ORF size	True	False	False	False	0
 PKD1L3	Q7Z443	1732	5199	co-receptor	False	False	False	False	0
 TRPM3	Q9HCF6	1732	5199	ORF size	True	False	False	False	0
 LY75	O60449	1722	5169	ORF size	True	False	False	False	1

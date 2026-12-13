@@ -2396,7 +2396,7 @@ l1-p2524	l1-p2524	TMPRSS2	isoform	human	C-terminal	built	1	built:1	#284
 l1-p2540	l1-p2540	CACNG5	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2542	l1-p2542	CD38	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2548	l1-p2548	CDH4	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2551	l1-p2551	CLDND1	ortholog	cyno	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p2551	l1-p2551	CLDND1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2561	l1-p2561	DPP4	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2581	l1-p2581	LYPD6B	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2587	l1-p2587	MPIG6B	ortholog	cyno	N after SP	built	1	built:1	#254		
@@ -2405,11 +2405,11 @@ l1-p2592	l1-p2592	OMG	ortholog	cyno	N after SP	built	1	built:1	#254
 l1-p2597	l1-p2597	PROCR	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2617	l1-p2617	TFRC	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2627	l1-p2627	UNC5D	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2628	l1-p2628	VTCN1	ortholog	cyno	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p2628	l1-p2628	VTCN1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2637	l1-p2637	ATP1B1	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p2641	l1-p2641	C11orf87	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2644	l1-p2644	CD14	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p2723	l1-p2723	TSPAN4	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2723	l1-p2723	TSPAN4	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2739	l1-p2739	SLC67A1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2740	l1-p2740	KIR2DS4	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2741	l1-p2741	OR12D1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -2433,7 +2433,7 @@ l1-p2949	l1-p2949	CD84	ortholog	cyno	N after SP	built	1	built:1	#254
 l1-p2950	l1-p2950	AMIGO3	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2951	l1-p2951	IL9R	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2952	l1-p2952	TNFRSF10B	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2953	l1-p2953	KCNK17	ortholog	cyno	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2953	l1-p2953	KCNK17	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2954	l1-p2954	KLRG1	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2955	l1-p2955	LY6L	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2956	l1-p2956	LYPD2	ortholog	cyno	N after SP	built	1	built:1	#254		
@@ -2452,17 +2452,17 @@ l1-p2969	l1-p2969	SLC47A1	ortholog	cyno	C-terminal	built	1	built:1	#284
 l1-p2971	l1-p2971	SLC9B1	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2972	l1-p2972	TEX29	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2974	l1-p2974	TNFRSF13B	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p2975	l1-p2975	TRPM2	ortholog	cyno	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2975	l1-p2975	TRPM2	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2976	l1-p2976	ZACN	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2977	l1-p2977	ADCY3	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2978	l1-p2978	ADGRG6	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2980	l1-p2980	CACNA2D1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2981	l1-p2981	CLDN14	ortholog	cyno	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p2981	l1-p2981	CLDN14	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2983	l1-p2983	COL25A1	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2984	l1-p2984	CORIN	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2985	l1-p2985	CPM	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2986	l1-p2986	EDA	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2987	l1-p2987	ENTPD2	ortholog	cyno	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p2987	l1-p2987	ENTPD2	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2988	l1-p2988	EPGN	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2989	l1-p2989	EPHB2	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2990	l1-p2990	ERBB4	ortholog	cyno	N after SP	built	1	built:1	#254		
@@ -2486,9 +2486,9 @@ l1-p3008	l1-p3008	OPRL1	ortholog	cyno	N at residue 1, multipass	built	1	decided:
 l1-p3009	l1-p3009	OR4K2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3010	l1-p3010	OR51E2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3011	l1-p3011	PCDH9	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3012	l1-p3012	SLC16A9	ortholog	cyno	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3012	l1-p3012	SLC16A9	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3013	l1-p3013	SLC22A8	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3014	l1-p3014	SLC2A1	ortholog	cyno	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3014	l1-p3014	SLC2A1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3015	l1-p3015	SLC4A11	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3016	l1-p3016	TGFBR3	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p3017	l1-p3017	TNFSF11	ortholog	cyno	C-terminal	built	1	built:1	#284		
@@ -2512,22 +2512,22 @@ l1-p3036	l1-p3036	ICAM1	ortholog	mouse	N after SP	built	1	built:1	#254
 l1-p3037	l1-p3037	IL17RA	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3038	l1-p3038	IL17RC	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3039	l1-p3039	IZUMO2	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3040	l1-p3040	MS4A7	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3040	l1-p3040	MS4A7	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3041	l1-p3041	NPY5R	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3042	l1-p3042	NRN1L	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3043	l1-p3043	OR10G6	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3044	l1-p3044	PCDHB15	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3045	l1-p3045	PLPP1	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3045	l1-p3045	PLPP1	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3046	l1-p3046	PLVAP	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3047	l1-p3047	PROCR	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3048	l1-p3048	SIGIRR	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p3049	l1-p3049	SLC13A1	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3050	l1-p3050	SLC14A2	ortholog	mouse	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p3051	l1-p3051	SLC34A2	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3050	l1-p3050	SLC14A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3051	l1-p3051	SLC34A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3052	l1-p3052	SLC3A2	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3053	l1-p3053	SLC43A1	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3054	l1-p3054	SLC44A4	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3055	l1-p3055	SLC46A2	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3054	l1-p3054	SLC44A4	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3055	l1-p3055	SLC46A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3056	l1-p3056	SLC5A4	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3057	l1-p3057	SPINT1	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3058	l1-p3058	TFPI	ortholog	mouse	N after SP	built	1	built:1	#254		
@@ -2566,10 +2566,10 @@ l1-p3096	l1-p3096	OR51E2	ortholog	mouse	N at residue 1, multipass	built	1	decide
 l1-p3097	l1-p3097	PCDH7	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3098	l1-p3098	POPDC3	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3099	l1-p3099	PRTG	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3100	l1-p3100	PTCH1	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3100	l1-p3100	PTCH1	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3101	l1-p3101	RHO	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3102	l1-p3102	RTN4R	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3103	l1-p3103	SLC26A9	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3103	l1-p3103	SLC26A9	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3104	l1-p3104	SLC39A10	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3106	l1-p3106	SLC6A11	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3107	l1-p3107	SLC6A13	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
@@ -2637,8 +2637,8 @@ l1-p3220	l1-p3220	ADGRL2	isoform	human	N after SP	built	1	built:1	#254
 l1-p3221	l1-p3221	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3222	l1-p3222	ADRA1A	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3223	l1-p3223	ART3	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3224	l1-p3224	ATP11C	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3225	l1-p3225	ATP12A	isoform	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p3224	l1-p3224	ATP11C	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3225	l1-p3225	ATP12A	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3227	l1-p3227	ATP1A2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3228	l1-p3228	BMPR1B	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p3229	l1-p3229	BMPR1B	isoform	human	N after SP	built	1	built:1	#254		
@@ -2652,10 +2652,10 @@ l1-p3241	l1-p3241	FGFR1	isoform	human	N after SP	built	1	built:1	#254
 l1-p3243	l1-p3243	GGT7	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3244	l1-p3244	GLRA2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3246	l1-p3246	GRIK2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3247	l1-p3247	HCN1	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3247	l1-p3247	HCN1	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3249	l1-p3249	KCNJ1	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3250	l1-p3250	KCNMA1	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3251	l1-p3251	KCNN1	isoform	human	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
+l1-p3251	l1-p3251	KCNN1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3252	l1-p3252	KCNT1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3253	l1-p3253	KCNT1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3255	l1-p3255	MELTF	isoform	human	N after SP	built	1	built:1	#254		
@@ -2664,21 +2664,21 @@ l1-p3261	l1-p3261	NTM	isoform	human	N after SP	built	1	built:1	#254
 l1-p3262	l1-p3262	OPRM1	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3264	l1-p3264	PRSS41	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3267	l1-p3267	SEMA7A	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3268	l1-p3268	SERINC1	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3269	l1-p3269	SERINC1	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3270	l1-p3270	SERINC3	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3273	l1-p3273	SLC16A7	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3274	l1-p3274	SLC1A6	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3268	l1-p3268	SERINC1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3269	l1-p3269	SERINC1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3270	l1-p3270	SERINC3	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3273	l1-p3273	SLC16A7	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3274	l1-p3274	SLC1A6	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3275	l1-p3275	SLC1A7	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3276	l1-p3276	SLC22A5	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3277	l1-p3277	SLC22A9	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3276	l1-p3276	SLC22A5	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3277	l1-p3277	SLC22A9	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3279	l1-p3279	SLC2A11	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3281	l1-p3281	SLC44A1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3282	l1-p3282	SLC4A2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3283	l1-p3283	SLC6A9	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3284	l1-p3284	SLC8A3	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3285	l1-p3285	SPNS2	isoform	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3288	l1-p3288	TMEM181	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3285	l1-p3285	SPNS2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3288	l1-p3288	TMEM181	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3290	l1-p3290	TMIGD2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3291	l1-p3291	TMPRSS13	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3293	l1-p3293	TNFSF10	isoform	human	C-terminal	built	1	built:1	#284		
@@ -2696,8 +2696,8 @@ l1-p3310	l1-p3310	SIGLEC16	library_reference	human	N after SP	built	1	built:1	#2
 l1-p3311	l1-p3311	TMEM117	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3312	l1-p3312	EFNA3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3313	l1-p3313	UMOD	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3314	l1-p3314	CLDN18	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3315	l1-p3315	KCNK2	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3314	l1-p3314	CLDN18	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3315	l1-p3315	KCNK2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3316	l1-p3316	SCNN1A	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3317	l1-p3317	SLC13A3	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3318	l1-p3318	SLC6A15	isoform	human	C-terminal	built	1	built:1	#284		
@@ -2725,20 +2725,38 @@ l1-p3342	l1-p3342	FAP	isoform	human	C-terminal	built	1	built:1	#284
 l1-p3343	l1-p3343	GPR119	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3345	l1-p3345	IL15RA	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3346	l1-p3346	CDH16	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3347	l1-p3347	ATP1A1	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3348	l1-p3348	GJA4	ortholog	mouse	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3347	l1-p3347	ATP1A1	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3348	l1-p3348	GJA4	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3349	l1-p3349	SLC38A12	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3350	l1-p3350	CLDN14	ortholog	mouse	internal	built	3	decided:3	#299 (loops) / #284 (snorkel)		
-l1-p3351	l1-p3351	SLC17A2	ortholog	mouse	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3350	l1-p3350	CLDN14	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3351	l1-p3351	SLC17A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3352	l1-p3352	AVPR1B	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3353	l1-p3353	PAQR5	ortholog	cyno	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3354	l1-p3354	ADCY8	ortholog	cyno	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3355	l1-p3355	ABCC4	ortholog	cyno	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3356	l1-p3356	GDPD2	ortholog	cyno	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3357	l1-p3357	DCST1	ortholog	cyno	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3353	l1-p3353	PAQR5	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3354	l1-p3354	ADCY8	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3355	l1-p3355	ABCC4	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3356	l1-p3356	GDPD2	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3357	l1-p3357	DCST1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3358	l1-p3358	BEST4	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3359	l1-p3359	SERINC2	isoform	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3359	l1-p3359	SERINC2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3360	l1-p3360	GFRA4	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3361	l1-p3361	CRB3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3362	l1-p3362	SLC12A6	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3363	l1-p3363	SUSD3	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3364	l1-p3364	GLG1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3365	l1-p3365	TMEM87A	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3366	l1-p3366	KIAA0319L	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3367	l1-p3367	TSPAN3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3368	l1-p3368	ATP7A	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3369	l1-p3369	SLC11A2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3370	l1-p3370	ATP6V0A2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3371	l1-p3371	PTTG1IP	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3372	l1-p3372	TRPV2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3373	l1-p3373	HLA-F	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3374	l1-p3374	ATP6AP2	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3375	l1-p3375	CDC50B	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3376	l1-p3376	PLD4	library_reference	human	C-terminal	built	1	built:1	#284		
+l1-p3377	l1-p3377	ITM2A	library_reference	human	C-terminal	built	1	built:1	#284		
+l1-p3378	l1-p3378	RNF167	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3379	l1-p3379	ELAPOR1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3380	l1-p3380	LAMP5	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3381	l1-p3381	CACNA2D2	library_reference	human	N after SP	built	1	built:1	#254		

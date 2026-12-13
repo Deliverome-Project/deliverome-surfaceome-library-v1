@@ -2,10 +2,10 @@
  "max_orf_nt": 5000,
  "applied_to": "UniProt canonical ORF of the gene record (residues x 3 + stop)",
  "cohort_genes_over_cap": 207,
- "first_failing_gate_is_orf_size": 100,
- "pass_every_other_core_gate": 99,
+ "first_failing_gate_is_orf_size": 101,
+ "pass_every_other_core_gate": 100,
  "meet_every_other_low_literature_condition_only": 1,
- "kept_out_of_l1_by_the_cap_alone": 100,
+ "kept_out_of_l1_by_the_cap_alone": 101,
  "screen_validated_gpcrs_over_cap": [],
  "over_cap_but_in_l1_gene_list": [],
  "kept_out_with_l2_truncation_constructs": [

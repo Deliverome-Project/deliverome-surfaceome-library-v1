@@ -83,6 +83,7 @@ l1-p2396	ART3	isoform		nterm_native	refold of native_site after 27 failed (8 epi
 l1-p3223	ART3	isoform		nterm_native	refold of native_site after 27 failed (9 epitope residues confidently packed on the native domain); next SignalP-passing form
 l1-p0139	ART4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0147	ASTN1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p3374	ATP6AP2	library_reference		nterm_native	re-prediction-gated site at c+1 before the predicted fold (onset 17; SignalP 6 SP@16 p=0.9823)
 l1-p0168	AXL	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0172	BCAM	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (84)
 l1-p0173	BCAN	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -398,6 +399,7 @@ l1-p0699	GHR	library_reference		nterm_native	re-prediction-gated site before the
 l1-p2441	GHR	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0700	GHRHR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0702	GIPR	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p3364	GLG1	library_reference		nterm_native	re-prediction-gated site before the predicted fold (onset 110; SignalP 6 SP@27 p=0.9788; also downstream of UniProt SP 1-29)
 l1-p0722	GLIPR1L1	library_reference		nterm_native	cleavage shifts to 23 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p0723	GLP1R	library_reference		nterm_native	refold of native_site after 29 failed (ALFA buried (RSA 0.219)); next SignalP-passing form
 l1-p0725	GLRA1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -826,6 +828,7 @@ l1-p2494	PTPRK	isoform		nterm_native	re-prediction-gated site before the predict
 l1-p1714	PTPRM	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1715	PTPRO	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (71)
 l1-p1716	PTPRT	library_reference		nterm_native	re-prediction-gated site before the predicted fold
+l1-p3371	PTTG1IP	library_reference		nterm_native	re-prediction-gated site before the predicted fold (onset 39, 5 aa before Cys40; SignalP 6 SP@32 p=0.9771)
 l1-p1719	PVR	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)
 l1-p1720	PVRIG	library_reference		nterm_native	cleavage shifts to 20 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p1722	RAET1E	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (43)
@@ -977,6 +980,7 @@ l1-p2184	TMEM190	library_reference		nterm_native	re-prediction-gated site before
 l1-p2200	TMEM67	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (91)
 l1-p3297	TMEM67	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p2201	TMEM81	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (72)
+l1-p3365	TMEM87A	library_reference		nterm_native	re-prediction-gated site before the predicted fold (onset 51; SignalP 6 SP@21 p=0.9902; also downstream of DeepTMHMM v2 SP 1-36)
 l1-p2204	TMEM89	library_reference		nterm_native	refold of native_site after 23 failed (lDDT within 15 of the site 0.375 < 0.7); next SignalP-passing form
 l1-p2207	TMIGD1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)
 l1-p3063	TMIGD1	ortholog		nterm_native	ortholog SignalP release admitted; gated site

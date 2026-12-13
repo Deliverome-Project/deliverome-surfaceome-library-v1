@@ -51,6 +51,10 @@ TIER_FILES = {
     "LL": ("11_tier_low_literature_uniprot", "low-literature UniProt surface tier"),
     "SV": ("12_tier_screen_validated_gpcr", "screen-validated GPCR tier (Tedman et al., 2026)"),
     "OE": ("13_tier_overexpression_surface", "overexpression-surface tier"),
+    "S3E8": (
+        "13b_tier_s3e8_rescue",
+        "S3E8 surface-proteomics rescue tier (2026-12-12 Rule 1 + Rule 2)",
+    ),
 }
 
 
@@ -118,14 +122,31 @@ def tier_rows(F, s1: Path, membership: dict, removed: dict) -> dict[str, list[di
     sv = {g: v.get("immunostaining") for g, v in F._sv.items()}
     with (s1 / "oe_calls_136.tsv").open() as fh:
         oe = {r["gene"]: r["reason"] for r in csv.DictReader(fh, delimiter="\t")}
+    s3e8_rule = getattr(F, "_s3e8_rescue_rule", {})
+    s3e8_inputs = getattr(F, "_s3e8_rescue_inputs", {})
+
+    def _s3e8_evidence(g: str) -> str:
+        row = s3e8_inputs.get(g) or {}
+        rule = s3e8_rule.get(g, "")
+        pubs = row.get("s3e8_admitted_pubs", "")
+        arms = row.get("s3e8_admitted_arms", "")
+        if rule == "rule2_anchored_uniprot_ft":
+            lod = row.get("s3e8_lod_membrane", "")
+            return (
+                f"Rule 2 (anchored + UniProt FT): {pubs}/92 S3E8 pubs ({arms}/118 arms), "
+                f"lod_membrane={lod}, UniProt FT TRANSMEM/GPI"
+            )
+        return f"Rule 1 (surface fraction): {pubs}/92 S3E8 pubs ({arms}/118 arms), direct evidence"
+
     evidence = {
         "LL": lambda g: "UniProt cell-surface location (catalog low_lit_uniprot badge)",
         "SV": lambda g: f"anti-HA surface immunostaining {fmt(sv.get(g))} a.u.",
         "OE": lambda g: oe.get(g, ""),
+        "S3E8": _s3e8_evidence,
     }
     tiers: dict[str, list[dict]] = {k: [] for k in TIER_FILES}
     for g, t in sorted(membership.items()):
-        key = t if t in ("LL", "SV", "OE") else "core"
+        key = t if t in ("LL", "SV", "OE", "S3E8") else "core"
         r = by_gene[g]
         tiers[key].append(
             {

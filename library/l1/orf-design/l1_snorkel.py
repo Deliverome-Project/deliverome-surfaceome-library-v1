@@ -150,7 +150,11 @@ ARM_DECISIONS = (
 # plus superseded ASIC1 a4/a5 & SLC12A2 a4/a5; added published ASIC1 a3@298, a6@147 & SLC12A2 a7@573, a8@459).
 # 2026-12-09 pre-freeze-i9: Option 2 dossier concern triage (28 redundant/flagged arms dropped;
 # 126 refold-passing internal loop replacements added).
-ARM_DECISIONS_SHA256 = "757ff370b7838cbe985c6e914339d7727ebd96f340563685d2b2095263759e59"
+# 2026-12-12 s3e8-18: S3E8 18-gene rescue (+13 loops across TSPAN3, ATP7A, SLC11A2, ATP6V0A2,
+# TRPV2, HLA-F alpha3-stalk @300, CDC50B; +3 C-term snorkels on TSPAN3, SLC11A2, TRPV2).
+# 2026-12-13 iso-orth-1loop: held 49 redundant loop_2/loop_3 arms across 42 isoform (18) and
+# ortholog (15 mouse, 16 cyno) CDSs, keeping single best internal loop + paired C-term snorkels.
+ARM_DECISIONS_SHA256 = "e9af08664e9a8874f045da304d25925745846c43debb333923b94d5dc352e945"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:

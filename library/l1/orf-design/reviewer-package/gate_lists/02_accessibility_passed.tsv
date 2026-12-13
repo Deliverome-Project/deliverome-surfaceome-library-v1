@@ -211,10 +211,10 @@ ATP2C2	O75185	pass	moderate
 ATP4A	P20648	pass	moderate		
 ATP4B	P51164	pass	moderate		
 ATP5F1B	P06576	pass	moderate		
-ATP6AP2	O75787	pass	moderate		
-ATP6V0A2	Q9Y487	pass	moderate		
+ATP6AP2	O75787	pass	moderate	S3E8	
+ATP6V0A2	Q9Y487	pass	moderate	S3E8	
 ATP6V0D2	Q8N8Y2	pass	moderate		
-ATP7A	Q04656	pass	moderate		
+ATP7A	Q04656	pass	moderate	S3E8	
 ATP8B1	O43520	pass	moderate		
 ATRAID	Q6UW56	pass	moderate		
 ATRN	O75882	pass	high	T2	
@@ -291,7 +291,7 @@ CACNA1H	O95180	pass	high
 CACNA1I	Q9P0X4	pass	high		
 CACNA1S	Q13698	pass	high		
 CACNA2D1	P54289	pass	high	T1	
-CACNA2D2	Q9NY47	pass	moderate		
+CACNA2D2	Q9NY47	pass	moderate	S3E8	
 CACNA2D3	Q8IZS8	pass	high	T1	
 CACNA2D4	Q7Z3S7	pass	high	T1	
 CACNG1	Q06432	pass	moderate	T2	
@@ -437,7 +437,7 @@ CD96	P40200	pass	high	T1
 CD99	P14209	pass	high	T1	
 CD99L2	Q8TCZ2	pass	high	T1	
 CDC50A	Q9NV96	pass	high	T2	
-CDC50B	Q3MIR4	pass	moderate		
+CDC50B	Q3MIR4	pass	moderate	S3E8	
 CDCP1	Q9H5V8	pass	high	T1	
 CDH1	P12830	pass	high	T1	
 CDH10	Q9Y6N8	pass	moderate	T1	
@@ -746,7 +746,7 @@ EFNB3	Q15768	pass	high	T1
 EGFL6	Q8IUX8	pass	moderate		
 EGFLAM	Q63HQ2	pass	moderate		
 EGFR	P00533	pass	high	T1	
-ELAPOR1	Q6UXG2	pass	moderate		
+ELAPOR1	Q6UXG2	pass	moderate	S3E8	
 ELFN1	P0C7U0	pass	high	T1	
 ELFN2	Q5R3F8	pass	moderate	T1	
 EMB	Q6PCB8	pass	moderate	T1	
@@ -958,7 +958,7 @@ GJD3	Q8N144	pass	moderate	T2
 GJD4	Q96KN9	pass	moderate	T3	
 GJE1	A6NN92	pass	moderate	T2	
 GLDN	Q6ZMI3	pass	moderate		
-GLG1	Q92896	pass	moderate		
+GLG1	Q92896	pass	moderate	S3E8	
 GLIPR1	P48060	pass	moderate	T3	
 GLIPR1L1	Q6UWM5	pass	moderate	T1	
 GLP1R	P43220	pass	high	T2	
@@ -1139,7 +1139,7 @@ HLA-DRB3	P79483	pass	high
 HLA-DRB4	P13762	pass	high		
 HLA-DRB5	Q30154	pass	high		
 HLA-E	P13747	pass	high	OE	
-HLA-F	P30511	pass	high		
+HLA-F	P30511	pass	high	S3E8	
 HLA-G	P17693	pass	high	T1	
 HMGB1	P09429	pass	moderate		
 HMMR	O75330	pass	moderate		
@@ -1291,7 +1291,7 @@ ITGB5	P18084	pass	high	T1
 ITGB6	P18564	pass	high	T3	
 ITGB7	P26010	pass	high	T1	
 ITGB8	P26012	pass	high	T1	
-ITM2A	O43736	pass	moderate		
+ITM2A	O43736	pass	moderate	S3E8	
 ITM2B	Q9Y287	pass	moderate	T1	
 ITPRIPL1	Q6GPH6	pass	high		
 IYD	Q6PHW0	pass	moderate		
@@ -1394,7 +1394,7 @@ KCNV2	Q8TDN2	pass	moderate
 KDR	P35968	pass	high	T1	
 KEL	P23276	pass	high	T1	
 KIAA0319	Q5VV43	pass	moderate	T1	
-KIAA0319L	Q8IZA0	pass	moderate		
+KIAA0319L	Q8IZA0	pass	moderate	S3E8	
 KIDINS220	Q9ULH0	pass	moderate		
 KIR2DL1	P43626	pass	high	T1	
 KIR2DL2	P43627	pass	high	T1	
@@ -1438,7 +1438,7 @@ LAMA3	Q16787	pass	moderate
 LAMP1	P11279	pass	high		
 LAMP2	P13473	pass	moderate		
 LAMP3	Q9UQV4	pass	moderate		
-LAMP5	Q9UJQ1	pass	moderate		
+LAMP5	Q9UJQ1	pass	moderate	S3E8	
 LAPTM4B	Q86VI4	pass	moderate		
 LAT	O43561	pass	moderate		
 LAT2	Q9GZY6	pass	moderate		
@@ -1492,7 +1492,7 @@ LMBR1L	Q6UX01	pass	moderate	T2
 LMBRD2	Q68DH5	pass	moderate	T2	
 LMLN	Q96KR4	pass	moderate	T1	yes
 LMTK3	Q96Q04	pass	moderate		
-LNPEP	Q9UIQ6	pass	moderate		
+LNPEP	Q9UIQ6	pass	moderate	S3E8	
 LOXL2	Q9Y4K0	pass	moderate		
 LOXL4	Q96JB6	pass	moderate		
 LPAR1	Q92633	pass	high	T2	
@@ -2109,7 +2109,7 @@ PLAC1	Q9HBJ0	pass	moderate
 PLAU	P00749	pass	moderate		
 PLAUR	Q03405	pass	high	T1	
 PLB1	Q6P1J6	pass	moderate	T1	
-PLD4	Q96BZ4	pass	moderate		
+PLD4	Q96BZ4	pass	moderate	S3E8	
 PLEC	Q15149	pass	moderate		
 PLET1	Q6UQ28	pass	moderate	T1	
 PLG	P00747	pass	moderate		
@@ -2214,7 +2214,7 @@ PTPRT	O14522	pass	high	T1
 PTPRU	Q92729	pass	moderate	T1	
 PTPRZ1	P23471	pass	high		
 PTPRZ2	P23471	pass	high		
-PTTG1IP	P53801	pass	high		
+PTTG1IP	P53801	pass	high	S3E8	
 PVR	P15151	pass	high	T1	
 PVRIG	Q6DKI7	pass	high	T1	
 QRFPR	Q96P65	pass	high	T2	
@@ -2250,7 +2250,7 @@ RHO	P08100	pass	moderate	T2
 RNASE2	P10153	pass	moderate		
 RNF128	Q8TEB7	pass	moderate		
 RNF130	Q86XS8	pass	moderate	T2	
-RNF167	Q9H6Y7	pass	moderate		
+RNF167	Q9H6Y7	pass	moderate	S3E8	
 RNF43	Q68DV7	pass	high	T1	
 RNLS	Q5VYX0	pass	moderate		
 RO60	P10155	pass	moderate		
@@ -2395,7 +2395,7 @@ SLC10A1	Q14973	pass	high	T2
 SLC10A2	Q12908	pass	high	T2	
 SLC10A5	Q5PT55	pass	moderate	T2	
 SLC10A6	Q3KNW5	pass	high	T2	
-SLC11A2	P49281	pass	moderate		
+SLC11A2	P49281	pass	moderate	S3E8	
 SLC12A1	Q13621	pass	moderate		
 SLC12A2	P55011	pass	high	T2	
 SLC12A3	P55017	pass	moderate	T2	
@@ -2849,7 +2849,7 @@ TMEM63B	Q5T3F8	pass	moderate	T3
 TMEM67	Q5HYA8	pass	moderate	T2	
 TMEM72	A0PK05	pass	moderate		
 TMEM81	Q6P7N7	pass	moderate	T1	
-TMEM87A	Q8NBN3	pass	moderate		
+TMEM87A	Q8NBN3	pass	moderate	S3E8	
 TMEM8B	A6NDV4	pass	moderate	T2	
 TMEM95	Q3KNT9	pass	moderate	T1	
 TMEM97	Q5BJF2	pass	moderate		
@@ -2942,7 +2942,7 @@ TRPM6	Q9BX84	pass	moderate
 TRPM7	Q96QT4	pass	high		
 TRPM8	Q7Z2W7	pass	high	T2	
 TRPV1	Q8NER1	pass	high	T2	
-TRPV2	Q9Y5S1	pass	moderate		
+TRPV2	Q9Y5S1	pass	moderate	S3E8	
 TRPV3	Q8NET8	pass	high	T2	
 TRPV4	Q9HBA0	pass	high	T2	
 TRPV5	Q9NQA5	pass	high	T2	
@@ -2959,7 +2959,7 @@ TSPAN16	Q9UKR8	pass	moderate	T2
 TSPAN17	Q96FV3	pass	moderate	T2	
 TSPAN18	Q96SJ8	pass	moderate	T2	
 TSPAN2	O60636	pass	moderate	T2	
-TSPAN3	O60637	pass	moderate		
+TSPAN3	O60637	pass	moderate	S3E8	
 TSPAN31	Q12999	pass	moderate	T2	
 TSPAN33	Q86UF1	pass	high	T3	
 TSPAN4	O14817	pass	high	T2	
