@@ -1,7 +1,5 @@
 {
-  "main": "8c78d6a75c9437f961822b415ef326ac3eea00d4",
-  "tag": "2026-12-13-iso-orth-1loop",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-iso-orth-1loop/l1_order_inserts_recoded.fasta",
-  "fasta_sha256": "e47c3fefdd8be94c0138bf2767bd607cfc804df507adf6553b927b365c5a5b37",
-  "published_from": "741c6fee556e9248bea3b78660fef6dee87dea5b"
+  "main": "2809c26b5b3d5b70a8d0874d1df100e626a4afa0",
+  "tag": "2026-12-13-oversized-26",
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-26/l1_order_inserts_recoded.fasta"
 }
