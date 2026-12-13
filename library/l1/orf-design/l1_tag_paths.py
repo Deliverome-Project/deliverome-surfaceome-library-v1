@@ -185,7 +185,7 @@ def _print_report(rows: list[dict]) -> None:
         f"\n{'placement':46s} "
         + " ".join(f"{s:>12}" for s in ("library_ref", "isoform", "ortholog"))
     )
-    sets = ("library_reference", "isoform", "ortholog")
+    sets = ("library_reference", "giant_truncation", "isoform", "ortholog")
     for p, _ in counts.most_common():
         cells = [
             sum(1 for r in rows if r["placement"] == p and r["candidate_set"] == s) for s in sets

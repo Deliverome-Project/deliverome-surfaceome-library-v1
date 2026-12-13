@@ -1,5 +1,5 @@
 {
-  "library_genes": 2411,
+  "library_genes": 2414,
   "cohort_forms": 1920,
   "panel_forms": 150,
   "ortholog_pool_pairs": 3643,
@@ -7,8 +7,8 @@
   "ortholog_panel_genes": 194,
   "class_rows": {
     "type I": {
-      "library_genes": 866,
-      "library_share": 0.3592,
+      "library_genes": 869,
+      "library_share": 0.36,
       "cohort_genes": 442,
       "cohort_forms_observed": 394,
       "cohort_forms_prediction_only": 523,
@@ -30,12 +30,12 @@
       "ortholog_panel_genes": 53,
       "ortholog_uniform_expected_from_pool": 69.6,
       "ortholog_enrichment_vs_uniform_pool": 0.78,
-      "ortholog_uniform_expected_from_library": 71.8,
+      "ortholog_uniform_expected_from_library": 72.0,
       "ortholog_enrichment_vs_uniform_library": 0.75
     },
     "type II": {
       "library_genes": 133,
-      "library_share": 0.0552,
+      "library_share": 0.0551,
       "cohort_genes": 55,
       "cohort_forms_observed": 46,
       "cohort_forms_prediction_only": 62,
@@ -85,11 +85,11 @@
       "ortholog_uniform_expected_from_pool": 2.9,
       "ortholog_enrichment_vs_uniform_pool": 3.08,
       "ortholog_uniform_expected_from_library": 2.4,
-      "ortholog_enrichment_vs_uniform_library": 3.74
+      "ortholog_enrichment_vs_uniform_library": 3.75
     },
     "GPI": {
       "library_genes": 146,
-      "library_share": 0.0606,
+      "library_share": 0.0605,
       "cohort_genes": 55,
       "cohort_forms_observed": 46,
       "cohort_forms_prediction_only": 38,
@@ -116,7 +116,7 @@
     },
     "multipass N-out": {
       "library_genes": 681,
-      "library_share": 0.2825,
+      "library_share": 0.2821,
       "cohort_genes": 135,
       "cohort_forms_observed": 118,
       "cohort_forms_prediction_only": 174,
@@ -138,12 +138,12 @@
       "ortholog_panel_genes": 39,
       "ortholog_uniform_expected_from_pool": 51.5,
       "ortholog_enrichment_vs_uniform_pool": 0.78,
-      "ortholog_uniform_expected_from_library": 56.5,
+      "ortholog_uniform_expected_from_library": 56.4,
       "ortholog_enrichment_vs_uniform_library": 0.71
     },
     "multipass N-in": {
       "library_genes": 555,
-      "library_share": 0.2302,
+      "library_share": 0.2299,
       "cohort_genes": 261,
       "cohort_forms_observed": 189,
       "cohort_forms_prediction_only": 307,
@@ -255,7 +255,7 @@
     "multipass, N-terminus extracellular": 681
   },
   "panel_class_vs_built_reference_class_v1": {
-    "same": 2411,
+    "same": 2414,
     "different": {}
   },
   "panel_genes_by_subclass": {

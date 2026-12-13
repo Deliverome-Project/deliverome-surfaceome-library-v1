@@ -1000,6 +1000,7 @@ ITGAX	type I	type I		1	19	extracellular	35
 ITGB1	type I	type I		1	20	extracellular	44
 ITGB2	type I	type I		1	22	extracellular	46
 ITGB3	type I	type I		1	26	extracellular	44
+ITGB4	type I	type I		1	27	extracellular	1020
 ITGB5	type I	type I		1	24	extracellular	51
 ITGB6	type I	type I		1	21	extracellular	58
 ITGB7	type I	type I		1	17	extracellular	52
@@ -1213,6 +1214,7 @@ LY6H	GPI	GPI		0	25	extracellular
 LY6K	GPI	GPI		0	17	extracellular	
 LY6L	GPI	GPI		0	17	extracellular	
 LY6S	GPI	GPI		0	26	extracellular	
+LY75	type I	type I		1	27	extracellular	31
 LY9	type I	type I		1	45	extracellular	180
 LYNX1	GPI	GPI		0	20	extracellular	
 LYPD1	GPI	GPI		0	20	extracellular	
@@ -1858,6 +1860,7 @@ SHISA7	type I	type I		1	19	extracellular	332
 SHISA9	type I	type I		1	23	extracellular	253
 SHISAL1	type I	type I		1	25	extracellular	80
 SIGIRR	type III	type III		1	0	extracellular	270
+SIGLEC1	type I	type I		1	19	extracellular	47
 SIGLEC10	type I	type I		1	16	extracellular	126
 SIGLEC11	type I	type I		1	25	extracellular	114
 SIGLEC12	type I	type I		1	18	extracellular	93

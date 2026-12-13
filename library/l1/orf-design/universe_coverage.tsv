@@ -1000,6 +1000,7 @@ ITGAX	ENSG00000140678	True	True	True	True	True	False	False
 ITGB1	ENSG00000150093	True	True	True	True	True	True	True
 ITGB2	ENSG00000160255	True	True	True	True	True	False	False
 ITGB3	ENSG00000259207	True	True	True	False	False	True	False
+ITGB4	ENSG00000132470	True	True	True	True	True	True	False
 ITGB5	ENSG00000082781	True	True	True	True	True	False	True
 ITGB6	ENSG00000115221	True	True	True	True	True	True	True
 ITGB7	ENSG00000139626	True	True	True	True	True	True	True
@@ -1213,6 +1214,7 @@ LY6H	ENSG00000176956	True	True	True	True	True	True	True
 LY6K	ENSG00000160886	True	False	False	True	True	True	False
 LY6L	ENSG00000261667	False	False	False	True	False	False	False
 LY6S	ENSG00000291309	False	False	False	False	False	False	False
+LY75	ENSG00000054219	True	True	True	True	True	True	False
 LY9	ENSG00000122224	True	True	True	False	False	True	True
 LYNX1	ENSG00000180155	False	False	False	False	False	True	False
 LYPD1	ENSG00000150551	True	True	True	True	True	True	True
@@ -1861,6 +1863,7 @@ SHISA7	ENSG00000187902	True	True	True	False	False	False	False
 SHISA9	ENSG00000237515	True	True	True	False	False	True	True
 SHISAL1	ENSG00000138944	True	True	True	False	False	False	False
 SIGIRR	ENSG00000185187	True	True	True	True	True	True	True
+SIGLEC1	ENSG00000088827	True	True	True	True	True	True	False
 SIGLEC10	ENSG00000142512	True	False	False	True	True	True	True
 SIGLEC11	ENSG00000161640	True	False	False	False	False	True	False
 SIGLEC12	ENSG00000254521	True	False	False	True	True	True	False

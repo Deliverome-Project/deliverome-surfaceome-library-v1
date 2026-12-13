@@ -40,7 +40,7 @@ PLACEMENTS = [
     "C-terminal",
     "internal",
 ]
-SETS = ["library_reference", "isoform", "ortholog"]
+SETS = ["library_reference", "giant_truncation", "isoform", "ortholog"]
 
 
 def _tsv(path: Path) -> list[dict]:
@@ -611,6 +611,7 @@ def figures(n: dict) -> None:
     # Figure 2: placement rung per member, by candidate set.
     set_colors = {
         "library_reference": get_color("secondary"),
+        "giant_truncation": get_color("neutral"),
         "isoform": get_color("accent"),
         "ortholog": get_color("quaternary"),
     }
@@ -664,6 +665,7 @@ def _draw_candidate_sets_figure(out_dir: Path) -> None:
     rows = _tsv(S4E9 / "l1_tag_paths.tsv")
     groups = [
         ("library_reference", "human", "Human reference", get_color("secondary")),
+        ("giant_truncation", "human", "Giant truncations", get_color("neutral")),
         ("isoform", "human", "Human isoforms", get_color("accent")),
         ("ortholog", "mouse", "Mouse orthologs", get_color("quaternary")),
         ("ortholog", "cyno", "Cynomolgus orthologs", get_color("primary")),

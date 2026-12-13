@@ -7531,3 +7531,29 @@ l1-p3378	l1-p3378	lib:RNF167	library_reference	human	ENST00000262482	named trans
 l1-p3379	l1-p3379	lib:ELAPOR1	library_reference	human	ENST00000369939	named transcript	0	3042	10609	6	6	6	2	3132	False	deferred	not reserved	l1		l1-p3379		
 l1-p3380	l1-p3380	lib:LAMP5	library_reference	human	ENST00000246070	named transcript	0	843	8410	2	2	6	2	933	False	deferred	not reserved	l1		l1-p3380		
 l1-p3381	l1-p3381	lib:CACNA2D2	library_reference	human	ENST00000424201	named transcript	0	3432	10999	10	11	6	2	3522	False	deferred	not reserved	l1		l1-p3381		
+l1-p3382	l1-p3382	lib:SIGLEC1	library_reference	human	ENST00000344754	named transcript	0	5130	12697	10	11	6	2	5220	False	deferred	not reserved	l1		l1-p3382		
+l1-p3383	l1-p3383	lib:LY75	library_reference	human	ENST00000263636	named transcript	0	5169	12736	4	7	6	2	5259	False	deferred	not reserved	l1		l1-p3383		
+l1-p3384	l1-p3384	lib:ITGB4	library_reference	human	ENST00000579662	named transcript	0	5259	12826	11	11	6	2	5349	False	deferred	not reserved	l1		l1-p3384		
+l1-p3385	l1-p3385	giant:MUC16:c114	giant_truncation	human	ENST00000397910	retained C-terminal fragment (c114)		405	7972	0	0	6	2	495	False	deferred	not reserved	l1		l1-p3385		
+l1-p3386	l1-p3386	giant:MUC17:EGF_SEA	giant_truncation	human	ENST00000306151	juxtamembrane EGF-SEA-EGF + TM + tail		1161	8728	1	1	6	2	1251	False	deferred	not reserved	l1		l1-p3386		
+l1-p3387	l1-p3387	giant:SORL1:CR	giant_truncation	human	ENST00000260197	3Fn minireceptor + TM + tail		2076	9643	2	2	6	2	2166	False	deferred	not reserved	l1		l1-p3387		
+l1-p3388	l1-p3388	giant:CSPG4:D3	giant_truncation	human	ENST00000308508	intact membrane-proximal D3 + TM + tail		2319	9886	2	6	6	2	2409	False	deferred	not reserved	l1		l1-p3388		
+l1-p3389	l1-p3389	giant:NOTCH4:NRR	giant_truncation	human	ENST00000457094	EGF27-29 + NRR + TM + ICD		2946	10513	8	10	6	2	3036	False	deferred	not reserved	l1		l1-p3389		
+l1-p3390	l1-p3390	giant:NOTCH3:NRR	giant_truncation	human	ENST00000263388	NRR + TM + ICD		2952	10519	5	6	6	2	3042	False	deferred	not reserved	l1		l1-p3390		
+l1-p3391	l1-p3391	giant:NOTCH2:NRR	giant_truncation	human	ENST00000256646	NRR + TM + ICD		3225	10792	4	4	6	2	3315	False	deferred	not reserved	l1		l1-p3391		
+l1-p3392	l1-p3392	giant:STAB1:Nterm	giant_truncation	human	ENST00000321725	N-terminal bexmarilimab-epitope minireceptor		3303	10870	8	8	6	2	3393	False	deferred	not reserved	l1		l1-p3392		
+l1-p3393	l1-p3393	giant:LRP1:DII	giant_truncation	human	ENST00000243077	intact Cluster II minireceptor (mLRP2)		3369	10936	3	3	6	2	3459	False	deferred	not reserved	l1		l1-p3393		
+l1-p3394	l1-p3394	giant:NOTCH1:NRR	giant_truncation	human	ENST00000651671	NRR + TM + ICD		3384	10951	10	10	6	2	3474	False	deferred	not reserved	l1		l1-p3394		
+l1-p3395	l1-p3395	giant:CSMD1:Cterm	giant_truncation	human	ENST00000635120	C-terminal Sushi 14-28 + TM + tail		3489	11056	7	8	6	2	3579	False	deferred	not reserved	l1		l1-p3395		
+l1-p3396	l1-p3396	giant:LRP2:cIV	giant_truncation	human	ENST00000649046	intact Cluster IV megalin minireceptor (M4)		3519	11086	10	11	6	2	3609	False	deferred	not reserved	l1		l1-p3396		
+l1-p3397	l1-p3397	giant:MUC4:beta	giant_truncation	human	ENST00000463781	natural short splice isoform (MUC4/Y)		3531	11098	11	11	6	2	3621	False	deferred	not reserved	l1		l1-p3397		
+l1-p3398	l1-p3398	giant:LRP1:cIV	giant_truncation	human	ENST00000243077	intact Cluster IV minireceptor (mLRP4 / mLRP1_DIV)		3828	11395	5	5	6	2	3918	False	deferred	not reserved	l1		l1-p3398		
+l1-p3399	l1-p3399	giant:IGF2R:d9_15	giant_truncation	human	ENST00000356956	Repeats 9-15 + TM + full tail (dual M6P + IGF-II)		3939	11506	6	6	6	2	4029	False	deferred	not reserved	l1		l1-p3399		
+l1-p3400	l1-p3400	giant:LRP1B:cIV	giant_truncation	human	ENST00000389484	intact Cluster IV minireceptor (mLRP1B4)		4047	11614	7	11	6	2	4137	False	deferred	not reserved	l1		l1-p3400		
+l1-p3401	l1-p3401	giant:FAT1:Cterm	giant_truncation	human	ENST00000441802	epitope-preserving EC8-12 + EGF/LamG + TM + tail		4050	11617	6	6	6	2	4140	False	deferred	not reserved	l1		l1-p3401		
+l1-p3402	l1-p3402	giant:MEGF8:Cterm	giant_truncation	human	ENST00000251268	C-terminal Kelch/PSI/EGF + TM + MGRN1-recruiting tail		4062	11629	10	10	6	2	4152	False	deferred	not reserved	l1		l1-p3402		
+l1-p3403	l1-p3403	giant:STAB2:HARE	giant_truncation	human	ENST00000388887	190-kDa HARE, C-terminal half		4311	11878	11	11	6	2	4401	False	deferred	not reserved	l1		l1-p3403		
+l1-p3404	l1-p3404	giant:PTPRZ1:short	giant_truncation	human	ENST00000393386	natural short splice isoform (PTPRZ-B)		4347	11914	4	5	6	2	4437	False	deferred	not reserved	l1		l1-p3404		
+l1-p3405	l1-p3405	giant:STAB1:Cterm	giant_truncation	human	ENST00000321725	STAB2-HARE-style C-terminal half		4395	11962	5	5	6	2	4485	False	deferred	not reserved	l1		l1-p3405		
+l1-p3406	l1-p3406	giant:PTPRB:Cterm	giant_truncation	human	ENST00000261266	FN7-17 + TM + PTP (VE-PTP)		4398	11965	7	7	6	2	4488	False	deferred	not reserved	l1		l1-p3406		
+l1-p3407	l1-p3407	giant:LRP4:dEGF	giant_truncation	human	ENST00000378623	delta-beta-propeller-4 (LA1-8 + beta1-3-EGF3 + TM + tail)		4608	12175	8	8	6	2	4698	False	deferred	not reserved	l1		l1-p3407		

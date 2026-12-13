@@ -3143,3 +3143,29 @@ l1-p3378	l1-p3378	RNF167	N after SP	N after SP	25	out	out	concordant	segment 25-
 l1-p3379	l1-p3379	ELAPOR1	N after SP	N after SP	42	out	out	concordant	segment 42-909; items out:1		topdb:ELAP1_HUMAN(exact;topdb:PostTransMod/NGlyc)	PubMed:29741879
 l1-p3380	l1-p3380	LAMP5	N after SP	N after SP	30	out	none	no_evidence	segment 30-239			
 l1-p3381	l1-p3381	CACNA2D2	N after SP	N after SP	61	out	out	concordant	segment 61-491; items out:1		topdb:CA2D2_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19349973
+l1-p3382	l1-p3382	SIGLEC1	N after SP	N after SP	21	out	none	no_evidence	segment 20-1641			
+l1-p3383	l1-p3383	LY75	N after SP	N after SP	28	out	out	concordant	segment 28-1668; items out:2		topdb:LY75_MOUSE(mapped;topdb:PostTransMod/NGlyc)	PubMed:19349973; PubMed:19656770
+l1-p3384	l1-p3384	ITGB4	N after SP	N after SP	30	out	out	concordant	segment 28-710; items out:1		topdb:ITB4_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:16335952
+l1-p3385	l1-p3385	MUC16	N after SP	N after SP	21	out	none	no_evidence	segment 21-79			
+l1-p3386	l1-p3386	MUC17	N after SP	N after SP	21	out	none	no_evidence	segment 21-282			
+l1-p3387	l1-p3387	SORL1	N after SP	N after SP	30	out	out	concordant	segment 29-612; items out:2		topdb:SORL_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:29741879
+l1-p3388	l1-p3388	CSPG4	N after SP	N after SP	33	out	out	concordant	segment 30-673; items out:2		topdb:CSPG4_HUMAN(mapped;topdb:PostTransMod/NGlyc); topdb:CSPG4_MOUSE(mapped;topdb:PostTransMod/NGlyc)	PubMed:16335952; PubMed:19656770
+l1-p3389	l1-p3389	NOTCH4	N after SP	N after SP	25	out	none	no_evidence	segment 24-425			
+l1-p3390	l1-p3390	NOTCH3	N after SP	N after SP	42	out	none	no_evidence	segment 40-307			
+l1-p3391	l1-p3391	NOTCH2	N after SP	N after SP	27	out	none	no_evidence	segment 26-280			
+l1-p3392	l1-p3392	STAB1	N after SP	N after SP	27	out	out	concordant	segment 26-1011; items out:1		topdb:STAB1_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:23345538
+l1-p3393	l1-p3393	LRP1	N after SP	N after SP	21	out	out	concordant	segment 20-999; items out:1		topdb:LRP1_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218
+l1-p3394	l1-p3394	NOTCH1	N after SP	N after SP	19	signal	none	no_evidence	site in a helix			
+l1-p3395	l1-p3395	CSMD1	N after SP	N after SP	28	out	none	no_evidence	segment 27-1084			
+l1-p3396	l1-p3396	LRP2	N after SP	N after SP	27	out	none	no_evidence	segment 26-939			
+l1-p3397	l1-p3397	MUC4	N after SP	N after SP	30	out	out	concordant	segment 29-1131; items out:1		topdb:MUC4_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:18780401
+l1-p3398	l1-p3398	LRP1	N after SP	N after SP	21	out	out	concordant	segment 20-1152; items out:1		topdb:LRP1_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218
+l1-p3399	l1-p3399	IGF2R	N after SP	N after SP	47	out	out	concordant	segment 41-1125; items out:7		topdb:MPRI_HUMAN(mapped;topdb:Chemical_modification/Lys); topdb:MPRI_HUMAN(mapped;topdb:PostTransMod/NGlyc); topdb:MPRI_MOUSE(mapped;topdb:PostTransMod/NGlyc); uniprot:P11717(mapped;experimental)	PubMed:12754519; PubMed:19349973; PubMed:19656770; PubMed:2957598; PubMed:29741879; PubMed:32483232; PubMed:36613715
+l1-p3400	l1-p3400	LRP1B	N after SP	N after SP	21	out	none	no_evidence	segment 13-1194			
+l1-p3401	l1-p3401	FAT1	N after SP	N after SP	23	out	none	no_evidence	segment 20-942			
+l1-p3402	l1-p3402	MEGF8	N after SP	N after SP	29	out	out	concordant	segment 28-1152; items out:2		uniprot:Q7Z7M0(mapped;experimental)	PDB:9QQS; PubMed:42190653
+l1-p3403	l1-p3403	STAB2	N after SP	N after SP	21	out	out	concordant	segment 21-1343; items out:1		topdb:STAB2_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218
+l1-p3404	l1-p3404	PTPRZ1	N after SP	N after SP	26	out	out	concordant	segment 25-777; items out:1		topdb:PTPRZ_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:16335952
+l1-p3405	l1-p3405	STAB1	N after SP	N after SP	21	out	out	concordant	segment 21-1369; items out:2		topdb:STAB1_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:19159218; PubMed:23345538
+l1-p3406	l1-p3406	PTPRB	N after SP	N after SP	24	out	none	no_evidence	segment 23-1086			
+l1-p3407	l1-p3407	LRP4	N after SP	N after SP	24	out	none	no_evidence	segment 21-1355			

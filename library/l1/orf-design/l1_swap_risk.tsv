@@ -82,7 +82,7 @@ l1-p0080	ADORA1	library_reference	N at residue 1, multipass	51	l1-p0342	51	l1-p0
 l1-p0081	ADORA2A	library_reference	N at residue 1, multipass	49	l1-p1544	49	l1-p1544	49	l1-p1544
 l1-p0082	ADORA2B	library_reference	N at residue 1, multipass	49	l1-p0192	49	l1-p0192	49	l1-p0192
 l1-p0083	ADORA3	library_reference	N at residue 1, multipass	50	l1-p0777	50	l1-p0777	50	l1-p0777
-l1-p0084	ADRA1A	library_reference	N at residue 1, multipass	50	l1-p0941	50	l1-p0941	50	l1-p0941
+l1-p0084	ADRA1A	library_reference	N at residue 1, multipass	51	l1-p3401	51	l1-p3401	51	l1-p3401
 l1-p0085	ADRA1B	library_reference	N at residue 1, multipass	51	l1-p1892	51	l1-p1892	51	l1-p1892
 l1-p0086	ADRA1D	library_reference	N at residue 1, multipass	48	l1-p0621	48	l1-p0621	48	l1-p0621
 l1-p0087	ADRA2A	library_reference	N at residue 1, multipass	49	l1-p2335	49	l1-p2335	49	l1-p2335
@@ -159,7 +159,7 @@ l1-p0157	ATP1B2	library_reference	C-terminal	203	l1-p2217	56	l1-p3317	56	l1-p053
 l1-p0158	ATP1B3	library_reference	C-terminal	902	l1-p3339	56	l1-p1923	56	l1-p1011
 l1-p0159	ATP2B1	library_reference	internal	50	l1-p0755	50	l1-p0755	50	l1-p0755
 l1-p0160	ATP2B2	library_reference	internal	50	l1-p0821	50	l1-p0821	50	l1-p0821
-l1-p0161	ATP2B3	library_reference	internal	50	l1-p0252	50	l1-p0252	50	l1-p0252
+l1-p0161	ATP2B3	library_reference	internal	51	l1-p3402	51	l1-p3402	51	l1-p3402
 l1-p0162	ATP2B4	library_reference	internal	50	l1-p2017	50	l1-p2017	50	l1-p2017
 l1-p0163	ATRN	library_reference	internal	49	l1-p2309	49	l1-p2309	49	l1-p2309
 l1-p0164	ATRNL1	library_reference	N after SP	52	l1-p1271	52	l1-p1271	52	l1-p1271
@@ -566,7 +566,7 @@ l1-p0567	ENTPD2	library_reference	internal	366	l1-p2272	56	l1-p0429	56	l1-p1941
 l1-p0568	ENTPD3	library_reference	internal	49	l1-p2258	49	l1-p2258	49	l1-p2258
 l1-p0569	ENTPD8	library_reference	internal	50	l1-p3219	50	l1-p3219	50	l1-p3219
 l1-p0570	EPCAM	library_reference	N after SP	50	l1-p0767	50	l1-p0767	50	l1-p0767
-l1-p0571	EPGN	library_reference	N after SP	49	l1-p0010	49	l1-p0010	49	l1-p0010
+l1-p0571	EPGN	library_reference	N after SP	49	l1-p3403	49	l1-p3403	49	l1-p3403
 l1-p0572	EPHA1	library_reference	N after SP	51	l1-p3156	51	l1-p3156	51	l1-p3156
 l1-p0573	EPHA10	library_reference	N after SP	50	l1-p2175	50	l1-p2175	50	l1-p2175
 l1-p0574	EPHA2	library_reference	N after SP	51	l1-p0037	51	l1-p0037	51	l1-p0037
@@ -578,7 +578,7 @@ l1-p0579	EPHA7	library_reference	N after SP	49	l1-p0762	49	l1-p0762	49	l1-p0762
 l1-p0580	EPHA8	library_reference	N after SP	50	l1-p1863	50	l1-p1863	50	l1-p1863
 l1-p0581	EPHB1	library_reference	N after SP	50	l1-p0817	50	l1-p0817	50	l1-p0817
 l1-p0582	EPHB2	library_reference	N after SP	191	l1-p2989	191	l1-p2989	191	l1-p2989
-l1-p0583	EPHB3	library_reference	N after SP	50	l1-p0670	50	l1-p0670	50	l1-p0670
+l1-p0583	EPHB3	library_reference	N after SP	50	l1-p3407	50	l1-p3407	50	l1-p3407
 l1-p0584	EPHB4	library_reference	N after SP	49	l1-p0319	49	l1-p0319	49	l1-p0319
 l1-p0585	EPHB6	library_reference	N after SP	52	l1-p1711	52	l1-p1711	52	l1-p1711
 l1-p0586	EPOR	library_reference	N after SP	48	l1-p1403	49	l1-p1941	49	l1-p1996
@@ -600,7 +600,7 @@ l1-p0601	F2RL2	library_reference	N after SP	50	l1-p0260	50	l1-p0260	50	l1-p0260
 l1-p0602	F2RL3	library_reference	N after SP	49	l1-p2229	49	l1-p2229	49	l1-p2229
 l1-p0603	F3	library_reference	N after SP	340	l1-p2438	340	l1-p2438	340	l1-p2438
 l1-p0604	FAM171A1	library_reference	N after SP	51	l1-p1933	51	l1-p1933	51	l1-p1933
-l1-p0605	FAM171A2	library_reference	N after SP	50	l1-p1189	50	l1-p1189	50	l1-p1189
+l1-p0605	FAM171A2	library_reference	N after SP	50	l1-p3405	50	l1-p3405	50	l1-p3405
 l1-p0606	FAM174A	library_reference	internal	49	l1-p0286	49	l1-p0286	49	l1-p0286
 l1-p0607	FAM174B	library_reference	N after SP	49	l1-p3364	49	l1-p3364	49	l1-p3364
 l1-p0608	FAM187A	library_reference	N after SP	51	l1-p0280	51	l1-p0280	51	l1-p0280
@@ -660,11 +660,11 @@ l1-p0662	FZD1	library_reference	internal	49	l1-p2333	49	l1-p2333	49	l1-p2333
 l1-p0663	FZD10	library_reference	N after SP	49	l1-p1059	49	l1-p1059	49	l1-p1059
 l1-p0664	FZD2	library_reference	N after SP	50	l1-p1805	50	l1-p1805	50	l1-p1805
 l1-p0665	FZD3	library_reference	N after SP	98	l1-p2991	98	l1-p2991	98	l1-p2991
-l1-p0666	FZD4	library_reference	N after SP	49	l1-p0595	49	l1-p0595	49	l1-p0595
+l1-p0666	FZD4	library_reference	N after SP	50	l1-p3395	50	l1-p3395	50	l1-p3395
 l1-p0667	FZD5	library_reference	N after SP	50	l1-p1086	50	l1-p1086	50	l1-p1086
 l1-p0668	FZD6	library_reference	N after SP	51	l1-p1458	51	l1-p1458	51	l1-p1458
 l1-p0669	FZD7	library_reference	N after SP	48	l1-p2462	48	l1-p2462	48	l1-p2462
-l1-p0670	FZD8	library_reference	N after SP	50	l1-p0583	50	l1-p0583	50	l1-p0583
+l1-p0670	FZD8	library_reference	N after SP	51	l1-p3407	51	l1-p3407	51	l1-p3407
 l1-p0671	FZD9	library_reference	N after SP	54	l1-p1668	54	l1-p1668	54	l1-p1668
 l1-p0672	GABBR2	library_reference	N after SP	49	l1-p1553	49	l1-p1553	49	l1-p1553
 l1-p0673	GABRA1	library_reference	N after SP	53	l1-p3020	53	l1-p3020	53	l1-p3020
@@ -791,7 +791,7 @@ l1-p0793	GPR61	library_reference	N at residue 1, multipass	50	l1-p0287	50	l1-p02
 l1-p0794	GPR62	library_reference	N at residue 1, multipass	50	l1-p2093	50	l1-p2093	50	l1-p2093
 l1-p0795	GPR63	library_reference	N at residue 1, multipass	50	l1-p1672	50	l1-p1672	50	l1-p1672
 l1-p0796	GPR65	library_reference	N at residue 1, multipass	49	l1-p0095	49	l1-p0095	49	l1-p0095
-l1-p0797	GPR68	library_reference	N at residue 1, multipass	49	l1-p1157	49	l1-p1157	49	l1-p1157
+l1-p0797	GPR68	library_reference	N at residue 1, multipass	51	l1-p3390	51	l1-p3390	51	l1-p3390
 l1-p0798	GPR75	library_reference	N at residue 1, multipass	51	l1-p1262	51	l1-p1262	51	l1-p1262
 l1-p0799	GPR78	library_reference	N at residue 1, multipass	49	l1-p2409	49	l1-p2409	49	l1-p2409
 l1-p0800	GPR83	library_reference	N after SP	51	l1-p2033	51	l1-p2033	51	l1-p2033
@@ -823,7 +823,7 @@ l1-p0825	GRM6	library_reference	N after SP	50	l1-p1816	50	l1-p1816	50	l1-p1816
 l1-p0826	GRM7	library_reference	N after SP	50	l1-p1825	50	l1-p1825	50	l1-p1825
 l1-p0827	GRM8	library_reference	N after SP	49	l1-p0823	49	l1-p0823	49	l1-p0823
 l1-p0828	GRPR	library_reference	N at residue 1, multipass	107	l1-p2994	107	l1-p2994	107	l1-p2994
-l1-p0829	GSG1L	library_reference	internal	50	l1-p1227	50	l1-p1227	50	l1-p1227
+l1-p0829	GSG1L	library_reference	internal	52	l1-p3388	52	l1-p3388	52	l1-p3388
 l1-p0830	GSG1L2	library_reference	internal	50	l1-p1575	50	l1-p1575	50	l1-p1575
 l1-p0831	GUCY2C	library_reference	N after SP	50	l1-p0678	50	l1-p0678	50	l1-p0678
 l1-p0832	GUCY2D	library_reference	N after SP	50	l1-p2107	50	l1-p2107	50	l1-p2107
@@ -936,7 +936,7 @@ l1-p0938	IL2RA	library_reference	N after SP	49	l1-p1852	49	l1-p1852	49	l1-p1852
 l1-p0939	IL2RB	library_reference	N after SP	51	l1-p0005	51	l1-p0005	51	l1-p0005
 l1-p0940	IL2RG	library_reference	N after SP	50	l1-p0358	50	l1-p0358	50	l1-p0358
 l1-p0941	IL31RA	library_reference	N after SP	50	l1-p0084	50	l1-p0084	50	l1-p0084
-l1-p0942	IL3RA	library_reference	N after SP	49	l1-p0352	49	l1-p0352	49	l1-p0352
+l1-p0942	IL3RA	library_reference	N after SP	49	l1-p3384	49	l1-p3384	49	l1-p3384
 l1-p0943	IL4R	library_reference	N after SP	51	l1-p0364	51	l1-p0364	51	l1-p0364
 l1-p0944	IL5RA	library_reference	N after SP	51	l1-p0246	51	l1-p0246	51	l1-p0246
 l1-p0945	IL6R	library_reference	N after SP	48	l1-p3079	48	l1-p3079	48	l1-p3079
@@ -1076,7 +1076,7 @@ l1-p1078	LAX1	library_reference	N at residue 1, single-pass (type III)	51	l1-p17
 l1-p1079	LAYN	library_reference	N after SP	48	l1-p1502	48	l1-p1502	48	l1-p1502
 l1-p1080	LCTL	library_reference	N after SP	51	l1-p1238	51	l1-p1238	51	l1-p1238
 l1-p1081	LDLR	library_reference	N after SP	51	l1-p2551	51	l1-p2551	51	l1-p2551
-l1-p1082	LDLRAD3	library_reference	N after SP	50	l1-p1153	50	l1-p1153	50	l1-p1153
+l1-p1082	LDLRAD3	library_reference	N after SP	50	l1-p3396	50	l1-p3396	50	l1-p3396
 l1-p1083	LEPR	library_reference	N after SP	51	l1-p0206	51	l1-p0206	51	l1-p0206
 l1-p1084	LGR4	library_reference	N after SP	50	l1-p2145	50	l1-p2145	50	l1-p2145
 l1-p1085	LGR5	library_reference	N after SP	49	l1-p2456	49	l1-p2456	49	l1-p2456
@@ -1146,7 +1146,7 @@ l1-p1149	LRRN3	library_reference	N after SP	50	l1-p2225	50	l1-p2225	50	l1-p2225
 l1-p1150	LRRN4	library_reference	N after SP	49	l1-p0048	49	l1-p0048	49	l1-p0048
 l1-p1151	LRRN4CL	library_reference	N after SP	49	l1-p2279	49	l1-p2279	49	l1-p2279
 l1-p1152	LRRTM1	library_reference	N after SP	50	l1-p0058	50	l1-p0058	50	l1-p0058
-l1-p1153	LRRTM2	library_reference	N after SP	50	l1-p1082	50	l1-p1082	50	l1-p1082
+l1-p1153	LRRTM2	library_reference	N after SP	51	l1-p3396	51	l1-p3396	51	l1-p3396
 l1-p1154	LRRTM3	library_reference	N after SP	50	l1-p2326	50	l1-p2326	50	l1-p2326
 l1-p1155	LRRTM4	library_reference	N after SP	51	l1-p1250	51	l1-p1250	51	l1-p1250
 l1-p1156	LRTM1	library_reference	N after SP	50	l1-p3101	50	l1-p3101	50	l1-p3101
@@ -1157,7 +1157,7 @@ l1-p1160	LSR	library_reference	N after SP	833	l1-p2464	833	l1-p2464	833	l1-p2464
 l1-p1161	LTB	library_reference	C-terminal	199	l1-p1935	56	l1-p2352	56	l1-p2266
 l1-p1162	LTB4R	library_reference	N at residue 1, multipass	50	l1-p0050	50	l1-p0050	50	l1-p0050
 l1-p1163	LTB4R2	library_reference	N at residue 1, multipass	50	l1-p1699	50	l1-p1699	50	l1-p1699
-l1-p1164	LTBR	library_reference	N after SP	49	l1-p1137	49	l1-p1137	49	l1-p1137
+l1-p1164	LTBR	library_reference	N after SP	51	l1-p3383	51	l1-p3383	51	l1-p3383
 l1-p1165	LVRN	library_reference	C-terminal	200	l1-p1184	56	l1-p0078	56	l1-p1069
 l1-p1166	LY6D	library_reference	N after SP	50	l1-p1555	50	l1-p1555	50	l1-p1555
 l1-p1167	LY6E	library_reference	N after SP	49	l1-p1966	49	l1-p1966	49	l1-p1966
@@ -1192,7 +1192,7 @@ l1-p1195	MC1R	library_reference	N at residue 1, multipass	51	l1-p0776	51	l1-p077
 l1-p1196	MC3R	library_reference	N at residue 1, multipass	49	l1-p1676	49	l1-p1676	49	l1-p1676
 l1-p1197	MC4R	library_reference	N at residue 1, multipass	65	l1-p3001	65	l1-p3001	65	l1-p3001
 l1-p1198	MC5R	library_reference	N at residue 1, multipass	49	l1-p1475	49	l1-p1475	49	l1-p1475
-l1-p1199	MCAM	library_reference	N after SP	49	l1-p1721	49	l1-p1721	49	l1-p1721
+l1-p1199	MCAM	library_reference	N after SP	50	l1-p3406	50	l1-p3406	50	l1-p3406
 l1-p1200	MCEMP1	library_reference	C-terminal	199	l1-p1942	56	l1-p1969	56	l1-p2182
 l1-p1201	MCHR1	library_reference	N at residue 1, multipass	51	l1-p1365	51	l1-p1365	51	l1-p1365
 l1-p1202	MCHR2	library_reference	N at residue 1, multipass	50	l1-p1009	50	l1-p1009	50	l1-p1009
@@ -1328,7 +1328,7 @@ l1-p1332	NT5E	library_reference	N after SP	68	l1-p3007	68	l1-p3007	68	l1-p3007
 l1-p1333	NTM	library_reference	N after SP	1029	l1-p2475	1029	l1-p2475	1029	l1-p2475
 l1-p1334	NTNG1	library_reference	N after SP	56	l1-p3095	56	l1-p3095	56	l1-p3095
 l1-p1335	NTNG2	library_reference	N after SP	49	l1-p3241	49	l1-p3241	49	l1-p3241
-l1-p1336	NTRK1	library_reference	N after SP	50	l1-p2290	50	l1-p2290	50	l1-p2290
+l1-p1336	NTRK1	library_reference	N after SP	51	l1-p3382	51	l1-p3382	51	l1-p3382
 l1-p1337	NTRK2	library_reference	N after SP	49	l1-p1559	49	l1-p1559	49	l1-p1559
 l1-p1338	NTRK3	library_reference	N after SP	50	l1-p2942	50	l1-p2942	50	l1-p2942
 l1-p1339	NTSR1	library_reference	N at residue 1, multipass	49	l1-p0318	49	l1-p0318	49	l1-p0318
@@ -1470,7 +1470,7 @@ l1-p1477	OR52A1	library_reference	N at residue 1, multipass	50	l1-p0732	50	l1-p0
 l1-p1478	OR52B6	library_reference	N at residue 1, multipass	49	l1-p1394	49	l1-p1394	49	l1-p1394
 l1-p1479	OR52D1	library_reference	N at residue 1, multipass	53	l1-p2450	53	l1-p2450	53	l1-p2450
 l1-p1480	OR52H1	library_reference	N at residue 1, multipass	48	l1-p1377	48	l1-p1377	48	l1-p1377
-l1-p1481	OR52J3	library_reference	N at residue 1, multipass	50	l1-p2111	50	l1-p2111	50	l1-p2111
+l1-p1481	OR52J3	library_reference	N at residue 1, multipass	51	l1-p3389	51	l1-p3389	51	l1-p3389
 l1-p1482	OR52K1	library_reference	N at residue 1, multipass	50	l1-p0847	50	l1-p0847	50	l1-p0847
 l1-p1483	OR52K2	library_reference	N at residue 1, multipass	50	l1-p1809	50	l1-p1809	50	l1-p1809
 l1-p1484	OR52L1	library_reference	N at residue 1, multipass	49	l1-p2548	49	l1-p2548	49	l1-p2548
@@ -1697,7 +1697,7 @@ l1-p1704	PTGIR	library_reference	N at residue 1, multipass	50	l1-p0521	50	l1-p05
 l1-p1705	PTH1R	library_reference	N after SP	52	l1-p1871	52	l1-p1871	52	l1-p1871
 l1-p1706	PTH2R	library_reference	N after SP	50	l1-p1579	50	l1-p1579	50	l1-p1579
 l1-p1707	PTK7	library_reference	N after SP	48	l1-p0113	48	l1-p0113	48	l1-p0113
-l1-p1708	PTPRA	library_reference	N after SP	49	l1-p1189	49	l1-p1189	49	l1-p1189
+l1-p1708	PTPRA	library_reference	N after SP	51	l1-p3394	51	l1-p3394	51	l1-p3394
 l1-p1709	PTPRC	library_reference	N after SP	49	l1-p2089	51	l1-p3277	51	l1-p1543
 l1-p1710	PTPRG	library_reference	N after SP	49	l1-p2298	49	l1-p2298	49	l1-p2298
 l1-p1711	PTPRH	library_reference	N after SP	52	l1-p0585	52	l1-p0585	52	l1-p0585
@@ -1764,7 +1764,7 @@ l1-p1772	SCNN1A	library_reference	internal	366	l1-p3045	56	l1-p0274	56	l1-p3049
 l1-p1773	SCNN1D	library_reference	internal	51	l1-p2275	51	l1-p2275	51	l1-p2275
 l1-p1774	SCTR	library_reference	N after SP	49	l1-p0472	49	l1-p0472	49	l1-p0472
 l1-p1775	SDC1	library_reference	N after SP	53	l1-p1986	53	l1-p1986	53	l1-p1986
-l1-p1776	SDC2	library_reference	N after SP	48	l1-p0380	48	l1-p0380	48	l1-p0380
+l1-p1776	SDC2	library_reference	N after SP	52	l1-p3391	52	l1-p3391	52	l1-p3391
 l1-p1777	SDC3	library_reference	N after SP	53	l1-p1986	53	l1-p1986	53	l1-p1986
 l1-p1778	SDC4	library_reference	N after SP	48	l1-p3008	48	l1-p3008	48	l1-p3008
 l1-p1779	SEL1L2	library_reference	N after SP	48	l1-p1694	48	l1-p1694	48	l1-p1694
@@ -1868,7 +1868,7 @@ l1-p1876	SLC22A1	library_reference	internal	365	l1-p1804	56	l1-p2423	56	l1-p2210
 l1-p1877	SLC22A11	library_reference	internal	49	l1-p1151	49	l1-p1151	49	l1-p1151
 l1-p1878	SLC22A12	library_reference	internal	53	l1-p1884	53	l1-p1884	53	l1-p1884
 l1-p1879	SLC22A13	library_reference	internal	50	l1-p0354	50	l1-p0354	50	l1-p0354
-l1-p1880	SLC22A15	library_reference	internal	49	l1-p0605	49	l1-p0605	49	l1-p0605
+l1-p1880	SLC22A15	library_reference	internal	49	l1-p3392	49	l1-p3392	49	l1-p3392
 l1-p1881	SLC22A16	library_reference	internal	367	l1-p2268	56	l1-p2153	56	l1-p1573
 l1-p1882	SLC22A17	library_reference	internal	50	l1-p1650	50	l1-p1650	50	l1-p1650
 l1-p1883	SLC22A2	library_reference	internal	50	l1-p0734	50	l1-p0734	50	l1-p0734
@@ -1894,7 +1894,7 @@ l1-p1902	SLC26A3	library_reference	internal	53	l1-p0008	53	l1-p0008	53	l1-p0008
 l1-p1903	SLC26A4	library_reference	internal	49	l1-p1298	49	l1-p1298	49	l1-p1298
 l1-p1904	SLC26A5	library_reference	internal	53	l1-p0966	53	l1-p0966	53	l1-p0966
 l1-p1905	SLC26A6	library_reference	internal	50	l1-p2137	50	l1-p2137	50	l1-p2137
-l1-p1906	SLC26A7	library_reference	internal	50	l1-p0084	50	l1-p0084	50	l1-p0084
+l1-p1906	SLC26A7	library_reference	internal	50	l1-p3401	50	l1-p3401	50	l1-p3401
 l1-p1907	SLC26A8	library_reference	internal	50	l1-p1065	50	l1-p1065	50	l1-p1065
 l1-p1908	SLC26A9	library_reference	internal	368	l1-p1219	56	l1-p2209	56	l1-p1344
 l1-p1909	SLC28A1	library_reference	C-terminal	203	l1-p1344	56	l1-p1045	56	l1-p0838
@@ -2512,7 +2512,7 @@ l1-p3036	ICAM1	ortholog	N after SP	50	l1-p0884	50	l1-p0884	50	l1-p0884
 l1-p3037	IL17RA	ortholog	N after SP	50	l1-p2260	50	l1-p2260	50	l1-p2260
 l1-p3038	IL17RC	ortholog	N after SP	50	l1-p3327	50	l1-p3327	50	l1-p3327
 l1-p3039	IZUMO2	ortholog	N after SP	54	l1-p0169	54	l1-p0169	54	l1-p0169
-l1-p3040	MS4A7	ortholog	internal	48	l1-p0958	48	l1-p0958	48	l1-p0958
+l1-p3040	MS4A7	ortholog	internal	49	l1-p3385	49	l1-p3385	49	l1-p3385
 l1-p3041	NPY5R	ortholog	N at residue 1, multipass	48	l1-p0793	48	l1-p0153	48	l1-p2218
 l1-p3042	NRN1L	ortholog	N after SP	55	l1-p1325	55	l1-p1325	55	l1-p1325
 l1-p3043	OR10G6	ortholog	N at residue 1, multipass	50	l1-p0652	50	l1-p0652	50	l1-p0652
@@ -2760,3 +2760,29 @@ l1-p3378	RNF167	library_reference	N after SP	51	l1-p0012	51	l1-p0012	51	l1-p0012
 l1-p3379	ELAPOR1	library_reference	N after SP	51	l1-p0355	51	l1-p0355	51	l1-p0355
 l1-p3380	LAMP5	library_reference	N after SP	50	l1-p2965	50	l1-p2965	50	l1-p2965
 l1-p3381	CACNA2D2	library_reference	N after SP	51	l1-p1861	51	l1-p1861	51	l1-p1861
+l1-p3382	SIGLEC1	library_reference	N after SP	51	l1-p1336	51	l1-p1336	51	l1-p1336
+l1-p3383	LY75	library_reference	N after SP	51	l1-p1164	51	l1-p1164	51	l1-p1164
+l1-p3384	ITGB4	library_reference	N after SP	49	l1-p0942	49	l1-p0942	49	l1-p0942
+l1-p3385	MUC16	giant_truncation	N after SP	49	l1-p3040	49	l1-p3040	49	l1-p3040
+l1-p3386	MUC17	giant_truncation	N after SP	48	l1-p1192	48	l1-p1192	48	l1-p1192
+l1-p3387	SORL1	giant_truncation	N after SP	50	l1-p1461	50	l1-p1461	50	l1-p1461
+l1-p3388	CSPG4	giant_truncation	N after SP	52	l1-p0829	52	l1-p0829	52	l1-p0829
+l1-p3389	NOTCH4	giant_truncation	N after SP	51	l1-p1481	51	l1-p1481	51	l1-p1481
+l1-p3390	NOTCH3	giant_truncation	N after SP	51	l1-p0797	51	l1-p0797	51	l1-p0797
+l1-p3391	NOTCH2	giant_truncation	N after SP	52	l1-p1776	52	l1-p1776	52	l1-p1776
+l1-p3392	STAB1	giant_truncation	N after SP	377	l1-p3405	377	l1-p3405	377	l1-p3405
+l1-p3393	LRP1	giant_truncation	N after SP	2095	l1-p3398	2095	l1-p3398	2095	l1-p3398
+l1-p3394	NOTCH1	giant_truncation	N after SP	51	l1-p1708	51	l1-p1708	51	l1-p1708
+l1-p3395	CSMD1	giant_truncation	N after SP	50	l1-p0666	50	l1-p0666	50	l1-p0666
+l1-p3396	LRP2	giant_truncation	N after SP	51	l1-p1153	51	l1-p1153	51	l1-p1153
+l1-p3397	MUC4	giant_truncation	N after SP	49	l1-p1670	49	l1-p1670	49	l1-p1670
+l1-p3398	LRP1	giant_truncation	N after SP	2095	l1-p3393	2095	l1-p3393	2095	l1-p3393
+l1-p3399	IGF2R	giant_truncation	N after SP	49	l1-p2322	49	l1-p2322	49	l1-p2322
+l1-p3400	LRP1B	giant_truncation	N after SP	50	l1-p3370	50	l1-p3370	50	l1-p3370
+l1-p3401	FAT1	giant_truncation	N after SP	51	l1-p0084	51	l1-p0084	51	l1-p0084
+l1-p3402	MEGF8	giant_truncation	N after SP	51	l1-p0161	51	l1-p0161	51	l1-p0161
+l1-p3403	STAB2	giant_truncation	N after SP	49	l1-p0571	49	l1-p0571	49	l1-p0571
+l1-p3404	PTPRZ1	giant_truncation	N after SP	49	l1-p2587	49	l1-p2587	49	l1-p2587
+l1-p3405	STAB1	giant_truncation	N after SP	377	l1-p3392	377	l1-p3392	377	l1-p3392
+l1-p3406	PTPRB	giant_truncation	N after SP	50	l1-p1199	50	l1-p1199	50	l1-p1199
+l1-p3407	LRP4	giant_truncation	N after SP	51	l1-p0670	51	l1-p0670	51	l1-p0670

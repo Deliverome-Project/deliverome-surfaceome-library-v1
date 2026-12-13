@@ -33,7 +33,7 @@
   ],
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)",
   "swap": {
-    "members_measured": 2761,
+    "members_measured": 2787,
     "cterm_median_nt": 56,
     "cterm_max_nt": 508,
     "cterm_over_preferred_80": 7,
