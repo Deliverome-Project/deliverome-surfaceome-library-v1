@@ -240,7 +240,7 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "to **{}%** (2.51% exact;",
+        "to **{}%** (2.49% exact;",
         ["swap_pool.total_pct"],
     ),
     (

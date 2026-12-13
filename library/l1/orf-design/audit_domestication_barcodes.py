@@ -789,9 +789,7 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = (
-    "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-iso-orth-1loop/l1_order_inserts_recoded.fasta"
-)
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-iso-orth-1loop/l1_order_inserts_recoded.fasta"
 #: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), cut
 #: 2026-12-09 (2026-12-09-pre-freeze-i11d): 3,341 inserts on the five rungs (35 plates), EF1a p0076
 #: default, 150 isoforms + 200 orthologs, real ViennaRNA-screened barcodes, 20-variant high-frequency

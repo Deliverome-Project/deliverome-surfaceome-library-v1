@@ -6,13 +6,13 @@
     "max": 5139
   },
   "tagged_orf_nt_per_insert": {
-    "n": 3368,
+    "n": 3319,
     "median": 1617.0,
     "min": 339,
     "max": 5292
   },
   "insert_nt_with_barcode_per_insert": {
-    "n": 3368,
+    "n": 3319,
     "median": 1775.0,
     "min": 497,
     "max": 5450
