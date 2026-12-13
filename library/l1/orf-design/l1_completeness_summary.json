@@ -58,9 +58,9 @@
    "pass": 40
   },
   "internal": {
-   "fail": 32,
+   "fail": 31,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 1023,
+   "pass": 975,
    "pass (#301)": 173
   }
  },

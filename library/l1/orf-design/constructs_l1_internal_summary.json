@@ -3,26 +3,26 @@
   "rung": "internal",
   "members_on_rung": 623,
   "members_with_an_arm": 623,
-  "arms": 1055,
+  "arms": 1006,
   "arm_decisions": "l1_internal_arm_decisions.tsv",
   "members_by_arm_count": {
-    "1": 262,
-    "2": 290,
-    "3": 71
+    "1": 304,
+    "2": 255,
+    "3": 64
   },
   "arms_by_decision": {
     "hold_no_passing_arm": 5,
-    "internal_loop": 1020,
+    "internal_loop": 972,
     "internal_loop_orientation_unconfirmed": 1,
     "internal_loop_v8_ownref_rescued": 1,
-    "snorkel": 28
+    "snorkel": 27
   },
   "arms_by_confidence": {
-    "": 1055
+    "": 1006
   },
   "arms_by_refold_verdict": {
-    "fail": 32,
-    "pass": 1023
+    "fail": 31,
+    "pass": 975
   },
   "decided_no_arm_here": [],
   "held_at_build": [],
