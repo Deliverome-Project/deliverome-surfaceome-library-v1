@@ -29,13 +29,18 @@ l1-p2951	IL9R	ortholog		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt: n
 l1-p0975	ITGB8	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt P26012 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
 l1-p3366	KIAA0319L	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	DeepTMHMM v2 (topo_2026_09_27_dtm2) SP 1-49 (Alpha TM + SP); Pillay 2016 PMID 26814968; SignalP 6 s3e8-18-2026-12-12
 l1-p3380	LAMP5	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	SignalP 6 s3e8-18-2026-12-12 (SP 1-29 p=0.9777); UniProt Q9UJQ1 SIGNAL 1-29; DeepTMHMM v1/v2 SP 1-29
+l1-p3400	LRP1B	giant_truncation		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
 l1-p1138	LRRC4	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q9HBW1 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
+l1-p3383	LY75	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
 l1-p2956	LYPD2	ortholog		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt: no reviewed entry or isoform with the designed first 70 aa; DeepTMHMM v2 (topo_2026_09_28_dtm2_ortho)
 l1-p1182	LYPD6B	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q8NI32-2 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
 l1-p2581	LYPD6B	ortholog		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt: no reviewed entry or isoform with the designed first 70 aa; DeepTMHMM v2 (topo_2026_09_28_dtm2_ortho)
 l1-p1225	MMP16	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt P51512 (first 70 aa identical); UniProt SIGNAL 1-31 (not within 3 of 36); DeepTMHMM v2 (topo_2026_09_28_dtm2_ortho)
 l1-p1266	MUC15	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q8N387 (27-aa N-terminal extension + identical canonical 1-334); SignalP 6.0 (round-2)
+l1-p3385	MUC16	giant_truncation		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
+l1-p3386	MUC17	giant_truncation		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
 l1-p1282	NECTIN3	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q9NQS3 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
+l1-p3394	NOTCH1	giant_truncation		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
 l1-p1541	OSMR	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	
 l1-p1605	PCDHB4	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q9Y5E5 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
 l1-p1616	PCDHGA4	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q9Y5G9 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
@@ -49,6 +54,8 @@ l1-p2498	SEMA4C	isoform		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt: 
 l1-p2500	SEMA4C	isoform		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q9C0C4 (first 70 aa identical); DeepTMHMM v2 (topo_2026_10_14_dtm2_l1_designed)
 l1-p2064	SPACA6	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt W5XKT8 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
 l1-p2065	SPAM1	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt P38567 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)
+l1-p3405	STAB1	giant_truncation		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
+l1-p3403	STAB2	giant_truncation		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProtKB + DeepTMHMM v1 + SignalP 6.0 (oversized_26_2026_12_13)
 l1-p2087	SUSD4	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q5VX71 (first 70 aa identical); UniProt SIGNAL 1-41 (not within 3 of 47); DeepTMHMM v2 (topo_2026_09_27_dtm2)
 l1-p2162	TMEFF2	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt Q9UIK5 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_28_dtm2_ortho)
 l1-p2225	TNFRSF10B	library_reference		nterm_igk_deeptmhmm_only_cleaved_sp_confirmed	UniProt O14763 (first 70 aa identical); DeepTMHMM v2 (topo_2026_09_27_dtm2)

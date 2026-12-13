@@ -1,95 +1,95 @@
 {
-  "inserts": 3319,
+  "inserts": 3345,
   "inserts_source": "committed constructs_l1_*.fasta",
-  "inserts_sha256": "82a0e748f1d57a7decfb3eaefb3b459eb286fe1fea38c17d6421737fb37c90a5",
+  "inserts_sha256": "78e7e35d874bc5cb47be23f56e29e2b4a101fd8ea44d8dce5108f69024553f8e",
   "cassette_encodings": "l1_arm_cassette_encodings.tsv",
   "checks": {
     "backbone": {
-      "pass": 3319
+      "pass": 3345
     },
     "esp3i_shuttle": {
-      "pass": 3319
+      "pass": 3345
     },
     "golden_gate_domestication": {
-      "pass": 3319
+      "pass": 3345
     },
     "insert_matches_design": {
-      "pass": 3319
+      "pass": 3345
     },
     "diversified_linker": {
-      "pass": 3319
+      "pass": 3345
     },
     "barcode": {
-      "pass": 3319
+      "pass": 3345
     },
     "proteoform": {
-      "pass": 3319
+      "pass": 3345
     },
     "membrane_anchor": {
-      "skip": 3319
+      "skip": 3345
     },
     "single_orf": {
-      "pass": 3319
+      "pass": 3345
     },
     "cassette_placement": {
-      "pass": 3319
+      "pass": 3345
     },
     "tag_codons": {
-      "pass": 3319
+      "pass": 3345
     },
     "linkers_not_shared": {
-      "pass": 3292,
+      "pass": 3318,
       "warn": 27
     },
     "type_iis_junctions": {
-      "pass": 3319
+      "pass": 3345
     },
     "shuttle_digest": {
-      "pass": 3319
+      "pass": 3345
     },
     "backbone_features": {
-      "pass": 3319
+      "pass": 3345
     },
     "extra_type_iis": {
-      "warn": 2494,
-      "pass": 825
+      "warn": 2517,
+      "pass": 828
     },
     "protein_matches_table": {
-      "pass": 3319
+      "pass": 3345
     },
     "layout": {
-      "pass": 3319
+      "pass": 3345
     },
     "insert_ends": {
-      "pass": 3319
+      "pass": 3345
     },
     "synthesis_windows": {
-      "pass": 1940,
-      "warn": 1379
+      "pass": 1957,
+      "warn": 1388
     },
     "cassette_not_shared": {
-      "pass": 3319
+      "pass": 3345
     },
     "cassette_region_tract": {
-      "pass": 2643,
-      "warn": 676
+      "pass": 2661,
+      "warn": 684
     }
   },
   "pool_checks": {
     "completeness": {
       "ok": true,
-      "detail": "2761 built members, 3319 inserts; missing [] (0), not a built member [] (0), arm count off [] (0), order vs tables [] (0)"
+      "detail": "2787 built members, 3345 inserts; missing [] (0), not a built member [] (0), arm count off [] (0), order vs tables [] (0)"
     }
   },
   "failing_checks": [],
-  "cassette_dna_variants": 3319,
+  "cassette_dna_variants": 3345,
   "largest_shared_cassette_group": 1,
   "cassette_region_tract_nt": {
     "median": 74.0,
-    "p90": 110.0,
+    "p90": 109.0,
     "max": 169,
     "max_insert": "l1-p1360-a1",
-    "over_swap_gate_other_gene": 676,
+    "over_swap_gate_other_gene": 684,
     "window": "cassette \u00b1 150 nt, cut at the barcode slot"
   },
   "backbone": "p0076_EF1a_IRES_puro_backbone.gb",
@@ -110,8 +110,8 @@
     "ori"
   ],
   "runtime_s": {
-    "total": 22.3,
-    "tract": 13.2
+    "total": 20.1,
+    "tract": 11.3
   },
   "decided_by": "Becca, 2026-11-21 (\"we want the plasmid qc to run on the pool\")",
   "implemented_by": "Claude Code session l1-review-export-scope (pool QC fork)"

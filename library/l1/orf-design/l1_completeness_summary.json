@@ -1,14 +1,14 @@
 {
- "active_members": 2761,
+ "active_members": 2787,
  "status": {
-  "built": 2761
+  "built": 2787
  },
  "by_placement": {
   "C-terminal": {
    "built": 217
   },
   "N after SP": {
-   "built": 1321
+   "built": 1347
   },
   "N at residue 1, multipass": {
    "built": 559
@@ -47,7 +47,7 @@
    "fail: native-region lDDT 0.775 < 0.85": 1,
    "fail: native-region lDDT 0.782 < 0.85": 1,
    "fail: native-region lDDT 0.799 < 0.85": 1,
-   "pass": 1304
+   "pass": 1330
   },
   "N at residue 1, multipass": {
    "fail (kept as built)": 68,

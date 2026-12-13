@@ -1,9 +1,9 @@
 {
-  "integration_ref": "8c78d6a75c9437f961822b415ef326ac3eea00d4",
-  "inserts": 3319,
+  "integration_ref": "2809c26b5b3d5b70a8d0874d1df100e626a4afa0",
+  "inserts": 3345,
   "by_rung": {
     "C-terminal/snorkel": 392,
-    "N after SP": 1321,
+    "N after SP": 1347,
     "N at residue 1, multipass": 559,
     "N at residue 1, type III": 41,
     "internal": 1006
@@ -15,10 +15,10 @@
     "protein_matches_table": []
   },
   "extra_type_iis_reported": {
-    "SapI": 3319,
-    "AarI": 1484,
-    "BtgZI": 1394,
-    "PaqCI": 1484
+    "SapI": 3345,
+    "AarI": 1504,
+    "BtgZI": 1411,
+    "PaqCI": 1504
   },
   "barcode_slots_not_one": [],
   "native_nt_not_verbatim": {
@@ -29,7 +29,7 @@
     }
   },
   "domestication": {
-    "members": 2761,
+    "members": 2787,
     "members_edited": 2445,
     "codons_edited": 8494,
     "nonsynonymous": 0,
@@ -38,17 +38,17 @@
     "edits_new_polya": 2
   },
   "swap_tract_final_dna": {
-    "inserts_measured": 3319,
+    "inserts_measured": 3345,
     "median_nt": 50.0,
     "max_nt": 3856,
-    "over_80": 318,
-    "over_100": 292
+    "over_80": 322,
+    "over_100": 296
   },
   "swap_tract_same_member": {
     "pairs": 722,
     "members": 394,
     "inserts_in_multi_arm_members": 952,
-    "fraction_of_inserts": 0.2868,
+    "fraction_of_inserts": 0.2846,
     "tract_nt_median": 275.0,
     "tract_nt_min": 41,
     "tract_nt_max": 3290,
@@ -83,8 +83,8 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-iso-orth-1loop/l1_order_inserts_recoded.fasta",
-    "recoded_inserts": 3319,
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-26/l1_order_inserts_recoded.fasta",
+    "recoded_inserts": 3345,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
     "not_in_original_set": 0,
@@ -97,10 +97,10 @@
     "swap_tract_recoded_dna": {
       "median_nt": 50.0,
       "max_nt": 3856,
-      "over_100": 292,
+      "over_100": 296,
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "e47c3fefdd8be94c0138bf2767bd607cfc804df507adf6553b927b365c5a5b37"
+    "recoded_fasta_sha256": "c34045bb4816585c32424af6afd98e88670ec37d36011704e0f186ad5908dc62"
   }
 }
