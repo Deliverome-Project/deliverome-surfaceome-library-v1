@@ -1,5 +1,7 @@
 {
   "main": "2809c26b5b3d5b70a8d0874d1df100e626a4afa0",
   "tag": "2026-12-13-oversized-26",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-26/l1_order_inserts_recoded.fasta"
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-26/l1_order_inserts_recoded.fasta",
+  "fasta_sha256": "c34045bb4816585c32424af6afd98e88670ec37d36011704e0f186ad5908dc62",
+  "published_from": "99300dfe08245ecbdc1aadf4f9012fb5a393d1cf"
 }
