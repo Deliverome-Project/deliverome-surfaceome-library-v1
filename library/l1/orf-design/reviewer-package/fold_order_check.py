@@ -48,7 +48,7 @@ EXP_REL = "library/l1/orf-design"
 FASTA_KEY = (
     "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-iso-orth-1loop/l1_order_inserts_recoded.fasta"
 )
-FASTA_SHA256 = "b2b2c8ca"  # prefix; superseded: 2026-12-09-pre-freeze-i11c/ (767caa19), 2026-12-09-pre-freeze-i11b/ (8cf6f11b)
+FASTA_SHA256 = "e47c3fef"  # prefix; superseded: 2026-12-09-pre-freeze-i11c/ (767caa19), 2026-12-09-pre-freeze-i11b/ (8cf6f11b)
 #: l1-tag-refold's structure table (PR #301) at the commit checked.
 REFOLD_COMMIT = (
     "8c78d6a7"  # pre-freeze-i11c cut (2026-12-09 TMDET + SYGQ-clean geometry & biology cleanup)

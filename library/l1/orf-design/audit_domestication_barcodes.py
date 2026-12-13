@@ -796,9 +796,9 @@ RECODED_KEY = (
 #: 2026-12-09 (2026-12-09-pre-freeze-i11d): 3,341 inserts on the five rungs (35 plates), EF1a p0076
 #: default, 150 isoforms + 200 orthologs, real ViennaRNA-screened barcodes, 20-variant high-frequency
 #: human tag palette + per-arm diversified GGGGS linkers, and TMDET + SYGQ-clean i11 cleanup.
-RECODED_SHA256 = "b2b2c8ca70d18c93bfe9d668d6a07f6e2d14d5319a79d7fab720cc549513d17f"
+RECODED_SHA256 = "e47c3fefdd8be94c0138bf2767bd607cfc804df507adf6553b927b365c5a5b37"
 #: The synthesis_recodes.tsv this order was made with.
-RECODES_REF = "4e750c38c8c7b7ae9679b7bcc92d36d896af94c7"
+RECODES_REF = "741c6fee556e9248bea3b78660fef6dee87dea5b"
 RUNG_OF_TAG = {
     "cterm": "C-terminal/snorkel",
     "nterm": "N after SP",
