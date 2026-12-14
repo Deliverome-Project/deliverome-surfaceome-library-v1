@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import ast
 import csv
+import gzip
 import hashlib
 import json
 import os
@@ -869,3 +870,58 @@ def test_active_order_pins_agree_across_all_files() -> None:
         "synthesis_compliance.tsv (arm_id -> insert_id, insert_nt) drifted from "
         "l1_insert_numbering.tsv"
     )
+
+
+def test_full_vectors_release_links_counts_and_publisher_paths_in_sync() -> None:
+    """Full-plasmid release tags, construct counts, and publish_viewer_release paths must stay in sync."""
+    comp_summary = json.loads(
+        (S4E9 / "synthesis_compliance_summary.json").read_text(encoding="utf-8")
+    )
+    expected_inserts = int(comp_summary["inserts"])
+
+    with gzip.open(RP / "l1_order_catalog.tsv.gz", "rt", encoding="utf-8") as fh:
+        catalog_rows = list(csv.DictReader(fh, delimiter="\t"))
+    assert len(catalog_rows) == expected_inserts, (
+        f"l1_order_catalog.tsv.gz has {len(catalog_rows)} rows != "
+        f"synthesis_compliance_summary.json inserts ({expected_inserts})"
+    )
+
+    cut_state = json.loads((S4E9 / "final_cut_state.json").read_text(encoding="utf-8"))
+    cut_date_match = re.match(r"(\d{4}-\d{2}-\d{2})\b", str(cut_state["tag"]))
+    assert cut_date_match, f"unexpected final_cut_state.json tag: {cut_state['tag']!r}"
+    expected_fv_tag = f"full-vectors-{cut_date_match.group(1)}"
+
+    root_readme = (
+        (REPO / "README.md") if _is_exported_review_repo() else (RP / "review-repo" / "README.md")
+    )
+    fv_re = re.compile(r"full-vectors-\d{4}-\d{2}-\d{2}")
+    tags_by_doc: dict[str, set[str]] = {}
+    for doc in (root_readme, RP / "BRIEF.md"):
+        text = doc.read_text(encoding="utf-8")
+        found = set(fv_re.findall(text))
+        assert found, f"{doc.relative_to(REPO)} does not link a full-vectors-YYYY-MM-DD release"
+        assert found == {expected_fv_tag}, (
+            f"{doc.relative_to(REPO)} full-vectors tag(s) {sorted(found)} != "
+            f"expected {expected_fv_tag!r} (from final_cut_state.json tag {cut_state['tag']!r})"
+        )
+        tags_by_doc[str(doc.relative_to(REPO))] = found
+
+    readme_text = root_readme.read_text(encoding="utf-8")
+    fv_line = next(
+        (ln for ln in readme_text.splitlines() if "Full plasmid sequences" in ln),
+        "",
+    )
+    assert f"**{expected_inserts:,}**" in fv_line, (
+        f"{root_readme.relative_to(REPO)} 'Full plasmid sequences' row must state "
+        f"**{expected_inserts:,}** order inserts; got: {fv_line!r}"
+    )
+
+    import publish_viewer_release as pvr
+
+    assert pvr.TAG_SITE_MODEL_V5_JSON.is_file(), (
+        f"publish_viewer_release.TAG_SITE_MODEL_V5_JSON missing: {pvr.TAG_SITE_MODEL_V5_JSON}"
+    )
+    assert pvr.INTERNAL_ARM_DECISIONS_TSV.is_file(), (
+        f"publish_viewer_release.INTERNAL_ARM_DECISIONS_TSV missing: {pvr.INTERNAL_ARM_DECISIONS_TSV}"
+    )
+    assert pvr._default_plasmid_release() == expected_fv_tag

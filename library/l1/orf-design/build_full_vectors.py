@@ -14,7 +14,7 @@ Restriction-site warnings from ``verify`` (AgeI, XbaI or AscI no longer unique, 
 contributed by the ORF) do not block: those sites are hand-cloning conveniences outside
 the Golden Gate scheme. They are written to a TSV so nobody plans a digest on them blind.
 
-Published as release ``full-vectors-2026-12-09``.
+Published as release ``full-vectors-<YYYY-MM-DD>`` (one GenBank map per recoded synthesis FASTA insert).
 
     uv run --locked python build_full_vectors.py --out-dir /tmp/l1-full-vectors
     uv run --locked python build_full_vectors.py --inserts l1_order_inserts_recoded.fasta \
