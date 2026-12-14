@@ -1,31 +1,31 @@
 {
   "cds_orf_nt_per_cds": {
-    "n": 2787,
-    "median": 1428.0,
+    "n": 2800,
+    "median": 1422.0,
     "min": 186,
     "max": 5259
   },
   "tagged_orf_nt_per_insert": {
-    "n": 3345,
-    "median": 1626.0,
+    "n": 3360,
+    "median": 1618.5,
     "min": 339,
     "max": 5412
   },
   "insert_nt_with_barcode_per_insert": {
-    "n": 3345,
-    "median": 1784.0,
+    "n": 3360,
+    "median": 1776.5,
     "min": 497,
     "max": 5570
   },
   "tagged_orf_nt_per_cds_median_of_constructs": {
-    "n": 2787,
-    "median": 1593.0,
+    "n": 2800,
+    "median": 1590.0,
     "min": 339,
     "max": 5412
   },
   "insert_nt_per_cds_median_of_constructs": {
-    "n": 2787,
-    "median": 1751.0,
+    "n": 2800,
+    "median": 1748.0,
     "min": 497,
     "max": 5570
   },

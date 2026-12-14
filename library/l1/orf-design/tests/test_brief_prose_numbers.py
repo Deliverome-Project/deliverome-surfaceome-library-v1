@@ -244,7 +244,7 @@ CLAIMS = [
         ["swap_pool.total_pct"],
     ),
     (
-        "| the tag (wrong-protein fusions) | every pair | 4.34% | 3.14% | **{}%** |",
+        "| the tag (wrong-protein fusions) | every pair | 4.31% | 2.95% | **{}%** |",
         [lambda n: f"{n['swap_pool']['shared_tag_chimera_pct']:.2f}"],
     ),
     (

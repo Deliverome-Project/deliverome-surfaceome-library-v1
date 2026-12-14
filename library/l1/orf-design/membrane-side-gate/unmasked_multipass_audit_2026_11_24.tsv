@@ -178,3 +178,9 @@ l1-p3372	TRPV2	l1-p3372-a1	421	27.27	38.8	pass	True	helix_axis	6
 l1-p3372	TRPV2	l1-p3372-a2	579	27.72	30.8	pass	True	helix_axis	6
 l1-p3375	CDC50B	l1-p3375-a1	86	46.66	67.4	pass	True	helix_axis	2
 l1-p3375	CDC50B	l1-p3375-a2	182	49.52	86.8	pass	True	helix_axis	2
+l1-p3409	CD63	l1-p3409-a1	45	26.41	44.5	pass	True	helix_axis	4
+l1-p3409	CD63	l1-p3409-a2	158	41.78	87.1	pass	True	helix_axis	4
+l1-p3411	SCARB2	l1-p3411-a1	193	77.47	92.7	pass	True	helix_axis	2
+l1-p3411	SCARB2	l1-p3411-a2	420	29.83	89.1	pass	True	helix_axis	2
+l1-p3413	P2RX4	l1-p3413-a1	285	28.27	59.3	pass	True	helix_axis	2
+l1-p3413	P2RX4	l1-p3413-a2	135	51.54	88.2	pass	True	helix_axis	2
