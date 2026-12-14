@@ -1,7 +1,7 @@
 {
-  "cterm_members": 217,
-  "snorkel_members": 175,
-  "built": 392,
+  "cterm_members": 218,
+  "snorkel_members": 176,
+  "built": 394,
   "held": [],
   "relocated": {
     "l1-p0464": "COL23A1: cassette after residue 80 (before the furin site)",
@@ -20,7 +20,7 @@
     "l1-p1070": "KLRF1: cassette after stalk residue 84"
   },
   "by_set": {
-    "library_reference": 322,
+    "library_reference": 324,
     "isoform": 28,
     "ortholog": 42
   },
@@ -33,7 +33,7 @@
   ],
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)",
   "swap": {
-    "members_measured": 2761,
+    "members_measured": 2800,
     "cterm_median_nt": 56,
     "cterm_max_nt": 508,
     "cterm_over_preferred_80": 7,

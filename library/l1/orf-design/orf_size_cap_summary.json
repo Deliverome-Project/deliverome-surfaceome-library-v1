@@ -39,13 +39,13 @@
   14507
  ],
  "largest_designed_l1_orfs_nt": [
-  "l1-p0001 ABCA8 4866",
-  "l1-p1135 LRRC37A3 4905",
-  "l1-p1742 ROBO1 4956",
   "l1-p2139 THSD7A 4974",
-  "l1-p1330 NRXN2 5139"
+  "l1-p3382 SIGLEC1 5130",
+  "l1-p1330 NRXN2 5139",
+  "l1-p3383 LY75 5169",
+  "l1-p3384 ITGB4 5259"
  ],
- "l1_designed_orfs_over_cap": 1,
+ "l1_designed_orfs_over_cap": 4,
  "vector": {
   "backbone": "processed://sprint4/s4e9-orf-design-fg-panel/p0039_EFS_IRES_puro_backbone.gb",
   "ltr_to_ltr_bp_with_stuffer": 4282,

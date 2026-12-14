@@ -240,11 +240,11 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "to **{}%** (2.49% exact;",
+        "to **{}%** (2.47% exact;",
         ["swap_pool.total_pct"],
     ),
     (
-        "| the tag (wrong-protein fusions) | every pair | 4.64% | 3.14% | **{}%** |",
+        "| the tag (wrong-protein fusions) | every pair | 4.31% | 2.95% | **{}%** |",
         [lambda n: f"{n['swap_pool']['shared_tag_chimera_pct']:.2f}"],
     ),
     (
@@ -279,21 +279,21 @@ CLAIMS = [
         ["order_plan.inserts_over_threshold"],
     ),
     (
-        "| 2.0× | 13× / 17× | 31× / 48× | {} µg / {} µg |",
+        "| 2.0× | 14× / 19× | 34× / 53× | {} µg / {} µg |",
         [
             ("order_plan", "weighting", "x2.0", "extra_ug_assumed_total"),
             _ordered_extra_ug("x2.0"),
         ],
     ),
     (
-        "| 2.5× | 29× / 40× | 94× / 145× | {} µg / {} µg |",
+        "| 2.5× | 32× / 44× | 104× / 164× | {} µg / {} µg |",
         [
             ("order_plan", "weighting", "x2.5", "extra_ug_assumed_total"),
             _ordered_extra_ug("x2.5"),
         ],
     ),
     (
-        "| 3.5× | 100× / 136× | 495× / 769× | {} µg / {} µg |",
+        "| 3.5× | 115× / 157× | 576× / 902× | {} µg / {} µg |",
         [
             ("order_plan", "weighting", "x3.5", "extra_ug_assumed_total"),
             _ordered_extra_ug("x3.5"),

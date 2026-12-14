@@ -2743,12 +2743,9 @@ l1-p3361	l1-p3361	CRB3	isoform	human	N after SP	built	1	built:1	#254
 l1-p3362	l1-p3362	SLC12A6	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3363	l1-p3363	SUSD3	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p3364	l1-p3364	GLG1	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p3365	l1-p3365	TMEM87A	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3366	l1-p3366	KIAA0319L	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3367	l1-p3367	TSPAN3	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3368	l1-p3368	ATP7A	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3369	l1-p3369	SLC11A2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
-l1-p3370	l1-p3370	ATP6V0A2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3371	l1-p3371	PTTG1IP	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3372	l1-p3372	TRPV2	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3373	l1-p3373	HLA-F	library_reference	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
@@ -2760,3 +2757,45 @@ l1-p3378	l1-p3378	RNF167	library_reference	human	N after SP	built	1	built:1	#254
 l1-p3379	l1-p3379	ELAPOR1	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3380	l1-p3380	LAMP5	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3381	l1-p3381	CACNA2D2	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3382	l1-p3382	SIGLEC1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3383	l1-p3383	LY75	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3384	l1-p3384	ITGB4	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3385	l1-p3385	MUC16	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3386	l1-p3386	MUC17	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3387	l1-p3387	SORL1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3388	l1-p3388	CSPG4	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3389	l1-p3389	NOTCH4	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3390	l1-p3390	NOTCH3	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3391	l1-p3391	NOTCH2	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3392	l1-p3392	STAB1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3393	l1-p3393	LRP1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3394	l1-p3394	NOTCH1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3395	l1-p3395	CSMD1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3396	l1-p3396	LRP2	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3397	l1-p3397	MUC4	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3398	l1-p3398	LRP1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3399	l1-p3399	IGF2R	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3400	l1-p3400	LRP1B	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3401	l1-p3401	FAT1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3402	l1-p3402	MEGF8	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3403	l1-p3403	STAB2	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3404	l1-p3404	PTPRZ1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3405	l1-p3405	STAB1	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3406	l1-p3406	PTPRB	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3407	l1-p3407	LRP4	giant_truncation	human	N after SP	built	1	built:1	#254		
+l1-p3408	l1-p3408	LAMP1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3409	l1-p3409	CD63	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3410	l1-p3410	LAMP2	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3411	l1-p3411	SCARB2	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3412	l1-p3412	TMEM106B	library_reference	human	C-terminal	built	1	built:1	#284		
+l1-p3413	l1-p3413	P2RX4	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
+l1-p3414	l1-p3414	CD68	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3415	l1-p3415	LAMP3	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3416	l1-p3416	ACP3	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3417	l1-p3417	PMEL	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3418	l1-p3418	EREG	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3419	l1-p3419	RNF128	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3420	l1-p3420	TYRP1	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3421	l1-p3421	EDAR	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3422	l1-p3422	TMEM25	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3423	l1-p3423	GPR37	library_reference	human	N after SP	built	1	built:1	#254		

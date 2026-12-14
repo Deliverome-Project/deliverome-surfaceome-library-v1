@@ -1,28 +1,28 @@
 {
- "library_genes": 2415,
+ "library_genes": 2431,
  "april_query_set": 2355,
- "library_genes_in_april_set": 1829,
+ "library_genes_in_april_set": 1845,
  "library_genes_without_ensembl_gene": 19,
  "recorded_pairs_checked": {
   "mouse": 1972,
   "cyno": 1927
  },
  "mouse": {
-  "eligible_in_compara115": 1908,
-  "in_ortholog_list": 1498,
+  "eligible_in_compara115": 1922,
+  "in_ortholog_list": 1512,
   "eligible_not_listed": 410,
   "eligible_not_listed_outside_april_set": 410
  },
  "cyno": {
-  "eligible_in_compara115": 1886,
-  "in_ortholog_list": 1475,
+  "eligible_in_compara115": 1903,
+  "in_ortholog_list": 1492,
   "eligible_not_listed": 411,
   "eligible_not_listed_outside_april_set": 411
  },
  "isoform": {
-  "genes_with_uniprot_isoform": 1251,
+  "genes_with_uniprot_isoform": 1263,
   "in_isoform_cohort": 938,
-  "isoform_gene_not_in_cohort": 492,
+  "isoform_gene_not_in_cohort": 504,
   "of_which_outside_april_set": 98
  }
 }

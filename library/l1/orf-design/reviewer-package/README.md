@@ -12,7 +12,7 @@ in [`nterm/`](nterm/README.md).
 | Item | Notes |
 |---|---|
 | This repository | a clone (or git bundle); historical replay snapshots (`historical/` tarballs and `historical/git-snapshots/`) live inside the unpacked input bundle so all 30 stages run offline without full monorepo history |
-| The frozen input bundle | a folder (or tarballs) holding `s3/external/...` and `s3/processed/...`: [`bundle_manifest.tsv`](bundle_manifest.tsv) currently indexes **3,665** files (**3,382** `read_by_replay=yes`, ~3.40 GB uncompressed; plus **283** `read_by_replay=no` supplement files, ~1.98 GB uncompressed, for inspection only) |
+| The frozen input bundle | a folder (or tarballs) holding `s3/external/...` and `s3/processed/...`: [`bundle_manifest.tsv`](bundle_manifest.tsv) currently indexes **3,688** files (**3,405** `read_by_replay=yes`, ~3.45 GB uncompressed; plus **283** `read_by_replay=no` supplement files, ~1.98 GB uncompressed, for inspection only) |
 | [uv](https://docs.astral.sh/uv/) | installs the locked Python environment from `uv.lock` |
 | ~10 GB free disk, ~5 minutes | the whole run is offline |
 
@@ -45,7 +45,7 @@ uv run --locked python run_review.py --bundle /path/to/bundle --stage reference
 
 | # | Stage | Decides | Checked against |
 |---:|---|---|---|
-| 1 | `gene_list` | which genes: surface-library filter over surfaceome release 1.3.0 + restated co-receptor & gap additions, minus exclusions and withdrawals | the 2,415 library genes exactly |
+| 1 | `gene_list` | which genes: surface-library filter over surfaceome release 1.3.0 + restated co-receptor, gap & oversized-gene additions, minus exclusions and withdrawals | the 2,431 full-length library genes (+ 21 giant-truncation genes = 2,452 total) |
 | 2 | `gpi_set` | which forms are GPI-anchored | `gpi_set.tsv`, byte for byte |
 | 3 | `reference` | each gene's reference proteoform (the ladder) | `reference_selection.tsv`, `reference_disagreements.tsv`, `reference_selection_sequences.tsv` |
 | 4 | `isoform_universe` | every alternate form and its evidence tier | summaries byte for byte; cohort table row for row (see the hash-seed limit in the brief) |
@@ -95,16 +95,16 @@ or active record constant pins is missing.
 
 | Class | Read by the replay | Rest of the pinned releases | Meaning |
 |---|---:|---:|---|
-| `public_release` | 2,885 | 36 | byte-identical to a named public release (AlphaFold DB v6 archive, Ensembl 115 and 116 including Compara homology dumps, UniProt, APPRIS, OpenProt 2.2, Pfam 39.0, HPA v23, GTEx v10, surfaceome 1.3.0 on Zenodo, GENCODE Ribo-seq ORFs, the published GPCR screen table) |
+| `public_release` | 2,900 | 36 | byte-identical to a named public release (AlphaFold DB v6 archive, Ensembl 115 and 116 including Compara homology dumps, UniProt, APPRIS, OpenProt 2.2, Pfam 39.0, HPA v23, GTEx v10, surfaceome 1.3.0 on Zenodo, GENCODE Ribo-seq ORFs, the published GPCR screen table) |
 | `public_derived` | 23 | 47 | public data, as queried by us (PeptideAtlas build 607, ARCHS4 v2.5, MyGene.info, UniProt keyword and accession queries) |
 | `surfaceome_repo` | 15 | 1 | files of the accessible-surfaceome repository at commit f9c73691 |
-| `deliverome_curation` | 346 | 71 | internal inputs: curation calls, the compiled expression table, the vector backbone map, DeepTMHMM and NetGPI predictions, ColabFold structures, the ortholog draw inputs, and the audited tag-site literature positives the brief cites |
-| `deliverome_record` | 87 | 128 | published library records: what the replay is compared with, the Compara 116 ortholog draw and its verification, the ortholog correspondence review, and the Section 8 confirmed-site ranker benchmark tables |
+| `deliverome_curation` | 358 | 71 | internal inputs: curation calls, the compiled expression table, the vector backbone map, DeepTMHMM and NetGPI predictions, ColabFold structures, the ortholog draw inputs, and the audited tag-site literature positives the brief cites |
+| `deliverome_record` | 88 | 128 | published library records: what the replay is compared with, the Compara 116 ortholog draw and its verification, the ortholog correspondence review, and the Section 8 confirmed-site ranker benchmark tables |
 
-Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,664 files: **2,979**
+Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,688 files: **2,995**
 public files on R2 (including Pfam-A, GTEx v10, and APPRIS under CC BY-NC-ND 4.0 unmodified;
-3.55 GB total; direct HTTPS URLs in the `location` column) and **686** files in the release
-tarballs (1.82 GB). Reviewers receive the full bundle, all five classes. A bundle can still be
+3.55 GB total; direct HTTPS URLs in the `location` column) and **693** files in the release
+tarballs (1.87 GB). Reviewers receive the full bundle, all five classes. A bundle can still be
 packed without a class (`bundle.py pack --exclude-class ...`); the stages that read the missing
 files then fail with a message naming the absent key.
 

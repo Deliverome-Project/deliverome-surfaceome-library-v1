@@ -233,6 +233,38 @@ _S1E3 = "library/l1/surface-filters"
 #: ``historical/git-snapshots/<commit>/<path>`` with ``SHA256SUMS.json`` so exported
 #: repos and Zenodo archives replay offline with zero ``.git`` history.
 PINNED_GIT_SNAPSHOTS: tuple[tuple[str, str], ...] = (
+    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-13-oversized-lyso-tx)
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_nterm.fasta"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_nterm.tsv"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_multipass.fasta"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_multipass.tsv"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_type3.fasta"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_type3.tsv"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_internal.fasta"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_internal.tsv"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_cterm.fasta"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/candidate_manifest_tranches.tsv"),
+    ("7c65a9857b99bc4b29cf6d529c0a0611d654e6b3", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("6103e12231fd1a7224ff645134b27d17bd81f093", f"{_S4E9}/synthesis_recodes.tsv"),
+    # reviewer-package/fold_order_check.py (2026-12-13-oversized-lyso-tx)
+    ("7c65a985", f"{_S4E9}/tag_refold_structures.tsv"),
+    # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-13-oversized-26)
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_nterm.fasta"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_nterm.tsv"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_multipass.fasta"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_multipass.tsv"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_type3.fasta"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_type3.tsv"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_internal.fasta"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_internal.tsv"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_cterm.fasta"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/constructs_l1_cterm.tsv"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/candidate_manifest_tranches.tsv"),
+    ("2809c26b5b3d5b70a8d0874d1df100e626a4afa0", f"{_S4E9}/l1_cassette_encodings.tsv"),
+    ("99300dfe08245ecbdc1aadf4f9012fb5a393d1cf", f"{_S4E9}/synthesis_recodes.tsv"),
+    # reviewer-package/fold_order_check.py (2026-12-13-oversized-26)
+    ("2809c26b", f"{_S4E9}/tag_refold_structures.tsv"),
     # synthesis_compliance.py & audit_domestication_barcodes.py (2026-12-13-iso-orth-1loop)
     ("8c78d6a75c9437f961822b415ef326ac3eea00d4", f"{_S4E9}/constructs_l1_nterm.fasta"),
     ("8c78d6a75c9437f961822b415ef326ac3eea00d4", f"{_S4E9}/constructs_l1_nterm.tsv"),

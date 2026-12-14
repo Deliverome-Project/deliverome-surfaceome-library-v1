@@ -2,27 +2,28 @@
   "tranche": "l1",
   "rung": "N after SP",
   "decisions": {
-    "igk_swap": 281,
-    "native_site": 1040,
+    "igk_swap": 289,
+    "native_site": 1069,
     "routed_internal": 3
   },
-  "built": 1321,
+  "built": 1358,
   "built_by_arm": {
-    "igk_swap": 281,
-    "native_site": 1040
+    "igk_swap": 289,
+    "native_site": 1069
   },
   "built_inside_predicted_fold": 523,
   "seam_failures": [],
   "no_nterm_arm": [],
   "by_set": {
+    "giant_truncation": 23,
     "isoform": 87,
-    "library_reference": 1141,
+    "library_reference": 1155,
     "ortholog": 93
   },
   "type_iis": "every insert: 2 Esp3I (wrapper), 0 BbsI, 0 BsaI; in p0039: backbone's 4 + 2",
   "insert_nt_range": [
     497,
-    5450
+    5570
   ],
   "cassette": "full p003 tandem, this arm's own linker encoding (l1_arm_cassette_encodings.tsv)",
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)",
