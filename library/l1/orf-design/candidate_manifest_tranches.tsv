@@ -7514,12 +7514,12 @@ l1-p3361	l1-p3361	iso:CRB3:Q9BUF7-2	isoform	human	ENST00000356762	named transcri
 l1-p3362	l1-p3362	iso:SLC12A6:Q9UHW9-2	isoform	human	ENST00000290209	named transcript	0	3300	10867	7	9	6	2	3390	False	deferred	not reserved	l1	isoform_panel	l2-p1322		
 l1-p3363	l1-p3363	iso:SUSD3:Q96L08-2	isoform	human	ENST00000375469	named transcript	0	729	8296	3	5	6	2	819	False	deferred	not reserved	l1	isoform_panel	l2-p1551		
 l1-p3364	l1-p3364	lib:GLG1	library_reference	human	ENST00000422840	named transcript	0	3540	11107	9	11	6	2	3630	False	deferred	not reserved	l1		l1-p3364		
-l1-p3365	l1-p3365	lib:TMEM87A	library_reference	human	ENST00000389834	named transcript	0	1668	9235	2	2	6	2	1758	False	deferred	not reserved	l1		l1-p3365		
+l1-p3365	l1-p3365	lib:TMEM87A	library_reference	human	ENST00000389834	named transcript	0	1668	9235	2	2	6	2	1758	False	deferred	not reserved	l1		l1-p3365	withdrawn_from_gene_list:TMEM87A (Becca 2026-12-13; Option A unified Golgi/lysosome rule excludes Golgi and lysosomal enzymes and transporters)	
 l1-p3366	l1-p3366	lib:KIAA0319L	library_reference	human	ENST00000325722	named transcript	0	3150	10717	1	1	6	2	3240	False	deferred	not reserved	l1		l1-p3366		
 l1-p3367	l1-p3367	lib:TSPAN3	library_reference	human	ENST00000267970	named transcript	0	762	8329	1	1	6	2	852	False	deferred	not reserved	l1		l1-p3367		
-l1-p3368	l1-p3368	lib:ATP7A	library_reference	human	ENST00000341514	named transcript	0	4503	12070	4	5	6	2	4593	False	deferred	not reserved	l1		l1-p3368		
+l1-p3368	l1-p3368	lib:ATP7A	library_reference	human	ENST00000341514	named transcript	0	4503	12070	4	5	6	2	4593	False	deferred	not reserved	l1		l1-p3368	withdrawn_from_gene_list:ATP7A (Becca 2026-12-13; Option A unified Golgi/lysosome rule excludes Golgi and lysosomal enzymes and transporters)	
 l1-p3369	l1-p3369	lib:SLC11A2	library_reference	human	ENST00000262052	named transcript	0	1686	9253	1	1	6	2	1776	False	deferred	not reserved	l1		l1-p3369		
-l1-p3370	l1-p3370	lib:ATP6V0A2	library_reference	human	ENST00000330342	named transcript	0	2571	10138	3	4	6	2	2661	False	deferred	not reserved	l1		l1-p3370		
+l1-p3370	l1-p3370	lib:ATP6V0A2	library_reference	human	ENST00000330342	named transcript	0	2571	10138	3	4	6	2	2661	False	deferred	not reserved	l1		l1-p3370	withdrawn_from_gene_list:ATP6V0A2 (Becca 2026-12-13; Option A unified Golgi/lysosome rule excludes Golgi and lysosomal enzymes and transporters)	
 l1-p3371	l1-p3371	lib:PTTG1IP	library_reference	human	ENST00000330938	named transcript	0	543	8110	2	3	6	2	633	False	deferred	not reserved	l1		l1-p3371		
 l1-p3372	l1-p3372	lib:TRPV2	library_reference	human	ENST00000338560	named transcript	0	2295	9862	3	4	6	2	2385	False	deferred	not reserved	l1		l1-p3372		
 l1-p3373	l1-p3373	lib:HLA-F	library_reference	human	ENST00000259951	named transcript	0	1329	8896	3	3	6	2	1419	False	deferred	not reserved	l1		l1-p3373		
@@ -7557,3 +7557,19 @@ l1-p3404	l1-p3404	giant:PTPRZ1:short	giant_truncation	human	ENST00000393386	natu
 l1-p3405	l1-p3405	giant:STAB1:Cterm	giant_truncation	human	ENST00000321725	STAB2-HARE-style C-terminal half		4395	11962	5	5	6	2	4485	False	deferred	not reserved	l1		l1-p3405		
 l1-p3406	l1-p3406	giant:PTPRB:Cterm	giant_truncation	human	ENST00000261266	FN7-17 + TM + PTP (VE-PTP)		4398	11965	7	7	6	2	4488	False	deferred	not reserved	l1		l1-p3406		
 l1-p3407	l1-p3407	giant:LRP4:dEGF	giant_truncation	human	ENST00000378623	delta-beta-propeller-4 (LA1-8 + beta1-3-EGF3 + TM + tail)		4608	12175	8	8	6	2	4698	False	deferred	not reserved	l1		l1-p3407		
+l1-p3408	l1-p3408	lib:LAMP1	library_reference	human	ENST00000332556	named transcript	0	1254	8821	1	1	6	2	1344	False	deferred	not reserved	l1	library_reference			
+l1-p3409	l1-p3409	lib:CD63	library_reference	human	ENST00000257857	named transcript	0	717	8284	1	1	6	2	807	False	deferred	not reserved	l1	library_reference			
+l1-p3410	l1-p3410	lib:LAMP2	library_reference	human	ENST00000200639	named transcript	0	1233	8800	2	4	6	2	1323	False	deferred	not reserved	l1	library_reference			
+l1-p3411	l1-p3411	lib:SCARB2	library_reference	human	ENST00000264896	named transcript	0	1437	9004	8	8	6	2	1527	False	deferred	not reserved	l1	library_reference			
+l1-p3412	l1-p3412	lib:TMEM106B	library_reference	human	ENST00000396668	named transcript	0	825	8392	0	0	6	2	915	False	deferred	not reserved	l1	library_reference			
+l1-p3413	l1-p3413	lib:P2RX4	library_reference	human	ENST00000337233	named transcript	0	1167	8734	1	1	6	2	1257	False	deferred	not reserved	l1	library_reference			
+l1-p3414	l1-p3414	lib:CD68	library_reference	human	ENST00000250092	named transcript	0	1065	8632	2	3	6	2	1155	False	deferred	not reserved	l1	library_reference			
+l1-p3415	l1-p3415	lib:LAMP3	library_reference	human	ENST00000265598	named transcript	0	1251	8818	2	4	6	2	1341	False	deferred	not reserved	l1	library_reference			
+l1-p3416	l1-p3416	lib:ACP3	library_reference	human	ENST00000351273	named transcript	0	1257	8824	2	2	6	2	1347	False	deferred	not reserved	l1	library_reference			
+l1-p3417	l1-p3417	lib:PMEL	library_reference	human	ENST00000548747	named transcript	0	1986	9553	3	3	6	2	2076	False	deferred	not reserved	l1	library_reference			
+l1-p3418	l1-p3418	lib:EREG	library_reference	human	ENST00000244869	named transcript	0	510	8077	1	1	6	2	600	False	deferred	not reserved	l1	library_reference			
+l1-p3419	l1-p3419	lib:RNF128	library_reference	human	ENST00000255499	named transcript	0	1287	8854	3	4	6	2	1377	False	deferred	not reserved	l1	library_reference			
+l1-p3420	l1-p3420	lib:TYRP1	library_reference	human	ENST00000388918	named transcript	0	1614	9181	2	2	6	2	1704	False	deferred	not reserved	l1	library_reference			
+l1-p3421	l1-p3421	lib:EDAR	library_reference	human	ENST00000258443	named transcript	0	1347	8914	2	2	6	2	1437	False	deferred	not reserved	l1	library_reference			
+l1-p3422	l1-p3422	lib:TMEM25	library_reference	human	ENST00000313236	named transcript	0	1101	8668	0	0	6	2	1191	False	deferred	not reserved	l1	library_reference			
+l1-p3423	l1-p3423	lib:GPR37	library_reference	human	ENST00000303921	named transcript	0	1842	9409	3	5	6	2	1932	False	deferred	not reserved	l1	library_reference			

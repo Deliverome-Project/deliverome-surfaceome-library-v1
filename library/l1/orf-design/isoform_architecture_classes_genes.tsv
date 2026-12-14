@@ -21,6 +21,7 @@ ACKR2	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	ex
 ACKR3	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	44
 ACKR4	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	44
 ACKR5	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	81
+ACP3	type I	type I		1	32	extracellular	16
 ACVR1	type I	type I		1	22	extracellular	363
 ACVR1B	type I	type I		1	31	extracellular	356
 ACVR1C	type I	type I		1	20	extracellular	358
@@ -163,8 +164,6 @@ ATP2B2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cyto
 ATP2B3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cytoplasmic	163
 ATP2B4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	10	0	cytoplasmic	157
 ATP6AP2	type I	type I		1	16	extracellular	20
-ATP6V0A2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	48
-ATP7A	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	98
 ATRN	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	128
 ATRNL1	type I	type I		1	60	extracellular	127
 AVPR1A	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	67
@@ -315,6 +314,8 @@ CD55	GPI	GPI		0	34	extracellular
 CD58	GPI	GPI		1	28	extracellular	5
 CD59	GPI	GPI		0	25	extracellular	
 CD6	type I	type I		1	17	extracellular	244
+CD63	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	13
+CD68	type I	type I		1	17	extracellular	10
 CD69	type II	type II		1	0	cytoplasmic	138
 CD7	type I	type I		1	25	extracellular	40
 CD70	type II	type II		1	0	cytoplasmic	155
@@ -550,6 +551,7 @@ ECE1	type II	type II		1	0	cytoplasmic	681
 ECSCR	type I	type I		1	24	extracellular	60
 EDA	type II	type II		1	0	cytoplasmic	332
 EDA2R	type III	type III		1	0	extracellular	137
+EDAR	type I	type I		1	26	extracellular	240
 EDNRA	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	20	extracellular	56
 EDNRB	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	26	extracellular	54
 EFNA1	GPI	GPI		0	18	extracellular	
@@ -600,6 +602,7 @@ EPOR	type I	type I		1	25	extracellular	236
 ERBB2	type I	type I		1	21	extracellular	581
 ERBB3	type I	type I		1	19	extracellular	678
 ERBB4	type I	type I		1	25	extracellular	635
+EREG	type I	type I		1	32	extracellular	29
 ERMAP	type I	type I		1	29	extracellular	300
 ERVFRD-1	type I	type I		1	16	extracellular	39
 ERVMER34-1	type I	type I		1	24	extracellular	56
@@ -798,6 +801,7 @@ GPR32	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	ex
 GPR33	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	31
 GPR34	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	51
 GPR35	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	30
+GPR37	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	24	extracellular	62
 GPR37L1	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	24	extracellular	62
 GPR39	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	107
 GPR4	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	73
@@ -1115,6 +1119,9 @@ KREMEN2	type I	type I		1	25	extracellular	75
 L1CAM	type I	type I		1	19	extracellular	114
 LAG3	type I	type I		1	19	extracellular	54
 LAIR1	type I	type I		1	21	extracellular	103
+LAMP1	type I	type I		1	28	extracellular	12
+LAMP2	type I	type I		1	28	extracellular	12
+LAMP3	type I	type I		1	27	extracellular	12
 LAMP5	type I	type I		1	29	extracellular	22
 LAX1	type III	type III		1	0	extracellular	340
 LAYN	type I	type I		1	24	extracellular	126
@@ -1597,6 +1604,7 @@ OXTR	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	ext
 P2RX1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	41
 P2RX2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	104
 P2RX3	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	53
+P2RX4	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	27
 P2RX5	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	82
 P2RX6	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	79
 P2RX7	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	240
@@ -1713,6 +1721,7 @@ PLVAP	type II	type II		1	0	cytoplasmic	394
 PLXDC1	type I	type I		1	18	extracellular	53
 PLXDC2	type I	type I		1	30	extracellular	53
 PLXNC1	type I	type I		1	34	extracellular	603
+PMEL	type I	type I		1	23	extracellular	45
 PMEPA1	type III	type III		1	0	extracellular	225
 PMP22	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	4
 PODXL	type I	type I		1	21	extracellular	77
@@ -1785,6 +1794,7 @@ RHBDL2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	7	0	cytop
 RHBG	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	12	0	cytoplasmic	43
 RHCG	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	12	0	cytoplasmic	63
 RHO	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	extracellular	39
+RNF128	type I	type I		1	38	extracellular	200
 RNF130	multipass N-out	multipass N-out	multipass, N-terminus extracellular	2	27	extracellular	14
 RNF149	type I	type I		1	32	extracellular	179
 RNF150	type I	type I		1	34	extracellular	209
@@ -1815,6 +1825,7 @@ S1PR5	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	0	ex
 SCARA3	type II	type II		1	0	cytoplasmic	529
 SCARA5	type II	type II		1	0	cytoplasmic	414
 SCARB1	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	48
+SCARB2	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	19
 SCARF1	type I	type I		1	19	extracellular	388
 SCARF2	type I	type I		1	43	extracellular	404
 SCART1	type I	type I		1	19	extracellular	103
@@ -2222,6 +2233,7 @@ TMDD1	type I	type I		1	24	extracellular	73
 TMEFF1	type I	type I		1	39	extracellular	31
 TMEFF2	type I	type I		1	38	extracellular	35
 TMEM106A	type II	type II		1	0	cytoplasmic	147
+TMEM106B	type II	type II		1	0	cytoplasmic	157
 TMEM114	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	13
 TMEM117	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	100
 TMEM119	type I	type I		1	25	extracellular	166
@@ -2247,12 +2259,12 @@ TMEM219	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cyto
 TMEM225	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	65
 TMEM229B	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	31
 TMEM248	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	2	0	cytoplasmic	24
+TMEM25	type I	type I		1	26	extracellular	110
 TMEM26	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	63
 TMEM47	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	4	0	cytoplasmic	9
 TMEM63B	multipass N-out	multipass N-out	multipass, N-terminus extracellular	11	10	extracellular	106
 TMEM67	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	36	extracellular	32
 TMEM81	type I	type I		1	24	extracellular	8
-TMEM87A	multipass N-out	multipass N-out	multipass, N-terminus extracellular	7	21	extracellular	95
 TMEM89	type I	type I		1	22	extracellular	77
 TMEM8B	multipass N-in	multipass N-in	multipass, N-terminus cytoplasmic	8	0	cytoplasmic	47
 TMEM95	type I	type I		1	16	extracellular	11
@@ -2359,6 +2371,7 @@ TTYH1	multipass N-out	multipass N-out	multipass, N-terminus extracellular	5	0	ex
 TTYH2	multipass N-out	multipass N-out	multipass, N-terminus extracellular	5	0	extracellular	125
 TTYH3	multipass N-out	multipass N-out	multipass, N-terminus extracellular	5	0	extracellular	116
 TYRO3	type I	type I		1	40	extracellular	439
+TYRP1	type I	type I		1	24	extracellular	36
 ULBP1	GPI	GPI		0	25	extracellular	
 ULBP2	GPI	GPI		0	25	extracellular	
 ULBP3	GPI	GPI		0	29	extracellular	

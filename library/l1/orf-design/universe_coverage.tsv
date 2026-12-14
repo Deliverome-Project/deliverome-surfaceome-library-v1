@@ -21,6 +21,7 @@ ACKR2	ENSG00000144648	True	True	True	True	True	False	False
 ACKR3	ENSG00000144476	True	True	True	True	True	False	False
 ACKR4	ENSG00000129048	True	True	True	True	True	False	False
 ACKR5		True	False	False	False	False	False	False
+ACP3	ENSG00000014257	False	True	False	True	False	True	False
 ACVR1	ENSG00000115170	True	True	True	True	True	False	True
 ACVR1B	ENSG00000135503	True	True	True	True	True	True	True
 ACVR1C	ENSG00000123612	True	True	True	True	True	True	True
@@ -163,8 +164,6 @@ ATP2B2	ENSG00000157087	True	True	True	True	True	True	True
 ATP2B3	ENSG00000067842	True	True	True	False	False	True	True
 ATP2B4	ENSG00000058668	True	True	True	True	True	True	True
 ATP6AP2	ENSG00000182220	False	True	False	True	False	True	False
-ATP6V0A2	ENSG00000185344	True	True	True	True	True	False	False
-ATP7A	ENSG00000165240	False	True	False	True	False	True	False
 ATRN	ENSG00000088812	True	True	True	True	True	True	True
 ATRNL1	ENSG00000107518	True	True	True	True	True	True	False
 AVPR1A	ENSG00000166148	True	True	True	False	False	False	False
@@ -315,6 +314,8 @@ CD55	ENSG00000196352	True	False	False	True	True	True	True
 CD58	ENSG00000116815	True	False	False	True	True	True	True
 CD59	ENSG00000085063	True	False	False	False	False	True	False
 CD6	ENSG00000013725	True	True	True	True	True	True	True
+CD63	ENSG00000135404	True	True	True	True	True	True	False
+CD68	ENSG00000129226	True	False	False	True	True	True	False
 CD69	ENSG00000110848	True	True	True	True	True	False	False
 CD7	ENSG00000173762	True	False	False	True	True	False	True
 CD70	ENSG00000125726	True	True	True	True	True	True	False
@@ -550,6 +551,7 @@ ECE1	ENSG00000117298	True	True	True	True	True	True	True
 ECSCR	ENSG00000249751	True	False	False	True	True	False	True
 EDA	ENSG00000158813	True	True	True	True	True	True	True
 EDA2R	ENSG00000131080	True	True	True	True	True	True	True
+EDAR	ENSG00000135960	True	True	True	True	True	True	False
 EDNRA	ENSG00000151617	True	True	True	True	True	True	False
 EDNRB	ENSG00000136160	True	True	True	True	True	True	True
 EFNA1	ENSG00000169242	True	True	True	False	False	True	True
@@ -600,6 +602,7 @@ EPOR	ENSG00000187266	True	True	True	True	True	True	True
 ERBB2	ENSG00000141736	True	True	True	True	True	True	True
 ERBB3	ENSG00000065361	True	True	True	True	True	True	False
 ERBB4	ENSG00000178568	True	True	True	True	True	True	True
+EREG	ENSG00000124882	True	True	True	True	True	False	False
 ERMAP	ENSG00000164010	True	True	True	True	True	False	False
 ERVFRD-1	ENSG00000244476	True	False	False	True	True	False	False
 ERVMER34-1	ENSG00000226887	True	False	False	True	True	False	False
@@ -798,6 +801,7 @@ GPR32	ENSG00000142511	True	False	False	True	True	False	False
 GPR33	ENSG00000214943	False	True	False	True	False	False	False
 GPR34	ENSG00000171659	True	True	True	True	True	False	False
 GPR35	ENSG00000178623	True	True	True	False	False	True	False
+GPR37	ENSG00000170775	True	True	True	True	True	False	False
 GPR37L1	ENSG00000170075	True	True	True	True	True	False	False
 GPR39	ENSG00000183840	True	True	True	True	True	False	False
 GPR4	ENSG00000177464	True	True	True	False	False	False	False
@@ -1115,6 +1119,9 @@ KREMEN2	ENSG00000131650	True	True	True	False	False	True	False
 L1CAM	ENSG00000198910	True	True	True	True	True	True	True
 LAG3	ENSG00000089692	True	True	True	False	False	True	False
 LAIR1	ENSG00000167613	True	False	False	False	False	True	True
+LAMP1	ENSG00000185896	True	True	True	True	True	True	False
+LAMP2	ENSG00000005893	True	True	True	True	True	True	False
+LAMP3	ENSG00000078081	True	False	False	True	True	False	False
 LAMP5	ENSG00000125869	True	True	True	True	True	True	False
 LAX1	ENSG00000122188	False	True	False	True	False	True	False
 LAYN	ENSG00000204381	True	True	True	True	True	True	True
@@ -1600,6 +1607,7 @@ OXTR	ENSG00000180914	True	True	True	True	True	False	False
 P2RX1	ENSG00000108405	True	True	True	True	True	False	False
 P2RX2	ENSG00000187848	True	True	True	True	True	True	True
 P2RX3	ENSG00000109991	True	True	True	False	False	False	True
+P2RX4	ENSG00000135124	True	True	True	True	True	True	False
 P2RX5	ENSG00000083454	False	True	False	True	False	True	True
 P2RX6	ENSG00000099957	True	True	True	True	True	True	False
 P2RX7	ENSG00000089041	True	True	True	True	True	True	False
@@ -1716,6 +1724,7 @@ PLVAP	ENSG00000130300	True	True	True	True	True	False	True
 PLXDC1	ENSG00000161381	True	True	True	True	True	True	False
 PLXDC2	ENSG00000120594	True	True	True	True	True	True	True
 PLXNC1	ENSG00000136040	True	True	True	False	False	False	False
+PMEL	ENSG00000185664	True	True	True	True	True	True	False
 PMEPA1	ENSG00000124225	True	True	True	True	True	True	True
 PMP22	ENSG00000109099	False	True	False	True	False	False	False
 PODXL	ENSG00000128567	True	False	False	False	False	True	True
@@ -1788,6 +1797,7 @@ RHBDL2	ENSG00000158315	True	True	True	True	True	True	False
 RHBG	ENSG00000132677	False	True	False	True	False	True	False
 RHCG	ENSG00000140519	True	True	True	True	True	False	False
 RHO	ENSG00000163914	True	True	True	True	True	False	False
+RNF128	ENSG00000133135	True	True	True	True	True	True	False
 RNF130	ENSG00000113269	True	True	True	True	True	True	True
 RNF149	ENSG00000163162	True	True	True	True	True	False	False
 RNF150	ENSG00000170153	True	True	True	True	True	True	False
@@ -1818,6 +1828,7 @@ S1PR5	ENSG00000180739	True	True	True	False	False	True	False
 SCARA3	ENSG00000168077	False	True	False	True	False	True	True
 SCARA5	ENSG00000168079	True	True	True	True	True	True	False
 SCARB1	ENSG00000073060	True	True	True	True	True	True	True
+SCARB2	ENSG00000138760	True	True	True	True	True	True	False
 SCARF1	ENSG00000074660	True	True	True	True	True	True	True
 SCARF2	ENSG00000244486	True	True	True	True	True	True	True
 SCART1	ENSG00000214279	False	False	False	False	False	True	False
@@ -2225,6 +2236,7 @@ TMDD1	ENSG00000284730	False	False	False	False	False	False	False
 TMEFF1	ENSG00000241697	True	True	True	True	True	True	True
 TMEFF2	ENSG00000144339	True	True	True	True	True	True	True
 TMEM106A	ENSG00000184988	True	True	True	True	True	True	False
+TMEM106B	ENSG00000106460	True	True	True	True	True	False	False
 TMEM114	ENSG00000232258	True	True	True	True	True	False	False
 TMEM117	ENSG00000139173	False	True	False	True	False	False	False
 TMEM119	ENSG00000183160	False	True	False	True	False	False	False
@@ -2250,12 +2262,12 @@ TMEM219	ENSG00000149932	True	True	True	True	True	False	True
 TMEM225	ENSG00000204300	True	False	False	True	True	False	False
 TMEM229B	ENSG00000198133	False	True	False	True	False	False	False
 TMEM248	ENSG00000106609	False	True	False	True	False	True	False
+TMEM25	ENSG00000149582	True	True	True	True	True	True	False
 TMEM26	ENSG00000196932	True	True	True	True	True	True	False
 TMEM47	ENSG00000147027	False	True	False	True	False	False	False
 TMEM63B	ENSG00000137216	True	True	True	True	True	True	True
 TMEM67	ENSG00000164953	True	True	True	True	True	False	True
 TMEM81	ENSG00000174529	False	True	False	False	False	False	False
-TMEM87A	ENSG00000103978	True	True	True	False	False	True	False
 TMEM89	ENSG00000183396	False	True	False	True	False	False	False
 TMEM8B	ENSG00000137103	True	True	True	True	True	True	True
 TMEM95	ENSG00000182896	True	True	True	True	True	True	True
@@ -2362,6 +2374,7 @@ TTYH1	ENSG00000167614	True	True	True	True	True	True	True
 TTYH2	ENSG00000141540	True	True	True	True	True	True	True
 TTYH3	ENSG00000136295	True	True	True	False	False	True	True
 TYRO3	ENSG00000092445	True	True	True	True	True	False	True
+TYRP1	ENSG00000107165	True	True	True	True	True	False	False
 ULBP1	ENSG00000111981	True	False	False	False	False	False	False
 ULBP2	ENSG00000131015	True	False	False	False	False	False	False
 ULBP3	ENSG00000131019	True	False	False	True	True	False	False

@@ -212,9 +212,9 @@ ATP4A	P20648	pass	likely
 ATP4B	P51164	pass	likely		
 ATP5F1B	P06576	pass	likely		
 ATP6AP2	O75787	pass	likely	S3E8	
-ATP6V0A2	Q9Y487	pass	likely	S3E8	
+ATP6V0A2	Q9Y487	pass	likely		
 ATP6V0D2	Q8N8Y2	pass	likely		
-ATP7A	Q04656	pass	likely	S3E8	
+ATP7A	Q04656	pass	likely		
 ATP8B1	O43520	pass	likely		
 ATRAID	Q6UW56	pass	likely		
 ATRN	O75882	pass	canonical	T2	
@@ -413,8 +413,8 @@ CD55	P08174	pass	canonical	T1
 CD58	P19256	pass	canonical	T1	
 CD59	P13987	pass	canonical	T1	
 CD6	P30203	pass	canonical	T1	
-CD63	P08962	pass	likely		
-CD68	P34810	pass	likely		
+CD63	P08962	pass	likely	S3E8	
+CD68	P34810	pass	likely	S3E8	
 CD69	Q07108	pass	canonical	T3	
 CD7	P09564	pass	canonical	T1	
 CD70	P32970	pass	canonical	T3	
@@ -1435,9 +1435,9 @@ L1CAM	P32004	pass	canonical	T1
 LAG3	P18627	pass	canonical	T1	
 LAIR1	Q6GTX8	pass	canonical	T1	
 LAMA3	Q16787	pass	canonical		
-LAMP1	P11279	pass	likely		
-LAMP2	P13473	pass	likely		
-LAMP3	Q9UQV4	pass	likely		
+LAMP1	P11279	pass	likely	S3E8	
+LAMP2	P13473	pass	likely	S3E8	
+LAMP3	Q9UQV4	pass	likely	S3E8	
 LAMP5	Q9UJQ1	pass	likely	S3E8	
 LAPTM4B	Q86VI4	pass	likely		
 LAT	O43561	pass	likely		
@@ -1970,7 +1970,7 @@ OXTR	P30559	pass	likely	SV
 P2RX1	P51575	pass	canonical	T2	
 P2RX2	Q9UBL9	pass	canonical	T2	
 P2RX3	P56373	pass	canonical	T2	
-P2RX4	Q99571	pass	likely		
+P2RX4	Q99571	pass	likely	S3E8	
 P2RX5	Q93086	pass	canonical	T3	
 P2RX6	O15547	pass	canonical	T2	
 P2RX7	Q99572	pass	canonical	T2	
@@ -2292,7 +2292,7 @@ S1PR5	Q9H228	pass	canonical	T2
 SCARA3	Q6AZY7	pass	canonical	T1	
 SCARA5	Q6ZMJ2	pass	canonical	T1	
 SCARB1	Q8WTV0	pass	canonical	T2	
-SCARB2	Q14108	pass	likely		
+SCARB2	Q14108	pass	likely	S3E8	
 SCARF1	Q14162	pass	canonical	T1	
 SCARF2	Q96GP6	pass	canonical	T1	
 SCART1	Q4G0T1	pass	likely	T1	
@@ -2815,7 +2815,7 @@ TMEFF1	Q8IYR6	pass	likely	T1
 TMEFF2	Q9UIK5	pass	likely	T1	
 TMEM100	Q9NV29	pass	canonical		
 TMEM106A	Q96A25	pass	canonical	T1	
-TMEM106B	Q9NUM4	pass	likely		
+TMEM106B	Q9NUM4	pass	likely	S3E8	
 TMEM114	B3SHH9	pass	likely	T2	
 TMEM119	Q4V9L6	pass	likely	T1	
 TMEM123	Q8N131	pass	canonical	T3	
@@ -2849,7 +2849,7 @@ TMEM63B	Q5T3F8	pass	canonical	T3
 TMEM67	Q5HYA8	pass	canonical	T2	
 TMEM72	A0PK05	pass	likely		
 TMEM81	Q6P7N7	pass	likely	T1	
-TMEM87A	Q8NBN3	pass	likely	S3E8	
+TMEM87A	Q8NBN3	pass	likely		
 TMEM8B	A6NDV4	pass	canonical	T2	
 TMEM95	Q3KNT9	pass	likely	T1	
 TMEM97	Q5BJF2	pass	likely		

@@ -1915,6 +1915,7 @@ lib:ACKR2	library	ENST00000422265	ok	named transcript	1155 nt
 lib:ACKR3	library	ENST00000272928	ok	named transcript	1089 nt
 lib:ACKR4	library	ENST00000249887	ok	named transcript	1053 nt
 lib:ACKR5	library	ENST00000300098	ok	named transcript	1215 nt
+lib:ACP3	library	ENST00000351273	ok	named transcript	1257 nt
 lib:ACVR1	library	ENST00000434821	ok	named transcript	1530 nt
 lib:ACVR1B	library	ENST00000257963	ok	named transcript	1518 nt
 lib:ACVR1C	library	ENST00000243349	ok	named transcript	1482 nt
@@ -2212,6 +2213,8 @@ lib:CD55	library	ENST00000367064	ok	protein match	1146 nt
 lib:CD58	library	ENST00000464088	ok	protein match	714 nt
 lib:CD59	library	ENST00000642928	ok	named transcript	387 nt
 lib:CD6	library	ENST00000313421	ok	named transcript	2007 nt
+lib:CD63	library	ENST00000257857	ok	named transcript	717 nt
+lib:CD68	library	ENST00000250092	ok	named transcript	1065 nt
 lib:CD69	library	ENST00000228434	ok	named transcript	600 nt
 lib:CD7	library	ENST00000312648	ok	named transcript	723 nt
 lib:CD70	library	ENST00000245903	ok	named transcript	582 nt
@@ -2448,6 +2451,7 @@ lib:ECE1	library	ENST00000374893	ok	named transcript	2313 nt
 lib:ECSCR	library	ENST00000618155	ok	named transcript	618 nt
 lib:EDA	library	ENST00000374552	ok	named transcript	1176 nt
 lib:EDA2R	library	ENST00000374719	ok	named transcript	894 nt
+lib:EDAR	library	ENST00000258443	ok	named transcript	1347 nt
 lib:EDNRA	library	ENST00000651419	ok	named transcript	1284 nt
 lib:EDNRB	library	ENST00000646607	ok	named transcript	1329 nt
 lib:EFNA1	library	ENST00000368407	ok	named transcript	618 nt
@@ -2498,6 +2502,7 @@ lib:EPOR	library	ENST00000222139	ok	named transcript	1527 nt
 lib:ERBB2	library	ENST00000269571	ok	named transcript	3768 nt
 lib:ERBB3	library	ENST00000267101	ok	named transcript	4029 nt
 lib:ERBB4	library	ENST00000342788	ok	named transcript	3927 nt
+lib:EREG	library	ENST00000244869	ok	named transcript	510 nt
 lib:ERMAP	library	ENST00000372517	ok	named transcript	1428 nt
 lib:ERVFRD-1	library	ENST00000472091	ok	named transcript	1617 nt
 lib:ERVMER34-1	library	ENST00000443173	ok	named transcript	1692 nt
@@ -2698,6 +2703,7 @@ lib:GPR32	library	ENST00000270590	ok	named transcript	1071 nt
 lib:GPR33	library	ENST00000399285	ok	named transcript	1002 nt
 lib:GPR34	library	ENST00000378142	ok	named transcript	1146 nt
 lib:GPR35	library	ENST00000407714	ok	named transcript	930 nt
+lib:GPR37	library	ENST00000303921	ok	named transcript	1842 nt
 lib:GPR37L1	library	ENST00000367282	ok	named transcript	1446 nt
 lib:GPR39	library	ENST00000329321	ok	named transcript	1362 nt
 lib:GPR4	library	ENST00000323040	ok	named transcript	1089 nt
@@ -3023,6 +3029,9 @@ lib:KREMEN2	library	ENST00000303746	ok	named transcript	1389 nt
 lib:L1CAM	library	ENST00000370060	ok	named transcript	3774 nt
 lib:LAG3	library	ENST00000203629	ok	named transcript	1578 nt
 lib:LAIR1	library	ENST00000391742	ok	named transcript	864 nt
+lib:LAMP1	library	ENST00000332556	ok	named transcript	1254 nt
+lib:LAMP2	library	ENST00000200639	ok	named transcript	1233 nt
+lib:LAMP3	library	ENST00000265598	ok	named transcript	1251 nt
 lib:LAMP5	library	ENST00000246070	ok	named transcript	843 nt
 lib:LAX1	library	ENST00000442561	ok	named transcript	1197 nt
 lib:LAYN	library	ENST00000375614	ok	named transcript	1125 nt
@@ -3510,6 +3519,7 @@ lib:OXTR	library	ENST00000316793	ok	named transcript	1170 nt
 lib:P2RX1	library	ENST00000225538	ok	named transcript	1200 nt
 lib:P2RX2	library	ENST00000643471	ok	named transcript	1416 nt
 lib:P2RX3	library	ENST00000263314	ok	named transcript	1194 nt
+lib:P2RX4	library	ENST00000337233	ok	named transcript	1167 nt
 lib:P2RX5	library	ENST00000225328	ok	named transcript	1269 nt
 lib:P2RX6	library	ENST00000413302	ok	named transcript	1326 nt
 lib:P2RX7	library	ENST00000328963	ok	named transcript	1788 nt
@@ -3626,6 +3636,7 @@ lib:PLVAP	library	ENST00000252590	ok	named transcript	1329 nt
 lib:PLXDC1	library	ENST00000315392	ok	named transcript	1503 nt
 lib:PLXDC2	library	ENST00000377252	ok	named transcript	1590 nt
 lib:PLXNC1	library	ENST00000258526	ok	named transcript	4707 nt
+lib:PMEL	library	ENST00000548747	ok	named transcript	1986 nt
 lib:PMEPA1	library	ENST00000341744	ok	named transcript	864 nt
 lib:PMP22	library	ENST00000312280	ok	named transcript	483 nt
 lib:PODXL	library	ENST00000378555	ok	named transcript	1677 nt
@@ -3700,6 +3711,7 @@ lib:RHBDL2	library	ENST00000372990	ok	named transcript	912 nt
 lib:RHBG	library	ENST00000537040	ok	named transcript	1377 nt
 lib:RHCG	library	ENST00000268122	ok	named transcript	1440 nt
 lib:RHO	library	ENST00000296271	ok	named transcript	1047 nt
+lib:RNF128	library	ENST00000255499	ok	named transcript	1287 nt
 lib:RNF130	library	ENST00000521389	ok	named transcript	1260 nt
 lib:RNF149	library	ENST00000295317	ok	named transcript	1203 nt
 lib:RNF150	library	ENST00000515673	ok	named transcript	1317 nt
@@ -3730,6 +3742,7 @@ lib:S1PR5	library	ENST00000333430	ok	named transcript	1197 nt
 lib:SCARA3	library	ENST00000301904	ok	named transcript	1821 nt
 lib:SCARA5	library	ENST00000354914	ok	named transcript	1488 nt
 lib:SCARB1	library	ENST00000261693	ok	named transcript	1530 nt
+lib:SCARB2	library	ENST00000264896	ok	named transcript	1437 nt
 lib:SCARF1	library	ENST00000263071	ok	named transcript	2493 nt
 lib:SCARF2	library	ENST00000622235	ok	named transcript	2601 nt
 lib:SCART1	library	ENST00000640237	ok	named transcript	3084 nt
@@ -4141,6 +4154,7 @@ lib:TMDD1	library	ENST00000642069	ok	named transcript	954 nt
 lib:TMEFF1	library	ENST00000374879	ok	named transcript	1143 nt
 lib:TMEFF2	library	ENST00000272771	ok	named transcript	1125 nt
 lib:TMEM106A	library	ENST00000612339	ok	named transcript	789 nt
+lib:TMEM106B	library	ENST00000396668	ok	named transcript	825 nt
 lib:TMEM114	library	ENST00000620492	ok	named transcript	672 nt
 lib:TMEM117	library	ENST00000266534	ok	named transcript	1545 nt
 lib:TMEM119	library	ENST00000392806	ok	named transcript	852 nt
@@ -4173,6 +4187,7 @@ lib:TMEM225	library	ENST00000375026	ok	named transcript	678 nt
 lib:TMEM229B	library	ENST00000554480	ok	named transcript	504 nt
 lib:TMEM238	library	ENST00000444469	ok	named transcript	531 nt
 lib:TMEM248	library	ENST00000341567	ok	named transcript	945 nt
+lib:TMEM25	library	ENST00000313236	ok	named transcript	1101 nt
 lib:TMEM26	library	ENST00000399298	ok	named transcript	1107 nt
 lib:TMEM266	library	ENST00000388942	ok	named transcript	1572 nt
 lib:TMEM268	library	ENST00000288502	ok	named transcript	1029 nt
@@ -4292,6 +4307,7 @@ lib:TTYH1	library	ENST00000376530	ok	named transcript	1353 nt
 lib:TTYH2	library	ENST00000269346	ok	named transcript	1605 nt
 lib:TTYH3	library	ENST00000258796	ok	named transcript	1572 nt
 lib:TYRO3	library	ENST00000263798	ok	named transcript	2673 nt
+lib:TYRP1	library	ENST00000388918	ok	named transcript	1614 nt
 lib:ULBP1	library	ENST00000229708	ok	named transcript	735 nt
 lib:ULBP2	library	ENST00000367351	ok	named transcript	741 nt
 lib:ULBP3	library	ENST00000367339	ok	named transcript	735 nt

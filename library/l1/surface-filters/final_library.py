@@ -484,8 +484,8 @@ for g in _oe:
 # --- S3E8 surface-proteomics rescues (tier S3E8; 2026-12-12-abundance-v16, zero dependency
 # on oe_calls_136.tsv):
 #   Rule 1: surface-fraction-only failures passing every other deterministic gate, >= 5 S3E8
-#           admitted pubs, direct evidence grade, non-(ER/lysosome/mito/nucleus/cytosol/secreted)
-#           compartment, surface_call_reason != lysosomal_exocytosis, and not (Golgi + enzyme).
+#           admitted pubs, direct evidence grade, non-(ER/mito/nucleus/cytosol/secreted)
+#           compartment, and not (Golgi or lysosome with llm_family in {enzyme, transporter}).
 #   Rule 2: anchored-only failures passing every other deterministic gate, S3E8 Rule B
 #           (>= 20 pubs, lod_membrane > 0.5), and reviewed UniProt FT TRANSMEM or GPI-anchor. ---
 _s3e8_rescue_inputs = {}

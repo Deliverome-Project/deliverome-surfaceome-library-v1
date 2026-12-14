@@ -8,9 +8,8 @@ controls), completely independent of ``oe_calls_136.tsv``:
   while passing all other deterministic S1E3 gates, with:
   - ``>= 5`` admitted S3E8 publications (``2026-12-12-abundance-v16``),
   - ``evidence_grade_summary in {"direct_multi_method", "direct_single_method"}``,
-  - ``primary_compartment not in {"ER", "lysosome", "mitochondrion", "nucleus", "cytosol", "secreted"}``,
-  - ``surface_call_reason != "lysosomal_exocytosis"``, and
-  - ``not (primary_compartment == "Golgi" and llm_family == "enzyme")``.
+  - ``primary_compartment not in {"ER", "mitochondrion", "nucleus", "cytosol", "secreted"}``, and
+  - ``not (primary_compartment in {"Golgi", "lysosome"} and llm_family in {"enzyme", "transporter"})``.
 
 * **Rule 2 (proteomics-gap anchored rescue):** Any cohort gene failing *only* Gate 4 (``anchored``)
   while passing all other deterministic S1E3 gates, meeting S3E8 Rule B proteomics-gap criteria
@@ -27,9 +26,10 @@ from typing import Any
 S3E8_RULE1_MIN_PUBS = 5
 S3E8_RULE1_EVIDENCE_GRADES = frozenset({"direct_multi_method", "direct_single_method"})
 S3E8_RULE1_EXCLUDED_COMPARTMENTS = frozenset(
-    {"ER", "lysosome", "mitochondrion", "nucleus", "cytosol", "secreted"}
+    {"ER", "mitochondrion", "nucleus", "cytosol", "secreted"}
 )
-S3E8_RULE1_EXCLUDED_CALL_REASONS = frozenset({"lysosomal_exocytosis"})
+S3E8_RULE1_INTRACELLULAR_NO_ENZYME_TRANSPORTER = frozenset({"Golgi", "lysosome"})
+S3E8_RULE1_EXCLUDED_INTRACELLULAR_FAMILIES = frozenset({"enzyme", "transporter"})
 
 S3E8_RULE2_MIN_PUBS = 20
 S3E8_RULE2_MIN_LOD_MEMBRANE = 0.5
@@ -53,9 +53,10 @@ def passes_s3e8_rule1(
     primary_compartment = record.get("primary_compartment") or ""
     if primary_compartment in S3E8_RULE1_EXCLUDED_COMPARTMENTS:
         return False
-    if filters.get("surface_call_reason") in S3E8_RULE1_EXCLUDED_CALL_REASONS:
-        return False
-    if primary_compartment == "Golgi" and filters.get("llm_family") == "enzyme":
+    if (
+        primary_compartment in S3E8_RULE1_INTRACELLULAR_NO_ENZYME_TRANSPORTER
+        and filters.get("llm_family") in S3E8_RULE1_EXCLUDED_INTRACELLULAR_FAMILIES
+    ):
         return False
     return True
 
