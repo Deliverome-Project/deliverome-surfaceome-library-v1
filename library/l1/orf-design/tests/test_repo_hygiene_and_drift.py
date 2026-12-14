@@ -924,4 +924,35 @@ def test_full_vectors_release_links_counts_and_publisher_paths_in_sync() -> None
     assert pvr.INTERNAL_ARM_DECISIONS_TSV.is_file(), (
         f"publish_viewer_release.INTERNAL_ARM_DECISIONS_TSV missing: {pvr.INTERNAL_ARM_DECISIONS_TSV}"
     )
+    for helper_name in (
+        "l1_internal_proposed_sites.tsv",
+        "l1_loop_evidence.tsv",
+        "l1_agent_picks_snapshot.tsv",
+    ):
+        helper_path = S5E13 / helper_name
+        assert helper_path.is_file(), f"missing self-contained viewer helper table: {helper_path}"
     assert pvr._default_plasmid_release() == expected_fv_tag
+
+
+def test_member_sp_and_topology_tables_cover_all_active_l1_members() -> None:
+    """l1_member_sp_uniprot.tsv and library_topology_index.tsv must match active L1 members 1:1."""
+    active_l1 = {
+        r["candidate_id"] for r in _read_tsv(S4E9 / "l1_tag_paths.tsv") if r.get("library") == "l1"
+    }
+    sp_ids = {
+        r["design_id"] for r in _read_tsv(S4E9 / "l1_member_sp_uniprot.tsv") if r.get("design_id")
+    }
+    assert sp_ids == active_l1, (
+        f"l1_member_sp_uniprot.tsv drifted from l1_tag_paths.tsv: "
+        f"missing={sorted(active_l1 - sp_ids)[:8]}, extra={sorted(sp_ids - active_l1)[:8]}"
+    )
+
+    topo_l1 = {
+        r["candidate_id"]
+        for r in _read_tsv(S4E9 / "library_topology_index.tsv")
+        if r.get("library") == "l1"
+    }
+    assert topo_l1 == active_l1, (
+        f"library_topology_index.tsv drifted from l1_tag_paths.tsv: "
+        f"missing={sorted(active_l1 - topo_l1)[:8]}, extra={sorted(topo_l1 - active_l1)[:8]}"
+    )
