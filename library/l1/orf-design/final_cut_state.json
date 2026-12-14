@@ -1,5 +1,7 @@
 {
   "main": "7c65a9857b99bc4b29cf6d529c0a0611d654e6b3",
   "tag": "2026-12-13-oversized-lyso-tx",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta"
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta",
+  "fasta_sha256": "af5152a4cd05cbaa0c35cbc4fbdbb5a99354f1535f8fe43ea1b7180e45ad8404",
+  "published_from": "6103e12231fd1a7224ff645134b27d17bd81f093"
 }
