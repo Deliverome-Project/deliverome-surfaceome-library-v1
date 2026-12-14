@@ -79,25 +79,35 @@ uv run --locked pytest -q ../tests/test_brief_prose_numbers.py   # prose = table
 uv run --locked python render_brief.py --dest <folder>           # PDF, Word and Markdown
 ```
 
-## 5. Publish to the surfaceome viewer (R2 ColabFold mirror + D1 + dev gene list)
+## 5. Publish to the surfaceome viewer (R2 PDBs + D1 + full-vector `.gb` maps + cache purge)
 
-Updating the viewer and mirroring new ColabFold structures to R2 is a routine part of every L1
-publication cut (run after committing the updated tables and order FASTA):
+Updating the viewer, mirroring new ColabFold structures to R2, and publishing matching full-vector
+GenBank maps (`len(gb_maps) == len(recoded_fasta) == len(catalog) == n_d1_built`) are handled by
+one command after committing the updated tables and order FASTA:
 
 ```bash
-# 1. Mirror any new S3 ColabFold native/tagged PDBs to R2 surfaceome-structures,
-#    validate library_structure_payload.tsv, and upload the redacted L1 design load to public D1:
-uv run --locked python publish_viewer_release.py --viewer-repo ~/git/accessible-surfaceome           # dry run
-uv run --locked python publish_viewer_release.py --viewer-repo ~/git/accessible-surfaceome --execute
+# 1. Dry run: checks S3->R2 PDB diff, D1 index drift, builds redacted SQL (0-leak check),
+#    and builds/verifies every p0076 GenBank map against the recoded synthesis FASTA:
+uv run --locked python publish_viewer_release.py \
+    --viewer-repo ~/git/accessible-surfaceome
 
-# 2. If native models in library_structure_payload.tsv changed, also swap library_structure_public
-#    and purge record caches for affected genes in accessible-surfaceome:
-(cd ~/git/accessible-surfaceome && uv run python scripts/cloud/upload_library_structure_to_d1.py \
-    --payload "$OLDPWD/library_structure_payload.tsv")
-(cd ~/git/accessible-surfaceome && uv run python scripts/cloud/purge_gene_cache.py \
-    --surfaces record --genes <CHANGED_GENES_CSV> --execute)
+# 2. Execute: mirrors missing PDBs to R2, syncs library_structure_public / library_topology_public
+#    if member sets changed, purges Cloudflare record caches, applies l1_design_*_public, verifies
+#    live API read-back, uploads all .gb maps + l1-plasmids/latest.json to R2 (no viewer PR needed),
+#    and optionally publishes both full-vectors-<YYYY-MM-DD> (--latest=false) and v1.0.X-review (--latest):
+uv run --locked python publish_viewer_release.py \
+    --viewer-repo ~/git/accessible-surfaceome \
+    --publish-gh-release \
+    --review-tag v1.0.X-review \
+    --brief-pdf /path/to/v1-library-design-brief.pdf \
+    --execute
 
-# 3. If library gene membership changed, update viewer/public/data/fg-library.json and
+# 3. After refreshing candidate_manifest_tranches.tsv on a cut, also regenerate
+#    l1_member_sp_uniprot.tsv and library_topology_index.tsv (enforced by CI):
+uv run --locked python l1_member_sp_uniprot.py
+uv run --locked python build_library_topology_index.py --release <CUT_TAG>
+
+# 4. If library gene membership changed, also update viewer/public/data/fg-library.json and
 #    viewer/tests/fg_library_export.test.mjs in accessible-surfaceome via PR to dev.
 ```
 

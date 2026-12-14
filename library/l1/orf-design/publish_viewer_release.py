@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Publish an L1 cut to the surfaceome viewer: ColabFold R2 mirror, D1 loads, and cache purge.
+"""Publish an L1 cut to the surfaceome viewer: R2 PDB mirror, D1 loads, full-vector .gb maps, and cache purge.
 
 Routine post-cut publication step documented in ``REBUILD.md`` §5. Dry-run by default
-(verifies S3->R2 diff, validates ``library_structure_payload.tsv``, and builds the
-content-addressed redacted D1 SQL); pass ``--execute`` to mirror missing PDBs to R2,
-swap ``library_structure_public``, apply the additive ``l1_design_*_public`` load, and
-verify live read-back from ``https://api.deliverome.org/surfaceome/v1/l1-design/loads``.
+(verifies S3->R2 diff, validates ``library_structure_payload.tsv``, checks D1 index drift,
+builds the content-addressed redacted D1 SQL, and builds/verifies all ``p0076`` full-vector
+GenBank maps enforcing ``len(gb_maps) == len(recoded_fasta) == len(catalog) == n_d1_built``);
+pass ``--execute`` to mirror missing PDBs to R2, sync D1 topology/structure indexes if drifted,
+apply the additive ``l1_design_*_public`` load, verify live read-back from
+``https://api.deliverome.org/surfaceome/v1/l1-design/loads``, ingest all ``.gb`` maps +
+``l1-plasmids/latest.json`` to R2, and purge Cloudflare ``record`` caches for changed genes.
 
-    # dry run (read-only checks + SQL build):
+    # dry run (read-only checks + SQL build + full-vector .gb count verification):
     uv run --locked python publish_viewer_release.py --viewer-repo ~/git/accessible-surfaceome
 
-    # execute R2 mirror + D1 loads + live API read-back:
+    # execute full publication (R2 PDBs + D1 + .gb maps + latest.json + cache purge):
     uv run --locked python publish_viewer_release.py --viewer-repo ~/git/accessible-surfaceome --execute
 """
 
@@ -18,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -26,6 +30,7 @@ import random
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import time
 import urllib.error
@@ -45,20 +50,20 @@ AGENT_PICKS_COMMIT = "0818d2a1c6c6b80f7efe0a2dd71417cb83f4536c"
 LIT_CONTACTS_S3 = "scratch/becca/lit-contact-agents/scaleup/member_lit_contacts.tsv"
 R3_REVIEW_PUBLIC_TSV = HERE / "reviewer-package" / "r3_agent_review_public.tsv"
 TAG_REFOLD_METRICS_TSV = HERE / "tag_refold_metrics.tsv"
-TAG_SITE_MODEL_V5_JSON = (
-    REPO / "analysis" / "l1" / "tag-site-benchmarking" / "tag_site_model_v5.json"
-)
+TAG_SITE_BENCHMARKING_DIR = REPO / "library" / "l1" / "tag-site-benchmarking"
+TAG_SITE_MODEL_V5_JSON = TAG_SITE_BENCHMARKING_DIR / "tag_site_model_v5.json"
 V8_OOF_CALIBRATION_JSON = HERE / "tag-site-models" / "l1_v8_oof_published_calibration.json"
 V8_INTERNAL_JUNCTIONS_S3 = (
     "sprint4/s4e9-orf-design-fg-panel/tag-site-models/v8-internal-sites/2026-11-22b/"
     "l1_v8_internal_junctions.tsv"
 )
-INTERNAL_ARM_DECISIONS_TSV = (
-    REPO / "analysis" / "l1" / "tag-site-benchmarking" / "l1_internal_arm_decisions.tsv"
-)
-INTERNAL_PROPOSED_SITES_TSV = (
-    REPO / "analysis" / "l1" / "tag-site-benchmarking" / "l1_internal_proposed_sites.tsv"
-)
+INTERNAL_ARM_DECISIONS_TSV = TAG_SITE_BENCHMARKING_DIR / "l1_internal_arm_decisions.tsv"
+INTERNAL_PROPOSED_SITES_TSV = TAG_SITE_BENCHMARKING_DIR / "l1_internal_proposed_sites.tsv"
+AGENT_PICKS_SNAPSHOT_TSV = TAG_SITE_BENCHMARKING_DIR / "l1_agent_picks_snapshot.tsv"
+ORDER_CATALOG_GZ = HERE / "reviewer-package" / "l1_order_catalog.tsv.gz"
+FINAL_CUT_STATE_JSON = HERE / "final_cut_state.json"
+SYNTHESIS_COMPLIANCE_SUMMARY_JSON = HERE / "synthesis_compliance_summary.json"
+GH_RELEASE_REPO = "Deliverome-Project/deliverome-surfaceome-library-v1"
 API_BASE = "https://api.deliverome.org/surfaceome/v1/l1-design"
 
 REDACTED = "withheld: internal design record"
@@ -486,7 +491,86 @@ def validate_structure_payload() -> list[str]:
     return sorted({r["release"] for r in rows})
 
 
-def _build_pins(head: str, lit_local: str) -> dict:
+def _resolve_analysis_repo(explicit: Path | None) -> Path | None:
+    if explicit is not None:
+        resolved = explicit.expanduser().resolve()
+        if not resolved.is_dir():
+            raise SystemExit(f"--analysis-repo does not exist: {resolved}")
+        return resolved
+    sibling = REPO.parent / "deliverome-analysis"
+    if (sibling / ".git").exists():
+        return sibling.resolve()
+    return None
+
+
+def _default_plasmid_release() -> str:
+    cut_state = json.loads(FINAL_CUT_STATE_JSON.read_text(encoding="utf-8"))
+    tag = str(cut_state.get("tag") or "")
+    m = re.match(r"(\d{4}-\d{2}-\d{2})\b", tag)
+    if not m:
+        raise SystemExit(
+            f"cannot infer full-vectors-<YYYY-MM-DD> release from final_cut_state.json tag={tag!r}; "
+            "pass --plasmid-release explicitly"
+        )
+    return f"full-vectors-{m.group(1)}"
+
+
+def _git_has_object(repo: Path, spec: str) -> bool:
+    res = subprocess.run(
+        ["git", "-C", str(repo), "cat-file", "-e", spec],
+        capture_output=True,
+        check=False,
+    )
+    return res.returncode == 0
+
+
+def _git_read_blob(repo: Path, spec: str) -> bytes:
+    """Read a blob from an external git checkout (viewer or analysis repo) via plumbing."""
+    return subprocess.check_output(["git", "-C", str(repo), "cat-file", "-p", spec])
+
+
+def _materialize_member_annotations(work: Path) -> Path | None:
+    """Regenerate ``l1_member_sp_uniprot.tsv`` into ``work`` if active L1 membership drifted."""
+    active = {
+        r["candidate_id"]
+        for r in csv.DictReader((HERE / "l1_tag_paths.tsv").open(), delimiter="\t")
+        if r.get("library") == "l1"
+    }
+    sp_path = HERE / "l1_member_sp_uniprot.tsv"
+    if sp_path.is_file():
+        existing = {
+            r["design_id"]
+            for r in csv.DictReader(sp_path.open(), delimiter="\t")
+            if r.get("design_id")
+        }
+        if existing == active:
+            return None
+        print(
+            f"l1_member_sp_uniprot.tsv stale ({len(existing)} vs {len(active)} active L1 members); "
+            "regenerating into temp workdir..."
+        )
+    else:
+        print("l1_member_sp_uniprot.tsv missing; generating into temp workdir...")
+
+    if str(HERE) not in sys.path:
+        sys.path.insert(0, str(HERE))
+    import l1_member_sp_uniprot as spu
+
+    rows, _summary = spu.build(spu.MANIFEST.read_text(encoding="utf-8"))
+    out_path = work / "l1_member_sp_uniprot.tsv"
+    out_path.write_text(spu.render(rows), encoding="utf-8")
+    print(f"  regenerated {len(rows)} SP/UniProt member annotation rows.")
+    return out_path
+
+
+def _build_pins(
+    head: str,
+    lit_local: str,
+    *,
+    analysis_repo: Path | None = None,
+    work: Path | None = None,
+    member_annotations_local: Path | None = None,
+) -> dict:
     def gpin(path: str, commit: str = head) -> dict[str, str]:
         return {
             "commit": commit,
@@ -495,8 +579,57 @@ def _build_pins(head: str, lit_local: str) -> dict:
             "implemented_by": "deliverome-analysis",
         }
 
+    def fpin(local_path: Path, decided_by: str = "L1 publication cut") -> dict[str, str]:
+        return {
+            "object": f"file://{local_path.resolve()}",
+            "decided_by": decided_by,
+            "implemented_by": "deliverome-analysis",
+        }
+
+    def repo_or_analysis_pin(repo_rel: str, analysis_rel: str) -> dict[str, str]:
+        if _git_has_object(REPO, f"{head}:{repo_rel}"):
+            return gpin(repo_rel)
+        if analysis_repo is not None:
+            cand = analysis_repo / analysis_rel
+            if cand.is_file():
+                return fpin(cand)
+        raise SystemExit(
+            f"missing {repo_rel} in {REPO.name}; pass --analysis-repo /path/to/deliverome-analysis "
+            f"(expected {analysis_rel})"
+        )
+
     s4 = "library/l1/orf-design"
     s5 = "library/l1/tag-site-benchmarking"
+    s5_analysis = "analysis/sprint5/s5e13-tag-site-benchmarking"
+    agent_picks_rel = "scratch/becca/agentic-tag-sites/agent_picks.tsv"
+    if _git_has_object(REPO, f"{head}:{s5}/l1_agent_picks_snapshot.tsv"):
+        agent_picks_pin = gpin(f"{s5}/l1_agent_picks_snapshot.tsv")
+    elif AGENT_PICKS_SNAPSHOT_TSV.is_file():
+        agent_picks_pin = fpin(AGENT_PICKS_SNAPSHOT_TSV)
+    elif _git_has_object(REPO, f"{AGENT_PICKS_COMMIT}:{agent_picks_rel}"):
+        agent_picks_pin = gpin(agent_picks_rel, commit=AGENT_PICKS_COMMIT)
+    elif (
+        analysis_repo is not None
+        and work is not None
+        and _git_has_object(analysis_repo, f"{AGENT_PICKS_COMMIT}:{agent_picks_rel}")
+    ):
+        agent_picks_file = work / "agent_picks.tsv"
+        agent_picks_file.write_bytes(
+            _git_read_blob(analysis_repo, f"{AGENT_PICKS_COMMIT}:{agent_picks_rel}")
+        )
+        agent_picks_pin = fpin(agent_picks_file)
+    else:
+        raise SystemExit(
+            f"missing {s5}/l1_agent_picks_snapshot.tsv and {AGENT_PICKS_COMMIT}:{agent_picks_rel} "
+            f"in {REPO.name}; pass --analysis-repo /path/to/deliverome-analysis"
+        )
+
+    member_ann_pin = (
+        fpin(member_annotations_local)
+        if member_annotations_local is not None
+        else gpin(f"{s4}/l1_member_sp_uniprot.tsv")
+    )
+
     return {
         "analysis_repo": "Deliverome-Project/deliverome-analysis",
         "base_dir": ".",
@@ -514,21 +647,25 @@ def _build_pins(head: str, lit_local: str) -> dict:
             "multipass_lane_check": gpin(f"{s4}/nterm_res1_lane_check.tsv"),
             "internal_constructs": gpin(f"{s4}/constructs_l1_internal.tsv"),
             "internal_decisions": gpin(f"{s5}/l1_internal_decisions.tsv"),
-            "internal_proposed": gpin(f"{s5}/l1_internal_proposed_sites.tsv"),
+            "internal_proposed": repo_or_analysis_pin(
+                f"{s5}/l1_internal_proposed_sites.tsv",
+                f"{s5_analysis}/l1_internal_proposed_sites.tsv",
+            ),
             "internal_gate": gpin(f"{s4}/membrane-side-gate/l1_internal_pick_gate.tsv"),
-            "loop_evidence": gpin(f"{s5}/l1_loop_evidence.tsv"),
+            "loop_evidence": repo_or_analysis_pin(
+                f"{s5}/l1_loop_evidence.tsv",
+                f"{s5_analysis}/l1_loop_evidence.tsv",
+            ),
             "lit_contacts": {
                 "object": f"file://{lit_local}",
                 "decided_by": "literature contact screen",
                 "implemented_by": "deliverome-analysis",
             },
-            "agent_picks": gpin(
-                "scratch/becca/agentic-tag-sites/agent_picks.tsv", commit=AGENT_PICKS_COMMIT
-            ),
+            "agent_picks": agent_picks_pin,
             "proteoform_decisions": gpin(f"{s4}/l1_proteoform_decisions.tsv"),
             "snorkel_designs": gpin(f"{s5}/l1_snorkel_designs.tsv"),
             "insert_numbering": gpin(f"{s4}/l1_insert_numbering.tsv"),
-            "member_annotations": gpin(f"{s4}/l1_member_sp_uniprot.tsv"),
+            "member_annotations": member_ann_pin,
         },
         "tagged_structures": [
             {
@@ -911,7 +1048,9 @@ def _rewrite_note_confident_core(
     return note
 
 
-def _load_per_arm_v5_scores() -> tuple[
+def _load_per_arm_v5_scores(
+    analysis_repo: Path | None = None,
+) -> tuple[
     dict[str, tuple[float | None, float | None]],
     dict[tuple[str, str], tuple[float | None, float | None]],
 ]:
@@ -931,8 +1070,17 @@ def _load_per_arm_v5_scores() -> tuple[
                         float(v5_rank) if v5_rank else None,
                     )
     by_res: dict[tuple[str, str], tuple[float | None, float | None]] = {}
-    if INTERNAL_PROPOSED_SITES_TSV.is_file():
-        with INTERNAL_PROPOSED_SITES_TSV.open() as fh:
+    proposed_path = INTERNAL_PROPOSED_SITES_TSV
+    if not proposed_path.is_file() and analysis_repo is not None:
+        proposed_path = (
+            analysis_repo
+            / "analysis"
+            / "sprint5"
+            / "s5e13-tag-site-benchmarking"
+            / "l1_internal_proposed_sites.tsv"
+        )
+    if proposed_path.is_file():
+        with proposed_path.open() as fh:
             for row in csv.DictReader(fh, delimiter="\t"):
                 did = (row.get("design_id") or "").strip()
                 res = (row.get("insert_after_residue") or "").strip()
@@ -1005,7 +1153,10 @@ def _populate_site_percentiles(
 
 
 def prepare_public_data_dir(
-    data_dir: Path, r3_review_tsv: Path = R3_REVIEW_PUBLIC_TSV
+    data_dir: Path,
+    r3_review_tsv: Path = R3_REVIEW_PUBLIC_TSV,
+    *,
+    analysis_repo: Path | None = None,
 ) -> tuple[str, dict[str, int]]:
     """Redact internal provenance, sanitize scientific rationales, and inject r3 dossier reviews."""
     r3_by_arm, r3_by_design = _load_r3_reviews(r3_review_tsv)
@@ -1013,7 +1164,7 @@ def prepare_public_data_dir(
     v8_pub_sites, v8_pub_regs = _load_v8_oof_calibration()
     v8_by_sha_res, v8_by_sha_reg_max = _load_v8_per_residue_scores()
     conf_metrics = _load_refold_confident_metrics()
-    per_arm_v5, per_res_v5 = _load_per_arm_v5_scores()
+    per_arm_v5, per_res_v5 = _load_per_arm_v5_scores(analysis_repo=analysis_repo)
 
     # 1. Members: keep sanitized scientific proteoform_json (dropping decided_by/implemented_by).
     m_path = data_dir / "l1_design_members.tsv"
@@ -1280,27 +1431,611 @@ def _apply_redacted_sql(env: dict[str, str], sql_path: Path) -> None:
             print(f"  executed {idx}/{len(stmts)}")
 
 
-def main(argv: list[str] | None = None) -> int:
+def _count_fasta_records(path: Path) -> int:
+    with path.open(encoding="utf-8") as fh:
+        return sum(1 for line in fh if line.startswith(">"))
+
+
+def _count_catalog_rows(path: Path = ORDER_CATALOG_GZ) -> int:
+    with gzip.open(path, "rt", encoding="utf-8") as fh:
+        return sum(1 for _ in csv.DictReader(fh, delimiter="\t"))
+
+
+def _build_and_verify_full_vectors(data_dir: Path, out_dir: Path) -> tuple[Path, Path, int]:
+    """Build all ``p0076`` GenBank maps and fail closed unless ``n_gb == n_fasta == n_catalog == n_d1_built``."""
+    summary = json.loads(SYNTHESIS_COMPLIANCE_SUMMARY_JSON.read_text(encoding="utf-8"))
+    fasta_uri = str(summary["recoded_fasta"])
+    expected_sha = str(summary["recoded_fasta_sha256"])
+    expected_inserts = int(summary["inserts"])
+
+    local_fasta = Path(processed.download(fasta_uri.removeprefix("processed://")))
+    actual_sha = hashlib.sha256(local_fasta.read_bytes()).hexdigest()
+    if actual_sha != expected_sha:
+        raise SystemExit(
+            f"ABORT: recoded FASTA SHA-256 mismatch ({actual_sha} != {expected_sha} for {fasta_uri})"
+        )
+
+    n_fasta = _count_fasta_records(local_fasta)
+    n_catalog = _count_catalog_rows(ORDER_CATALOG_GZ)
+    _, site_rows = _read_tsv(data_dir / "l1_design_sites.tsv")
+    n_d1_built = sum(1 for r in site_rows if r.get("status") == "built")
+
+    if not (n_fasta == n_catalog == expected_inserts == n_d1_built):
+        raise SystemExit(
+            "ABORT: construct count mismatch before full-vector build: "
+            f"recoded_fasta={n_fasta}, order_catalog={n_catalog}, "
+            f"synthesis_compliance_summary={expected_inserts}, d1_built_sites={n_d1_built}"
+        )
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [
+            sys.executable,
+            str(HERE / "build_full_vectors.py"),
+            "--catalog",
+            str(ORDER_CATALOG_GZ),
+            "--inserts",
+            str(local_fasta),
+            "--out-dir",
+            str(out_dir),
+        ],
+        cwd=HERE,
+        check=True,
+    )
+    gb_dir = out_dir / "genbank"
+    n_gb = len(list(gb_dir.glob("*.gb")))
+    if n_gb != n_fasta:
+        raise SystemExit(
+            f"ABORT: full-vector GenBank count ({n_gb}) != recoded FASTA sequence count ({n_fasta})"
+        )
+    print(
+        f"Full-vector invariant PASS: {n_gb:,} .gb maps == {n_fasta:,} FASTA sequences "
+        f"== {n_catalog:,} catalog rows == {n_d1_built:,} D1 built sites."
+    )
+    return gb_dir, local_fasta, n_gb
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _publish_github_full_vectors_release(
+    *,
+    fv_dir: Path,
+    plasmid_release: str,
+    n_gb: int,
+    work: Path,
+) -> None:
+    """Package and publish ``full-vectors-<YYYY-MM-DD>`` with ``--latest=false``."""
+    stage = work / "gh-full-vectors"
+    stage.mkdir(parents=True, exist_ok=True)
+    gb_tar = stage / "l1_order_full_vectors_genbank.tar.gz"
+    subprocess.run(
+        ["tar", "-czf", str(gb_tar), "-C", str(fv_dir), "genbank"],
+        check=True,
+    )
+    assets = [
+        fv_dir / "l1_order_full_vectors.fasta",
+        gb_tar,
+        fv_dir / "l1_order_full_vectors_manifest.tsv",
+        fv_dir / "l1_order_full_vectors_site_warnings.tsv",
+        HERE / "build_full_vectors.py",
+        HERE / "l1_example_vector_maps.py",
+    ]
+    sums_lines = [f"{_sha256_file(p)}  {p.name}" for p in assets]
+    sums_path = stage / "SHA256SUMS"
+    sums_path.write_text("\n".join(sums_lines) + "\n", encoding="utf-8")
+    assets.append(sums_path)
+
+    cut_tag = str(json.loads(FINAL_CUT_STATE_JSON.read_text(encoding="utf-8"))["tag"])
+    notes = (
+        f"Full circular `p0076` plasmid sequences and annotated GenBank maps for all **{n_gb:,}** "
+        f"order inserts in cut `{cut_tag}` (`len(gb_maps) == len(recoded_fasta) == {n_gb:,}`)."
+    )
+    exists = (
+        subprocess.run(
+            ["gh", "release", "view", plasmid_release, "--repo", GH_RELEASE_REPO],
+            capture_output=True,
+            check=False,
+        ).returncode
+        == 0
+    )
+    if exists:
+        print(f"GitHub release {plasmid_release} already exists; skipping create.")
+        return
+    subprocess.run(
+        [
+            "gh",
+            "release",
+            "create",
+            plasmid_release,
+            "--repo",
+            GH_RELEASE_REPO,
+            "--target",
+            "main",
+            "--latest=false",
+            "--title",
+            f"L1 full plasmid sequences ({plasmid_release})",
+            "--notes",
+            notes,
+            *(str(p) for p in assets),
+        ],
+        check=True,
+    )
+    print(f"Published GitHub release {plasmid_release} (--latest=false, {len(assets)} assets).")
+
+
+def _publish_github_review_release(
+    *,
+    review_tag: str,
+    local_fasta: Path,
+    brief_pdf: Path | None,
+    work: Path,
+) -> None:
+    """Publish a versioned review release marked ``--latest`` carrying ``l1_order_inserts_recoded.fasta``."""
+    stage = work / "gh-review-release"
+    stage.mkdir(parents=True, exist_ok=True)
+    fasta_asset = stage / "l1_order_inserts_recoded.fasta"
+    shutil.copyfile(local_fasta, fasta_asset)
+    assets = [
+        fasta_asset,
+        ORDER_CATALOG_GZ,
+        HERE / "l1_barcode_assignments.tsv",
+        HERE / "l1_tag_palette.tsv",
+        HERE / "l1_tag_palette_assignments.tsv",
+    ]
+    if brief_pdf is not None:
+        pdf_asset = stage / "L1_design_brief.pdf"
+        shutil.copyfile(brief_pdf.expanduser().resolve(), pdf_asset)
+        assets.insert(0, pdf_asset)
+
+    summary = json.loads(SYNTHESIS_COMPLIANCE_SUMMARY_JSON.read_text(encoding="utf-8"))
+    cut_tag = str(json.loads(FINAL_CUT_STATE_JSON.read_text(encoding="utf-8"))["tag"])
+    notes = (
+        f"Deliverome v1 (L1) surface-protein ORF library design brief & synthesis order "
+        f"(`{cut_tag}`: **{summary['inserts']:,}** constructs, "
+        f"`l1_order_inserts_recoded.fasta` SHA-256 `{summary['recoded_fasta_sha256'][:16]}...`)."
+    )
+    subprocess.run(
+        [
+            "gh",
+            "release",
+            "create",
+            review_tag,
+            "--repo",
+            GH_RELEASE_REPO,
+            "--target",
+            "main",
+            "--latest",
+            "--title",
+            f"Deliverome v1 (L1) Surfaceome Library — Design Brief & Synthesis Order ({review_tag})",
+            "--notes",
+            notes,
+            *(str(p) for p in assets),
+        ],
+        check=True,
+    )
+    print(f"Published GitHub release {review_tag} (--latest, {len(assets)} assets).")
+
+
+def _check_d1_index_drift(env: dict[str, str]) -> dict[str, set[str]]:
+    """Compare active L1 members against live D1 ``library_topology_public`` and ``library_structure_public``."""
+    active_by_id = {
+        r["candidate_id"]: r["gene_symbol"]
+        for r in csv.DictReader((HERE / "l1_tag_paths.tsv").open(), delimiter="\t")
+        if r.get("library") == "l1"
+    }
+    active = set(active_by_id)
+    topo_live = {
+        r["candidate_id"]: r.get("gene_symbol", "")
+        for r in _d1_query(
+            env,
+            "SELECT candidate_id, gene_symbol FROM library_topology_public WHERE library = 'l1'",
+        )
+    }
+    struct_live = {
+        r["candidate_id"]: r.get("gene_symbol", "")
+        for r in _d1_query(
+            env,
+            "SELECT candidate_id, gene_symbol FROM library_structure_public WHERE is_chosen = 1",
+        )
+    }
+    missing_topo = active - set(topo_live)
+    evicted_topo = set(topo_live) - active
+    missing_struct = active - set(struct_live)
+    evicted_struct = set(struct_live) - active
+    changed_genes = {
+        active_by_id[cid] for cid in (missing_topo | missing_struct) if cid in active_by_id
+    } | {
+        topo_live.get(cid) or struct_live.get(cid) or "" for cid in (evicted_topo | evicted_struct)
+    }
+    changed_genes.discard("")
+    return {
+        "missing_topo": missing_topo,
+        "evicted_topo": evicted_topo,
+        "missing_struct": missing_struct,
+        "evicted_struct": evicted_struct,
+        "changed_genes": changed_genes,
+    }
+
+
+def _d1_query_params(
+    env: dict[str, str], sql_str: str, params: list[Any] | None = None
+) -> list[dict]:
+    acct = env["CLOUDFLARE_ACCOUNT_ID"]
+    db = env["CLOUDFLARE_D1_SURFACEOME_PUBLIC_ID"]
+    url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/d1/database/{db}/query"
+    payload = {"sql": sql_str}
+    if params:
+        payload["params"] = params
+    for attempt in range(6):
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode(),
+            headers={
+                "Authorization": f"Bearer {env['CLOUDFLARE_API_TOKEN']}",
+                "Content-Type": "application/json",
+                "User-Agent": "deliverome-publish/1.0",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                res = json.loads(resp.read().decode())
+                if not res.get("success"):
+                    codes = {e.get("code") for e in (res.get("errors") or [])}
+                    if 7429 in codes and attempt < 5:
+                        time.sleep(5 * (attempt + 1))
+                        continue
+                    raise RuntimeError(f"D1 error: {res.get('errors')}")
+                return res["result"][0]["results"]
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode()[:300]
+            if "7429" in body and attempt < 5:
+                time.sleep(5 * (attempt + 1))
+                continue
+            if attempt == 5:
+                raise RuntimeError(f"D1 HTTP {exc.code}: {body}") from exc
+            time.sleep(2**attempt)
+        except Exception as exc:
+            if attempt == 5:
+                raise RuntimeError(f"D1 request failed: {exc!r}") from exc
+            time.sleep(2**attempt)
+    return []
+
+
+def _staged_replace_library_topology(env: dict[str, str], tsv_path: Path) -> None:
+    """Replace all rows in ``library_topology_public`` atomically from ``tsv_path``."""
+    cols = [
+        "release",
+        "candidate_id",
+        "library",
+        "candidate_set",
+        "species",
+        "gene_symbol",
+        "topology_tool",
+        "topology_cohort",
+        "topology_version",
+        "topology_acc",
+        "ordered_length_aa",
+        "sequence_sha256",
+    ]
+    _, rows = _read_tsv(tsv_path)
+    tools = {r["topology_tool"] for r in rows}
+    if tools != {"deeptmhmm_v1"}:
+        raise SystemExit(
+            f"ABORT: library_topology_index.tsv must contain deeptmhmm_v1 only, got {sorted(tools)}"
+        )
+
+    table = "library_topology_public"
+    stage = f"{table}__stage"
+    collist = ", ".join(cols)
+    _d1_query_params(env, f"DROP TABLE IF EXISTS {stage}")
+    _d1_query_params(env, f"CREATE TABLE {stage} AS SELECT {collist} FROM {table} WHERE 0")
+
+    batch = 100 // len(cols)
+    one = "(" + ", ".join("?" for _ in cols) + ")"
+    for i in range(0, len(rows), batch):
+        chunk = rows[i : i + batch]
+        sql = f"INSERT INTO {stage} ({collist}) VALUES " + ", ".join(one for _ in chunk)
+        params = [(r[c] if r[c] != "" else None) for r in chunk for c in cols]
+        _d1_query_params(env, sql, params)
+
+    staged = _d1_query_params(env, f"SELECT COUNT(*) AS n FROM {stage}")
+    n_staged = int(staged[0]["n"])
+    if n_staged != len(rows):
+        raise SystemExit(f"ABORT: staged {n_staged} topology rows != payload {len(rows)}")
+
+    swap = ";\n".join(
+        [
+            f"DELETE FROM {table}",
+            f"INSERT INTO {table} ({collist}) SELECT {collist} FROM {stage}",
+            f"DROP TABLE {stage}",
+        ]
+    )
+    _d1_query_params(env, swap)
+    post = _d1_query_params(
+        env,
+        f"SELECT COUNT(*) AS n, "
+        f"SUM(CASE WHEN topology_version LIKE '%dtm2%' THEN 1 ELSE 0 END) AS dtm2, "
+        f"SUM(CASE WHEN topology_version LIKE '%test%' THEN 1 ELSE 0 END) AS test "
+        f"FROM {table}",
+    )[0]
+    if int(post["n"]) != len(rows) or post["dtm2"] or post["test"]:
+        raise SystemExit(f"ABORT: library_topology_public post-check failed: {post}")
+    print(f"D1 library_topology_public swapped: {post['n']:,} rows (0 dtm2, 0 test).")
+
+
+def _sync_library_indexes_and_purge(
+    env: dict[str, str],
+    viewer_repo: Path,
+    work: Path,
+    drift: dict[str, set[str]],
+    *,
+    force: bool,
+) -> None:
+    """Sync ``library_structure_public`` & ``library_topology_public`` when drifted, then purge record caches."""
+    need_struct = force or bool(drift["missing_struct"] or drift["evicted_struct"])
+    need_topo = force or bool(drift["missing_topo"] or drift["evicted_topo"])
+
+    if need_struct:
+        print("Syncing D1 library_structure_public from library_structure_payload.tsv...")
+        subprocess.run(
+            [
+                "uv",
+                "run",
+                "python",
+                "scripts/cloud/upload_library_structure_to_d1.py",
+                "--payload",
+                str(HERE / "library_structure_payload.tsv"),
+            ],
+            cwd=viewer_repo,
+            env=env,
+            check=True,
+        )
+
+    if need_topo:
+        cut_tag = str(json.loads(FINAL_CUT_STATE_JSON.read_text(encoding="utf-8"))["tag"])
+        topo_tsv = work / "library_topology_index.tsv"
+        print(f"Rebuilding library_topology_index.tsv (release={cut_tag}) and swapping D1...")
+        subprocess.run(
+            [
+                sys.executable,
+                str(HERE / "build_library_topology_index.py"),
+                "--release",
+                cut_tag,
+                "--out",
+                str(topo_tsv),
+            ],
+            cwd=HERE,
+            check=True,
+        )
+        _staged_replace_library_topology(env, topo_tsv)
+
+    if drift["changed_genes"]:
+        genes_csv = ",".join(sorted(drift["changed_genes"]))
+        print(
+            f"Purging Cloudflare record cache for {len(drift['changed_genes'])} changed gene(s)..."
+        )
+        subprocess.run(
+            [
+                "uv",
+                "run",
+                "python",
+                "scripts/cloud/purge_gene_cache.py",
+                "--surfaces",
+                "record",
+                "--genes",
+                genes_csv,
+                "--execute",
+            ],
+            cwd=viewer_repo,
+            env=env,
+            check=True,
+        )
+
+
+def _live_load_info() -> dict[str, Any]:
+    req = urllib.request.Request(
+        f"{API_BASE}/loads", headers={"User-Agent": "deliverome-publish/1.0"}
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode())["load"]
+
+
+def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--viewer-repo", type=Path, required=True, help="path to accessible-surfaceome")
+    ap.add_argument(
+        "--analysis-repo",
+        type=Path,
+        default=None,
+        help="path to deliverome-analysis (auto-detected if sibling directory exists)",
+    )
     ap.add_argument("--execute", action="store_true", help="write to R2 and public D1")
     ap.add_argument("--skip-r2", action="store_true", help="skip R2 PDB mirroring")
     ap.add_argument("--skip-d1", action="store_true", help="skip D1 uploads")
+    ap.add_argument(
+        "--skip-indexes",
+        action="store_true",
+        help="skip automatic D1 topology/structure index sync and Cloudflare record cache purge",
+    )
+    ap.add_argument(
+        "--sync-indexes",
+        action="store_true",
+        help="force D1 topology/structure index sync even when member sets match",
+    )
+    ap.add_argument(
+        "--skip-plasmids",
+        action="store_true",
+        help="skip full-vector .gb build, FASTA count check, and R2 plasmid ingest",
+    )
+    ap.add_argument(
+        "--plasmid-release",
+        default=None,
+        help="R2 plasmid release tag (default: full-vectors-<YYYY-MM-DD> from final_cut_state.json)",
+    )
+    ap.add_argument(
+        "--full-vectors-out",
+        type=Path,
+        default=None,
+        help="optional directory to keep built full-vector FASTA, GenBank maps, and manifests",
+    )
+    ap.add_argument(
+        "--publish-gh-release",
+        action="store_true",
+        help="with --execute, also publish full-vectors-<date> on GitHub (--latest=false)",
+    )
+    ap.add_argument(
+        "--review-tag",
+        default=None,
+        help="with --execute, publish this GitHub review release (--latest) carrying l1_order_inserts_recoded.fasta",
+    )
+    ap.add_argument(
+        "--brief-pdf",
+        type=Path,
+        default=None,
+        help="optional rendered PDF to attach as L1_design_brief.pdf when --review-tag is set",
+    )
     ap.add_argument(
         "--sql-out",
         type=Path,
         default=None,
         help="optional path to copy generated public SQL for offline inspection",
     )
-    args = ap.parse_args(argv)
+    return ap.parse_args(argv)
 
+
+def _build_public_sql(
+    *,
+    work: Path,
+    head: str,
+    viewer_repo: Path,
+    analysis_repo: Path | None,
+    sql_copy_dest: Path | None,
+) -> tuple[str, Path]:
+    """Build redacted public TSVs and SQL, failing closed on any internal provenance leak."""
+    lit_local = str(processed.download(LIT_CONTACTS_S3))
+    member_ann_local = _materialize_member_annotations(work)
+    pins_path = work / "pins.json"
+    pins_path.write_text(
+        json.dumps(
+            _build_pins(
+                head,
+                lit_local,
+                analysis_repo=analysis_repo,
+                work=work,
+                member_annotations_local=member_ann_local,
+            ),
+            indent=2,
+        )
+        + "\n"
+    )
+    loader = work / "build_l1_design_tables.py"
+    loader.write_bytes(
+        _git_read_blob(viewer_repo, "origin/main:scripts/cloud/build_l1_design_tables.py")
+    )
+    cloud_dir = str(viewer_repo / "scripts/cloud")
+    sub_env = {
+        **os.environ,
+        "PYTHONPATH": f"{cloud_dir}:{os.environ.get('PYTHONPATH', '')}".rstrip(":"),
+    }
+    subprocess.run(
+        [
+            "uv",
+            "run",
+            "python",
+            str(loader),
+            "build",
+            "--pins",
+            str(pins_path),
+            "--data-dir",
+            str(work / "data"),
+            "--analysis-repo",
+            str(REPO),
+        ],
+        cwd=viewer_repo,
+        env=sub_env,
+        check=True,
+    )
+    load_version, review_counts = prepare_public_data_dir(
+        work / "data", analysis_repo=analysis_repo
+    )
+    print(
+        f"Prepared public_r3 data ({load_version}); primary site review coverage: {review_counts}"
+    )
+
+    sql_out = work / "l1_design_load.public_r3.sql"
+    subprocess.run(
+        [
+            "uv",
+            "run",
+            "python",
+            str(loader),
+            "sql",
+            "--data-dir",
+            str(work / "data"),
+            "--out",
+            str(sql_out),
+        ],
+        cwd=viewer_repo,
+        env=sub_env,
+        check=True,
+    )
+    _assert_no_public_leaks(sql_out.read_text())
+    print("Public SQL leak check: PASS (0 internal paths, PRs, sessions, S3 URIs, or git hashes).")
+    if sql_copy_dest is not None:
+        dest = sql_copy_dest.expanduser().resolve()
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(sql_out, dest)
+        print(f"Copied generated SQL to {dest}")
+    return load_version, sql_out
+
+
+def _run_plasmid_ingest(
+    *,
+    viewer_repo: Path,
+    env: dict[str, str],
+    gb_dir: Path,
+    plasmid_release: str,
+    dry_run: bool,
+) -> None:
+    cmd = [
+        "uv",
+        "run",
+        "python",
+        "scripts/cloud/ingest_l1_plasmid_maps_to_r2.py",
+        "--maps-dir",
+        str(gb_dir),
+        "--release",
+        plasmid_release,
+    ]
+    if dry_run:
+        cmd.append("--dry-run")
+    subprocess.run(cmd, cwd=viewer_repo, env=env, check=True)
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = _parse_args(argv)
     viewer_repo = args.viewer_repo.expanduser().resolve()
+    analysis_repo = _resolve_analysis_repo(args.analysis_repo)
+    plasmid_release = args.plasmid_release or _default_plasmid_release()
     env = _load_cf_env(viewer_repo)
     acct, tok = env["CLOUDFLARE_ACCOUNT_ID"], env["CLOUDFLARE_API_TOKEN"]
     head = subprocess.check_output(["git", "-C", str(REPO), "rev-parse", "HEAD"], text=True).strip()
 
     releases = validate_structure_payload()
     print(f"Validated library_structure_payload.tsv (releases={releases}).")
+
+    drift = _check_d1_index_drift(env)
+    print(
+        "D1 index drift check: "
+        f"topology missing={len(drift['missing_topo'])} evicted={len(drift['evicted_topo'])}; "
+        f"structure missing={len(drift['missing_struct'])} evicted={len(drift['evicted_struct'])}"
+    )
 
     if not args.skip_r2:
         missing = collect_missing_r2_pdbs(acct, tok)
@@ -1310,92 +2045,81 @@ def main(argv: list[str] | None = None) -> int:
 
     with tempfile.TemporaryDirectory(prefix="l1-viewer-pub-") as td:
         work = Path(td)
-        lit_local = str(processed.download(LIT_CONTACTS_S3))
-        pins_path = work / "pins.json"
-        pins_path.write_text(json.dumps(_build_pins(head, lit_local), indent=2) + "\n")
-        loader = work / "build_l1_design_tables.py"
-        loader.write_bytes(
-            subprocess.check_output(
-                [
-                    "git",
-                    "-C",
-                    str(viewer_repo),
-                    "show",
-                    "origin/main:scripts/cloud/build_l1_design_tables.py",
-                ]
-            )
-        )
-        cloud_dir = str(viewer_repo / "scripts/cloud")
-        sub_env = {
-            **os.environ,
-            "PYTHONPATH": f"{cloud_dir}:{os.environ.get('PYTHONPATH', '')}".rstrip(":"),
-        }
-        subprocess.run(
-            [
-                "uv",
-                "run",
-                "python",
-                str(loader),
-                "build",
-                "--pins",
-                str(pins_path),
-                "--data-dir",
-                str(work / "data"),
-                "--analysis-repo",
-                str(REPO),
-            ],
-            cwd=viewer_repo,
-            env=sub_env,
-            check=True,
-        )
-        load_version, review_counts = prepare_public_data_dir(work / "data")
-        print(
-            f"Prepared public_r3 data ({load_version}); primary site review coverage: {review_counts}"
+        load_version, sql_out = _build_public_sql(
+            work=work,
+            head=head,
+            viewer_repo=viewer_repo,
+            analysis_repo=analysis_repo,
+            sql_copy_dest=args.sql_out,
         )
 
-        sql_out = work / "l1_design_load.public_r3.sql"
-        subprocess.run(
-            [
-                "uv",
-                "run",
-                "python",
-                str(loader),
-                "sql",
-                "--data-dir",
-                str(work / "data"),
-                "--out",
-                str(sql_out),
-            ],
-            cwd=viewer_repo,
-            env=sub_env,
-            check=True,
-        )
-        _assert_no_public_leaks(sql_out.read_text())
-        print(
-            "Public SQL leak check: PASS (0 internal paths, PRs, sessions, S3 URIs, or git hashes)."
-        )
-        if args.sql_out is not None:
-            dest = args.sql_out.expanduser().resolve()
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(sql_out, dest)
-            print(f"Copied generated SQL to {dest}")
+        gb_dir: Path | None = None
+        fv_dir: Path | None = None
+        local_fasta: Path | None = None
+        n_gb = 0
+        if not args.skip_plasmids:
+            fv_dir = (
+                args.full_vectors_out.expanduser().resolve()
+                if args.full_vectors_out is not None
+                else work / "full-vectors"
+            )
+            gb_dir, local_fasta, n_gb = _build_and_verify_full_vectors(work / "data", fv_dir)
+
         if not args.execute or args.skip_d1:
+            if gb_dir is not None:
+                live = _live_load_info()
+                if live["load_version"] == load_version:
+                    print(
+                        f"Live D1 already at {load_version}; running R2 plasmid ingest --dry-run "
+                        f"({plasmid_release})..."
+                    )
+                    _run_plasmid_ingest(
+                        viewer_repo=viewer_repo,
+                        env=env,
+                        gb_dir=gb_dir,
+                        plasmid_release=plasmid_release,
+                        dry_run=True,
+                    )
+                else:
+                    print(
+                        f"Dry run note: live D1 is at {live['load_version']} (new load is {load_version}); "
+                        f"R2 plasmid ingest ({plasmid_release}) will run after D1 cutover with --execute."
+                    )
             print("Dry run complete; re-run with --execute to publish to R2 and D1.")
             return 0
+
+        if not args.skip_indexes:
+            _sync_library_indexes_and_purge(env, viewer_repo, work, drift, force=args.sync_indexes)
+
         _apply_redacted_sql(env, sql_out)
 
-        # Read back live API to verify cutover
-        req = urllib.request.Request(
-            f"{API_BASE}/loads", headers={"User-Agent": "deliverome-publish/1.0"}
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            live = json.loads(resp.read().decode())["load"]
+        live = _live_load_info()
         print(
             f"Live API verified: {live['load_version']} ({live['n_members']} members, "
             f"{live['n_sites']} sites, {live['n_structures']} structures)"
         )
-
         _verify_d1_topology_integrity(env, live["load_version"])
+
+        if gb_dir is not None:
+            print(f"Ingesting full-vector .gb maps + latest.json to R2 ({plasmid_release})...")
+            _run_plasmid_ingest(
+                viewer_repo=viewer_repo,
+                env=env,
+                gb_dir=gb_dir,
+                plasmid_release=plasmid_release,
+                dry_run=False,
+            )
+            if args.publish_gh_release and fv_dir is not None:
+                _publish_github_full_vectors_release(
+                    fv_dir=fv_dir, plasmid_release=plasmid_release, n_gb=n_gb, work=work
+                )
+        if args.review_tag and local_fasta is not None:
+            _publish_github_review_release(
+                review_tag=args.review_tag,
+                local_fasta=local_fasta,
+                brief_pdf=args.brief_pdf,
+                work=work,
+            )
     return 0
 
 

@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import ast
 import csv
+import gzip
 import hashlib
 import json
 import os
@@ -868,4 +869,90 @@ def test_active_order_pins_agree_across_all_files() -> None:
     assert compliance_by_arm == numbering_by_arm, (
         "synthesis_compliance.tsv (arm_id -> insert_id, insert_nt) drifted from "
         "l1_insert_numbering.tsv"
+    )
+
+
+def test_full_vectors_release_links_counts_and_publisher_paths_in_sync() -> None:
+    """Full-plasmid release tags, construct counts, and publish_viewer_release paths must stay in sync."""
+    comp_summary = json.loads(
+        (S4E9 / "synthesis_compliance_summary.json").read_text(encoding="utf-8")
+    )
+    expected_inserts = int(comp_summary["inserts"])
+
+    with gzip.open(RP / "l1_order_catalog.tsv.gz", "rt", encoding="utf-8") as fh:
+        catalog_rows = list(csv.DictReader(fh, delimiter="\t"))
+    assert len(catalog_rows) == expected_inserts, (
+        f"l1_order_catalog.tsv.gz has {len(catalog_rows)} rows != "
+        f"synthesis_compliance_summary.json inserts ({expected_inserts})"
+    )
+
+    cut_state = json.loads((S4E9 / "final_cut_state.json").read_text(encoding="utf-8"))
+    cut_date_match = re.match(r"(\d{4}-\d{2}-\d{2})\b", str(cut_state["tag"]))
+    assert cut_date_match, f"unexpected final_cut_state.json tag: {cut_state['tag']!r}"
+    expected_fv_tag = f"full-vectors-{cut_date_match.group(1)}"
+
+    root_readme = (
+        (REPO / "README.md") if _is_exported_review_repo() else (RP / "review-repo" / "README.md")
+    )
+    fv_re = re.compile(r"full-vectors-\d{4}-\d{2}-\d{2}")
+    tags_by_doc: dict[str, set[str]] = {}
+    for doc in (root_readme, RP / "BRIEF.md"):
+        text = doc.read_text(encoding="utf-8")
+        found = set(fv_re.findall(text))
+        assert found, f"{doc.relative_to(REPO)} does not link a full-vectors-YYYY-MM-DD release"
+        assert found == {expected_fv_tag}, (
+            f"{doc.relative_to(REPO)} full-vectors tag(s) {sorted(found)} != "
+            f"expected {expected_fv_tag!r} (from final_cut_state.json tag {cut_state['tag']!r})"
+        )
+        tags_by_doc[str(doc.relative_to(REPO))] = found
+
+    readme_text = root_readme.read_text(encoding="utf-8")
+    fv_line = next(
+        (ln for ln in readme_text.splitlines() if "Full plasmid sequences" in ln),
+        "",
+    )
+    assert f"**{expected_inserts:,}**" in fv_line, (
+        f"{root_readme.relative_to(REPO)} 'Full plasmid sequences' row must state "
+        f"**{expected_inserts:,}** order inserts; got: {fv_line!r}"
+    )
+
+    import publish_viewer_release as pvr
+
+    assert pvr.TAG_SITE_MODEL_V5_JSON.is_file(), (
+        f"publish_viewer_release.TAG_SITE_MODEL_V5_JSON missing: {pvr.TAG_SITE_MODEL_V5_JSON}"
+    )
+    assert pvr.INTERNAL_ARM_DECISIONS_TSV.is_file(), (
+        f"publish_viewer_release.INTERNAL_ARM_DECISIONS_TSV missing: {pvr.INTERNAL_ARM_DECISIONS_TSV}"
+    )
+    for helper_name in (
+        "l1_internal_proposed_sites.tsv",
+        "l1_loop_evidence.tsv",
+        "l1_agent_picks_snapshot.tsv",
+    ):
+        helper_path = S5E13 / helper_name
+        assert helper_path.is_file(), f"missing self-contained viewer helper table: {helper_path}"
+    assert pvr._default_plasmid_release() == expected_fv_tag
+
+
+def test_member_sp_and_topology_tables_cover_all_active_l1_members() -> None:
+    """l1_member_sp_uniprot.tsv and library_topology_index.tsv must match active L1 members 1:1."""
+    active_l1 = {
+        r["candidate_id"] for r in _read_tsv(S4E9 / "l1_tag_paths.tsv") if r.get("library") == "l1"
+    }
+    sp_ids = {
+        r["design_id"] for r in _read_tsv(S4E9 / "l1_member_sp_uniprot.tsv") if r.get("design_id")
+    }
+    assert sp_ids == active_l1, (
+        f"l1_member_sp_uniprot.tsv drifted from l1_tag_paths.tsv: "
+        f"missing={sorted(active_l1 - sp_ids)[:8]}, extra={sorted(sp_ids - active_l1)[:8]}"
+    )
+
+    topo_l1 = {
+        r["candidate_id"]
+        for r in _read_tsv(S4E9 / "library_topology_index.tsv")
+        if r.get("library") == "l1"
+    }
+    assert topo_l1 == active_l1, (
+        f"library_topology_index.tsv drifted from l1_tag_paths.tsv: "
+        f"missing={sorted(active_l1 - topo_l1)[:8]}, extra={sorted(topo_l1 - active_l1)[:8]}"
     )
