@@ -59,9 +59,11 @@ V8_INTERNAL_JUNCTIONS_S3 = (
 )
 INTERNAL_ARM_DECISIONS_TSV = TAG_SITE_BENCHMARKING_DIR / "l1_internal_arm_decisions.tsv"
 INTERNAL_PROPOSED_SITES_TSV = TAG_SITE_BENCHMARKING_DIR / "l1_internal_proposed_sites.tsv"
+AGENT_PICKS_SNAPSHOT_TSV = TAG_SITE_BENCHMARKING_DIR / "l1_agent_picks_snapshot.tsv"
 ORDER_CATALOG_GZ = HERE / "reviewer-package" / "l1_order_catalog.tsv.gz"
 FINAL_CUT_STATE_JSON = HERE / "final_cut_state.json"
 SYNTHESIS_COMPLIANCE_SUMMARY_JSON = HERE / "synthesis_compliance_summary.json"
+GH_RELEASE_REPO = "Deliverome-Project/deliverome-surfaceome-library-v1"
 API_BASE = "https://api.deliverome.org/surfaceome/v1/l1-design"
 
 REDACTED = "withheld: internal design record"
@@ -600,7 +602,11 @@ def _build_pins(
     s5 = "library/l1/tag-site-benchmarking"
     s5_analysis = "analysis/sprint5/s5e13-tag-site-benchmarking"
     agent_picks_rel = "scratch/becca/agentic-tag-sites/agent_picks.tsv"
-    if _git_has_object(REPO, f"{AGENT_PICKS_COMMIT}:{agent_picks_rel}"):
+    if _git_has_object(REPO, f"{head}:{s5}/l1_agent_picks_snapshot.tsv"):
+        agent_picks_pin = gpin(f"{s5}/l1_agent_picks_snapshot.tsv")
+    elif AGENT_PICKS_SNAPSHOT_TSV.is_file():
+        agent_picks_pin = fpin(AGENT_PICKS_SNAPSHOT_TSV)
+    elif _git_has_object(REPO, f"{AGENT_PICKS_COMMIT}:{agent_picks_rel}"):
         agent_picks_pin = gpin(agent_picks_rel, commit=AGENT_PICKS_COMMIT)
     elif (
         analysis_repo is not None
@@ -614,8 +620,8 @@ def _build_pins(
         agent_picks_pin = fpin(agent_picks_file)
     else:
         raise SystemExit(
-            f"missing {AGENT_PICKS_COMMIT}:{agent_picks_rel} in {REPO.name}; "
-            "pass --analysis-repo /path/to/deliverome-analysis"
+            f"missing {s5}/l1_agent_picks_snapshot.tsv and {AGENT_PICKS_COMMIT}:{agent_picks_rel} "
+            f"in {REPO.name}; pass --analysis-repo /path/to/deliverome-analysis"
         )
 
     member_ann_pin = (
@@ -1435,7 +1441,7 @@ def _count_catalog_rows(path: Path = ORDER_CATALOG_GZ) -> int:
         return sum(1 for _ in csv.DictReader(fh, delimiter="\t"))
 
 
-def _build_and_verify_full_vectors(data_dir: Path, out_dir: Path) -> tuple[Path, int]:
+def _build_and_verify_full_vectors(data_dir: Path, out_dir: Path) -> tuple[Path, Path, int]:
     """Build all ``p0076`` GenBank maps and fail closed unless ``n_gb == n_fasta == n_catalog == n_d1_built``."""
     summary = json.loads(SYNTHESIS_COMPLIANCE_SUMMARY_JSON.read_text(encoding="utf-8"))
     fasta_uri = str(summary["recoded_fasta"])
@@ -1486,7 +1492,134 @@ def _build_and_verify_full_vectors(data_dir: Path, out_dir: Path) -> tuple[Path,
         f"Full-vector invariant PASS: {n_gb:,} .gb maps == {n_fasta:,} FASTA sequences "
         f"== {n_catalog:,} catalog rows == {n_d1_built:,} D1 built sites."
     )
-    return gb_dir, n_gb
+    return gb_dir, local_fasta, n_gb
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _publish_github_full_vectors_release(
+    *,
+    fv_dir: Path,
+    plasmid_release: str,
+    n_gb: int,
+    work: Path,
+) -> None:
+    """Package and publish ``full-vectors-<YYYY-MM-DD>`` with ``--latest=false``."""
+    stage = work / "gh-full-vectors"
+    stage.mkdir(parents=True, exist_ok=True)
+    gb_tar = stage / "l1_order_full_vectors_genbank.tar.gz"
+    subprocess.run(
+        ["tar", "-czf", str(gb_tar), "-C", str(fv_dir), "genbank"],
+        check=True,
+    )
+    assets = [
+        fv_dir / "l1_order_full_vectors.fasta",
+        gb_tar,
+        fv_dir / "l1_order_full_vectors_manifest.tsv",
+        fv_dir / "l1_order_full_vectors_site_warnings.tsv",
+        HERE / "build_full_vectors.py",
+        HERE / "l1_example_vector_maps.py",
+    ]
+    sums_lines = [f"{_sha256_file(p)}  {p.name}" for p in assets]
+    sums_path = stage / "SHA256SUMS"
+    sums_path.write_text("\n".join(sums_lines) + "\n", encoding="utf-8")
+    assets.append(sums_path)
+
+    cut_tag = str(json.loads(FINAL_CUT_STATE_JSON.read_text(encoding="utf-8"))["tag"])
+    notes = (
+        f"Full circular `p0076` plasmid sequences and annotated GenBank maps for all **{n_gb:,}** "
+        f"order inserts in cut `{cut_tag}` (`len(gb_maps) == len(recoded_fasta) == {n_gb:,}`)."
+    )
+    exists = (
+        subprocess.run(
+            ["gh", "release", "view", plasmid_release, "--repo", GH_RELEASE_REPO],
+            capture_output=True,
+            check=False,
+        ).returncode
+        == 0
+    )
+    if exists:
+        print(f"GitHub release {plasmid_release} already exists; skipping create.")
+        return
+    subprocess.run(
+        [
+            "gh",
+            "release",
+            "create",
+            plasmid_release,
+            "--repo",
+            GH_RELEASE_REPO,
+            "--target",
+            "main",
+            "--latest=false",
+            "--title",
+            f"L1 full plasmid sequences ({plasmid_release})",
+            "--notes",
+            notes,
+            *(str(p) for p in assets),
+        ],
+        check=True,
+    )
+    print(f"Published GitHub release {plasmid_release} (--latest=false, {len(assets)} assets).")
+
+
+def _publish_github_review_release(
+    *,
+    review_tag: str,
+    local_fasta: Path,
+    brief_pdf: Path | None,
+    work: Path,
+) -> None:
+    """Publish a versioned review release marked ``--latest`` carrying ``l1_order_inserts_recoded.fasta``."""
+    stage = work / "gh-review-release"
+    stage.mkdir(parents=True, exist_ok=True)
+    fasta_asset = stage / "l1_order_inserts_recoded.fasta"
+    shutil.copyfile(local_fasta, fasta_asset)
+    assets = [
+        fasta_asset,
+        ORDER_CATALOG_GZ,
+        HERE / "l1_barcode_assignments.tsv",
+        HERE / "l1_tag_palette.tsv",
+        HERE / "l1_tag_palette_assignments.tsv",
+    ]
+    if brief_pdf is not None:
+        pdf_asset = stage / "L1_design_brief.pdf"
+        shutil.copyfile(brief_pdf.expanduser().resolve(), pdf_asset)
+        assets.insert(0, pdf_asset)
+
+    summary = json.loads(SYNTHESIS_COMPLIANCE_SUMMARY_JSON.read_text(encoding="utf-8"))
+    cut_tag = str(json.loads(FINAL_CUT_STATE_JSON.read_text(encoding="utf-8"))["tag"])
+    notes = (
+        f"Deliverome v1 (L1) surface-protein ORF library design brief & synthesis order "
+        f"(`{cut_tag}`: **{summary['inserts']:,}** constructs, "
+        f"`l1_order_inserts_recoded.fasta` SHA-256 `{summary['recoded_fasta_sha256'][:16]}...`)."
+    )
+    subprocess.run(
+        [
+            "gh",
+            "release",
+            "create",
+            review_tag,
+            "--repo",
+            GH_RELEASE_REPO,
+            "--target",
+            "main",
+            "--latest",
+            "--title",
+            f"Deliverome v1 (L1) Surfaceome Library — Design Brief & Synthesis Order ({review_tag})",
+            "--notes",
+            notes,
+            *(str(p) for p in assets),
+        ],
+        check=True,
+    )
+    print(f"Published GitHub release {review_tag} (--latest, {len(assets)} assets).")
 
 
 def _check_d1_index_drift(env: dict[str, str]) -> dict[str, set[str]]:
@@ -1752,6 +1885,22 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="optional directory to keep built full-vector FASTA, GenBank maps, and manifests",
     )
     ap.add_argument(
+        "--publish-gh-release",
+        action="store_true",
+        help="with --execute, also publish full-vectors-<date> on GitHub (--latest=false)",
+    )
+    ap.add_argument(
+        "--review-tag",
+        default=None,
+        help="with --execute, publish this GitHub review release (--latest) carrying l1_order_inserts_recoded.fasta",
+    )
+    ap.add_argument(
+        "--brief-pdf",
+        type=Path,
+        default=None,
+        help="optional rendered PDF to attach as L1_design_brief.pdf when --review-tag is set",
+    )
+    ap.add_argument(
         "--sql-out",
         type=Path,
         default=None,
@@ -1905,13 +2054,16 @@ def main(argv: list[str] | None = None) -> int:
         )
 
         gb_dir: Path | None = None
+        fv_dir: Path | None = None
+        local_fasta: Path | None = None
+        n_gb = 0
         if not args.skip_plasmids:
             fv_dir = (
                 args.full_vectors_out.expanduser().resolve()
                 if args.full_vectors_out is not None
                 else work / "full-vectors"
             )
-            gb_dir, _n_gb = _build_and_verify_full_vectors(work / "data", fv_dir)
+            gb_dir, local_fasta, n_gb = _build_and_verify_full_vectors(work / "data", fv_dir)
 
         if not args.execute or args.skip_d1:
             if gb_dir is not None:
@@ -1956,6 +2108,17 @@ def main(argv: list[str] | None = None) -> int:
                 gb_dir=gb_dir,
                 plasmid_release=plasmid_release,
                 dry_run=False,
+            )
+            if args.publish_gh_release and fv_dir is not None:
+                _publish_github_full_vectors_release(
+                    fv_dir=fv_dir, plasmid_release=plasmid_release, n_gb=n_gb, work=work
+                )
+        if args.review_tag and local_fasta is not None:
+            _publish_github_review_release(
+                review_tag=args.review_tag,
+                local_fasta=local_fasta,
+                brief_pdf=args.brief_pdf,
+                work=work,
             )
     return 0
 

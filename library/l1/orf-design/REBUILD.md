@@ -93,15 +93,19 @@ uv run --locked python publish_viewer_release.py \
 
 # 2. Execute: mirrors missing PDBs to R2, syncs library_structure_public / library_topology_public
 #    if member sets changed, purges Cloudflare record caches, applies l1_design_*_public, verifies
-#    live API read-back, and uploads all .gb maps + l1-plasmids/latest.json to R2 (no viewer PR needed):
+#    live API read-back, uploads all .gb maps + l1-plasmids/latest.json to R2 (no viewer PR needed),
+#    and optionally publishes both full-vectors-<YYYY-MM-DD> (--latest=false) and v1.0.X-review (--latest):
 uv run --locked python publish_viewer_release.py \
     --viewer-repo ~/git/accessible-surfaceome \
-    --full-vectors-out /tmp/full-vectors-<YYYY-MM-DD> \
+    --publish-gh-release \
+    --review-tag v1.0.X-review \
+    --brief-pdf /path/to/v1-library-design-brief.pdf \
     --execute
 
-# 3. Publish the matching GitHub full-vectors-<YYYY-MM-DD> release from --full-vectors-out
-#    (tar up genbank/ as l1_order_full_vectors_genbank.tar.gz) and update the full-vectors-<YYYY-MM-DD>
-#    links in README.md and BRIEF.md (enforced by test_repo_hygiene_and_drift.py).
+# 3. After refreshing candidate_manifest_tranches.tsv on a cut, also regenerate
+#    l1_member_sp_uniprot.tsv and library_topology_index.tsv (enforced by CI):
+uv run --locked python l1_member_sp_uniprot.py
+uv run --locked python build_library_topology_index.py --release <CUT_TAG>
 
 # 4. If library gene membership changed, also update viewer/public/data/fg-library.json and
 #    viewer/tests/fg_library_export.test.mjs in accessible-surfaceome via PR to dev.
