@@ -108,7 +108,7 @@ import assemble_candidates  # noqa: E402
 #: The commit whose arm tables are audited: main at cdb78068 (2026-11-14), the build the
 #: 2026-11-14-final order of record was made from (synthesis_compliance.INPUT_REF). Earlier
 #: audits read the draft integration branch (496d3482, then 5cfd91c0, PR #299), not on main.
-INTEGRATION_REF = "2809c26b5b3d5b70a8d0874d1df100e626a4afa0"
+INTEGRATION_REF = "7c65a9857b99bc4b29cf6d529c0a0611d654e6b3"
 RUNGS = {
     "C-terminal/snorkel": "constructs_l1_cterm",
     "N after SP": "constructs_l1_nterm",
@@ -789,7 +789,7 @@ def main(argv=None) -> int:
     return 0
 
 
-RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-26/l1_order_inserts_recoded.fasta"
+RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta"
 #: The Twist-compliant recoded inserts, the order of record (synthesis_compliance.py), cut
 #: 2026-12-09 (2026-12-09-pre-freeze-i11d): 3,341 inserts on the five rungs (35 plates), EF1a p0076
 #: default, 150 isoforms + 200 orthologs, real ViennaRNA-screened barcodes, 20-variant high-frequency
