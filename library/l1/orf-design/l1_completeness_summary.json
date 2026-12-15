@@ -5,19 +5,19 @@
  },
  "by_placement": {
   "C-terminal": {
-   "built": 218
+   "built": 217
   },
   "N after SP": {
    "built": 1358
   },
   "N at residue 1, multipass": {
-   "built": 559
+   "built": 558
   },
   "N at residue 1, single-pass (type III)": {
    "built": 41
   },
   "internal": {
-   "built": 624
+   "built": 626
   }
  },
  "stale_member_id": 0,
@@ -30,7 +30,7 @@
   "C-terminal": {
    "fail": 7,
    "pass": 200,
-   "pass (#301)": 9
+   "pass (#301)": 8
   },
   "N after SP": {
    "fail": 1,
@@ -51,7 +51,7 @@
   },
   "N at residue 1, multipass": {
    "fail (kept as built)": 68,
-   "pass": 491
+   "pass": 490
   },
   "N at residue 1, single-pass (type III)": {
    "fail": 1,
@@ -60,8 +60,8 @@
   "internal": {
    "fail": 31,
    "fail (#301; snorkel, ranker redecision pending)": 2,
-   "pass": 977,
-   "pass (#301)": 174
+   "pass": 985,
+   "pass (#301)": 168
   }
  },
  "arm_tables_missing": [],

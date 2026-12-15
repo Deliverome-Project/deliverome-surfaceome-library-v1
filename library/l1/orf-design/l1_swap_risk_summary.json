@@ -2,105 +2,105 @@
   "members": 2800,
   "unplaced_not_measured": [],
   "placement": {
-    "internal": 624,
-    "N at residue 1, multipass": 559,
+    "internal": 626,
+    "N at residue 1, multipass": 558,
     "N after SP": 1358,
-    "C-terminal": 218,
+    "C-terminal": 217,
     "N at residue 1, single-pass (type III)": 41
   },
   "gate_bp": 100,
   "preferred_bp": 80,
   "seed": 20261029,
   "cterm_junction_edits": {},
-  "whole_cassette_draw": "FAILED after 28 of 438 C-terminal members: l1-p0307: ran out of encoding space after 28 of 438 members were issued (spanning flank homology 194 nt with l1-p0233; 27 prefixes and 28 suffixes already taken by its own partners). Could not encode 'GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS' (51 aa) in 20000 attempts. Rejections: gc=1, homopolymer=19999. Dominant cause is 'homopolymer': max_homopolymer=4 is too tight for this peptide.",
-  "whole_cassette_widened_draw": "issued 438 new, pinned 0, in 7 s",
-  "linkers_only_draw": "issued 0 new, pinned 534, in 1 s",
+  "whole_cassette_draw": "FAILED after 28 of 437 C-terminal members: l1-p0307: ran out of encoding space after 28 of 437 members were issued (spanning flank homology 194 nt with l1-p1031; 27 prefixes and 28 suffixes already taken by its own partners). Could not encode 'GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS' (51 aa) in 20000 attempts. Rejections: homopolymer=20000. Dominant cause is 'homopolymer': max_homopolymer=4 is too tight for this peptide.",
+  "whole_cassette_widened_draw": "issued 437 new, pinned 0, in 7 s",
+  "linkers_only_draw": "issued 0 new, pinned 546, in 1 s",
   "linkers_only_audit": {
-    "members": 534,
-    "distinct_encodings": 534,
+    "members": 546,
+    "distinct_encodings": 546,
     "shared_core_kmers": 43,
     "longest_shared_substring": 77,
     "junction_runthrough_5": 65,
     "junction_runthrough_3": 12,
     "spanning_tract": 215,
-    "max_internal_repeat": 9
+    "max_internal_repeat": 15
   },
   "shared": {
     "members": 2800,
     "worst_partner_tract_median": 50.0,
     "p90": 367.0,
-    "p99": 1890.0,
-    "max": 3856,
+    "p99": 1914.0,
+    "max": 3717,
     "max_pair": [
-      "l1-p0075",
-      "l1-p3221"
+      "l1-p1973",
+      "l1-p3282"
     ],
     "members_at_floor_tail": 0,
     "members_over_preferred_80": 705,
-    "members_over_gate_100": 684,
-    "pairs_over_gate_100": 96118,
+    "members_over_gate_100": 686,
+    "pairs_over_gate_100": 95673,
     "members_over_gate_by_set": {
-      "library_reference": 507,
-      "isoform": 118,
+      "library_reference": 511,
+      "isoform": 116,
       "ortholog": 55,
       "giant_truncation": 4
     },
-    "cterm_members": 438,
+    "cterm_members": 437,
     "cterm_worst_partner_median": 365.0,
-    "cterm_worst_partner_max": 2549,
+    "cterm_worst_partner_max": 3230,
     "swap_rate_at_median": 0.0258,
-    "swap_rate_at_max": 0.4916
+    "swap_rate_at_max": 0.4903
   },
   "whole_cassette_widened": {
     "members": 2800,
     "worst_partner_tract_median": 50.0,
     "p90": 75.0,
-    "p99": 1749.2999999999693,
-    "max": 3856,
+    "p99": 1748.3199999999924,
+    "max": 3717,
     "max_pair": [
-      "l1-p0075",
-      "l1-p3221"
+      "l1-p1973",
+      "l1-p3282"
     ],
     "members_at_floor_tail": 0,
-    "members_over_preferred_80": 267,
-    "members_over_gate_100": 246,
-    "pairs_over_gate_100": 415,
+    "members_over_preferred_80": 268,
+    "members_over_gate_100": 249,
+    "pairs_over_gate_100": 407,
     "members_over_gate_by_set": {
-      "library_reference": 142,
-      "isoform": 90,
+      "library_reference": 146,
+      "isoform": 89,
       "ortholog": 10,
       "giant_truncation": 4
     },
-    "cterm_members": 438,
+    "cterm_members": 437,
     "cterm_worst_partner_median": 56.0,
     "cterm_worst_partner_max": 56,
     "swap_rate_at_median": 0.0258,
-    "swap_rate_at_max": 0.4916
+    "swap_rate_at_max": 0.4903
   },
   "linkers_only": {
     "members": 2800,
     "worst_partner_tract_median": 50.0,
     "p90": 75.0,
-    "p99": 1749.2999999999693,
-    "max": 3856,
+    "p99": 1748.3199999999924,
+    "max": 3717,
     "max_pair": [
-      "l1-p0075",
-      "l1-p3221"
+      "l1-p1973",
+      "l1-p3282"
     ],
     "members_at_floor_tail": 0,
-    "members_over_preferred_80": 267,
-    "members_over_gate_100": 246,
-    "pairs_over_gate_100": 415,
+    "members_over_preferred_80": 268,
+    "members_over_gate_100": 249,
+    "pairs_over_gate_100": 407,
     "members_over_gate_by_set": {
-      "library_reference": 142,
-      "isoform": 90,
+      "library_reference": 146,
+      "isoform": 89,
       "ortholog": 10,
       "giant_truncation": 4
     },
-    "cterm_members": 438,
+    "cterm_members": 437,
     "cterm_worst_partner_median": 56.0,
     "cterm_worst_partner_max": 56,
     "swap_rate_at_median": 0.0258,
-    "swap_rate_at_max": 0.4916
+    "swap_rate_at_max": 0.4903
   }
 }

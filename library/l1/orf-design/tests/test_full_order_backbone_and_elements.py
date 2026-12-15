@@ -200,7 +200,7 @@ def test_all_3360_order_inserts_wrappers_kozak_readout_real_barcodes_and_transla
 def test_all_3360_order_inserts_igk_cassette_and_snorkel_elements() -> None:
     rows = _catalog()
     igk_ids = _igk_design_ids()
-    assert len(igk_ids) == 886
+    assert len(igk_ids) == 885
     with TAG_PALETTE_TSV.open() as fh:
         pal_rows = list(csv.DictReader(fh, delimiter="\t"))
     valid_spy = {r["tag_nt"] for r in pal_rows if r["tag"] == "SpyTag003"}

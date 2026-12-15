@@ -2333,12 +2333,8 @@ l1-p2357	l1-p2357	ZP1	library_reference	human	N after SP	built	1	built:1	#254
 l1-p2358	l1-p2358	ZP2	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2359	l1-p2359	ZP3	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2360	l1-p2360	ZP4	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p2386	l1-p2386	ACE2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2388	l1-p2388	ADAM33	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2389	l1-p2389	ADAM9	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2395	l1-p2395	APLP2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2396	l1-p2396	ART3	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2409	l1-p2409	CD163	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2410	l1-p2410	CD164	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2413	l1-p2413	CD46	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2414	l1-p2414	CD46	isoform	human	N after SP	built	1	built:1	#254		
@@ -2346,37 +2342,28 @@ l1-p2415	l1-p2415	CD7	isoform	human	N after SP	built	1	built:1	#254
 l1-p2418	l1-p2418	CHL1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2422	l1-p2422	COL13A1	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p2423	l1-p2423	COL13A1	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p2425	l1-p2425	CSF1R	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2426	l1-p2426	CXCR4	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2427	l1-p2427	DGCR2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2428	l1-p2428	DLL3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2429	l1-p2429	DPP6	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p2430	l1-p2430	DSC1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2431	l1-p2431	DSC2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2432	l1-p2432	DSC3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2433	l1-p2433	ECE1	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p2434	l1-p2434	ECSCR	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2435	l1-p2435	EDA	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p2436	l1-p2436	EPHB2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2437	l1-p2437	EPOR	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2438	l1-p2438	F3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2439	l1-p2439	FGFR2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2441	l1-p2441	GHR	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2446	l1-p2446	GYPC	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2447	l1-p2447	HLA-C	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2448	l1-p2448	HLA-G	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2450	l1-p2450	IL31RA	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2452	l1-p2452	ILDR2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2453	l1-p2453	ITGA6	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2454	l1-p2454	ITGB1	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2455	l1-p2455	ITGB1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2456	l1-p2456	ITGB1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2460	l1-p2460	KIT	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2462	l1-p2462	LRRTM4	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2464	l1-p2464	LSR	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2465	l1-p2465	LY9	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2467	l1-p2467	MME	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p2468	l1-p2468	MSLN	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2471	l1-p2471	NPTN	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2472	l1-p2472	NRG1	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2474	l1-p2474	NRXN2	isoform	human	N after SP	built	1	built:1	#254		
@@ -2388,8 +2375,6 @@ l1-p2493	l1-p2493	PTPRK	isoform	human	N after SP	built	1	built:1	#254
 l1-p2494	l1-p2494	PTPRK	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2495	l1-p2495	PVRIG	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2496	l1-p2496	SCARA3	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p2498	l1-p2498	SEMA4C	isoform	human	N after SP	built	1	built:1	#254		
-l1-p2500	l1-p2500	SEMA4C	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2510	l1-p2510	SLC5A9	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2514	l1-p2514	SLC8A1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2524	l1-p2524	TMPRSS2	isoform	human	C-terminal	built	1	built:1	#284		
@@ -2436,7 +2421,6 @@ l1-p2952	l1-p2952	TNFRSF10B	ortholog	cyno	N after SP	built	1	built:1	#254
 l1-p2953	l1-p2953	KCNK17	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2954	l1-p2954	KLRG1	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2955	l1-p2955	LY6L	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2956	l1-p2956	LYPD2	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p2957	l1-p2957	MARCO	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p2958	l1-p2958	MRAP	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2960	l1-p2960	NCR3	ortholog	cyno	N after SP	built	1	built:1	#254		
@@ -2630,59 +2614,41 @@ l1-p3211	l1-p3211	FCGR2C	library_reference	human	N after SP	built	1	built:1	#254
 l1-p3212	l1-p3212	OR10AC1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3213	l1-p3213	OR4Q2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3214	l1-p3214	OR52P1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3215	l1-p3215	ACVR2A	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3218	l1-p3218	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3219	l1-p3219	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3220	l1-p3220	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3221	l1-p3221	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3222	l1-p3222	ADRA1A	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3223	l1-p3223	ART3	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3224	l1-p3224	ATP11C	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3225	l1-p3225	ATP12A	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3227	l1-p3227	ATP1A2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3228	l1-p3228	BMPR1B	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p3229	l1-p3229	BMPR1B	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3230	l1-p3230	BOC	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3235	l1-p3235	CLDND1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3236	l1-p3236	CXCR3	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3237	l1-p3237	DPP4	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3238	l1-p3238	EFNA1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3239	l1-p3239	ENTPD1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3241	l1-p3241	FGFR1	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3243	l1-p3243	GGT7	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3244	l1-p3244	GLRA2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3246	l1-p3246	GRIK2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3247	l1-p3247	HCN1	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3249	l1-p3249	KCNJ1	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3250	l1-p3250	KCNMA1	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3251	l1-p3251	KCNN1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3252	l1-p3252	KCNT1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3253	l1-p3253	KCNT1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3255	l1-p3255	MELTF	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3259	l1-p3259	NCAM1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3261	l1-p3261	NTM	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3262	l1-p3262	OPRM1	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3264	l1-p3264	PRSS41	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3267	l1-p3267	SEMA7A	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3268	l1-p3268	SERINC1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3269	l1-p3269	SERINC1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3270	l1-p3270	SERINC3	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3273	l1-p3273	SLC16A7	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3274	l1-p3274	SLC1A6	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3275	l1-p3275	SLC1A7	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3276	l1-p3276	SLC22A5	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3277	l1-p3277	SLC22A9	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3279	l1-p3279	SLC2A11	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3281	l1-p3281	SLC44A1	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3282	l1-p3282	SLC4A2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3283	l1-p3283	SLC6A9	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3284	l1-p3284	SLC8A3	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3285	l1-p3285	SPNS2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3288	l1-p3288	TMEM181	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3290	l1-p3290	TMIGD2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3291	l1-p3291	TMPRSS13	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p3293	l1-p3293	TNFSF10	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p3294	l1-p3294	TNFSF12	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3295	l1-p3295	TTYH3	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3296	l1-p3296	FLT4	ortholog	cyno	N after SP	built	1	built:1	#254		
 l1-p3297	l1-p3297	TMEM67	ortholog	cyno	N after SP	built	1	built:1	#254		
@@ -2700,8 +2666,6 @@ l1-p3314	l1-p3314	CLDN18	isoform	human	internal	built	1	decided:1	#299 (loops) /
 l1-p3315	l1-p3315	KCNK2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3316	l1-p3316	SCNN1A	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3317	l1-p3317	SLC13A3	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p3318	l1-p3318	SLC6A15	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p3319	l1-p3319	TMEM182	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3321	l1-p3321	ADGRE5	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3322	l1-p3322	GPRC5D	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3323	l1-p3323	APP	isoform	human	N after SP	built	1	built:1	#254		
@@ -2719,9 +2683,7 @@ l1-p3335	l1-p3335	COL17A1	isoform	human	C-terminal	built	1	built:1	#284
 l1-p3336	l1-p3336	ECE1	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3337	l1-p3337	SLC39A14	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3338	l1-p3338	NRP2	isoform	human	N after SP	built	1	built:1	#254		
-l1-p3339	l1-p3339	ATP1B3	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3341	l1-p3341	PCDH11X	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p3342	l1-p3342	FAP	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3343	l1-p3343	GPR119	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3345	l1-p3345	IL15RA	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3346	l1-p3346	CDH16	ortholog	cyno	N after SP	built	1	built:1	#254		
@@ -2799,3 +2761,41 @@ l1-p3420	l1-p3420	TYRP1	library_reference	human	N after SP	built	1	built:1	#254
 l1-p3421	l1-p3421	EDAR	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3422	l1-p3422	TMEM25	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p3423	l1-p3423	GPR37	library_reference	human	N after SP	built	1	built:1	#254		
+l1-p3424	l1-p3424	SLC44A5	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3425	l1-p3425	SLC44A2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3426	l1-p3426	KCNQ5	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3427	l1-p3427	ADAM15	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3428	l1-p3428	ADAM22	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3429	l1-p3429	LYPD6B	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3430	l1-p3430	GLIPR1L1	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3431	l1-p3431	CNTN5	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3432	l1-p3432	CNGA3	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3433	l1-p3433	GPM6B	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3434	l1-p3434	KCND3	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3435	l1-p3435	P2RX2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3436	l1-p3436	KCNQ2	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3437	l1-p3437	NRG3	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3438	l1-p3438	AQP4	isoform	human	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3439	l1-p3439	KCNC2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3440	l1-p3440	GRIK1	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3441	l1-p3441	CD200R1	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3442	l1-p3442	CD84	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3443	l1-p3443	IL17RC	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3444	l1-p3444	NCR3	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3445	l1-p3445	NTRK2	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3446	l1-p3446	FGFR3	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3447	l1-p3447	NTRK3	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3448	l1-p3448	FCRL6	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3449	l1-p3449	NLGN3	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3450	l1-p3450	LRP12	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3451	l1-p3451	UNC5B	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3452	l1-p3452	SEZ6L2	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3453	l1-p3453	PAM	isoform	human	N after SP	built	1	built:1	#254		
+l1-p3454	l1-p3454	CLEC7A	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3455	l1-p3455	LNPEP	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3456	l1-p3456	GGT6	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3457	l1-p3457	TMPRSS4	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3458	l1-p3458	ASGR2	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3459	l1-p3459	CLEC10A	isoform	human	C-terminal	built	1	built:1	#284		
+l1-p3460	l1-p3460	PMEPA1	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3461	l1-p3461	LY6K	ortholog	cyno	N after SP	built	1	built:1	#254		

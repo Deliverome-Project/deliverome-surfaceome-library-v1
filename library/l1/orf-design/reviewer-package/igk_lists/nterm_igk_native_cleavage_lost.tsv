@@ -60,6 +60,7 @@ l1-p2945	GPNMB	ortholog		nterm_igk_native_cleavage_lost	round-2 SignalP (igk_aft
 l1-p0806	GPRC5B	library_reference		nterm_igk_native_cleavage_lost	N-glyc sequon fix: GPRC5B Igk(1-28) shifted nat 31->32 (ins 24->25, SignalP6 P_SP=0.9998 @20) (ColabFold i7.7d683a08f1b94c38 pass, lDDT 0.921)
 l1-p0810	GRIA1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p0815	GRID2	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p3440	GRIK1	isoform		nterm_igk_native_cleavage_lost	SignalP 6 calls native OTHER; Igk swap replaces 1-34 (matches human GRIK1 l1-p0816; SignalP 6 p=0.9998)
 l1-p0818	GRIK3	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p0835	GYPB	library_reference		nterm_igk_native_cleavage_lost	Igk leader swap replacing native SP 1-23 rescues tagged refold (SignalP 6 SP@20 p=0.9822, ColabFold pass, core lDDT 0.985)
 l1-p0837	GYPE	library_reference		nterm_igk_native_cleavage_lost	Igk leader swap replacing native SP 1-35 rescues tagged refold (SignalP 6 SP@20 p=0.9822, ColabFold pass, core lDDT 0.984)
@@ -99,6 +100,7 @@ l1-p1076	LAG3	library_reference		nterm_igk_native_cleavage_lost	native signal pe
 l1-p1083	LEPR	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1101	LINGO2	library_reference		nterm_igk_native_cleavage_lost	Disulfide-split Igk swap (SignalP6 p=0.9998): LINGO2 after SP27 before C28-C34 LRRNT (ColabFold o5.0ad2fac4778d42e1 pass, lDDT 0.981)
 l1-p1103	LINGO4	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
+l1-p3450	LRP12	isoform		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; disulfide-safe Igk swap replaces 1-27 before Cys28 (LRP12 Q9Y561-2; SignalP 6 p=0.9998)
 l1-p1128	LRP6	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1131	LRRC19	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1152	LRRTM1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
@@ -107,8 +109,8 @@ l1-p1154	LRRTM3	library_reference		nterm_igk_native_cleavage_lost	Igk leader swa
 l1-p1156	LRTM1	library_reference		nterm_igk_native_cleavage_lost	r3 dossier review (2026-12-06): Igk swap replacing 1-18 (insert after mature +1 Asp, native @18) preserving LRRNT Cys cap C19-C27; ColabFold refold r3.896f19b5edba3ee7 pass (lDDT 0.976, 0 contacts)
 l1-p1157	LRTM2	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1175	LY9	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
-l1-p2465	LY9	isoform		nterm_igk_native_cleavage_lost	round-2 SignalP (no_row_igk): tagged form keeps the cleavage
 l1-p1180	LYPD5	library_reference		nterm_igk_native_cleavage_lost	Igk leader swap at native residue 26 (upstream of C28 three-finger disulfide) rescues tagged refold (SignalP 6 SP@20 p=0.9822, ColabFold pass, core lDDT 0.98)
+l1-p3429	LYPD6B	isoform		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igk swap replaces 1-39 (matches human LYPD6B l1-p1182; SignalP 6 p=0.9998)
 l1-p1183	LYPD8	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1188	MADCAM1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1189	MAG	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
@@ -118,11 +120,13 @@ l1-p1236	MPZL3	library_reference		nterm_igk_native_cleavage_lost	native signal p
 l1-p1240	MRC1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1275	NCAM1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1278	NCR3	library_reference		nterm_igk_native_cleavage_lost	Igk leader swap replacing native SP 1-20 rescues tagged refold (SignalP 6 SP@20 p=0.9822, ColabFold pass, core lDDT 0.997)
+l1-p3444	NCR3	isoform		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igk swap replaces 1-20 (matches human NCR3 l1-p1278; SignalP 6 p=0.9998)
 l1-p1296	NLGN4X	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1328	NRROS	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1334	NTNG1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p3095	NTNG1	ortholog		nterm_igk_native_cleavage_lost	round-2 SignalP (igk_after_native_fail): tagged form keeps the cleavage
 l1-p1337	NTRK2	library_reference		nterm_igk_native_cleavage_lost	Disulfide-split Igk swap (SignalP6 p=0.9998): NTRK2 after SP31 before C32-C38 LRRNT (ColabFold o5.4bc209501557aea7 pass, lDDT 0.992)
+l1-p3445	NTRK2	isoform		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; disulfide-safe Igk swap replaces 1-31 before Cys32 (matches human NTRK2 l1-p1337; SignalP 6 p=0.9998)
 l1-p1347	OPCML	library_reference		nterm_igk_native_cleavage_lost	round-2 SignalP (igk_after_native_fail): tagged form keeps the cleavage
 l1-p1576	PCDH12	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p1619	PCDHGA7	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage

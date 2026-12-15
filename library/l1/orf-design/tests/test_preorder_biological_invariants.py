@@ -700,7 +700,10 @@ def test_zero_editable_native_polya_dse_in_order_catalog() -> None:
 
     import synthesis_compliance as sc
 
-    protected_sp_only = {"l1-p0722"}  # GLIPR1L1 native SP (protected)
+    protected_sp_only = {
+        "l1-p0722",  # GLIPR1L1 reference native SP (protected)
+        "l1-p3430",  # GLIPR1L1 Q6UWM5-2 isoform sharing identical protected native SP
+    }
     remaining: list[str] = []
     with gzip.open(REVIEWER / "l1_order_catalog.tsv.gz", "rt", encoding="utf-8") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
