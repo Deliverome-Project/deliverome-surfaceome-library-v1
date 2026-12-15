@@ -46,7 +46,7 @@ EXP_REL = "library/l1/orf-design"
 
 #: The order of record (synthesis_compliance.FASTA_KEY), pinned by SHA-256.
 FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-isoform-cleanup-38/l1_order_inserts_recoded.fasta"
-FASTA_SHA256 = "c7f1c0f0"  # prefix; superseded: 2026-12-13-oversized-lyso-tx/ (af5152a4)
+FASTA_SHA256 = "8e110bd0"  # prefix; superseded: 2026-12-13-oversized-lyso-tx/ (af5152a4)
 #: l1-tag-refold's structure table (PR #301) at the commit checked.
 REFOLD_COMMIT = "baf002f5"  # 2026-12-14-ortholog-refseq-fixes (15 RefSeq-repaired orthologs)
 STRUCTURES = f"{EXP_REL}/tag_refold_structures.tsv"
