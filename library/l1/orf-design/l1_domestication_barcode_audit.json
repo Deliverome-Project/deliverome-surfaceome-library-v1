@@ -83,7 +83,7 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
     "recoded_inserts": 3360,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
@@ -101,6 +101,6 @@
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "3f9766456bbc774138a7374912814b37a77dea5b3bcbdbab7b639e11a268bdd2"
+    "recoded_fasta_sha256": "c22eb38841331cb0c9932b1c163f3baacb2c804aff5b7ddf6ffc68b3e7ba203c"
   }
 }

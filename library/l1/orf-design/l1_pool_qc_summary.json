@@ -110,8 +110,8 @@
     "ori"
   ],
   "runtime_s": {
-    "total": 21.4,
-    "tract": 12.3
+    "total": 21.5,
+    "tract": 12.4
   },
   "decided_by": "Becca, 2026-11-21 (\"we want the plasmid qc to run on the pool\")",
   "implemented_by": "Claude Code session l1-review-export-scope (pool QC fork)"

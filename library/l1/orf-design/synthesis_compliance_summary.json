@@ -1,10 +1,10 @@
 {
   "input_refs": {
-    "nterm": "8479a0bc0cb683ebf551f154f11c61750031b17f",
-    "multipass": "8479a0bc0cb683ebf551f154f11c61750031b17f",
-    "type3": "8479a0bc0cb683ebf551f154f11c61750031b17f",
-    "internal": "8479a0bc0cb683ebf551f154f11c61750031b17f",
-    "cterm": "8479a0bc0cb683ebf551f154f11c61750031b17f"
+    "nterm": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
+    "multipass": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
+    "type3": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
+    "internal": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
+    "cterm": "ea713c05b32fe1e28798e137f5fd45b156bcc87b"
   },
   "input_sha256": {
     "constructs_l1_nterm.fasta": "3d0a25fc7d0ee94ee1841f8f8b92c86efbf31a3e4d013f78ee2e831e26263437",
@@ -15,7 +15,7 @@
     "constructs_l1_type3.tsv": "3fbeb883aa769bb391cb9039a30a6f488adf9a7db5a0ad3596fb53cf08d48190",
     "constructs_l1_internal.fasta": "620271c32f6aaff21eb4251d3fa56dd689f6b13c2a1ece7ea3861fbcff0bf745",
     "constructs_l1_internal.tsv": "5b79a8d62e91515b326d2ef8524b9a1284df4d822f892c9984f283344711fb3e",
-    "constructs_l1_cterm.fasta": "eb95fe80f6ad7afa9bf1e3d2877700406c45e19680cb24d8dafe17f734c878d8",
+    "constructs_l1_cterm.fasta": "e9a416245aa9fd5331454b389f0b1ce34e7a5e96e4b9b0263c7baca296970e89",
     "constructs_l1_cterm.tsv": "fbec8041a76034ec59bc128c93ea892a4502da6aa072b98ea2b3c39d8c8339aa"
   },
   "inserts": 3360,
@@ -67,6 +67,6 @@
   "barcode_n_bases_in_order": 0,
   "provisional_barcodes_inside_an_insert": 0,
   "recode_log_sha256": "20082d76dd58d735e2dce67300fbcfb81caf6cddf51f26a716f24c060007bad5",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
-  "recoded_fasta_sha256": "c22eb38841331cb0c9932b1c163f3baacb2c804aff5b7ddf6ffc68b3e7ba203c"
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes-r2/l1_order_inserts_recoded.fasta",
+  "recoded_fasta_sha256": "c7f1c0f0efd46781e91da39d10e958e00b5f75e93dd896d995202f173e73a4b5"
 }

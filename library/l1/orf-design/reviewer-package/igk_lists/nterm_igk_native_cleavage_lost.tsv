@@ -56,7 +56,7 @@ l1-p0694	GFRAL	library_reference		nterm_igk_native_cleavage_lost	native signal p
 l1-p0721	GLIPR1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p2944	GLIPR1L1	ortholog		nterm_igk_native_cleavage_lost	round-2 SignalP (igk_after_native_fail): tagged form keeps the cleavage
 l1-p0744	GPNMB	library_reference		nterm_igk_native_cleavage_lost	refold of native_site after 27 failed (lDDT within 15 of the site 0.14 < 0.7); next SignalP-passing form
-l1-p2945	GPNMB	ortholog		nterm_igk_native_cleavage_lost	round-2 SignalP (igk_after_native_fail): tagged form keeps the cleavage
+l1-p2945	GPNMB	ortholog		nterm_igk_native_cleavage_lost	round-2 SignalP (igk_after_native_fail; RefSeq ortholog repair: cyno GPNMB XM_005549990.4/XP_005550047.3 (561 aa; matches 560-aa human L1 isoform & fixes +13 aa splice insertion))
 l1-p0806	GPRC5B	library_reference		nterm_igk_native_cleavage_lost	N-glyc sequon fix: GPRC5B Igk(1-28) shifted nat 31->32 (ins 24->25, SignalP6 P_SP=0.9998 @20) (ColabFold i7.7d683a08f1b94c38 pass, lDDT 0.921)
 l1-p0810	GRIA1	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage
 l1-p0815	GRID2	library_reference		nterm_igk_native_cleavage_lost	native signal peptide fails at every site; Igκ-tagged form keeps the leader's cleavage

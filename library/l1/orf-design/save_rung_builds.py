@@ -37,6 +37,7 @@ RUNGS = ("nterm", "multipass", "type3", "internal", "cterm")
 COMMITS = {
     "7c65a9857b99bc4b29cf6d529c0a0611d654e6b3": "order of record 2026-12-13-oversized-lyso-tx (cut in its PR)",
     "8479a0bc0cb683ebf551f154f11c61750031b17f": "order of record 2026-12-14-ortholog-refseq-fixes (cut in its PR)",
+    "ea713c05b32fe1e28798e137f5fd45b156bcc87b": "order of record 2026-12-15-ortholog-refseq-fixes-r2 (cut in its PR)",
     "2809c26b5b3d5b70a8d0874d1df100e626a4afa0": "order of record 2026-12-13-oversized-26 (cut in its PR)",
     "8c78d6a75c9437f961822b415ef326ac3eea00d4": "order of record 2026-12-13-iso-orth-1loop (cut in its PR)",
     "84b9119c6c3e05500cb9f7b29a4e9ae1e1a0f0b1": "order of record 2026-12-12-s3e8-18 (cut in its PR)",

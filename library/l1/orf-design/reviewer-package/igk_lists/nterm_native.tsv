@@ -56,7 +56,7 @@ l1-p3219	ADGRL2	isoform		nterm_native	round-2 SignalP (no_row_native): tagged fo
 l1-p3220	ADGRL2	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p3221	ADGRL2	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0076	ADGRL3	library_reference		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
-l1-p2933	ADGRL3	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p2933	ADGRL3	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno ADGRL3 XM_015450416.4/XP_015305902.3 (1,543 aa; fixes -15 aa internal deletions))
 l1-p0077	ADGRL4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0094	AGER	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (55)
 l1-p0098	ALCAM	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (87)
@@ -375,7 +375,7 @@ l1-p0640	FGFRL1	library_reference		nterm_native	only preserved sites are inside 
 l1-p0644	FLRT3	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (72)
 l1-p0645	FLT1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0648	FLT4	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3296	FLT4	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3296	FLT4	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno FLT4 XM_005558812.4/XP_005558869.3 5'-trimmed 131 aa to Met132 (1,362 aa; fixes +47 aa Ig2 domain insertion))
 l1-p0652	FNDC10	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p0655	FOLR2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p2942	FOLR2	ortholog		nterm_native	ortholog SignalP release admitted; gated site
@@ -669,13 +669,13 @@ l1-p1226	MMP17	library_reference		nterm_native	cassette after 44 lies in the N-t
 l1-p1228	MMP25	library_reference		nterm_native	cassette after 22 lies in the N-terminal pro-peptide 22-107 (UniProt, removed in the mature protein); moved to the mature N-terminus, SignalP keeps the cleavage site
 l1-p1229	MOG	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (84)
 l1-p1231	MPIG6B	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p2587	MPIG6B	ortholog		nterm_native	re-prediction-gated site before the predicted fold
+l1-p2587	MPIG6B	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno MPIG6B XM_005553501.4/XP_005553558.1 (241 aa; fixes -24 aa TM1 deletion; native_site @25 passes refold & SignalP 6))
 l1-p1232	MPL	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p1233	MPZ	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (54)
 l1-p1234	MPZL1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (46)
 l1-p1235	MPZL2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (63)
 l1-p1241	MRC2	library_reference		nterm_native	re-prediction-gated site before the predicted fold
-l1-p3004	MRC2	ortholog		nterm_native	ortholog SignalP release admitted; gated site
+l1-p3004	MRC2	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno MRC2 XM_005584614.4/XP_005584671.2 (1,479 aa; fixes -41 aa C-type lectin 3 skip & restores Cys618-Cys635 disulfide))
 l1-p1259	MSLN	library_reference		nterm_native	r3 dossier review (2026-12-06): relocated to mature mesothelin N-terminus @296 after furin cleavage at R295 (prevents tag loss with shed MPF 38-295); ColabFold refold r3.88b9c525337c247d pass (lDDT 0.989, site 0.998, 0 epitope contacts)
 l1-p2468	MSLN	isoform		nterm_native	r3 dossier review (2026-12-06): relocated to mature mesothelin N-terminus @296 after furin cleavage at R295 (matches ref MSLN l1-p1259); ColabFold refold r3.8797713be8cc394c pass (lDDT 0.960, site 0.994, 0 epitope contacts)
 l1-p1261	MST1R	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (88)
@@ -685,7 +685,7 @@ l1-p1267	MUC21	library_reference		nterm_native	re-prediction-gated site before t
 l1-p3397	MUC4	giant_truncation		nterm_native	re-prediction-gated site before first Cys/domain fold (natural_isoform_or_processed; SignalP 6 SP@28 p=0.9747)
 l1-p1269	MXRA8	library_reference		nterm_native	cleavage shifts to 32 but stays upstream of the cassette, which stays at the mature N-terminus
 l1-p3005	NCAM1	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
-l1-p3090	NCAM1	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3090	NCAM1	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: mouse NCAM1 XM_011242416.3/XP_011240718.1 (761 aa; fixes -36 aa FN3-2 exon skip))
 l1-p3259	NCAM1	isoform		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p1276	NCAM2	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (86)
 l1-p1277	NCR1	library_reference		nterm_native	re-prediction-gated site before the predicted fold
@@ -757,7 +757,7 @@ l1-p3097	PCDH7	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged fo
 l1-p1581	PCDH8	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (64)
 l1-p2480	PCDH8	isoform		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (68)
 l1-p1582	PCDH9	library_reference		nterm_native	only preserved sites are inside the predicted fold (re-predicted after the sweep); gated pick
-l1-p3011	PCDH9	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3011	PCDH9	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno PCDH9 XM_005585976.5/XP_005586033.1 (1,237 aa; fixes -34 aa internal deletion))
 l1-p1583	PCDHA1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (68)
 l1-p1584	PCDHA10	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (63)
 l1-p3331	PCDHA10	isoform		nterm_native	only preserved sites are inside the predicted fold (re-predicted after the sweep); gated pick
@@ -1007,7 +1007,7 @@ l1-p2177	TMEM158	library_reference		nterm_native	re-prediction-gated site before
 l1-p2184	TMEM190	library_reference		nterm_native	re-prediction-gated site before the predicted fold
 l1-p3422	TMEM25	library_reference		nterm_native	re-prediction-gated site before fold onset 29 and C52-C107 disulfide (targeted delivery addition; SignalP 6 SP@26 p=0.9749)
 l1-p2200	TMEM67	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (91)
-l1-p3297	TMEM67	ortholog		nterm_native	round-2 SignalP (no_row_native): tagged form keeps the cleavage
+l1-p3297	TMEM67	ortholog		nterm_native	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno TMEM67 XM_005563698.5/XP_005563755.3 (985 aa; fixes -33 aa TM2 deletion))
 l1-p2201	TMEM81	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (72)
 l1-p2204	TMEM89	library_reference		nterm_native	refold of native_site after 23 failed (lDDT within 15 of the site 0.375 < 0.7); next SignalP-passing form
 l1-p2207	TMIGD1	library_reference		nterm_native	only preserved sites are inside the predicted fold; chosen by unsoftened cleavage, then junction disorder percentile (77)

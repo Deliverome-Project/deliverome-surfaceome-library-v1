@@ -1,6 +1,6 @@
 {
-  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
-  "order_of_record_sha256": "3f9766456bbc774138a7374912814b37a77dea5b3bcbdbab7b639e11a268bdd2",
+  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
+  "order_of_record_sha256": "c22eb38841331cb0c9932b1c163f3baacb2c804aff5b7ddf6ffc68b3e7ba203c",
   "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at 8479a0bc (PR #301)",
   "inserts": 3360,
   "status": {
