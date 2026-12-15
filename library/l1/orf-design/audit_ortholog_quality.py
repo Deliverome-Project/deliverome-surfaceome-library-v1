@@ -748,6 +748,17 @@ def load_catalog_native_sequences(catalog_path: Path | None) -> dict[str, str]:
     return out
 
 
+def load_native_sequences_by_sha(natives_path: Path | None) -> dict[str, str]:
+    """Load untagged native protein sequences keyed by SHA-256 from tag_refold_natives.tsv."""
+    if not natives_path or not natives_path.exists():
+        return {}
+    return {
+        row["native_sha256"]: row["native_seq"]
+        for row in csv.DictReader(natives_path.open(), delimiter="\t")
+        if row.get("native_sha256") and row.get("native_seq")
+    }
+
+
 def resolve_manifest_entries(
     manifest_path: Path,
     cds_seqs: dict[str, str],
@@ -756,6 +767,7 @@ def resolve_manifest_entries(
 ) -> list[dict[str, Any]]:
     """Load active mouse/cyno orthologs + paired human L1 references from the manifest."""
     rows = list(csv.DictReader(manifest_path.open(), delimiter="\t"))
+    natives_by_sha = load_native_sequences_by_sha(manifest_path.parent / "tag_refold_natives.tsv")
     human_by_gene = {r["gene_symbol"]: r for r in rows if r["candidate_set"] == "library_reference"}
     orths = [r for r in rows if r["candidate_set"] == "ortholog"]
     entries: list[dict[str, Any]] = []
@@ -765,11 +777,13 @@ def resolve_manifest_entries(
         h_row = human_by_gene[gene]
         h_seq = (
             cds_seqs.get(h_row["manifest_key"])
+            or natives_by_sha.get(h_row.get("sequence_sha256", ""))
             or catalog_seqs.get(h_row["candidate_id"])
             or fetch_ensembl_protein_and_exons(h_row["transcript"], cache_dir)["protein"]
         )
         o_seq = (
             cds_seqs.get(r["manifest_key"])
+            or natives_by_sha.get(r.get("sequence_sha256", ""))
             or catalog_seqs.get(r["candidate_id"])
             or fetch_ensembl_protein_and_exons(r["transcript"], cache_dir)["protein"]
         )
@@ -786,6 +800,7 @@ def resolve_manifest_entries(
                 "human_transcript": h_row["transcript"],
                 "human_seq": h_seq,
                 "ortho_seq": o_seq,
+                "sequence_sha256": sha,
                 "sha_verified": sha_ok,
             }
         )
@@ -828,6 +843,7 @@ def load_custom_candidates(
                 "human_transcript": h_tx,
                 "human_seq": h_seq,
                 "ortho_seq": o_seq,
+                "sequence_sha256": hashlib.sha256(o_seq.encode()).hexdigest(),
                 "sha_verified": True,
             }
         )
@@ -965,6 +981,7 @@ def audit_entries(
                 "best_alt_crit_losses": (
                     ";".join(best_alt["collisions"].critical) if best_alt else ""
                 ),
+                "sequence_sha256": e["sequence_sha256"],
                 "sha_verified": str(e["sha_verified"]),
                 "rationale": rationale,
             }
@@ -994,7 +1011,7 @@ def write_outputs(rows: list[dict[str, Any]], out_tsv: Path, out_json: Path) -> 
     out_tsv.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = list(ordered[0].keys()) if ordered else []
     with out_tsv.open("w", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=fieldnames, delimiter="\t")
+        writer = csv.DictWriter(fh, fieldnames=fieldnames, delimiter="\t", lineterminator="\n")
         writer.writeheader()
         writer.writerows(ordered)
 

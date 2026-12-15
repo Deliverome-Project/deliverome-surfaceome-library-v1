@@ -2,13 +2,20 @@
 
 from __future__ import annotations
 
+import csv
+import hashlib
+import json
 import sys
+from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HERE))
 
 import audit_ortholog_quality as aoq  # noqa: E402
+
+STANDARD_AA = frozenset("ACDEFGHIKLMNPQRSTVWY")
+ALLOWED_PROTEOFORM_MATCHES = frozenset({"identical", "ours_by_construction", "contained"})
 
 
 def _make_seq(prefix: str, mid: str, suffix: str) -> str:
@@ -139,3 +146,103 @@ def test_rejects_refseq_alt_that_trades_internal_gap_for_larger_terminal_overhan
         human_uniprot_len=len(human),
     )
     assert verdict == "WARN_UNRESOLVED_DEFECT"
+
+
+def test_all_active_orthologs_have_fresh_passing_refseq_audit():
+    """Offline CI gate: every active ortholog in library_manifest_l1.tsv must have a
+    SHA-verified, non-broken entry in ortholog_quality_audit.tsv and matching summary JSON.
+    """
+    manifest_rows = list(csv.DictReader((HERE / "library_manifest_l1.tsv").open(), delimiter="\t"))
+    active_orths = {r["candidate_id"]: r for r in manifest_rows if r["candidate_set"] == "ortholog"}
+    assert active_orths, "Expected active ortholog rows in library_manifest_l1.tsv"
+
+    audit_rows = list(csv.DictReader((HERE / "ortholog_quality_audit.tsv").open(), delimiter="\t"))
+    audit_by_id = {r["candidate_id"]: r for r in audit_rows}
+    assert len(audit_by_id) == len(audit_rows), (
+        "Duplicate candidate_id in ortholog_quality_audit.tsv"
+    )
+
+    missing = sorted(set(active_orths) - set(audit_by_id))
+    stale = sorted(set(audit_by_id) - set(active_orths))
+    assert not missing and not stale, (
+        f"ortholog_quality_audit.tsv is out of sync with library_manifest_l1.tsv "
+        f"(missing={missing[:5]}, stale={stale[:5]}). "
+        "Re-run `audit_ortholog_quality.py --fail-on-broken`."
+    )
+
+    mismatches: list[str] = []
+    broken: list[str] = []
+    for cid, mrow in sorted(active_orths.items()):
+        arow = audit_by_id[cid]
+        for field in ("species", "gene_symbol", "transcript", "sequence_sha256"):
+            if arow.get(field) != mrow.get(field):
+                mismatches.append(
+                    f"{cid}.{field}: audit={arow.get(field)!r} != manifest={mrow.get(field)!r}"
+                )
+        if arow.get("sha_verified") != "True":
+            mismatches.append(f"{cid}: sha_verified={arow.get('sha_verified')!r}")
+        if arow.get("verdict") == "FAIL_BROKEN_REFSEQ_FIX":
+            broken.append(
+                f"{cid} ({mrow['species']}:{mrow['gene_symbol']} -> {arow.get('best_alt_acc')})"
+            )
+
+    assert not mismatches, (
+        "Ortholog audit rows do not match the current library_manifest_l1.tsv sequences "
+        f"({len(mismatches)} mismatch(es), first 5: {mismatches[:5]}). "
+        "Re-run `audit_ortholog_quality.py --fail-on-broken`."
+    )
+    assert not broken, (
+        f"Active orthologs with RefSeq-fixable gene-model defects are blocked by CI: {broken}"
+    )
+
+    summary = json.loads((HERE / "ortholog_quality_audit_summary.json").read_text())
+    expected_counts = dict(Counter(r["verdict"] for r in audit_rows))
+    assert summary["total_audited"] == len(audit_rows)
+    assert summary["verdict_counts"] == expected_counts
+    assert summary["fail_broken_refseq_fix"] == []
+
+
+def test_all_active_members_have_valid_coding_topology_and_proteoform_integrity():
+    """Offline CI gate: every active library sequence (human references, isoforms,
+    giant truncations, and orthologs) must have an intact start-Met standard-AA sequence
+    matching its SHA-256, exact-length DeepTMHMM v1 topology, and valid proteoform match.
+    """
+    manifest_rows = list(csv.DictReader((HERE / "library_manifest_l1.tsv").open(), delimiter="\t"))
+    natives = aoq.load_native_sequences_by_sha(HERE / "tag_refold_natives.tsv")
+    assert manifest_rows, "library_manifest_l1.tsv is empty"
+
+    errors: list[str] = []
+    for r in manifest_rows:
+        cid = r["candidate_id"]
+        sha = r["sequence_sha256"]
+        seq = natives.get(sha)
+        if not seq:
+            errors.append(f"{cid}: sequence_sha256 {sha[:12]} missing from tag_refold_natives.tsv")
+            continue
+        if hashlib.sha256(seq.encode()).hexdigest() != sha:
+            errors.append(f"{cid}: native_seq SHA-256 mismatch")
+        if len(seq) != int(r["ordered_length_aa"]):
+            errors.append(
+                f"{cid}: len(seq)={len(seq)} != ordered_length_aa={r['ordered_length_aa']}"
+            )
+        if not seq.startswith("M"):
+            errors.append(f"{cid}: sequence does not start with Met ({seq[:6]!r})")
+        bad_chars = set(seq) - STANDARD_AA
+        if bad_chars:
+            errors.append(f"{cid}: non-standard residues {sorted(bad_chars)}")
+        if r["topology_tool"] != "deeptmhmm_v1":
+            errors.append(f"{cid}: unexpected topology_tool={r['topology_tool']!r}")
+        if int(r["topology_length_aa"]) != int(r["ordered_length_aa"]):
+            errors.append(
+                f"{cid}: topology_length_aa={r['topology_length_aa']} != "
+                f"ordered_length_aa={r['ordered_length_aa']}"
+            )
+        if r["structure_proteoform_match"] not in ALLOWED_PROTEOFORM_MATCHES:
+            errors.append(
+                f"{cid}: invalid structure_proteoform_match={r['structure_proteoform_match']!r}"
+            )
+
+    assert not errors, (
+        f"Active member sequence/topology integrity failed ({len(errors)} error(s), "
+        f"first 10: {errors[:10]})"
+    )
