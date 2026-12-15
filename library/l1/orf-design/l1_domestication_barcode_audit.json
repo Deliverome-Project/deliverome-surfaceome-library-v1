@@ -1,12 +1,12 @@
 {
-  "integration_ref": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
+  "integration_ref": "caff7e4b871157db11f8e8830929b2b5fb1137d4",
   "inserts": 3360,
   "by_rung": {
-    "C-terminal/snorkel": 394,
+    "C-terminal/snorkel": 393,
     "N after SP": 1358,
-    "N at residue 1, multipass": 559,
+    "N at residue 1, multipass": 558,
     "N at residue 1, type III": 41,
-    "internal": 1008
+    "internal": 1010
   },
   "insert_checks_failed": {
     "wrapper_only": [],
@@ -16,9 +16,9 @@
   },
   "extra_type_iis_reported": {
     "SapI": 3360,
-    "AarI": 1513,
-    "BtgZI": 1417,
-    "PaqCI": 1513
+    "AarI": 1515,
+    "BtgZI": 1419,
+    "PaqCI": 1515
   },
   "barcode_slots_not_one": [],
   "native_nt_not_verbatim": {
@@ -31,18 +31,18 @@
   "domestication": {
     "members": 2800,
     "members_edited": 2456,
-    "codons_edited": 8518,
+    "codons_edited": 8504,
     "nonsynonymous": 0,
-    "edits_new_atg": 483,
-    "edits_new_splice_donor": 52,
+    "edits_new_atg": 480,
+    "edits_new_splice_donor": 50,
     "edits_new_polya": 2
   },
   "swap_tract_final_dna": {
     "inserts_measured": 3360,
     "median_nt": 50.0,
-    "max_nt": 3856,
-    "over_80": 322,
-    "over_100": 296
+    "max_nt": 3272,
+    "over_80": 279,
+    "over_100": 254
   },
   "swap_tract_same_member": {
     "pairs": 725,
@@ -83,24 +83,24 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes-r2/l1_order_inserts_recoded.fasta",
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-isoform-cleanup-38/l1_order_inserts_recoded.fasta",
     "recoded_inserts": 3360,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
     "not_in_original_set": 0,
-    "inserts_recoded": 247,
-    "codons_recoded": 840,
+    "inserts_recoded": 244,
+    "codons_recoded": 835,
     "problems": {
-      "new unscreened Type IIS site (AarI/PaqCI/BtgZI/SapI)": 38
+      "new unscreened Type IIS site (AarI/PaqCI/BtgZI/SapI)": 36
     },
     "cterm_terminal_linker_blocks_shared": 0,
     "swap_tract_recoded_dna": {
       "median_nt": 50.0,
-      "max_nt": 3856,
-      "over_100": 296,
+      "max_nt": 3272,
+      "over_100": 254,
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "c7f1c0f0efd46781e91da39d10e958e00b5f75e93dd896d995202f173e73a4b5"
+    "recoded_fasta_sha256": "8e110bd06c9de25fba1b131978abb60a5c14a89557ceecc8e37be874545a0c26"
   }
 }

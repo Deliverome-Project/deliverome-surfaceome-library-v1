@@ -15,7 +15,6 @@ SERINC2	Q96SA4-2	ENST00000536384	459	455	both	True	observed	protein (weak)	weak	
 CLDN18	P56856-2	ENST00000343735	261	261	both	True	observed	protein (deep peptides)	expressed	0	1.0	PRINCIPAL	multipass N-in	observed
 CLDND1		ENST00000394181	276	253	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	20	0.3403	MINOR	multipass N-in	observed
 ENTPD1	P49961-2	ENST00000453258	517	510	both	True	observed	translation (OpenProt TE)	undetectable	1	0.3816	MINOR	multipass N-in	observed
-HCN1		ENST00000634658	295	890	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	1	0.0052	MINOR	multipass N-in	observed
 KCNJ1	P48048	ENST00000392664	391	372	both	False	observed	translation (OpenProt TE)	not_detected	1	0.5488	MINOR	multipass N-in	observed
 KCNK2	O95069-3	ENST00000391895	422	411	both	False	observed	translation (OpenProt TE)	undetectable	1	0.9316	MINOR	multipass N-in	observed
 SCNN1A	P37088-2	ENST00000360168	728	669	both	True	observed	translation (OpenProt TE)	not_detected	6	0.9808	ALTERNATIVE:2	multipass N-in	observed
@@ -25,10 +24,8 @@ SLC1A7		ENST00000620347	619	560	ensembl_only	False	observed	translation (OpenPro
 SLC2A11		ENST00000611880;ENST00000618114	535	496	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	1	0.0289	MINOR	multipass N-in	observed
 SLC44A1	Q8WWI5-2	ENST00000374724	654	657	both	True	observed	protein (deep peptides)	expressed	1	0.6564	MINOR	multipass N-in	observed
 SLC4A2	P04920-2	ENST00000461735	1227	1241	both	False	observed	protein (weak)	weak	0	0.6773	MINOR	multipass N-in	observed
-SLC6A15		ENST00000679453	275	730	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	2	0.0042	MINOR	multipass N-in	observed
 SLC6A9	P48067	ENST00000360584	706	633	both	False	observed	translation (OpenProt TE)	not_detected	2	0.2464	MINOR	multipass N-in	observed
 TMEM181	Q9P2C4-1	ENST00000367090	516	475	both	False	observed	translation (OpenProt TE)	not_detected	7	1.0	PRINCIPAL	multipass N-in	observed
-TMEM182		ENST00000409173	186	229	ensembl_only	False	observed	translation (OpenProt TE)	undetectable	1	0.1644	MINOR	multipass N-in	observed
 SLC12A6	Q9UHW9-2	ENST00000290209	1099	1150	both	True	observed	protein (deep peptides)	expressed	0	1.0	PRINCIPAL	multipass N-in	observed
 ADGRE5	P48960-2	ENST00000358600;ENST00000877688;ENST00000877689;ENST00000952179	742	835	both	True	observed	translation (OpenProt TE)	undetectable	2	0.1139	MINOR	multipass N-out	observed
 ADGRL2		ENST00000674442	1163	1403	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	1	0.3062	MINOR	multipass N-out	observed
@@ -43,7 +40,6 @@ KCNMA1	Q12791-4	ENST00000434208;ENST00000640969	1207	1177	both	False	observed	tr
 SLC5A9	Q2M3M2-2	ENST00000236495	706	681	both	True	observed	translation (OpenProt TE)	undetectable	1	0.3901	MINOR	multipass N-out	observed
 SLC8A1	P32418-5	ENST00000405901;ENST00000952076;ENST00000952078	968	973	both	True	observed	protein (deep peptides)	expressed	1	0.9956	PRINCIPAL	multipass N-out	observed
 TTYH3	Q9C0H2-4	ENST00000429448	526	523	both	True	observed	protein (weak)	weak	0	0.8039	ALTERNATIVE:1	multipass N-out	observed
-ADAM33		ENST00000379861	812	813	ensembl_only	False	observed	translation (OpenProt TE)	undetectable	3	0.5906	ALTERNATIVE:2	type I	observed
 ADAM9		ENST00000677004	850	819	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	14	0.0797	MINOR	type I	observed
 APLP2	Q06481-5	ENST00000345598	522	751	both	True	observed	translation (OpenProt TE)	not_detected	1	0.0462	MINOR	type I	observed
 APP	P05067-10	ENST00000354192	639	751	both	True	observed	translation (OpenProt TE)	undetectable	1	0.0344	MINOR	type I	observed
@@ -66,7 +62,6 @@ HLA-C		ENST00000383329	372	366	ensembl_only	False	observed	translation (OpenProt
 HLA-G	P17693-3	ENST00000376815;ENST00000383622;ENST00000415687;ENST00000429890	154	338	both	False	observed	protein (weak)	weak	0	0.0013	MINOR	type I	observed
 IL31RA	Q8NI17-3	ENST00000354961	662	764	both	True	observed	translation (OpenProt TE)	undetectable	1	0.5998	ALTERNATIVE:2	type I	observed
 ITGA6		ENST00000264107	1058	1073	ensembl_only	False	observed	translation (OpenProt TE)	undetectable	4	0.2352	MINOR	type I	observed
-ITGB1		ENST00000488494	801	798	ensembl_only	False	observed	translation (OpenProt TE)	not_detected	2	0.6664	MINOR	type I	observed
 ITGB1	P05556-5	ENST00000423113	801	798	both	True	observed	translation (OpenProt TE)	undetectable	1	0.8135	ALTERNATIVE:1	type I	observed
 KIT		ENST00000412167	972	976	ensembl_only	False	observed	translation (OpenProt TE)	undetectable	1	0.8785	MINOR	type I	observed
 L1CAM	P32004-3	ENST00000361981;ENST00000370055	1248	1257	both	True	observed	translation (OpenProt TE)	undetectable	18	0.8464	ALTERNATIVE:1	type I	observed
@@ -99,53 +94,58 @@ TMPRSS2	O15393-2	ENST00000398585	529	492	both	False	observed	translation (OpenPr
 BMPR1B	O00238-2	ENST00000440890	532	502	both	False	observed	protein (weak)	weak	2	0.747	ALTERNATIVE:1	type III	observed
 GYPC	P04921-2	ENST00000356887	107	128	both	True	observed	translation (OpenProt TE)	undetectable	1	1.0	PRINCIPAL	type III	observed
 NRG1	Q02297-6	ENST00000287842	645	640	both	True	observed	translation (OpenProt TE)	undetectable	2	0.8234	ALTERNATIVE:2	type III	observed
-ART3		ENST00000960242	357	389	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.5775	ALTERNATIVE:2	GPI	prediction_only
-MELTF		ENST00000937763	737	738	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.7946	ALTERNATIVE:2	GPI	prediction_only
-MSLN		ENST00000908613	619	622	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5476	ALTERNATIVE:2	GPI	prediction_only
 NTM	Q9P121-2	ENST00000374791	344	344	both	True	full_only	prediction (TRIFID)	undetectable	0	0.6981	MINOR	GPI	prediction_only
 OPCML	Q14982-4	ENST00000541867	354	345	both	True	full_only	prediction (TRIFID)	not_detected	0	0.6325	ALTERNATIVE:1	GPI	prediction_only
 PRSS41		ENST00000674256	334	305	ensembl_only	False	full_only	prediction (TRIFID)	not_detected	0	1.0	PRINCIPAL	GPI	prediction_only
-ATP1A2		ENST00000969831	1019	1020	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7464	ALTERNATIVE:1	multipass N-in	prediction_only
 KCNN1		ENST00000682421;ENST00000684725;ENST00000925809;ENST00000925810	540	543	ensembl_only	False	full_only	prediction (TRIFID)	undetectable	0	0.9658	ALTERNATIVE:1	multipass N-in	prediction_only
 KCNT1		ENST00000491806	1216	1235	ensembl_only	False	full_only	prediction (TRIFID)	undetectable	0	0.7277	MINOR	multipass N-in	prediction_only
 KCNT1	Q5JUK3	ENST00000488444	1230	1235	both	False	full_only	prediction (TRIFID)	not_detected	0	0.9012	ALTERNATIVE:1	multipass N-in	prediction_only
-SERINC1		ENST00000910731	448	453	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5836	MINOR	multipass N-in	prediction_only
-SERINC1		ENST00000910728	446	453	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5657	MINOR	multipass N-in	prediction_only
-SERINC3		ENST00000885448	481	473	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5354	MINOR	multipass N-in	prediction_only
-SLC16A7		ENST00000958121;ENST00000958123	476	478	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5483	MINOR	multipass N-in	prediction_only
-SLC22A5		ENST00000938827	556	557	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7078	ALTERNATIVE:1	multipass N-in	prediction_only
-SLC22A9		ENST00000863026	552	553	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.6599	ALTERNATIVE:1	multipass N-in	prediction_only
-SPNS2		ENST00000947403	547	549	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5939	ALTERNATIVE:2	multipass N-in	prediction_only
-ADGRL2		ENST00000941344;ENST00000941350;ENST00000941351	1408	1403	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.6495	MINOR	multipass N-out	prediction_only
 ADRA1A	P35348-2	ENST00000380586	475	466	both	True	full_only	prediction (TRIFID)	not_detected	0	0.59	MINOR	multipass N-out	prediction_only
 GLRA2	P23416-2	ENST00000355020	452	452	both	True	full_only	prediction (TRIFID)	not_detected	0	0.9833	ALTERNATIVE:1	multipass N-out	prediction_only
 OPRM1	P35372-2	ENST00000428397	392	400	both	True	full_only	prediction (TRIFID)	undetectable	0	0.7102	MINOR	multipass N-out	prediction_only
 SLC39A14	Q15043-3	ENST00000359741;ENST00000851572;ENST00000851574;ENST00000851575	492	483	both	True	full_only	prediction (TRIFID)	undetectable	0	0.5202	MINOR	multipass N-out	prediction_only
 SLC8A3	P57103-7	ENST00000528359	925	921	both	True	full_only	prediction (TRIFID)	not_detected	0	0.7992	MINOR	multipass N-out	prediction_only
-ACE2		ENST00000871930	804	805	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7181	ALTERNATIVE:1	type I	prediction_only
-ACVR2A		ENST00000943650	510	513	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7198	ALTERNATIVE:1	type I	prediction_only
-BOC		ENST00000959896	1109	1115	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6174	ALTERNATIVE:2	type I	prediction_only
-CD163		ENST00000960361	1120	1121	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7134	ALTERNATIVE:2	type I	prediction_only
-CSF1R		ENST00000960688	970	972	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5762	ALTERNATIVE:2	type I	prediction_only
-DGCR2		ENST00000935669	543	550	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.5933	MINOR	type I	prediction_only
-ECSCR		ENST00000857214	190	205	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.8297	PRINCIPAL	type I	prediction_only
-F3		ENST00000949532	301	295	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5807	ALTERNATIVE:1	type I	prediction_only
 FGFR1		ENST00000684654;ENST00000857934;ENST00000965843;ENST00000965844	729	822	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.6414	MINOR	type I	prediction_only
-GHR		ENST00000887703	635	638	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6056	ALTERNATIVE:1	type I	prediction_only
 ILDR2		ENST00000528703	580	620	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5323	MINOR	type I	prediction_only
-ITGB1		ENST00000966595	791	798	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.61	MINOR	type I	prediction_only
-LY9		ENST00000873850	656	655	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.8894	ALTERNATIVE:2	type I	prediction_only
 NRP2	O60462-4	ENST00000357118	901	926	both	True	full_only	prediction (TRIFID)	not_detected	0	0.7547	MINOR	type I	prediction_only
 NRXN2		ENST00000688050	1511	1712	ensembl_only	False	full_only	prediction (TRIFID)	undetectable	0	0.7965	MINOR	type I	prediction_only
-SEMA4C		ENST00000897275;ENST00000914307;ENST00000914312;ENST00000914313	826	828	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.7019	MINOR	type I	prediction_only
-SEMA4C		ENST00000897277;ENST00000914319	834	828	ensembl_only	False	full_only	prediction (TRIFID)	undetectable		0.6886	MINOR	type I	prediction_only
 TMIGD2	Q96BF3	ENST00000301272	282	278	both	False	full_only	prediction (TRIFID)	undetectable	0	0.7038	ALTERNATIVE:2	type I	prediction_only
-ATP1B3		ENST00000874841	271	279	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.569	MINOR	type II	prediction_only
-DPP4		ENST00000881343	764	766	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6709	ALTERNATIVE:1	type II	prediction_only
-GGT7		ENST00000885992	657	662	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6432	ALTERNATIVE:1	type II	prediction_only
 TMPRSS13	Q9BYE2	ENST00000445164	586	567	both	False	full_only	prediction (TRIFID)	not_detected	0	0.925	ALTERNATIVE:2	type II	prediction_only
-TNFSF10		ENST00000855871	279	281	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.5252	ALTERNATIVE:2	type II	prediction_only
-TNFSF12		ENST00000700053	248	249	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.6682	ALTERNATIVE:1	type II	prediction_only
-BMPR1B		ENST00000873511	500	502	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.7125	ALTERNATIVE:1	type III	prediction_only
 SUSD3	Q96L08-2	ENST00000375469	242	255	both	True	full_only	prediction (TRIFID)	undetectable	0	0.979	PRINCIPAL	type III	prediction_only
-FAP		ENST00000856822	752	760	ensembl_only	False	full_only	prediction (TRIFID)	not_detected		0.679	MINOR	type II	prediction_only
+SLC44A5	Q8NCS7	ENST00000370855	719	717	both	False	observed	protein (weak)	weak	0	1.0	PRINCIPAL	multipass N-in	observed
+SLC44A2	Q8IWA5-2	ENST00000586078	711	706	both	True	observed	translation (OpenProt TE)	undetectable	2	0.9926	ALTERNATIVE:1	multipass N-in	observed
+KCNQ5	Q9NR82-2	ENST00000629977	923	932	both	False	observed	protein (deep peptides)	expressed	8	0.9685	ALTERNATIVE:1	multipass N-in	observed
+ADAM15	Q13444-2	ENST00000271836	814	863	both	True	observed	translation (OpenProt TE)	undetectable	2	1.0	PRINCIPAL	type I	observed
+ADAM22	Q9P0K1-5	ENST00000398204	870	964	both	True	observed	translation (OpenProt TE)	undetectable	2	1.0	ALTERNATIVE:1	type I	observed
+LYPD6B	Q8NI32	ENST00000409029	183	207	both	False	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	GPI	prediction_only
+GLIPR1L1	Q6UWM5-2	ENST00000312442	233	242	both	False	full_only	prediction (TRIFID)	not_detected	0	0.5213	MINOR	GPI	prediction_only
+CNTN5	O94779-2	ENST00000418526	1026	1100	both	True	full_only	prediction (TRIFID)	not_detected	0	0.6554	MINOR	GPI	prediction_only
+CNGA3	Q16281-2	ENST00000436404	676	694	both	False	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	multipass N-in	prediction_only
+GPM6B	Q13491	ENST00000356942	265	328	both	False	full_only	prediction (TRIFID)	undetectable	0	1.0	ALTERNATIVE:1	multipass N-in	prediction_only
+KCND3	Q9UK17-2	ENST00000369697	636	655	both	False	full_only	prediction (TRIFID)	undetectable	0	1.0	ALTERNATIVE:1	multipass N-in	prediction_only
+P2RX2	Q9UBL9-2	ENST00000348800	404	471	both	True	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	multipass N-in	prediction_only
+KCNQ2	O43526-3	ENST00000360480	844	854	both	False	full_only	prediction (TRIFID)	undetectable	0	0.9336	MINOR	multipass N-in	prediction_only
+NRG3	P56975	ENST00000404547	720	696	both	False	full_only	prediction (TRIFID)	undetectable	0	0.8811	ALTERNATIVE:2	multipass N-in	prediction_only
+AQP4	P55087-2	ENST00000440832	301	323	both	True	full_only	prediction (TRIFID)	undetectable	0	0.8426	MINOR	multipass N-in	prediction_only
+KCNC2	Q96PR1-3	ENST00000298972	613	638	both	False	full_only	prediction (TRIFID)	not_detected	0	0.8062	ALTERNATIVE:1	multipass N-in	prediction_only
+GRIK1	P39086-2	ENST00000389125	905	949	both	True	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	multipass N-out	prediction_only
+CD200R1	Q8TD46-1	ENST00000471858	325	348	both	True	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	type I	prediction_only
+CD84	Q9UIB8-2	ENST00000368048	339	328	both	True	full_only	prediction (TRIFID)	not_detected	0	1.0	MINOR	type I	prediction_only
+IL17RC	Q8NAC3-5	ENST00000413608	707	720	both	True	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	type I	prediction_only
+NCR3	O14931-3	ENST00000376073	177	201	both	True	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	type I	prediction_only
+NTRK2	Q16620	ENST00000376213	822	838	both	False	full_only	prediction (TRIFID)	undetectable	0	0.9952	ALTERNATIVE:1	type I	prediction_only
+FGFR3	P22607-2	ENST00000340107	808	806	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9948	PRINCIPAL	type I	prediction_only
+NTRK3	Q16288-5	ENST00000557856	817	825	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9749	MINOR	type I	prediction_only
+FCRL6	Q6DN72-2	ENST00000321935	413	434	both	True	full_only	prediction (TRIFID)	not_detected	0	0.9669	PRINCIPAL	type I	prediction_only
+NLGN3	Q9NZ94-2	ENST00000374051	828	848	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9517	MINOR	type I	prediction_only
+LRP12	Q9Y561-2	ENST00000424843	840	859	both	True	full_only	prediction (TRIFID)	not_detected	0	0.9397	ALTERNATIVE:1	type I	prediction_only
+UNC5B	Q8IZJ1-2	ENST00000373192	934	945	both	True	full_only	prediction (TRIFID)	not_detected	0	0.9341	ALTERNATIVE:1	type I	prediction_only
+SEZ6L2	Q6UXD5	ENST00000308713	910	923	both	False	full_only	prediction (TRIFID)	undetectable	0	0.9149	MINOR	type I	prediction_only
+PAM	P19021-2	ENST00000348126	866	973	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9036	ALTERNATIVE:1	type I	prediction_only
+CLEC7A	Q9BXN2-2	ENST00000353231	201	247	both	True	full_only	prediction (TRIFID)	undetectable	0	0.7913	ALTERNATIVE:1	type II	prediction_only
+LNPEP	Q9UIQ6-2	ENST00000395770	1011	1025	both	True	full_only	prediction (TRIFID)	undetectable	0	0.8286	MINOR	type II	prediction_only
+GGT6	Q6P531	ENST00000574154	493	499	both	False	full_only	prediction (TRIFID)	undetectable	0	0.7785	MINOR	type II	prediction_only
+TMPRSS4	Q9NRS4-2	ENST00000522824	432	437	both	False	full_only	prediction (TRIFID)	not_detected	0	0.751	MINOR	type II	prediction_only
+ASGR2	P07307	ENST00000355035	311	306	both	False	full_only	prediction (TRIFID)	undetectable	0	0.7504	ALTERNATIVE:1	type II	prediction_only
+CLEC10A	Q8IUN9-2	ENST00000571664	292	289	both	False	full_only	prediction (TRIFID)	undetectable	0	1.0	PRINCIPAL	type II	prediction_only
+PMEPA1	Q969W9-3	ENST00000265626	237	287	both	True	full_only	prediction (TRIFID)	undetectable	0	0.9685	PRINCIPAL	type III	prediction_only

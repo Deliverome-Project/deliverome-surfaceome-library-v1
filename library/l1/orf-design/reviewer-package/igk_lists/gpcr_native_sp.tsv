@@ -41,7 +41,6 @@ l1-p3120	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	re-prediction-gat
 l1-p3218	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p3219	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p3220	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
-l1-p3221	ADGRL2	isoform	human	native_site	nterm_native	7	25	27	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p0076	ADGRL3	library_reference	human	native_site	nterm_native	7	19	21	round-2 SignalP (no_row_native): tagged form keeps the cleavage
 l1-p2933	ADGRL3	ortholog	cyno	native_site	nterm_native	7	19	21	re-prediction-gated site before the predicted fold (RefSeq ortholog repair: cyno ADGRL3 XM_015450416.4/XP_015305902.3 (1,543 aa; fixes -15 aa internal deletions))
 l1-p0077	ADGRL4	library_reference	human	native_site	nterm_native	7	19	20	re-prediction-gated site before the predicted fold

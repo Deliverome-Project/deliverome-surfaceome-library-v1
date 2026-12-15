@@ -393,14 +393,13 @@ def test_l1_internal_arm_decisions_hygiene_and_audit_flags():
     assert rows["l1-p1652-a1"]["refold_disposition"] == "fail_flagged"
     assert "native-region lDDT" in rows["l1-p1652-a1"]["flag"]
 
-    # 6 formerly-NaN v5 loop arms have veto_class == "none"
+    # Formerly-NaN active v5 loop arms have veto_class == "none"
+    # (l1-p3247-a2 and l1-p3285-a1 retired in 2026-12-15 isoform quality cleanup)
     for aid in (
         "l1-p0113-a5",
         "l1-p0398-a3",
         "l1-p1652-a1",
         "l1-p2081-a5",
-        "l1-p3247-a2",
-        "l1-p3285-a1",
     ):
         assert rows[aid]["veto_class"] == "none", aid
 

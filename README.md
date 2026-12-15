@@ -24,7 +24,7 @@ and explore all 2,800 members interactively at
 | [Flat construct catalog](library/l1/orf-design/reviewer-package/l1_order_catalog.tsv.gz) ([data dictionary](library/l1/orf-design/reviewer-package/DATA_DICTIONARY.md)) | single plate-ordered TSV of all **3,360** planned constructs across **2,800** built CDSs and **35** plates, with gene/species/topology/tag-site metadata, assigned 20-nt barcodes (`0` `N` bases), ColabFold refold metrics, `decided_by`/`reason`, protein sequences, and synthesis-recoded DNA inserts |
 | [Provenance & versions](library/l1/orf-design/reviewer-package/PROVENANCE_VERSIONS.md) | exact pinned container digests, Python lockfile, ColabFold/DeepTMHMM/SignalP 6/NetGPI/ProDomino versions and weight checksums, and upstream database releases |
 | [Data & code licensing](LICENSING.md) | per-source upstream licenses, attribution, and which datasets are mirrored on public R2 vs. included in the release tarballs |
-| [Full plasmid sequences](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/full-vectors-2026-12-15) ([build script](library/l1/orf-design/build_full_vectors.py)) | every one of the **3,360** order inserts placed in `p0076`: one FASTA of complete circular plasmids, an annotated GenBank map per plasmid, and a manifest with plate, well, barcode, length and SHA-256 |
+| [Full plasmid sequences](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/full-vectors-2026-12-15-r2) ([build script](library/l1/orf-design/build_full_vectors.py)) | every one of the **3,360** order inserts placed in `p0076`: one FASTA of complete circular plasmids, an annotated GenBank map per plasmid, and a manifest with plate, well, barcode, length and SHA-256 |
 | [Destination backbone map](library/l1/orf-design/p0076_EF1a_IRES_puro_backbone.gb) | insert-agnostic `p0076` (`EF1α – IRES2 – PuroR`) destination backbone (GenBank) |
 | [Library layout map](library/l1/orf-design/l1_example_AXL_ires_puro.gb) | one complete construct (AXL as the example ORF) in the library vector, `EF1α – ORF – IRES2 – PuroR`, annotated element by element (GenBank) |
 | [Alternative layout map](library/l1/orf-design/l1_example_AXL_sv40_puro.gb) | the same insert with PuroR from its own SV40 promoter, the layout we did not use (GenBank) |
@@ -41,7 +41,7 @@ repository's release
 (and archived on Zenodo at Concept DOI
 [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923))
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
-which indexes **3,692 files**: **3,409** `read_by_replay=yes` files [3.54 GB uncompressed]
+which indexes **3,696 files**: **3,413** `read_by_replay=yes` files [3.57 GB uncompressed]
 and **283** `read_by_replay=no` supplement files [1.98 GB uncompressed].
 For `bundle-2026-12-09`: `l1-reviewer-bundle-2026-12-09.tar.gz` holds the replay files and historical replay snapshots
 (1.56 GB compressed, SHA-256 `a3299fa18bb614a8a762b3f004fb38fda807d0b1df6a90430a39d63f9614c647`)
@@ -55,8 +55,8 @@ checked by automated tests:
 
 | Source | What | How to get it |
 |---|---|---|
-| Release tarballs (complete offline bundle) | all **3,692** input files (5.52 GB uncompressed): Deliverome's predictions, curation tables, and historical replay snapshots alongside the pinned upstream reference releases | unpack the two tarballs from release [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09) (or Zenodo [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)) using the commands below |
-| Public R2 bucket (`home=public_r2`) | individually addressable copies of **2,995** upstream release files (3.55 GB): AlphaFold DB v6, Ensembl 115/116 & Compara, UniProt, Pfam-A, HPA v23, GTEx v10, APPRIS, and accessible-surfaceome 1.3.0 | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
+| Release tarballs (complete offline bundle) | all **3,696** input files (5.55 GB uncompressed): Deliverome's predictions, curation tables, and historical replay snapshots alongside the pinned upstream reference releases | unpack the two tarballs from release [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09) (or Zenodo [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)) using the commands below |
+| Public R2 bucket (`home=public_r2`) | individually addressable copies of **2,996** upstream release files (3.56 GB): AlphaFold DB v6, Ensembl 115/116 & Compara, UniProt, Pfam-A, HPA v23, GTEx v10, APPRIS, and accessible-surfaceome 1.3.0 | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
 
 ```bash
 gh release download bundle-2026-12-09 --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..
