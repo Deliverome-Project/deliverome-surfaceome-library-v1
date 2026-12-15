@@ -56,7 +56,7 @@ DEFAULT_CACHE_DIR = Path.home() / ".cache" / "deliverome-analysis" / "ortholog-q
 TAG_CASSETTE_AA = "GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS"
 IGK_LEADER_PLUS1_AA = "METDTLLLWVLLLWVPGSTGD"
 
-TAXON_BY_SPECIES = {"cyno": 9541, "mouse": 10090}
+TAXON_BY_SPECIES = {"cyno": 9541, "mouse": 10090, "rhesus": 9544}
 CODON_TABLE = {
     "TTT": "F",
     "TTC": "F",
@@ -882,6 +882,16 @@ def audit_entries(
         if mouse_genes
         else {},
     }
+    # Close-relative Macaca mulatta fallback for cyno genes lacking a M. fascicularis RefSeq record
+    cyno_no_rs = [g for g in cyno_genes if not refseq_by_sp["cyno"].get(g)]
+    rhesus_fallback = (
+        fetch_ncbi_refseq_candidates("rhesus", cyno_no_rs, cache_dir) if cyno_no_rs else {}
+    )
+    for g, recs in rhesus_fallback.items():
+        for rec in recs:
+            rec["source"] = "RefSeq(rhesus)"
+        if recs:
+            refseq_by_sp["cyno"][g] = recs
     print(
         f"Fetched NCBI RefSeq isoforms: cyno={sum(len(v) for v in refseq_by_sp['cyno'].values())}, "
         f"mouse={sum(len(v) for v in refseq_by_sp['mouse'].values())}",

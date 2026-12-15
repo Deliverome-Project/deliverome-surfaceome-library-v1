@@ -64,6 +64,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`audit_compara116_non_atg.py`](audit_compara116_non_atg.py) | called | Record annotation and N-terminal evidence for selected non-ATG cyno forms. | — |
 | [`audit_domestication_barcodes.py`](audit_domestication_barcodes.py) | called | Audit two design steps across the whole L1 library: domestication and barcodes. | `l1_domestication_barcode_audit.json`, `l1_domestication_edits.tsv`, `l1_insert_audit.tsv` |
 | [`audit_isoform_coverage.py`](audit_isoform_coverage.py) | called | Explain genes absent from the selected isoform cohort, using its frozen replay. | — |
+| [`audit_isoform_quality.py`](audit_isoform_quality.py) | documented | Automated quality and Ensembl 115 GTF/CCDS/UniProt audit for active human L1 isoforms. | `isoform_quality_audit.tsv`, `isoform_quality_audit_summary.json` |
 | [`audit_l1_proteoforms.py`](audit_l1_proteoforms.py) | called | Audit the designed proteoform of every active L1 member, one row per member, with flag classes. | `l1_proteoform_audit.tsv`, `l1_proteoform_audit_summary.json` |
 | [`audit_library_cds.py`](audit_library_cds.py) | called | Audit every active L1/L2 raw CDS and domesticated ORF, without changing either. | — |
 | [`audit_library_completeness.py`](audit_library_completeness.py) | called | Read-only transcript-completeness evidence for every active L1/L2 member. | — |

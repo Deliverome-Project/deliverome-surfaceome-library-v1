@@ -1,0 +1,19 @@
+{
+  "total_audited": 150,
+  "verdict_counts": {
+    "PASS": 144,
+    "WARN_LOW_CONFIDENCE_NO_CCDS": 6
+  },
+  "by_gtf_source": {
+    "ensembl": 12,
+    "ensembl_havana": 73,
+    "havana": 62,
+    "havana_tagene": 3
+  },
+  "by_panel_source": {
+    "both": 125,
+    "ensembl_only": 25
+  },
+  "with_ccds": 129,
+  "failing_isoforms": []
+}

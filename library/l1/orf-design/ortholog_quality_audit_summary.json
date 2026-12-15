@@ -1,14 +1,13 @@
 {
   "total_audited": 200,
   "verdict_counts": {
-    "WARN_UNRESOLVED_DEFECT": 10,
+    "WARN_UNRESOLVED_DEFECT": 9,
     "WARN_MINOR_GAP": 12,
-    "PASS": 178
+    "PASS": 179
   },
   "by_species": {
     "cyno": {
-      "WARN_UNRESOLVED_DEFECT": 1,
-      "PASS": 99
+      "PASS": 100
     },
     "mouse": {
       "WARN_UNRESOLVED_DEFECT": 9,

@@ -156,7 +156,7 @@ ARM_DECISIONS = (
 # ortholog (15 mouse, 16 cyno) CDSs, keeping single best internal loop + paired C-term snorkels.
 # 2026-12-14 ortholog-refseq-fixes: updated cyno BEST4 (l1-p3358-a1 @270) and cyno GDPD2
 # (l1-p3356-a1 @414) to their RefSeq-repaired CDS coordinates and refold verdicts.
-ARM_DECISIONS_SHA256 = "8d1ef2460830930ffbeba0b805fa87b106902e25ae156d43ee5841a85f1f9a4d"
+ARM_DECISIONS_SHA256 = "2fd81479683fa96fa156512759721f7505e7fc7ec3ffc935e2cf747a05db6d0b"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:

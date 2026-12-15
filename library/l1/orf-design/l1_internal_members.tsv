@@ -575,28 +575,19 @@ l1-p3207	l1	library_reference	human	SV2A	Q7L0J3	human_canonical	topo_2026_05_16	
 l1-p3209	l1	library_reference	human	TMEM248	Q9NWD8	human_canonical	topo_2026_05_16	4e1d81fc8df08acb5f3a6afcdebb759c2d66e19549110583caa4aa5cb6858e7a	314	2	224	224	42	inter_tm	internal	0	
 l1-p3224	l1	isoform	human	ATP11C	Q8NB49-3	human_isoforms	topo_2026_05_25	3e3ae0fb52488d6e855298cf6740f7d67c448182da6ef2e9dbdb059b05a8cb79	1119	10	35	35	312	inter_tm	internal	0	
 l1-p3225	l1	isoform	human	ATP12A	P54707-2	human_isoforms	topo_2026_05_25	f0de8928d116ed7cc1a07acd947047e24e1cb32d91275b91a524371cb0de5f7b	1045	10	47	47	892	inter_tm	internal	0	
-l1-p3227	l1	isoform	human	ATP1A2	ATP1A2:ENST00000969831	human_isoforms	topo_2026_11_22_isoform_redraw	f8d579110b5010593e3c4fa61a970b151806b7e7d3221fb9ff55641f79b1adab	1019	10	53	53	864	inter_tm	internal	0	
 l1-p3235	l1	isoform	human	CLDND1	CLDND1:ENST00000394181	human_isoforms	topo_2026_11_22_isoform_redraw	c48d1bb0205c80fe23e3f7d32adfa75eb2eab1905562335794e218c57762e706	276	4	109	109	53	inter_tm	internal	0	
 l1-p3238	l1	isoform	human	EFNA1	P20827-2	human_isoforms	topo_2026_05_25	9a0c3570100cf9dddb3c5bf2c23037be1820b13185d46e43fb9d1ac154e27316	183	0	0	165	19	no_tm	internal	0	moderate
 l1-p3239	l1	isoform	human	ENTPD1	P49961-2	human_isoforms	topo_2026_05_25	5160add26a6bf8dd4a49d9b857e323b041746e7caf9bc97eb8f328dafe9f0c27	517	2	439	439	45	inter_tm	internal	0	moderate
-l1-p3247	l1	isoform	human	HCN1	HCN1:ENST00000634658	human_isoforms	topo_2026_11_22_isoform_redraw	1c6422f0f550b9efae77924d26b57bd413b783a518d16c43c7471483b878343b	295	4	16	16	240	inter_tm	internal	0	
 l1-p3249	l1	isoform	human	KCNJ1	P48048	human_canonical	topo_2026_05_16	177f175612408c3c8228b8bda7d59b8b02a9f044b776e0bb2b79700702cccac1	391	2	51	51	106	inter_tm	internal	0	
 l1-p3251	l1	isoform	human	KCNN1	KCNN1:ENST00000682421;ENST00000684725;ENST00000925809;ENST00000925810	human_isoforms	topo_2026_11_22_isoform_redraw	67e0e6317a2d4c3ceb68feb541668cac7a2143d022d3c2e2837b8503d0e89a00	540	6	43	43	302	inter_tm	internal	0	
 l1-p3252	l1	isoform	human	KCNT1	KCNT1:ENST00000491806	human_isoforms	topo_2026_11_22_isoform_redraw	ec2f45d21a977adce753141e97f9ce0271a7cf6ff380debb865a895fe8264ec8	1216	6	37	37	119	inter_tm	internal	0	
 l1-p3253	l1	isoform	human	KCNT1	Q5JUK3	human_canonical	topo_2026_05_16	97cc713adbb20145bf2799dae36a09c67b84be0b62dd8b20984a6801dcbba6d6	1230	6	37	37	119	inter_tm	internal	0	
-l1-p3268	l1	isoform	human	SERINC1	SERINC1:ENST00000910728	human_isoforms	topo_2026_11_22_isoform_redraw	80cad0d2fc6aaf5a1f3046c29b049fac78af69f9507197d56628c5716d6c3666	446	10	30	30	59	inter_tm	internal	0	
-l1-p3269	l1	isoform	human	SERINC1	SERINC1:ENST00000910731	human_isoforms	topo_2026_11_22_isoform_redraw	484356b5c11d760495940aa9c3d0d5c93b53e03d7ebf87675c02867c6552ef08	448	10	30	30	59	inter_tm	internal	0	
-l1-p3270	l1	isoform	human	SERINC3	SERINC3:ENST00000885448	human_isoforms	topo_2026_11_22_isoform_redraw	4dab17d20b7c47f199cf045a517510bb25c09eaf01a98131052db3a1505877bf	481	10	47	47	58	inter_tm	internal	0	
-l1-p3273	l1	isoform	human	SLC16A7	SLC16A7:ENST00000958121;ENST00000958123	human_isoforms	topo_2026_11_22_isoform_redraw	de26f4b09d9606ea375211c4aef39ca68139a1f1cef4a8e8ff0b84dafa149e1f	476	12	23	23	37	inter_tm	internal	0	
 l1-p3274	l1	isoform	human	SLC1A6	P48664-2	human_isoforms	topo_2026_05_25	f781b0c9ba28ac168dc49c5d10687cb1133543dce57d80830ce62ea9e05dfa42	312	5	111	111	154	inter_tm	internal	0	
 l1-p3275	l1	isoform	human	SLC1A7	SLC1A7:ENST00000620347	human_isoforms	topo_2026_11_22_isoform_redraw	5649dc80b047c4b64014b52f82c08d63391c1c504ba723821aa106a3a4b063af	619	8	105	105	115	inter_tm	internal	0	
-l1-p3276	l1	isoform	human	SLC22A5	SLC22A5:ENST00000938827	human_isoforms	topo_2026_11_22_isoform_redraw	043543e293dc9cc441b0ef7fa8ccaf93faf2e4b13984c0d800bfaa90400a5d01	556	12	105	105	39	inter_tm	internal	0	
-l1-p3277	l1	isoform	human	SLC22A9	SLC22A9:ENST00000863026	human_isoforms	topo_2026_11_22_isoform_redraw	040125b14638cb9ab143f209ebf024a8043b80d3e552c25b0bd78dcbf71de0e0	552	12	109	109	38	inter_tm	internal	0	
 l1-p3279	l1	isoform	human	SLC2A11	SLC2A11:ENST00000611880;ENST00000618114	human_isoforms	topo_2026_11_22_isoform_redraw	eb2e963522ab8f02d25d2c996cde0f94472d73b41b6da363197e9fe5b717d530	535	11	32	105	431	c_terminal	internal	0	
 l1-p3281	l1	isoform	human	SLC44A1	Q8WWI5-2	human_isoforms	topo_2026_05_25	c5d8c125ae7733a9de8446c1df8855093f9ff0b77523ea763d7b6e10e664d2a9	654	10	162	162	51	inter_tm	internal	0	
 l1-p3282	l1	isoform	human	SLC4A2	P04920-2	human_isoforms	topo_2026_05_25	d36d0855bc3b76e02c818f740d17409cb2512e4360aa52bf153c123898227567	1227	14	58	58	828	inter_tm	internal	0	
 l1-p3283	l1	isoform	human	SLC6A9	P48067	human_canonical	topo_2026_05_16	c942a402c587890f8ae3ac39a033212f5b4b109d0b4b26170e7294dbac3b5553	706	12	77	77	209	inter_tm	internal	0	
-l1-p3285	l1	isoform	human	SPNS2	SPNS2:ENST00000947403	human_isoforms	topo_2026_11_22_isoform_redraw	2c4892707566a1cd0a74996234708b485a3a11ce6ea3c806b4d65a27a5ea1588	547	12	27	27	335	inter_tm	internal	0	
 l1-p3288	l1	isoform	human	TMEM181	Q9P2C4-1	human_isoforms	topo_2026_05_25	55d529a120a77e6d3db34e01cea90fa53394e1d8a841d5ce4ee6b470506066d6	516	8	138	138	78	inter_tm	internal	0	
 l1-p3306	l1	library_reference	human	ANO9	A1A5B4	human_canonical	topo_2026_05_16	7d486267046bc46aff3155c2a872c8cff4aa053ac643881ed52e5796073c851b	782	8	100	100	444	inter_tm	internal	0	
 l1-p3311	l1	library_reference	human	TMEM117	Q9H0C3	human_canonical	topo_2026_05_16	489a52aaac75aee364f94b8248f90f96776beb85305726ec29798fcdbb37d377	514	8	74	74	320	inter_tm	internal	0	
@@ -615,3 +606,14 @@ l1-p3357	l1	ortholog	cyno	DCST1	A0A2K5V0Q0	cyno_ortholog	topo_2026_05_16	b6f6915
 l1-p3358	l1	ortholog	cyno	BEST4	l1-p3358	library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	5ce90e6cbd265d557ac74d469680bfcca493537b9ca8fac690bd17480021e095	473	4	30	30	254	inter_tm	internal	0	
 l1-p3359	l1	isoform	human	SERINC2	Q96SA4-2	human_isoforms	topo_2026_05_25	58af545004426c8e5a9238256e2baa1be143be04f617b88063e0e22012212815	459	10	34	34	66	inter_tm	internal	0	
 l1-p3362	l1	isoform	human	SLC12A6	Q9UHW9-2	human_isoforms	topo_2026_05_25	eda615ee8d6be4e8af96d9fb128ef12763f10571f776e7c59e1a11ba14b71910	1099	12	109	109	320	inter_tm	internal	0	
+l1-p3424	l1	isoform	human	SLC44A5	Q8NCS7	human_canonical	topo_2026_05_16	b5162c9f025ad0f6dff5bf534b6348849f47b58c91fc63ee91dfab471980c1d8	719	10	182	182	61	internal	internal	False	
+l1-p3425	l1	isoform	human	SLC44A2	Q8IWA5	human_isoforms	topo_2026_05_16	08d3d3a4ced91c5000ac43d2818e4fc4f46585ec9d3d5671fa9ef7b5a490555b	711	10	177	177	56	internal	internal	False	
+l1-p3426	l1	isoform	human	KCNQ5	Q9NR82	human_isoforms	topo_2026_05_25	420974cbd24de1bd544a9dac0799b79954ead8c3538c91d021730c7567df5b86	923	6	40	40	287	internal	internal	False	
+l1-p3432	l1	isoform	human	CNGA3	Q16281	human_isoforms	topo_2026_05_25	960ebcb8bd2ba2cbb789a0fdd3e02066fcace7959b84f90d3c02a5bdd06d1e66	676	4	54	54	307	internal	internal	False	
+l1-p3433	l1	isoform	human	GPM6B	A0A2K5WHV9	cyno_ortholog	topo_2026_05_16	edd9839c5e3d84adbcaca1ba5053cce37ea2d23909ea5b24f0f88327e53d6c01	265	4	64	64	160	internal	internal	False	
+l1-p3434	l1	isoform	human	KCND3	Q9UK17	human_isoforms	topo_2026_05_25	1e8f475c96880c0326402303af16efd306d231a8bdb5feb564cdb36a587068c9	636	6	35	35	343	internal	internal	False	
+l1-p3435	l1	isoform	human	P2RX2	Q9UBL9	human_isoforms	topo_2026_05_16	7ac883830f11fa2290bf9bd98fafe27d6fd3806f7a71f56b86951abbcd6bb6fd	404	2	279	279	63	internal	internal	False	
+l1-p3436	l1	isoform	human	KCNQ2	O43526	human_isoforms	topo_2026_05_25	4c3d71436ef0a543579f908edaf4bc1f95d1ef943aaf800c52aa3b230d17d891	844	6	40	40	253	internal	internal	False	
+l1-p3437	l1	isoform	human	NRG3	P56975	human_canonical	topo_2026_05_16	e6687d130b19d7c4e81e9b3550e4a710411d081b25e32370dcff88b37219aae3	720	2	274	274	87	internal	internal	False	
+l1-p3438	l1	isoform	human	AQP4	P55087	human_isoforms	topo_2026_05_16	47113b2925ebe1adc58f1dba7e1c328cd489aaa43488ad4cd2e431106465d71a	301	6	26	26	184	internal	internal	False	
+l1-p3439	l1	isoform	human	KCNC2	Q96PR1	human_isoforms	topo_2026_05_25	59824a3b82214b794467df3c335b6e5783de44e940b699f916ee55fb81d444ea	613	6	49	49	403	internal	internal	False	
