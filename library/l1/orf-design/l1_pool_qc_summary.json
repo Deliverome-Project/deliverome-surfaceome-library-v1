@@ -1,7 +1,7 @@
 {
   "inserts": 3360,
   "inserts_source": "committed constructs_l1_*.fasta",
-  "inserts_sha256": "62f3f224144cde641932829abe88e249d044a2893fb5a562cbf34357ea383129",
+  "inserts_sha256": "941c776aa6b78b5475af648a7b89285d4aa05117a0b518645fa2dc040ca3c3ad",
   "cassette_encodings": "l1_arm_cassette_encodings.tsv",
   "checks": {
     "backbone": {
@@ -110,8 +110,8 @@
     "ori"
   ],
   "runtime_s": {
-    "total": 21.5,
-    "tract": 12.4
+    "total": 46.0,
+    "tract": 31.7
   },
   "decided_by": "Becca, 2026-11-21 (\"we want the plasmid qc to run on the pool\")",
   "implemented_by": "Claude Code session l1-review-export-scope (pool QC fork)"

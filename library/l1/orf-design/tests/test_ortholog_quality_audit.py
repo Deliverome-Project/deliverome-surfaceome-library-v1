@@ -94,9 +94,7 @@ def test_human_reference_shorter_than_canonical_classified_as_info():
     cur_m = aoq.align_human_ortholog(human_short, mouse_full, aligner)
     cur_c = aoq.evaluate_feature_collisions(cur_m, [])
 
-    verdict, _ = aoq.classify_ortholog(
-        cur_m, cur_c, None, human_uniprot_len=len(mouse_full)
-    )
+    verdict, _ = aoq.classify_ortholog(cur_m, cur_c, None, human_uniprot_len=len(mouse_full))
     assert verdict == "INFO_HUMAN_REF_SHORTER"
 
 
@@ -123,7 +121,9 @@ def test_isoform_length_mismatch_skips_bogus_canonical_disulfide():
 def test_rejects_refseq_alt_that_trades_internal_gap_for_larger_terminal_overhang():
     human = "M" + "QWERTYIPASDFGHKLCVNM" * 5  # 101 aa
     ortho_ins = human[:40] + "AAAAAAAAAAAAAAAAAAAA" + human[40:]  # +20 aa internal ins
-    refseq_giant_overhang = "M" + "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP" + human[1:]  # +40 aa N-ext
+    refseq_giant_overhang = (
+        "M" + "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP" + human[1:]
+    )  # +40 aa N-ext
 
     aligner = aoq.make_aligner()
     cur_m = aoq.align_human_ortholog(human, ortho_ins, aligner)

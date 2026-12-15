@@ -1189,13 +1189,13 @@
   "canonical_strong_ours_none": 18
  },
  "swap_pool": {
-  "pool_share_1_over": 12322,
+  "pool_share_1_over": 12330,
   "pool_weighting": "x3.5",
   "sibling_tract_median_nt": 275,
   "sibling_rate_median_pct": 12.6,
   "tail_mislabel_pct": 2.2,
   "shared_tag_chimera_pct": 0.14,
-  "specific_pct": 0.17,
+  "specific_pct": 0.18,
   "specific_chimera_pct": 0.1,
   "specific_mislabel_pct": 0.07,
   "specific_median_per_barcode_pct": 0.07,

@@ -58,17 +58,70 @@ IGK_LEADER_PLUS1_AA = "METDTLLLWVLLLWVPGSTGD"
 
 TAXON_BY_SPECIES = {"cyno": 9541, "mouse": 10090}
 CODON_TABLE = {
-    "TTT": "F", "TTC": "F", "TTA": "L", "TTG": "L", "CTT": "L", "CTC": "L",
-    "CTA": "L", "CTG": "L", "ATT": "I", "ATC": "I", "ATA": "I", "ATG": "M",
-    "GTT": "V", "GTC": "V", "GTA": "V", "GTG": "V", "TCT": "S", "TCC": "S",
-    "TCA": "S", "TCG": "S", "CCT": "P", "CCC": "P", "CCA": "P", "CCG": "P",
-    "ACT": "T", "ACC": "T", "ACA": "T", "ACG": "T", "GCT": "A", "GCC": "A",
-    "GCA": "A", "GCG": "A", "TAT": "Y", "TAC": "Y", "TAA": "*", "TAG": "*",
-    "CAT": "H", "CAC": "H", "CAA": "Q", "CAG": "Q", "AAT": "N", "AAC": "N",
-    "AAA": "K", "AAG": "K", "GAT": "D", "GAC": "D", "GAA": "E", "GAG": "E",
-    "TGT": "C", "TGC": "C", "TGA": "*", "TGG": "W", "CGT": "R", "CGC": "R",
-    "CGA": "R", "CGG": "R", "AGT": "S", "AGC": "S", "AGA": "R", "AGG": "R",
-    "GGT": "G", "GGC": "G", "GGA": "G", "GGG": "G",
+    "TTT": "F",
+    "TTC": "F",
+    "TTA": "L",
+    "TTG": "L",
+    "CTT": "L",
+    "CTC": "L",
+    "CTA": "L",
+    "CTG": "L",
+    "ATT": "I",
+    "ATC": "I",
+    "ATA": "I",
+    "ATG": "M",
+    "GTT": "V",
+    "GTC": "V",
+    "GTA": "V",
+    "GTG": "V",
+    "TCT": "S",
+    "TCC": "S",
+    "TCA": "S",
+    "TCG": "S",
+    "CCT": "P",
+    "CCC": "P",
+    "CCA": "P",
+    "CCG": "P",
+    "ACT": "T",
+    "ACC": "T",
+    "ACA": "T",
+    "ACG": "T",
+    "GCT": "A",
+    "GCC": "A",
+    "GCA": "A",
+    "GCG": "A",
+    "TAT": "Y",
+    "TAC": "Y",
+    "TAA": "*",
+    "TAG": "*",
+    "CAT": "H",
+    "CAC": "H",
+    "CAA": "Q",
+    "CAG": "Q",
+    "AAT": "N",
+    "AAC": "N",
+    "AAA": "K",
+    "AAG": "K",
+    "GAT": "D",
+    "GAC": "D",
+    "GAA": "E",
+    "GAG": "E",
+    "TGT": "C",
+    "TGC": "C",
+    "TGA": "*",
+    "TGG": "W",
+    "CGT": "R",
+    "CGC": "R",
+    "CGA": "R",
+    "CGG": "R",
+    "AGT": "S",
+    "AGC": "S",
+    "AGA": "R",
+    "AGG": "R",
+    "GGT": "G",
+    "GGC": "G",
+    "GGA": "G",
+    "GGG": "G",
 }
 
 CRITICAL_FEATURE_TYPES = {
@@ -161,8 +214,22 @@ def align_human_ortholog(
 
     if len(h_blocks) == 0:
         return AlignmentMetrics(
-            len(h_clean), len(o_clean), 0, 0.0, 0.0, len(h_clean), 0, 0,
-            len(o_clean), 0, 0, 0, 0, set(range(1, len(h_clean) + 1)), [], [],
+            len(h_clean),
+            len(o_clean),
+            0,
+            0.0,
+            0.0,
+            len(h_clean),
+            0,
+            0,
+            len(o_clean),
+            0,
+            0,
+            0,
+            0,
+            set(range(1, len(h_clean) + 1)),
+            [],
+            [],
         )
 
     h_n = int(h_blocks[0][0])
@@ -189,9 +256,7 @@ def align_human_ortholog(
     for (hs, he), (os_, oe) in zip(h_blocks, o_blocks, strict=True):
         span = int(he - hs)
         aligned_cols += span
-        identical += sum(
-            1 for a, b in zip(h_clean[hs:he], o_clean[os_:oe], strict=True) if a == b
-        )
+        identical += sum(1 for a, b in zip(h_clean[hs:he], o_clean[os_:oe], strict=True) if a == b)
 
     h_int_total = sum(e - s + 1 for s, e in h_int_spans)
     o_int_total = sum(e - s + 1 for s, e in o_int_spans)
@@ -245,9 +310,7 @@ def evaluate_feature_collisions(
         desc = (feat.get("description") or "").split(";")[0].strip()
 
         if ftype == "Disulfide bond":
-            if human_seq and (
-                human_seq[start - 1] != "C" or human_seq[end - 1] != "C"
-            ):
+            if human_seq and (human_seq[start - 1] != "C" or human_seq[end - 1] != "C"):
                 continue
             if start in deleted or end in deleted:
                 critical.append(f"DISULFID:{start}-{end}")
@@ -295,7 +358,7 @@ def _http_get_text(
                 time.sleep(1.5 * (attempt + 1))
                 continue
             raise
-        except (urllib.error.URLError, TimeoutError):
+        except urllib.error.URLError, TimeoutError:
             if attempt + 1 < retries:
                 time.sleep(1.5 * (attempt + 1))
                 continue
@@ -312,15 +375,19 @@ def _load_or_fetch_json(cache_path: Path, fetcher: Any) -> Any:
     return data
 
 
-def fetch_human_uniprot_features(
-    genes: list[str], cache_dir: Path
-) -> dict[str, dict[str, Any]]:
+def fetch_human_uniprot_features(genes: list[str], cache_dir: Path) -> dict[str, dict[str, Any]]:
     """Batch-fetch canonical human Swiss-Prot length and features per gene symbol."""
     out: dict[str, dict[str, Any]] = {}
-    missing = [g for g in sorted(set(genes)) if not (cache_dir / "uniprot_human" / f"{g}.json").exists()]
+    missing = [
+        g for g in sorted(set(genes)) if not (cache_dir / "uniprot_human" / f"{g}.json").exists()
+    ]
     for i in range(0, len(missing), 25):
         batch = missing[i : i + 25]
-        q = "(" + " OR ".join(f"gene_exact:{g}" for g in batch) + ") AND organism_id:9606 AND reviewed:true"
+        q = (
+            "("
+            + " OR ".join(f"gene_exact:{g}" for g in batch)
+            + ") AND organism_id:9606 AND reviewed:true"
+        )
         url = (
             "https://rest.uniprot.org/uniprotkb/search?query="
             + urllib.parse.quote(q)
@@ -331,20 +398,20 @@ def fetch_human_uniprot_features(
         by_gene: dict[str, dict[str, Any]] = {}
         for entry in raw.get("results", []):
             gnames = [
-                gn["geneName"]["value"]
-                for gn in entry.get("genes", [])
-                if gn.get("geneName")
+                gn["geneName"]["value"] for gn in entry.get("genes", []) if gn.get("geneName")
             ]
             feats = []
             for f in entry.get("features", []):
                 if f.get("type") in (CRITICAL_FEATURE_TYPES | SECONDARY_FEATURE_TYPES):
                     loc = f.get("location", {})
-                    feats.append({
-                        "type": f["type"],
-                        "start": loc.get("start", {}).get("value"),
-                        "end": loc.get("end", {}).get("value"),
-                        "description": f.get("description", ""),
-                    })
+                    feats.append(
+                        {
+                            "type": f["type"],
+                            "start": loc.get("start", {}).get("value"),
+                            "end": loc.get("end", {}).get("value"),
+                            "description": f.get("description", ""),
+                        }
+                    )
             rec = {
                 "accession": entry["primaryAccession"],
                 "length": entry["sequence"]["length"],
@@ -371,10 +438,16 @@ def fetch_mouse_swissprot_candidates(
 ) -> dict[str, list[dict[str, Any]]]:
     """Batch-fetch reviewed UniProt Swiss-Prot sequences for mouse ortholog genes."""
     out: dict[str, list[dict[str, Any]]] = {}
-    missing = [g for g in sorted(set(genes)) if not (cache_dir / "uniprot_mouse" / f"{g}.json").exists()]
+    missing = [
+        g for g in sorted(set(genes)) if not (cache_dir / "uniprot_mouse" / f"{g}.json").exists()
+    ]
     for i in range(0, len(missing), 25):
         batch = missing[i : i + 25]
-        q = "(" + " OR ".join(f"gene_exact:{g}" for g in batch) + ") AND organism_id:10090 AND reviewed:true"
+        q = (
+            "("
+            + " OR ".join(f"gene_exact:{g}" for g in batch)
+            + ") AND organism_id:10090 AND reviewed:true"
+        )
         url = (
             "https://rest.uniprot.org/uniprotkb/search?query="
             + urllib.parse.quote(q)
@@ -392,13 +465,15 @@ def fetch_mouse_swissprot_candidates(
             for gn in gnames:
                 if gn in lower_map:
                     orig = lower_map[gn]
-                    by_gene[orig].append({
-                        "source": "SwissProt",
-                        "accession": entry["primaryAccession"],
-                        "transcript": "",
-                        "length": entry["sequence"]["length"],
-                        "sequence": entry["sequence"]["value"],
-                    })
+                    by_gene[orig].append(
+                        {
+                            "source": "SwissProt",
+                            "accession": entry["primaryAccession"],
+                            "transcript": "",
+                            "length": entry["sequence"]["length"],
+                            "sequence": entry["sequence"]["value"],
+                        }
+                    )
         for g in batch:
             cp = cache_dir / "uniprot_mouse" / f"{g}.json"
             cp.parent.mkdir(parents=True, exist_ok=True)
@@ -460,20 +535,18 @@ def fetch_ncbi_refseq_candidates(
                 if not pacc or pacc in seen_prot:
                     continue
                 seen_prot.add(pacc)
-                meta_by_gene[target].append({
-                    "source": "RefSeq",
-                    "accession": pacc,
-                    "transcript": tx.get("accession_version", ""),
-                    "length": int(prot.get("length") or 0),
-                })
+                meta_by_gene[target].append(
+                    {
+                        "source": "RefSeq",
+                        "accession": pacc,
+                        "transcript": tx.get("accession_version", ""),
+                        "length": int(prot.get("length") or 0),
+                    }
+                )
         time.sleep(0.35)
 
     # Batch-fetch protein sequences for all discovered RefSeq accessions
-    all_accs = sorted({
-        rec["accession"]
-        for recs in meta_by_gene.values()
-        for rec in recs
-    })
+    all_accs = sorted({rec["accession"] for recs in meta_by_gene.values() for rec in recs})
     seqs: dict[str, str] = {}
     for i in range(0, len(all_accs), 50):
         chunk = all_accs[i : i + 50]
@@ -505,9 +578,7 @@ def fetch_ncbi_refseq_candidates(
     return out
 
 
-def fetch_ensembl_protein_and_exons(
-    transcript_id: str, cache_dir: Path
-) -> dict[str, Any]:
+def fetch_ensembl_protein_and_exons(transcript_id: str, cache_dir: Path) -> dict[str, Any]:
     """Fetch Ensembl protein sequence and coding exon count for a transcript ID."""
     clean_id = transcript_id.split(".")[0]
     cp = cache_dir / "ensembl_tx" / f"{clean_id}.json"
@@ -604,9 +675,7 @@ def classify_ortholog(
         or max(cur_m.h_unmatched_n, cur_m.h_unmatched_c, cur_m.o_only_n, cur_m.o_only_c) >= 20
     )
     moderate_defect = (
-        len(cur_c.secondary) > 0
-        or cur_m.total_internal_gap >= 5
-        or cur_m.total_terminal_diff >= 10
+        len(cur_c.secondary) > 0 or cur_m.total_internal_gap >= 5 or cur_m.total_terminal_diff >= 10
     )
 
     if best_alt is not None:
@@ -660,14 +729,19 @@ def load_catalog_native_sequences(catalog_path: Path | None) -> dict[str, str]:
             if not did:
                 continue
             is_snorkel = "snorkel" in (row.get("placement") or "").lower()
-            if did not in chosen or ("snorkel" in (chosen[did].get("placement") or "").lower() and not is_snorkel):
+            if did not in chosen or (
+                "snorkel" in (chosen[did].get("placement") or "").lower() and not is_snorkel
+            ):
                 chosen[did] = row
     out: dict[str, str] = {}
     for did, row in chosen.items():
         seq = (row.get("tagged_protein_aa") or "").strip()
         if TAG_CASSETTE_AA in seq:
             seq = seq.replace(TAG_CASSETTE_AA, "", 1)
-        if seq.startswith(IGK_LEADER_PLUS1_AA) and "swap" not in (row.get("placement") or "").lower():
+        if (
+            seq.startswith(IGK_LEADER_PLUS1_AA)
+            and "swap" not in (row.get("placement") or "").lower()
+        ):
             seq = seq[len(IGK_LEADER_PLUS1_AA) :]
         if seq:
             out[did] = seq
@@ -682,11 +756,7 @@ def resolve_manifest_entries(
 ) -> list[dict[str, Any]]:
     """Load active mouse/cyno orthologs + paired human L1 references from the manifest."""
     rows = list(csv.DictReader(manifest_path.open(), delimiter="\t"))
-    human_by_gene = {
-        r["gene_symbol"]: r
-        for r in rows
-        if r["candidate_set"] == "library_reference"
-    }
+    human_by_gene = {r["gene_symbol"]: r for r in rows if r["candidate_set"] == "library_reference"}
     orths = [r for r in rows if r["candidate_set"] == "ortholog"]
     entries: list[dict[str, Any]] = []
 
@@ -706,17 +776,19 @@ def resolve_manifest_entries(
         sha = hashlib.sha256(o_seq.encode()).hexdigest()
         sha_ok = sha == r.get("sequence_sha256", "")
 
-        entries.append({
-            "candidate_id": r["candidate_id"],
-            "species": r["species"],
-            "gene_symbol": gene,
-            "manifest_key": r["manifest_key"],
-            "transcript": r["transcript"],
-            "human_transcript": h_row["transcript"],
-            "human_seq": h_seq,
-            "ortho_seq": o_seq,
-            "sha_verified": sha_ok,
-        })
+        entries.append(
+            {
+                "candidate_id": r["candidate_id"],
+                "species": r["species"],
+                "gene_symbol": gene,
+                "manifest_key": r["manifest_key"],
+                "transcript": r["transcript"],
+                "human_transcript": h_row["transcript"],
+                "human_seq": h_seq,
+                "ortho_seq": o_seq,
+                "sha_verified": sha_ok,
+            }
+        )
     return entries
 
 
@@ -728,11 +800,7 @@ def load_custom_candidates(
 ) -> list[dict[str, Any]]:
     """Load newly proposed mouse/cyno ortholog candidates from a user TSV."""
     rows = list(csv.DictReader(manifest_path.open(), delimiter="\t"))
-    human_by_gene = {
-        r["gene_symbol"]: r
-        for r in rows
-        if r["candidate_set"] == "library_reference"
-    }
+    human_by_gene = {r["gene_symbol"]: r for r in rows if r["candidate_set"] == "library_reference"}
     entries: list[dict[str, Any]] = []
     for idx, r in enumerate(csv.DictReader(candidates_tsv.open(), delimiter="\t"), 1):
         gene = r["gene_symbol"].strip()
@@ -741,25 +809,28 @@ def load_custom_candidates(
         h_seq = r.get("human_seq", "").strip()
         h_tx = h_row["transcript"] if h_row else r.get("human_transcript", "")
         if not h_seq and h_row:
-            h_seq = cds_seqs.get(h_row["manifest_key"]) or fetch_ensembl_protein_and_exons(
-                h_row["transcript"], cache_dir
-            )["protein"]
+            h_seq = (
+                cds_seqs.get(h_row["manifest_key"])
+                or fetch_ensembl_protein_and_exons(h_row["transcript"], cache_dir)["protein"]
+            )
         o_seq = r.get("protein_seq", "").strip()
         if not o_seq and r.get("cds", "").strip():
             o_seq = translate_cds(r["cds"])
         if not o_seq and r.get("transcript", "").strip():
             o_seq = fetch_ensembl_protein_and_exons(r["transcript"], cache_dir)["protein"]
-        entries.append({
-            "candidate_id": r.get("candidate_id") or f"cand-{idx}",
-            "species": species,
-            "gene_symbol": gene,
-            "manifest_key": r.get("manifest_key") or f"ort:{species}:{gene}",
-            "transcript": r.get("transcript", ""),
-            "human_transcript": h_tx,
-            "human_seq": h_seq,
-            "ortho_seq": o_seq,
-            "sha_verified": True,
-        })
+        entries.append(
+            {
+                "candidate_id": r.get("candidate_id") or f"cand-{idx}",
+                "species": species,
+                "gene_symbol": gene,
+                "manifest_key": r.get("manifest_key") or f"ort:{species}:{gene}",
+                "transcript": r.get("transcript", ""),
+                "human_transcript": h_tx,
+                "human_seq": h_seq,
+                "ortho_seq": o_seq,
+                "sha_verified": True,
+            }
+        )
     return entries
 
 
@@ -791,7 +862,9 @@ def audit_entries(
     print(f"Fetched human UniProt features for {len(human_up)} genes", flush=True)
     refseq_by_sp = {
         "cyno": fetch_ncbi_refseq_candidates("cyno", cyno_genes, cache_dir) if cyno_genes else {},
-        "mouse": fetch_ncbi_refseq_candidates("mouse", mouse_genes, cache_dir) if mouse_genes else {},
+        "mouse": fetch_ncbi_refseq_candidates("mouse", mouse_genes, cache_dir)
+        if mouse_genes
+        else {},
     }
     print(
         f"Fetched NCBI RefSeq isoforms: cyno={sum(len(v) for v in refseq_by_sp['cyno'].values())}, "
@@ -799,7 +872,9 @@ def audit_entries(
         flush=True,
     )
     mouse_sp = fetch_mouse_swissprot_candidates(mouse_genes, cache_dir) if mouse_genes else {}
-    print(f"Fetched mouse Swiss-Prot candidates: {sum(len(v) for v in mouse_sp.values())}", flush=True)
+    print(
+        f"Fetched mouse Swiss-Prot candidates: {sum(len(v) for v in mouse_sp.values())}", flush=True
+    )
 
     results: list[dict[str, Any]] = []
     for e in entries:
@@ -841,7 +916,9 @@ def audit_entries(
             if e.get("human_transcript", "").startswith("ENST"):
                 try:
                     h_exons = str(
-                        fetch_ensembl_protein_and_exons(e["human_transcript"], cache_dir)["coding_exons"]
+                        fetch_ensembl_protein_and_exons(e["human_transcript"], cache_dir)[
+                            "coding_exons"
+                        ]
                     )
                 except Exception:
                     pass
@@ -853,43 +930,45 @@ def audit_entries(
                 except Exception:
                     pass
 
-        results.append({
-            "candidate_id": e["candidate_id"],
-            "species": sp,
-            "gene_symbol": gene,
-            "plate_well": plate_map.get(e["candidate_id"], ""),
-            "transcript": e["transcript"],
-            "verdict": verdict,
-            "human_len": cur_m.human_len,
-            "human_uniprot_len": h_up_len or "",
-            "ortho_len": cur_m.ortho_len,
-            "identity": f"{cur_m.identity:.4f}",
-            "human_cov": f"{cur_m.human_cov:.4f}",
-            "h_del_n": cur_m.h_unmatched_n,
-            "h_del_int": cur_m.h_unmatched_internal,
-            "h_del_c": cur_m.h_unmatched_c,
-            "o_ins_n": cur_m.o_only_n,
-            "o_ins_int": cur_m.o_only_internal,
-            "o_ins_c": cur_m.o_only_c,
-            "max_h_int_gap": cur_m.max_h_internal_gap,
-            "max_o_int_gap": cur_m.max_o_internal_gap,
-            "critical_feature_losses": ";".join(cur_c.critical),
-            "secondary_feature_losses": ";".join(cur_c.secondary),
-            "human_coding_exons": h_exons,
-            "ortho_coding_exons": o_exons,
-            "best_alt_source": best_alt["source"] if best_alt else "",
-            "best_alt_acc": best_alt["accession"] if best_alt else "",
-            "best_alt_tx": best_alt["transcript"] if best_alt else "",
-            "best_alt_len": best_alt["metrics"].ortho_len if best_alt else "",
-            "best_alt_int_gap": best_alt["metrics"].total_internal_gap if best_alt else "",
-            "best_alt_term_diff": best_alt["metrics"].total_terminal_diff if best_alt else "",
-            "best_alt_identity": f"{best_alt['metrics'].identity:.4f}" if best_alt else "",
-            "best_alt_crit_losses": (
-                ";".join(best_alt["collisions"].critical) if best_alt else ""
-            ),
-            "sha_verified": str(e["sha_verified"]),
-            "rationale": rationale,
-        })
+        results.append(
+            {
+                "candidate_id": e["candidate_id"],
+                "species": sp,
+                "gene_symbol": gene,
+                "plate_well": plate_map.get(e["candidate_id"], ""),
+                "transcript": e["transcript"],
+                "verdict": verdict,
+                "human_len": cur_m.human_len,
+                "human_uniprot_len": h_up_len or "",
+                "ortho_len": cur_m.ortho_len,
+                "identity": f"{cur_m.identity:.4f}",
+                "human_cov": f"{cur_m.human_cov:.4f}",
+                "h_del_n": cur_m.h_unmatched_n,
+                "h_del_int": cur_m.h_unmatched_internal,
+                "h_del_c": cur_m.h_unmatched_c,
+                "o_ins_n": cur_m.o_only_n,
+                "o_ins_int": cur_m.o_only_internal,
+                "o_ins_c": cur_m.o_only_c,
+                "max_h_int_gap": cur_m.max_h_internal_gap,
+                "max_o_int_gap": cur_m.max_o_internal_gap,
+                "critical_feature_losses": ";".join(cur_c.critical),
+                "secondary_feature_losses": ";".join(cur_c.secondary),
+                "human_coding_exons": h_exons,
+                "ortho_coding_exons": o_exons,
+                "best_alt_source": best_alt["source"] if best_alt else "",
+                "best_alt_acc": best_alt["accession"] if best_alt else "",
+                "best_alt_tx": best_alt["transcript"] if best_alt else "",
+                "best_alt_len": best_alt["metrics"].ortho_len if best_alt else "",
+                "best_alt_int_gap": best_alt["metrics"].total_internal_gap if best_alt else "",
+                "best_alt_term_diff": best_alt["metrics"].total_terminal_diff if best_alt else "",
+                "best_alt_identity": f"{best_alt['metrics'].identity:.4f}" if best_alt else "",
+                "best_alt_crit_losses": (
+                    ";".join(best_alt["collisions"].critical) if best_alt else ""
+                ),
+                "sha_verified": str(e["sha_verified"]),
+                "rationale": rationale,
+            }
+        )
     return results
 
 
@@ -957,12 +1036,16 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--order-plan", type=Path, default=DEFAULT_ORDER_PLAN)
     p.add_argument("--order-catalog", type=Path, default=DEFAULT_ORDER_CATALOG)
     p.add_argument("--cds-json", type=Path, default=None)
-    p.add_argument("--candidates", type=Path, default=None, help="Optional TSV of new candidates to gate")
+    p.add_argument(
+        "--candidates", type=Path, default=None, help="Optional TSV of new candidates to gate"
+    )
     p.add_argument("--out-tsv", type=Path, default=DEFAULT_OUT_TSV)
     p.add_argument("--out-json", type=Path, default=DEFAULT_OUT_JSON)
     p.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR)
     p.add_argument("--no-exon-check", action="store_true")
-    p.add_argument("--fail-on-broken", action="store_true", help="Exit 1 if any FAIL_BROKEN_REFSEQ_FIX")
+    p.add_argument(
+        "--fail-on-broken", action="store_true", help="Exit 1 if any FAIL_BROKEN_REFSEQ_FIX"
+    )
     return p.parse_args(argv)
 
 
@@ -974,7 +1057,10 @@ def main(argv: list[str] | None = None) -> int:
         entries = load_custom_candidates(args.candidates, args.manifest, cds_seqs, args.cache_dir)
     else:
         entries = resolve_manifest_entries(args.manifest, cds_seqs, catalog_seqs, args.cache_dir)
-    print(f"Resolved {len(entries)} ortholog entries (SHA verified: {sum(e['sha_verified'] for e in entries)}/{len(entries)})", flush=True)
+    print(
+        f"Resolved {len(entries)} ortholog entries (SHA verified: {sum(e['sha_verified'] for e in entries)}/{len(entries)})",
+        flush=True,
+    )
     plate_map = load_plate_map(args.order_plan)
     rows = audit_entries(
         entries,

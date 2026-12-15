@@ -123,7 +123,7 @@ C-terminal/snorkel	l1-p1954	l1-p1954-a1	l1-p1954	SLC3A2	1901	2	True	SapI	True	Tr
 C-terminal/snorkel	l1-p1956	l1-p1956-a1	l1-p1956	SLC41A1	1853	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p0718-a3	1	0	56
 C-terminal/snorkel	l1-p1968	l1-p1968-a1	l1-p1968	SLC47A1	2024	2	True	SapI	True	True	True	1	0		56	l1-p2272-a6	1	0	56
 C-terminal/snorkel	l1-p1969	l1-p1969-a1	l1-p1969	SLC47A2	2012	2	True	SapI	True	True	True	1	0		56	l1-p3205-a7	1	0	56
-C-terminal/snorkel	l1-p1979	l1-p1979-a1	l1-p1979	SLC52A1	1658	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p2219	1	0	56
+C-terminal/snorkel	l1-p1979	l1-p1979-a1	l1-p1979	SLC52A1	1658	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p2943	1	0	56
 C-terminal/snorkel	l1-p1980	l1-p1980-a1	l1-p1980	SLC52A2	1649	2	True	AarI;PaqCI;SapI	True	True	True	1	0		53	l1-p3019	1	0	53
 C-terminal/snorkel	l1-p1981	l1-p1981-a1	l1-p1981	SLC52A3	1721	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p3197	1	0	56
 C-terminal/snorkel	l1-p1995	l1-p1995-a1	l1-p1995	SLC68A1	1865	2	True	SapI	True	True	True	1	0		56	l1-p0307-a3	1	0	56
@@ -142,7 +142,7 @@ C-terminal/snorkel	l1-p2215	l1-p2215-a1	l1-p2215	TMPRSS15	3371	2	True	SapI	True	
 C-terminal/snorkel	l1-p2216	l1-p2216-a1	l1-p2216	TMPRSS2	1790	2	True	SapI	True	True	True	1	0		56	l1-p2496	1	0	56
 C-terminal/snorkel	l1-p2217	l1-p2217-a1	l1-p2217	TMPRSS3	1673	2	True	BtgZI;SapI	True	True	True	1	0		56	l1-p0427	1	0	56
 C-terminal/snorkel	l1-p2218	l1-p2218-a1	l1-p2218	TMPRSS4	1625	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p1212	1	0	56
-C-terminal/snorkel	l1-p2219	l1-p2219-a1	l1-p2219	TMPRSS5	1685	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p1979	1	0	56
+C-terminal/snorkel	l1-p2219	l1-p2219-a1	l1-p2219	TMPRSS5	1685	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p2943	1	0	56
 C-terminal/snorkel	l1-p2220	l1-p2220-a1	l1-p2220	TMPRSS6	2720	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p0561	1	0	56
 C-terminal/snorkel	l1-p2221	l1-p2221-a1	l1-p2221	TMPRSS7	2843	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p3372-a3	1	0	56
 C-terminal/snorkel	l1-p2222	l1-p2222-a1	l1-p2222	TMPRSS9	3593	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p0232-a3	1	0	56
@@ -172,7 +172,7 @@ C-terminal/snorkel	l1-p2617	l1-p2617-a1	l1-p2617	TFRC	2594	2	True	SapI	True	True
 C-terminal/snorkel	l1-p2637	l1-p2637-a1	l1-p2637	ATP1B1	1226	2	True	SapI	True	True	True	1	0		56	l1-p2299-a3	1	0	56
 C-terminal/snorkel	l1-p2936	l1-p2936-a1	l1-p2936	CD207	1298	2	True	BtgZI;SapI	True	True	True	1	0		53	l1-p0650-a3	1	0	53
 C-terminal/snorkel	l1-p2937	l1-p2937-a1	l1-p2937	CD72	1391	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p2077	1	0	56
-C-terminal/snorkel	l1-p2943	l1-p2943-a1	l1-p2943	GGT7	2300	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		48	l1-p1436:igk_tag	1	0	48
+C-terminal/snorkel	l1-p2943	l1-p2943-a1	l1-p2943	GGT7	2300	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p2219	1	0	56
 C-terminal/snorkel	l1-p2954	l1-p2954-a1	l1-p2954	KLRG1	881	2	True	SapI	True	True	True	1	0		56	l1-p3376	1	0	56
 C-terminal/snorkel	l1-p2957	l1-p2957-a1	l1-p2957	MARCO	1874	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		56	l1-p3088-a6	1	0	56
 C-terminal/snorkel	l1-p2969	l1-p2969-a1	l1-p2969	SLC47A1	2021	2	True	SapI	True	True	True	1	0		56	l1-p0441-a2	1	0	56
@@ -2049,7 +2049,7 @@ N at residue 1, multipass	l1-p1432:igk_tag	l1-p1432-a1	l1-p1432	OR2T5	1322	2	Tru
 N at residue 1, multipass	l1-p1433:igk_tag	l1-p1433-a1	l1-p1433	OR2T8	1313	2	True	AarI;PaqCI;SapI	True	True	True	1	0		49	l1-p1881-a4	1	0	49
 N at residue 1, multipass	l1-p1434:igk_tag	l1-p1434-a1	l1-p1434	OR2V1	1322	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p1435:igk_tag	1	0	56
 N at residue 1, multipass	l1-p1435:igk_tag	l1-p1435-a1	l1-p1435	OR2V2	1322	2	True	AarI;PaqCI;SapI	True	True	True	1	0		56	l1-p1434:igk_tag	1	0	56
-N at residue 1, multipass	l1-p1436:igk_tag	l1-p1436-a1	l1-p1436	OR2W1	1337	2	True	SapI	True	True	True	1	0		48	l1-p2943	1	0	48
+N at residue 1, multipass	l1-p1436:igk_tag	l1-p1436-a1	l1-p1436	OR2W1	1337	2	True	SapI	True	True	True	1	0		47	l1-p0933	1	0	47
 N at residue 1, multipass	l1-p1437:igk_tag	l1-p1437-a1	l1-p1437	OR2W3	1319	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p1448:igk_tag	1	0	48
 N at residue 1, multipass	l1-p1438:igk_tag	l1-p1438-a1	l1-p1438	OR2Y1	1310	2	True	BtgZI;SapI	True	True	True	1	0		47	l1-p0925	1	0	47
 N at residue 1, multipass	l1-p1439:igk_tag	l1-p1439-a1	l1-p1439	OR3A1	1322	2	True	SapI	True	True	True	1	0		48	l1-p1242:igk_tag	1	0	48
