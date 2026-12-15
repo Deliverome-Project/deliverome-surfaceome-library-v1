@@ -41,7 +41,7 @@ repository's release
 (and archived on Zenodo at Concept DOI
 [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923))
 as two tarballs matching [`bundle_manifest.tsv`](library/l1/orf-design/reviewer-package/bundle_manifest.tsv),
-which indexes **3,692 files**: **3,409** `read_by_replay=yes` files [3.54 GB uncompressed]
+which indexes **3,696 files**: **3,413** `read_by_replay=yes` files [3.57 GB uncompressed]
 and **283** `read_by_replay=no` supplement files [1.98 GB uncompressed].
 For `bundle-2026-12-09`: `l1-reviewer-bundle-2026-12-09.tar.gz` holds the replay files and historical replay snapshots
 (1.56 GB compressed, SHA-256 `a3299fa18bb614a8a762b3f004fb38fda807d0b1df6a90430a39d63f9614c647`)
@@ -55,7 +55,7 @@ checked by automated tests:
 
 | Source | What | How to get it |
 |---|---|---|
-| Release tarballs (complete offline bundle) | all **3,692** input files (5.52 GB uncompressed): Deliverome's predictions, curation tables, and historical replay snapshots alongside the pinned upstream reference releases | unpack the two tarballs from release [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09) (or Zenodo [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)) using the commands below |
+| Release tarballs (complete offline bundle) | all **3,696** input files (5.55 GB uncompressed): Deliverome's predictions, curation tables, and historical replay snapshots alongside the pinned upstream reference releases | unpack the two tarballs from release [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09) (or Zenodo [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)) using the commands below |
 | Public R2 bucket (`home=public_r2`) | individually addressable copies of **2,995** upstream release files (3.55 GB): AlphaFold DB v6, Ensembl 115/116 & Compara, UniProt, Pfam-A, HPA v23, GTEx v10, APPRIS, and accessible-surfaceome 1.3.0 | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
 
 ```bash

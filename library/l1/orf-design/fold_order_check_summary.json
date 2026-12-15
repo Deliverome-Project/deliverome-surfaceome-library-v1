@@ -1,7 +1,7 @@
 {
   "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-isoform-cleanup-38/l1_order_inserts_recoded.fasta",
   "order_of_record_sha256": "8e110bd06c9de25fba1b131978abb60a5c14a89557ceecc8e37be874545a0c26",
-  "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at baf002f5 (PR #301)",
+  "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at caff7e4b (PR #301)",
   "inserts": 3360,
   "status": {
     "ok": 3360

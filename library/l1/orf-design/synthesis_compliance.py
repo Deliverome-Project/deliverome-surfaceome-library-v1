@@ -84,7 +84,7 @@ from deliverome_analysis.cloning.plasmid_qc import P003_CASSETTE_PEPTIDE  # noqa
 #: 2026-11-14b and the SLC68A1 arm; #331/#333 internal redesign; #324 disposition gate). A
 #: commit on main, so main alone rebuilds the order (pinned_refs stage). 496d3482 was the
 #: draft integration branch and is superseded.
-INPUT_REF = "baf002f5bc4f651b5829f52fd7b76d3d9784d72a"
+INPUT_REF = "caff7e4b871157db11f8e8830929b2b5fb1137d4"
 RUNG_REFS = {
     "nterm": INPUT_REF,
     "multipass": INPUT_REF,
