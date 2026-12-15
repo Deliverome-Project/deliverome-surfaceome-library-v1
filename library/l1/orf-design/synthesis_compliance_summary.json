@@ -1,22 +1,22 @@
 {
   "input_refs": {
-    "nterm": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
-    "multipass": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
-    "type3": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
-    "internal": "ea713c05b32fe1e28798e137f5fd45b156bcc87b",
-    "cterm": "ea713c05b32fe1e28798e137f5fd45b156bcc87b"
+    "nterm": "baf002f5bc4f651b5829f52fd7b76d3d9784d72a",
+    "multipass": "baf002f5bc4f651b5829f52fd7b76d3d9784d72a",
+    "type3": "baf002f5bc4f651b5829f52fd7b76d3d9784d72a",
+    "internal": "baf002f5bc4f651b5829f52fd7b76d3d9784d72a",
+    "cterm": "baf002f5bc4f651b5829f52fd7b76d3d9784d72a"
   },
   "input_sha256": {
-    "constructs_l1_nterm.fasta": "3d0a25fc7d0ee94ee1841f8f8b92c86efbf31a3e4d013f78ee2e831e26263437",
-    "constructs_l1_nterm.tsv": "44db03b036cae3894112877fc0850e343e717a8c4aeccb392246eb424bb3bc85",
-    "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
-    "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
-    "constructs_l1_type3.fasta": "e3a7aa83452455072c880c0a865aaefaf06bf536202e617955ae3013fc1d01f6",
-    "constructs_l1_type3.tsv": "3fbeb883aa769bb391cb9039a30a6f488adf9a7db5a0ad3596fb53cf08d48190",
-    "constructs_l1_internal.fasta": "620271c32f6aaff21eb4251d3fa56dd689f6b13c2a1ece7ea3861fbcff0bf745",
-    "constructs_l1_internal.tsv": "5b79a8d62e91515b326d2ef8524b9a1284df4d822f892c9984f283344711fb3e",
-    "constructs_l1_cterm.fasta": "e9a416245aa9fd5331454b389f0b1ce34e7a5e96e4b9b0263c7baca296970e89",
-    "constructs_l1_cterm.tsv": "fbec8041a76034ec59bc128c93ea892a4502da6aa072b98ea2b3c39d8c8339aa"
+    "constructs_l1_nterm.fasta": "8010831b212980bd33356649bf70261fbffcddfe8052545f5662c938788c581e",
+    "constructs_l1_nterm.tsv": "bf9e6ace1497c7495da73a0786275f24e0f38de8d97ccbe207627b99ca8559ae",
+    "constructs_l1_multipass.fasta": "f452816f340b4429b19c2180d0d7215ca7a33ee761ac1115c091602c5a7eebcf",
+    "constructs_l1_multipass.tsv": "9e11b7d2739a11ccf9adb69c9f7881a0a845b8c9d4703c9c1292467dcdadad2d",
+    "constructs_l1_type3.fasta": "96ccc7bc420d2dbbe2b78376c40881dcb875dda5529bc466dfacf24db88f772f",
+    "constructs_l1_type3.tsv": "898e2e4503bb995392e76b2c0423c3644294b841392294c5ea1a5da60e1d1ad5",
+    "constructs_l1_internal.fasta": "31a3f0d4683b16288b7fdf5d76a17cedf59b56a2291daec06dae58349eee649d",
+    "constructs_l1_internal.tsv": "e7fdcd3ffd2d57bc8cb35b5dbea16f4f9f01eaddac2b7d9c47f5db64ec59afd4",
+    "constructs_l1_cterm.fasta": "d973be6b777fed7ddc18cdfef86ab979338d8d9882ecd25908ac71a9641b8c36",
+    "constructs_l1_cterm.tsv": "d28f82ae08d4c3c6fa230d0e86f47234064f8b796aa9be81ad22a0e5e21e5429"
   },
   "inserts": 3360,
   "rules": {
@@ -30,43 +30,43 @@
     "min_codon_usage": 0.1
   },
   "status": {
-    "pass": 3095,
-    "fixed": 239,
+    "pass": 3098,
+    "fixed": 236,
     "not_fully_fixable": 26
   },
   "category_before": {
-    "Low": 2417,
-    "Medium": 719,
-    "High": 179,
-    "Not Accepted": 45
+    "Low": 2416,
+    "Medium": 723,
+    "High": 177,
+    "Not Accepted": 44
   },
   "category_after": {
-    "Low": 2430,
-    "Medium": 904,
+    "Low": 2428,
+    "Medium": 906,
     "High": 26
   },
   "cassette_end_windows_over_margin": {
-    "before": 252,
-    "after": 251
+    "before": 265,
+    "after": 265
   },
-  "codons_recoded": 840,
-  "inserts_recoded": 247,
-  "members_recoded": 200,
+  "codons_recoded": 835,
+  "inserts_recoded": 244,
+  "members_recoded": 199,
   "members": 2800,
   "recodes_by_reason": {
     "domestication_early_atg": 4,
-    "gc50_high": 544,
+    "gc50_high": 540,
     "native_polya_dse": 30,
     "domestication_polya": 3,
     "direct_repeat": 239,
     "domestication_splice_donor": 7,
-    "tn5_me": 13
+    "tn5_me": 12
   },
   "provisional_barcodes_checked": 3644,
   "barcodes_assigned": 3360,
   "barcode_n_bases_in_order": 0,
   "provisional_barcodes_inside_an_insert": 0,
-  "recode_log_sha256": "20082d76dd58d735e2dce67300fbcfb81caf6cddf51f26a716f24c060007bad5",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes-r2/l1_order_inserts_recoded.fasta",
-  "recoded_fasta_sha256": "c7f1c0f0efd46781e91da39d10e958e00b5f75e93dd896d995202f173e73a4b5"
+  "recode_log_sha256": "40d58c2696d38a69e7ee65ead869bc1510cc6d68d3f2d87c2edfa1bac87f9836",
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-isoform-cleanup-38/l1_order_inserts_recoded.fasta",
+  "recoded_fasta_sha256": "8e110bd06c9de25fba1b131978abb60a5c14a89557ceecc8e37be874545a0c26"
 }
