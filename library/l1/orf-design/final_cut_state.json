@@ -1,5 +1,7 @@
 {
   "main": "8479a0bc0cb683ebf551f154f11c61750031b17f",
   "tag": "2026-12-14-ortholog-refseq-fixes",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta"
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
+  "fasta_sha256": "3f9766456bbc774138a7374912814b37a77dea5b3bcbdbab7b639e11a268bdd2",
+  "published_from": "af9dff2f24f5e28fc34bb665c87d80c2a4d5cb1e"
 }

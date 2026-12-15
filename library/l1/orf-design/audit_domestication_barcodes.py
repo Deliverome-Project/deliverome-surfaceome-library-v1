@@ -794,7 +794,7 @@ RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-re
 #: 2026-12-09 (2026-12-09-pre-freeze-i11d): 3,341 inserts on the five rungs (35 plates), EF1a p0076
 #: default, 150 isoforms + 200 orthologs, real ViennaRNA-screened barcodes, 20-variant high-frequency
 #: human tag palette + per-arm diversified GGGGS linkers, and TMDET + SYGQ-clean i11 cleanup.
-RECODED_SHA256 = "af5152a4cd05cbaa0c35cbc4fbdbb5a99354f1535f8fe43ea1b7180e45ad8404"
+RECODED_SHA256 = "3f9766456bbc774138a7374912814b37a77dea5b3bcbdbab7b639e11a268bdd2"
 #: The synthesis_recodes.tsv this order was made with.
 RECODES_REF = "6103e12231fd1a7224ff645134b27d17bd81f093"
 RUNG_OF_TAG = {
