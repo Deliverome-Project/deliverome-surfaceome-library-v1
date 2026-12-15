@@ -56,7 +56,7 @@ checked by automated tests:
 | Source | What | How to get it |
 |---|---|---|
 | Release tarballs (complete offline bundle) | all **3,696** input files (5.55 GB uncompressed): Deliverome's predictions, curation tables, and historical replay snapshots alongside the pinned upstream reference releases | unpack the two tarballs from release [`bundle-2026-12-09`](https://github.com/Deliverome-Project/deliverome-surfaceome-library-v1/releases/tag/bundle-2026-12-09) (or Zenodo [`10.5281/zenodo.24910923`](https://doi.org/10.5281/zenodo.24910923)) using the commands below |
-| Public R2 bucket (`home=public_r2`) | individually addressable copies of **2,995** upstream release files (3.55 GB): AlphaFold DB v6, Ensembl 115/116 & Compara, UniProt, Pfam-A, HPA v23, GTEx v10, APPRIS, and accessible-surfaceome 1.3.0 | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
+| Public R2 bucket (`home=public_r2`) | individually addressable copies of **2,996** upstream release files (3.56 GB): AlphaFold DB v6, Ensembl 115/116 & Compara, UniProt, Pfam-A, HPA v23, GTEx v10, APPRIS, and accessible-surfaceome 1.3.0 | open the direct HTTPS URL in the `location` column of [`data_locations.tsv`](library/l1/orf-design/reviewer-package/data_locations.tsv) (no account needed), or run `uv run --locked python library/l1/orf-design/reviewer-package/public_data.py fetch --out ../l1-reviewer-bundle` (checks every SHA-256) |
 
 ```bash
 gh release download bundle-2026-12-09 --repo Deliverome-Project/deliverome-surfaceome-library-v1 --dir ..

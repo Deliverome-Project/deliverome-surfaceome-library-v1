@@ -101,10 +101,10 @@ or active record constant pins is missing.
 | `deliverome_curation` | 358 | 71 | internal inputs: curation calls, the compiled expression table, the vector backbone map, DeepTMHMM and NetGPI predictions, ColabFold structures, the ortholog draw inputs, and the audited tag-site literature positives the brief cites |
 | `deliverome_record` | 88 | 128 | published library records: what the replay is compared with, the Compara 116 ortholog draw and its verification, the ortholog correspondence review, and the Section 8 confirmed-site ranker benchmark tables |
 
-Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,696 files: **2,995**
+Data homes in [`data_locations.tsv`](data_locations.tsv) mirror the same 3,696 files: **2,996**
 public files on R2 (including Pfam-A, GTEx v10, and APPRIS under CC BY-NC-ND 4.0 unmodified;
-3.55 GB total; direct HTTPS URLs in the `location` column) and **701** files in the release
-tarballs (1.91 GB). Reviewers receive the full bundle, all five classes. A bundle can still be
+3.56 GB total; direct HTTPS URLs in the `location` column) and **700** files in the release
+tarballs (2.00 GB). Reviewers receive the full bundle, all five classes. A bundle can still be
 packed without a class (`bundle.py pack --exclude-class ...`); the stages that read the missing
 files then fail with a message naming the absent key.
 
