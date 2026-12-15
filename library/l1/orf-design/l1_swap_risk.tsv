@@ -177,7 +177,7 @@ l1-p0175	BDKRB2	library_reference	N at residue 1, multipass	51	l1-p2357	51	l1-p2
 l1-p0176	BEST1	library_reference	internal	367	l1-p1572	56	l1-p1848	53	l1-p1908
 l1-p0177	BEST2	library_reference	internal	366	l1-p1735	56	l1-p3274	56	l1-p0705
 l1-p0178	BEST3	library_reference	internal	368	l1-p0507	56	l1-p2222	56	l1-p1924
-l1-p0179	BEST4	library_reference	internal	50	l1-p0270	50	l1-p0270	50	l1-p0270
+l1-p0179	BEST4	library_reference	internal	76	l1-p3358	76	l1-p3358	76	l1-p3358
 l1-p0180	BMPR1A	library_reference	N after SP	51	l1-p1314	51	l1-p1314	51	l1-p1314
 l1-p0181	BMPR1B	library_reference	N at residue 1, single-pass (type III)	1550	l1-p3229	1550	l1-p3229	1550	l1-p3229
 l1-p0182	BMPR2	library_reference	N after SP	50	l1-p0336	50	l1-p0336	50	l1-p0336
@@ -1041,7 +1041,7 @@ l1-p1043	KCNQ5	library_reference	internal	366	l1-p1011	56	l1-p1656	56	l1-p0109
 l1-p1044	KCNT1	library_reference	internal	3495	l1-p3252	3495	l1-p3252	3495	l1-p3252
 l1-p1045	KCNT2	library_reference	internal	365	l1-p2159	56	l1-p3197	56	l1-p1936
 l1-p1046	KCNU1	library_reference	N at residue 1, multipass	49	l1-p0512	49	l1-p0512	49	l1-p0512
-l1-p1047	KDR	library_reference	N after SP	48	l1-p3358	48	l1-p3358	48	l1-p3358
+l1-p1047	KDR	library_reference	N after SP	48	l1-p1282	48	l1-p1282	48	l1-p1282
 l1-p1048	KEL	library_reference	C-terminal	203	l1-p1641	56	l1-p1025	56	l1-p1569
 l1-p1049	KIAA0319	library_reference	N after SP	49	l1-p0630	49	l1-p0630	49	l1-p0630
 l1-p1050	KIAA2013	library_reference	internal	143	l1-p2999	143	l1-p2999	143	l1-p2999
@@ -1274,7 +1274,7 @@ l1-p1278	NCR3	library_reference	N after SP	68	l1-p2960	68	l1-p2960	68	l1-p2960
 l1-p1279	NCR3LG1	library_reference	N after SP	48	l1-p0299	48	l1-p0299	48	l1-p0299
 l1-p1280	NECTIN1	library_reference	N after SP	50	l1-p0394	50	l1-p0394	50	l1-p0394
 l1-p1281	NECTIN2	library_reference	N after SP	51	l1-p0399	51	l1-p0399	51	l1-p0399
-l1-p1282	NECTIN3	library_reference	N after SP	51	l1-p3358	51	l1-p3358	51	l1-p3358
+l1-p1282	NECTIN3	library_reference	N after SP	49	l1-p3180	49	l1-p3180	49	l1-p3180
 l1-p1283	NECTIN4	library_reference	N after SP	51	l1-p2324	51	l1-p2324	51	l1-p2324
 l1-p1284	NEGR1	library_reference	N after SP	51	l1-p2283	51	l1-p2283	51	l1-p2283
 l1-p1285	NEO1	library_reference	N after SP	49	l1-p1180	49	l1-p1180	49	l1-p1180
@@ -2736,7 +2736,7 @@ l1-p3354	ADCY8	ortholog	internal	74	l1-p0051	74	l1-p0051	74	l1-p0051
 l1-p3355	ABCC4	ortholog	internal	365	l1-p0127	56	l1-p1850	56	l1-p0300
 l1-p3356	GDPD2	ortholog	internal	68	l1-p0687	68	l1-p0687	68	l1-p0687
 l1-p3357	DCST1	ortholog	internal	89	l1-p0506	89	l1-p0506	89	l1-p0506
-l1-p3358	BEST4	ortholog	internal	51	l1-p1282	51	l1-p1282	51	l1-p1282
+l1-p3358	BEST4	ortholog	internal	76	l1-p0179	76	l1-p0179	76	l1-p0179
 l1-p3359	SERINC2	isoform	internal	1370	l1-p1797	1370	l1-p1797	1370	l1-p1797
 l1-p3360	GFRA4	isoform	N after SP	350	l1-p0693	350	l1-p0693	350	l1-p0693
 l1-p3361	CRB3	isoform	N after SP	50	l1-p0574	50	l1-p0574	50	l1-p0574

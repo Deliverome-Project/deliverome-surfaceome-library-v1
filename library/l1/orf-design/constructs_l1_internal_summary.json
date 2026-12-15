@@ -33,6 +33,6 @@
     5177
   ],
   "cassette": "p003 tandem, this arm's own linker encoding (l1_arm_cassette_encodings.tsv)",
-  "constructs_key": "sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-13-oversized-lyso-tx/candidate_constructs.json",
+  "constructs_key": "sprint4/s4e9-orf-design-fg-panel/library-candidates/2026-12-14-ortholog-refseq-fixes/candidate_constructs.json",
   "barcode": "20-N placeholder; barcodes not reserved (issue #1)"
 }

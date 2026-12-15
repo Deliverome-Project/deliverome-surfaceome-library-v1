@@ -79,9 +79,9 @@ import pandas as pd
 # (topo_2026_12_02_isoform_150_refill, human_isoforms), for FAP:ENST00000856822 (l1-p3342),
 # which refills the TMEM222 isoform slot (Becca Carlson, 2026-12-02; s4e9
 # publish_isoform_redraw_topology.py --mode refill_2026_12_02). 71,759 rows; all earlier rows kept.
-SNAPSHOT_KEY = "accessible-surfaceome/topology/2026-12-13-oversized-26/topology.parquet"
+SNAPSHOT_KEY = "accessible-surfaceome/topology/2026-12-14-ortholog-refseq-fixes/topology.parquet"
 #: SHA-256 of the object at :data:`SNAPSHOT_KEY`.
-SNAPSHOT_SHA256 = "22fb0b436103a2fc9f0246e00a9af46efdf96d91c2957c794ddca7db58ece2c6"
+SNAPSHOT_SHA256 = "18ef68a3b6d05fc523a5961c32611e34e5600e2e503190ea4d826203a4c91153"
 
 # 2026-11-10: the ortholog CDS-policy snapshot, adopted with that panel (s4e9
 # adopt_ortholog_cds_policy.py). It is the 2026-11-01 export (topology_public with the

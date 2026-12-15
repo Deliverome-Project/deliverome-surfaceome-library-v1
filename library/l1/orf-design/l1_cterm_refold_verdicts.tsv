@@ -180,12 +180,12 @@ l1-p2526	TMPRSS4	161dfc6ea95d40f8edfcd1cb856bcb6b70f9eef893b2a09818cc9bb56c2c720
 l1-p2528	TRPV1	0124d5124d78bd8ccad8d425d17e8f2f2b0e9296c28f2f8bccb4cafa5b596315	pass		0.987		0.974	1.19	30.6	0.719	0.669	0	AFDB AF-A0A3B3ISI9-F1-model_v6
 l1-p2542	CD38	3315de81ed970e511fd9cedcb1a0edf48dba6bc03689e46ed6ddca85958cdf6d	pass		0.974	0.99	0.953	1.66	38.0	0.353	0.609	0	AFDB AF-Q5VAN0-F1-model_v6
 l1-p2561	DPP4	aa2cf594e27a794ecda0a0392f07866a61331b86865fb517a2db6195406d98e8	pass		0.982	0.997	0.981	2.36	30.9	0.733	0.716	0	AFDB AF-A0A2K5VXJ1-F1-model_v6
-l1-p2617	TFRC	2ddb7b99d717ca41573ec85c333348a4044e9af917065bc780fd643f5c2412b1	pass		0.977	0.988	0.971	3.12	27.7	0.753	0.739	0	AFDB AF-A0A2K5X958-F1-model_v6
+l1-p2617	TFRC	88342acff838ced80be054aa5b792934cd698ce5aa70ca3226a242bcd463eb92	pass		1.0	0.997	0.991	1.02	30.6	0.596	0.789	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-12-14-ortholog-refseq-fixes/n.d2dbf829d7e928e1.pdb
 l1-p2628	VTCN1	921d9b2c2c8881c5291f7434002df2dedd98748e043cefcde7f172782a3ea989	pass		1.0		0.988	0.65	35.4	0.732	0.733	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/colabfold/2026-10-14/ENSMFAP00000008020.pdb
 l1-p2637	ATP1B1	bde17e25f4876f0370b21f596571c73b209990c483ca5f6b8331d2effc1b678c	pass		0.98	0.945	0.968	1.14	42.6	0.512	0.591	1	AFDB AF-P14094-F1-model_v6
 l1-p2936	CD207	2c0bad6652437bbfbaf8a0538d61d62c2a6be192cb3e473faceead3e47ee7be0	pass		1.0	1.0	0.986	0.74	45.3	0.608	0.656	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/colabfold/2026-11-10-l1-orthologs/ENSMFAP00000004635.pdb
 l1-p2937	CD72	1832169c5b38296b600c64bd1454012261192ea5188489aa39b4ec5f1a74a25b	pass		0.993	0.963	0.96	1.15	41.5	0.463	0.561	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/colabfold/2026-11-10-l1-orthologs/ENSMFAP00000019852.pdb
-l1-p2943	GGT7	5c936c4aa5f7ea2d29d8a5f04b7d80f11fbd56be382152d689a5eb67d3836721	pass		1.0	1.0	0.999	0.26	30.8	0.601	0.804	0	own untagged refold native.e7117e31ede3.pdb
+l1-p2943	GGT7	2a4419038d8bb3226b8c6c579cbf9d3f80a47599d3c18dbb11870ab9bf8b31e1	pass		1.0	0.997	0.999	0.25	30.7	0.627	0.768	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/tagged/2026-12-14-ortholog-refseq-fixes/n.6f7890a9a44096e5.pdb
 l1-p2954	KLRG1	94a60d2204b4cd2ea3b0e73f7fa4c3533fb435fee11da61444ed16039a00a996	pass		0.999	0.997	0.818	5.89	45.5	0.534	0.597	0	own untagged refold native.f76f140635a7.pdb
 l1-p2957	MARCO	aca430467052b3cdd3a5243728bc74aaf8b3c1cca64342c27694ab4d0e5d8383	pass		0.975	1.0	0.651	4.02	42.3	0.557	0.603	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/colabfold/2026-11-10-l1-orthologs/ENSMFAP00000043122.pdb
 l1-p2969	SLC47A1	20a6bdf19bc8bad76f8001faf18c76b0fc1d3da727de9f7105e84a13cd772525	pass		0.998	0.951	0.999	0.21	36.9	0.632	0.684	0	processed://sprint4/s4e9-orf-design-fg-panel/predicted-structures/colabfold/2026-11-10-l1-ortholog-mismatched/l1-p2969.pdb

@@ -154,7 +154,9 @@ ARM_DECISIONS = (
 # TRPV2, HLA-F alpha3-stalk @300, CDC50B; +3 C-term snorkels on TSPAN3, SLC11A2, TRPV2).
 # 2026-12-13 iso-orth-1loop: held 49 redundant loop_2/loop_3 arms across 42 isoform (18) and
 # ortholog (15 mouse, 16 cyno) CDSs, keeping single best internal loop + paired C-term snorkels.
-ARM_DECISIONS_SHA256 = "a1a94aa7c1709909cc4d78d09cf92dcfd468c4e3f8c26f1057ab1071235b3db8"
+# 2026-12-14 ortholog-refseq-fixes: updated cyno BEST4 (l1-p3358-a1 @270) and cyno GDPD2
+# (l1-p3356-a1 @414) to their RefSeq-repaired CDS coordinates and refold verdicts.
+ARM_DECISIONS_SHA256 = "8d1ef2460830930ffbeba0b805fa87b106902e25ae156d43ee5841a85f1f9a4d"
 
 
 def arm_designs(expected_sha256: str = ARM_DECISIONS_SHA256) -> dict[str, dict] | None:

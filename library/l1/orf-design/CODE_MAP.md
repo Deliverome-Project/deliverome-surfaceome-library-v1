@@ -71,6 +71,7 @@ Status: `stage` (a pipeline stage runs it), `test` (a pytest module), `called` (
 | [`audit_non_atg_alternatives.py`](audit_non_atg_alternatives.py) | called | Adjudicate annotated ATG alternatives for uncertain non-ATG library forms. | — |
 | [`audit_order_maps.py`](audit_order_maps.py) | one-off | Run the pre-order checks over every GenBank map in the p0022-p0038 batch. | — |
 | [`audit_ortholog_cds_eligibility.py`](audit_ortholog_cds_eligibility.py) | called | Gate every Compara116 target-gene transcript before protein correspondence scoring. | — |
+| [`audit_ortholog_quality.py`](audit_ortholog_quality.py) | documented | Automated quality and multi-database consensus audit for mouse & cyno orthologs. | `ortholog_quality_audit.tsv`, `ortholog_quality_audit_summary.json` |
 | [`audit_reference_signal_peptides.py`](audit_reference_signal_peptides.py) | documented | Audit: L1 library references whose designed protein starts downstream of the gene's signal peptide. | `l1_reference_signal_peptide_audit.tsv` |
 | [`backfill_l1_structure_global.py`](backfill_l1_structure_global.py) | one-off | Backfill protrusion_14 and d_other_domain for all L1 internal CDSs, and build the ProDomino queue. | — |
 | [`barcode_prefix_screen.py`](barcode_prefix_screen.py) | called | Keep barcodes distinct over the bases in situ sequencing reads. | — |
