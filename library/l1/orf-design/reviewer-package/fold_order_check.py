@@ -45,12 +45,10 @@ REPO = EXP.parents[2]
 EXP_REL = "library/l1/orf-design"
 
 #: The order of record (synthesis_compliance.FASTA_KEY), pinned by SHA-256.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta"
-FASTA_SHA256 = "af5152a4"  # prefix; superseded: 2026-12-09-pre-freeze-i11c/ (767caa19), 2026-12-09-pre-freeze-i11b/ (8cf6f11b)
+FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes-r2/l1_order_inserts_recoded.fasta"
+FASTA_SHA256 = "c7f1c0f0"  # prefix; superseded: 2026-12-13-oversized-lyso-tx/ (af5152a4)
 #: l1-tag-refold's structure table (PR #301) at the commit checked.
-REFOLD_COMMIT = (
-    "7c65a985"  # pre-freeze-i11c cut (2026-12-09 TMDET + SYGQ-clean geometry & biology cleanup)
-)
+REFOLD_COMMIT = "ea713c05"  # 2026-12-14-ortholog-refseq-fixes (15 RefSeq-repaired orthologs)
 STRUCTURES = f"{EXP_REL}/tag_refold_structures.tsv"
 #: A mature chain may drop at most this many N-terminal residues (leader + SP); longer
 #: differences are reported as unmatched, never silently accepted.

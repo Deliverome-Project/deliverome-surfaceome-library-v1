@@ -17,6 +17,40 @@
         "constructs_l1_type3.tsv": "3fbeb883aa769bb391cb9039a30a6f488adf9a7db5a0ad3596fb53cf08d48190"
       }
     },
+    "8479a0bc0cb683ebf551f154f11c61750031b17f": {
+      "made": "order of record 2026-12-14-ortholog-refseq-fixes (cut in its PR)",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/8479a0bc/rung_builds.tar",
+      "sha256": "2a3d2c247a02c1fadbde9519493572b9effdfaf300af808f77d8ad516a3fe507",
+      "files": {
+        "constructs_l1_cterm.fasta": "eb95fe80f6ad7afa9bf1e3d2877700406c45e19680cb24d8dafe17f734c878d8",
+        "constructs_l1_cterm.tsv": "fbec8041a76034ec59bc128c93ea892a4502da6aa072b98ea2b3c39d8c8339aa",
+        "constructs_l1_internal.fasta": "620271c32f6aaff21eb4251d3fa56dd689f6b13c2a1ece7ea3861fbcff0bf745",
+        "constructs_l1_internal.tsv": "5b79a8d62e91515b326d2ef8524b9a1284df4d822f892c9984f283344711fb3e",
+        "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
+        "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
+        "constructs_l1_nterm.fasta": "3d0a25fc7d0ee94ee1841f8f8b92c86efbf31a3e4d013f78ee2e831e26263437",
+        "constructs_l1_nterm.tsv": "44db03b036cae3894112877fc0850e343e717a8c4aeccb392246eb424bb3bc85",
+        "constructs_l1_type3.fasta": "e3a7aa83452455072c880c0a865aaefaf06bf536202e617955ae3013fc1d01f6",
+        "constructs_l1_type3.tsv": "3fbeb883aa769bb391cb9039a30a6f488adf9a7db5a0ad3596fb53cf08d48190"
+      }
+    },
+    "ea713c05b32fe1e28798e137f5fd45b156bcc87b": {
+      "made": "order of record 2026-12-15-ortholog-refseq-fixes-r2 (cut in its PR)",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/ea713c05/rung_builds.tar",
+      "sha256": "904fb462c0fa72cf2c3257d47442db8397e2393110a3d2a3e6191fbd4f823de9",
+      "files": {
+        "constructs_l1_cterm.fasta": "e9a416245aa9fd5331454b389f0b1ce34e7a5e96e4b9b0263c7baca296970e89",
+        "constructs_l1_cterm.tsv": "fbec8041a76034ec59bc128c93ea892a4502da6aa072b98ea2b3c39d8c8339aa",
+        "constructs_l1_internal.fasta": "620271c32f6aaff21eb4251d3fa56dd689f6b13c2a1ece7ea3861fbcff0bf745",
+        "constructs_l1_internal.tsv": "5b79a8d62e91515b326d2ef8524b9a1284df4d822f892c9984f283344711fb3e",
+        "constructs_l1_multipass.fasta": "a433ff8e0418af012fc5ec91f2d154472c91fa60f845c44b0bcfc0712838d918",
+        "constructs_l1_multipass.tsv": "d55b5691506864deb8aa3b2c966ba54a8b0c31a6223672092fac0fd9841bc827",
+        "constructs_l1_nterm.fasta": "3d0a25fc7d0ee94ee1841f8f8b92c86efbf31a3e4d013f78ee2e831e26263437",
+        "constructs_l1_nterm.tsv": "44db03b036cae3894112877fc0850e343e717a8c4aeccb392246eb424bb3bc85",
+        "constructs_l1_type3.fasta": "e3a7aa83452455072c880c0a865aaefaf06bf536202e617955ae3013fc1d01f6",
+        "constructs_l1_type3.tsv": "3fbeb883aa769bb391cb9039a30a6f488adf9a7db5a0ad3596fb53cf08d48190"
+      }
+    },
     "2809c26b5b3d5b70a8d0874d1df100e626a4afa0": {
       "made": "order of record 2026-12-13-oversized-26 (cut in its PR)",
       "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/2809c26b/rung_builds.tar",

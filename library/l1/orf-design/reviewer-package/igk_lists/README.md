@@ -19,4 +19,4 @@ One file per group of the brief's Igκ-leader table, written by
 
 | File | CDSs | Breakdown |
 |---|---:|---|
-| [`gpcr_native_sp.tsv`](gpcr_native_sp.tsv) | 99 | 7-TM GPCRs on N-after-SP (`83` keep native SP, `16` swap to Igκ) |
+| [`gpcr_native_sp.tsv`](gpcr_native_sp.tsv) | 100 | 7-TM GPCRs on N-after-SP (`84` keep native SP, `16` swap to Igκ) |

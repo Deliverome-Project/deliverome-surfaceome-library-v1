@@ -84,7 +84,7 @@ from deliverome_analysis.cloning.plasmid_qc import P003_CASSETTE_PEPTIDE  # noqa
 #: 2026-11-14b and the SLC68A1 arm; #331/#333 internal redesign; #324 disposition gate). A
 #: commit on main, so main alone rebuilds the order (pinned_refs stage). 496d3482 was the
 #: draft integration branch and is superseded.
-INPUT_REF = "7c65a9857b99bc4b29cf6d529c0a0611d654e6b3"
+INPUT_REF = "ea713c05b32fe1e28798e137f5fd45b156bcc87b"
 RUNG_REFS = {
     "nterm": INPUT_REF,
     "multipass": INPUT_REF,
@@ -100,7 +100,7 @@ INSERT_NUMBERING = HERE / "l1_insert_numbering.tsv"
 RECODES = HERE / "synthesis_recodes.tsv"
 SUMMARY = HERE / "synthesis_compliance_summary.json"
 #: The order of record. Versioned by date: a new run writes a new key, never over an old one.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta"
+FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-ortholog-refseq-fixes-r2/l1_order_inserts_recoded.fasta"
 DOMESTICATION_EDITS = HERE / "l1_domestication_edits.tsv"
 #: Superseded orders of record, kept unchanged: 2026-12-07-pre-freeze-i7 (sha256 89d3c41f…, real
 #: barcodes, linkers diversified, p003 tag codons); 2026-11-21-arm-linkers (sha256 8b1c4ed3…, the
