@@ -2734,9 +2734,9 @@ l1-p3352	l1	ortholog	mouse	AVPR1B	N at residue 1, multipass	N at residue 1	0		7	
 l1-p3353	l1	ortholog	cyno	PAQR5	internal	internal	0		8	0	330	21	21	274	inter_tm			cyno_ortholog	topo_2026_05_16	de4eab2b848b6cfe7930c0a32e58e6368d7bee172b0366521ece1d0c6cb7ba0a
 l1-p3354	l1	ortholog	cyno	ADCY8	internal	internal	0		12	0	1250	26	26	806	inter_tm			cyno_ortholog	topo_2026_05_16	6977c3cd6990fc67e4d99287c3fb92e182b5a696722fb5e41e2a9140448ea8fb
 l1-p3355	l1	ortholog	cyno	ABCC4	internal	internal	0		12	0	1325	41	41	732	inter_tm			cyno_ortholog	topo_2026_05_16	fcd9fbcc7cfcc1a4bd1743086fa073d0be97b9adb49ee75af852403357a7c958
-l1-p3356	l1	ortholog	cyno	GDPD2	internal	internal	0		6	0	539	281	281	210	internal			library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	758f3f6eaf7e76c29dedb30a016a492a561be89ccfb4bdac50ee2660e828994e
+l1-p3356	l1	ortholog	cyno	GDPD2	internal	internal	0		6	0	539	281	281	210	inter_tm			library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	758f3f6eaf7e76c29dedb30a016a492a561be89ccfb4bdac50ee2660e828994e
 l1-p3357	l1	ortholog	cyno	DCST1	internal	internal	0		6	0	706	243	243	137	inter_tm			cyno_ortholog	topo_2026_05_16	b6f6915e252b1a7cd3625d31df30a68f97b7c993ebfa33119a9be8a2df90f236
-l1-p3358	l1	ortholog	cyno	BEST4	internal	internal	0		4	0	473	30	30	254	internal			library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	5ce90e6cbd265d557ac74d469680bfcca493537b9ca8fac690bd17480021e095
+l1-p3358	l1	ortholog	cyno	BEST4	internal	internal	0		4	0	473	30	30	254	inter_tm			library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	5ce90e6cbd265d557ac74d469680bfcca493537b9ca8fac690bd17480021e095
 l1-p3359	l1	isoform	human	SERINC2	internal	internal	0		10	0	459	34	34	66	inter_tm			human_isoforms	topo_2026_05_25	58af545004426c8e5a9238256e2baa1be143be04f617b88063e0e22012212815
 l1-p3360	l1	isoform	human	GFRA4	N after SP	N after SP	0		0	20	299	0	279	21	no_tm			human_canonical	topo_2026_05_16	821492842e2f6e6620172dbdf8aed4672de020076c7afe6490f758be5f0e7cee
 l1-p3361	l1	isoform	human	CRB3	N after SP	N after SP	0		1	26	123	0	33	27	n_terminal			human_isoforms	topo_2026_05_25	a081aa20e7d88df0367a5eb4c123fc440e369de1bacc2ff09a901ccdcaeb4dae

@@ -1,7 +1,7 @@
 {
-  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta",
-  "order_of_record_sha256": "af5152a4cd05cbaa0c35cbc4fbdbb5a99354f1535f8fe43ea1b7180e45ad8404",
-  "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at 7c65a985 (PR #301)",
+  "order_of_record": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
+  "order_of_record_sha256": "3f9766456bbc774138a7374912814b37a77dea5b3bcbdbab7b639e11a268bdd2",
+  "refold_table": "library/l1/orf-design/tag_refold_structures.tsv at 8479a0bc (PR #301)",
   "inserts": 3360,
   "status": {
     "ok": 3360

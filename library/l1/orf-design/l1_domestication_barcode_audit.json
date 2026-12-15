@@ -1,5 +1,5 @@
 {
-  "integration_ref": "7c65a9857b99bc4b29cf6d529c0a0611d654e6b3",
+  "integration_ref": "8479a0bc0cb683ebf551f154f11c61750031b17f",
   "inserts": 3360,
   "by_rung": {
     "C-terminal/snorkel": 394,
@@ -83,7 +83,7 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-13-oversized-lyso-tx/l1_order_inserts_recoded.fasta",
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-14-ortholog-refseq-fixes/l1_order_inserts_recoded.fasta",
     "recoded_inserts": 3360,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
@@ -101,6 +101,6 @@
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "af5152a4cd05cbaa0c35cbc4fbdbb5a99354f1535f8fe43ea1b7180e45ad8404"
+    "recoded_fasta_sha256": "3f9766456bbc774138a7374912814b37a77dea5b3bcbdbab7b639e11a268bdd2"
   }
 }

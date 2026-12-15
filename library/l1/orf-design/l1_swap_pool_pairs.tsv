@@ -516,7 +516,6 @@ l1-p2425-a1	l1-p0480-a1	different CDS	isoform	library_reference	825	781	0.2915	4
 l1-p2217-a1	l1-p1912-a1	different CDS	library_reference	library_reference	56	12	0.0288	1e-08	2.054e-06	3e-10
 l1-p1683-a1	l1-p1362-a1	different CDS	library_reference	library_reference	51	7	0.0263	3e-09	7.3e-07	7e-11
 l1-p1627-a1	l1-p1611-a1	different CDS	library_reference	library_reference	417	373	0.1786	3.56e-07	7.3934e-05	6.354e-08
-l1-p1979-a1	l1-p2943-a1	different CDS	library_reference	ortholog	56	12	0.0288	2.3e-08	2.015e-06	6.7e-10
 l1-p1639-a2	l1-p1639-a4	same CDS	library_reference	library_reference	202	158	0.0964	1e-09	2.587e-06	1.4e-10
 l1-p0416-a1	l1-p2453-a1	different CDS	library_reference	isoform	51	7	0.0263	1.13e-07	2.156e-06	2.99e-09
 l1-p2452-a1	l1-p0950-a1	different CDS	isoform	library_reference	1081	1037	0.341	3.3e-08	3.919e-05	1.124e-08
@@ -731,6 +730,7 @@ l1-p0703-a1	l1-p0703-a2	same CDS	library_reference	library_reference	41	0	0.0213
 l1-p1653-a8	l1-p1653-a3	same CDS	library_reference	library_reference	42	0	0.0218	4e-09	8.22e-07	8e-11
 l1-p1624-a1	l1-p1630-a1	different CDS	library_reference	library_reference	418	374	0.179	3.65e-07	7.6337e-05	6.537e-08
 l1-p2320-a4	l1-p2422-a1	different CDS	library_reference	isoform	53	9	0.0273	2.9e-08	3.127e-06	8e-10
+l1-p0179-a2	l1-p3358-a1	different CDS	library_reference	ortholog	74	30	0.0377	1.2e-08	2.9e-06	4.6e-10
 l1-p1026-a5	l1-p2953-a3	different CDS	library_reference	ortholog	55	11	0.0283	4e-09	1.281e-06	1.2e-10
 l1-p1626-a1	l1-p1617-a1	different CDS	library_reference	library_reference	417	373	0.1786	3.58e-07	7.4494e-05	6.403e-08
 l1-p1630-a1	l1-p1621-a1	different CDS	library_reference	library_reference	417	373	0.1786	3.69e-07	7.6482e-05	6.598e-08
@@ -871,7 +871,6 @@ l1-p3012-a4	l1-p3012-a7	same CDS	ortholog	ortholog	41	0	0.0213	1.9e-08	1.871e-06
 l1-p1859-a5	l1-p0462-a1	different CDS	library_reference	library_reference	53	9	0.0273	4.3e-08	2.955e-06	1.18e-09
 l1-p2181-a2	l1-p2181-a3	same CDS	library_reference	library_reference	1211	1167	0.3615	1.2e-08	2.7996e-05	4.34e-09
 l1-p0390-a4	l1-p0390-a5	same CDS	library_reference	library_reference	500	456	0.2057	2e-09	6.291e-06	3.8e-10
-l1-p2251-a1	l1-p2943-a1	different CDS	library_reference	ortholog	53	9	0.0273	1e-08	8.55e-07	2.9e-10
 l1-p0419-a1	l1-p0698-a1	different CDS	library_reference	library_reference	56	12	0.0288	1e-08	8.86e-07	2.8e-10
 l1-p0257-a6	l1-p1023-a4	different CDS	library_reference	library_reference	53	9	0.0273	6e-09	1.129e-06	1.6e-10
 l1-p0225-a3	l1-p1749-a1	different CDS	library_reference	library_reference	51	7	0.0263	6e-09	9.61e-07	1.5e-10
@@ -1144,7 +1143,6 @@ l1-p2243-a1	l1-p1864-a3	different CDS	library_reference	library_reference	53	9	0
 l1-p1628-a1	l1-p1629-a1	different CDS	library_reference	library_reference	420	376	0.1797	3.45e-07	7.4079e-05	6.202e-08
 l1-p0402-a6	l1-p2222-a1	different CDS	library_reference	library_reference	53	9	0.0273	7.6e-08	1.308e-06	2.07e-09
 l1-p2246-a1	l1-p0704-a3	different CDS	library_reference	library_reference	56	12	0.0288	9e-09	1.093e-06	2.7e-10
-l1-p2219-a1	l1-p2943-a1	different CDS	library_reference	ortholog	56	12	0.0288	2.4e-08	2.085e-06	7e-10
 l1-p0992-a3	l1-p0992-a4	same CDS	library_reference	library_reference	822	778	0.2908	1e-08	2.0964e-05	3.02e-09
 l1-p2250-a1	l1-p2217-a1	different CDS	library_reference	library_reference	53	9	0.0273	4e-09	7.06e-07	1e-10
 l1-p0295-a5	l1-p0295-a7	same CDS	library_reference	library_reference	222	178	0.1048	1.2e-08	8.026e-06	1.23e-09
@@ -1244,7 +1242,6 @@ l1-p0078-a1	l1-p0848-a7	different CDS	library_reference	library_reference	53	9	0
 l1-p0273-a1	l1-p2496-a1	different CDS	library_reference	isoform	53	9	0.0273	7e-09	1.218e-06	1.8e-10
 l1-p0697-a1	l1-p1845-a3	different CDS	library_reference	library_reference	53	9	0.0273	8.6e-08	2.315e-06	2.35e-09
 l1-p0430-a1	l1-p0274-a1	different CDS	library_reference	library_reference	53	9	0.0273	4e-09	8.98e-07	1.1e-10
-l1-p1858-a3	l1-p2943-a1	different CDS	library_reference	ortholog	53	9	0.0273	3.5e-08	2.901e-06	9.7e-10
 l1-p3247-a4	l1-p0140-a1	different CDS	isoform	library_reference	56	12	0.0288	2.4e-08	1.395e-06	6.8e-10
 l1-p0162-a2	l1-p0162-a3	same CDS	library_reference	library_reference	2472	2428	0.4636	2.897e-06	0.000557948	1.34296e-06
 l1-p0300-a1	l1-p3227-a5	different CDS	library_reference	isoform	53	9	0.0273	5.1e-08	9.46e-07	1.39e-09
@@ -1634,7 +1631,6 @@ l1-p3273-a6	l1-p2429-a1	different CDS	isoform	isoform	53	9	0.0273	6.4e-08	2.611e
 l1-p2251-a1	l1-p2219-a1	different CDS	library_reference	library_reference	53	9	0.0273	5e-09	8.55e-07	1.2e-10
 l1-p3164-a1	l1-p3012-a7	different CDS	library_reference	ortholog	56	12	0.0288	6e-09	8.43e-07	1.8e-10
 l1-p0737-a1	l1-p3141-a1	different CDS	library_reference	isoform	752	708	0.2747	2.9e-08	3.1566e-05	7.91e-09
-l1-p2943-a1	l1-p3237-a1	different CDS	ortholog	isoform	53	9	0.0273	7.6e-08	4.554e-06	2.09e-09
 l1-p0132-a1	l1-p0132-a3	same CDS	library_reference	library_reference	42	0	0.0218	3e-09	7.66e-07	7e-11
 l1-p1624-a1	l1-p1615-a1	different CDS	library_reference	library_reference	418	374	0.179	3.68e-07	7.6337e-05	6.586e-08
 l1-p3046-a1	l1-p1915-a6	different CDS	ortholog	library_reference	53	9	0.0273	1.4e-08	1.841e-06	3.7e-10
@@ -1864,7 +1860,6 @@ l1-p1626-a1	l1-p1624-a1	different CDS	library_reference	library_reference	417	37
 l1-p0488-a3	l1-p0488-a4	same CDS	library_reference	library_reference	950	906	0.3173	5e-09	1.6257e-05	1.67e-09
 l1-p2325-a1	l1-p1240-a1	different CDS	library_reference	library_reference	53	9	0.0273	4.2e-07	1.841e-06	1.147e-08
 l1-p1799-a5	l1-p1840-a1	different CDS	library_reference	library_reference	53	9	0.0273	2.2e-08	2.467e-06	5.9e-10
-l1-p2943-a1	l1-p0466-a1	different CDS	ortholog	library_reference	53	9	0.0273	7e-08	4.554e-06	1.92e-09
 l1-p2283-a1	l1-p1284-a1	different CDS	library_reference	library_reference	51	7	0.0263	3e-09	8.46e-07	8e-11
 l1-p2947-a1	l1-p0913-a5	different CDS	ortholog	library_reference	82	38	0.0416	4.9e-08	6.461e-06	2.02e-09
 l1-p0075-a1	l1-p3120-a1	different CDS	library_reference	isoform	798	754	0.2854	1.5837e-05	0.000722927	4.52014e-06
@@ -2035,7 +2030,6 @@ l1-p1848-a3	l1-p0709-a3	different CDS	library_reference	library_reference	56	12	
 l1-p1043-a4	l1-p1043-a5	same CDS	library_reference	library_reference	1965	1921	0.4377	3.72e-07	0.000188813	1.6289e-07
 l1-p2234-a1	l1-p1225-a1	different CDS	library_reference	library_reference	51	7	0.0263	8e-09	8.46e-07	2e-10
 l1-p0222-a3	l1-p3091-a1	different CDS	library_reference	ortholog	52	8	0.0268	6e-09	1.191e-06	1.5e-10
-l1-p3358-a1	l1-p1282-a1	different CDS	ortholog	library_reference	51	7	0.0263	1.4e-08	2.092e-06	3.8e-10
 l1-p0433-a4	l1-p0433-a5	same CDS	library_reference	library_reference	212	168	0.1006	2e-09	3.126e-06	1.9e-10
 l1-p1654-a6	l1-p2078-a3	different CDS	library_reference	library_reference	56	12	0.0288	5e-09	1.358e-06	1.6e-10
 l1-p1621-a1	l1-p1613-a1	different CDS	library_reference	library_reference	417	373	0.1786	3.76e-07	7.7055e-05	6.723e-08
@@ -2062,7 +2056,6 @@ l1-p0392-a6	l1-p0392-a3	same CDS	library_reference	library_reference	44	0	0.0228
 l1-p1623-a1	l1-p1618-a1	different CDS	library_reference	library_reference	418	374	0.179	3.71e-07	7.6911e-05	6.635e-08
 l1-p0399-a1	l1-p1281-a1	different CDS	library_reference	library_reference	51	7	0.0263	6e-09	8.11e-07	1.6e-10
 l1-p1334-a1	l1-p3095-a1	different CDS	library_reference	ortholog	56	12	0.0288	2e-08	2.871e-06	5.7e-10
-l1-p3026-a1	l1-p2943-a1	different CDS	ortholog	ortholog	53	9	0.0273	1e-08	7.94e-07	2.6e-10
 l1-p0498-a3	l1-p1942-a1	different CDS	library_reference	library_reference	53	9	0.0273	7e-09	1.279e-06	1.8e-10
 l1-p1942-a1	l1-p2971-a3	different CDS	library_reference	ortholog	56	12	0.0288	1.6e-08	2.077e-06	4.6e-10
 l1-p0430-a1	l1-p0707-a3	different CDS	library_reference	library_reference	56	12	0.0288	4e-09	9.47e-07	1.2e-10
