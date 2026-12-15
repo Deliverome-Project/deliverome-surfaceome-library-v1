@@ -49,6 +49,7 @@ TAGGED_R2_RELEASE = "2026-11-12"
 AGENT_PICKS_COMMIT = "0818d2a1c6c6b80f7efe0a2dd71417cb83f4536c"
 LIT_CONTACTS_S3 = "scratch/becca/lit-contact-agents/scaleup/member_lit_contacts.tsv"
 R3_REVIEW_PUBLIC_TSV = HERE / "reviewer-package" / "r3_agent_review_public.tsv"
+GIANT_TRUNCATION_ANNOTATIONS_TSV = HERE / "giant_truncation_annotations.tsv"
 TAG_REFOLD_METRICS_TSV = HERE / "tag_refold_metrics.tsv"
 TAG_SITE_BENCHMARKING_DIR = REPO / "library" / "l1" / "tag-site-benchmarking"
 TAG_SITE_MODEL_V5_JSON = TAG_SITE_BENCHMARKING_DIR / "tag_site_model_v5.json"
@@ -1152,6 +1153,64 @@ def _populate_site_percentiles(
         )
 
 
+def _load_giant_truncation_annotations(
+    path: Path = GIANT_TRUNCATION_ANNOTATIONS_TSV,
+) -> dict[str, dict[str, str]]:
+    """Load curated labels and canonical UniProt coordinates for giant_truncation constructs."""
+    if not path.is_file():
+        return {}
+    _, rows = _read_tsv(path)
+    return {
+        (r.get("design_id") or "").strip(): r for r in rows if (r.get("design_id") or "").strip()
+    }
+
+
+def _apply_giant_member_proteoform(
+    m_rows: list[dict[str, str]],
+    giant_ann: dict[str, dict[str, str]],
+) -> None:
+    """Populate clean scientific proteoform_json on giant_truncation members lacking audit rows."""
+    for row in m_rows:
+        raw_pf = row.get("proteoform_json") or ""
+        if raw_pf:
+            cleaned = _sanitize_json_obj(json.loads(raw_pf))
+            row["proteoform_json"] = (
+                json.dumps(cleaned, sort_keys=True, separators=(",", ":")) if cleaned else ""
+            )
+            continue
+        if row.get("candidate_set") != "giant_truncation":
+            continue
+        ann = giant_ann.get((row.get("design_id") or "").strip())
+        if not ann:
+            continue
+        payload = {
+            "decision": "ectodomain truncation",
+            "target": (ann.get("short_label") or "").strip(),
+            "reason": (ann.get("summary") or "").strip(),
+        }
+        cleaned = _sanitize_json_obj(payload)
+        row["proteoform_json"] = (
+            json.dumps(cleaned, sort_keys=True, separators=(",", ":")) if cleaned else ""
+        )
+
+
+def _backfill_giant_uniprot_annotations(
+    a_rows: list[dict[str, str]],
+    giant_ann: dict[str, dict[str, str]],
+) -> None:
+    """Backfill canonical UniProt accession and full length on giant_truncation annotation rows."""
+    for row in a_rows:
+        ann = giant_ann.get((row.get("design_id") or "").strip())
+        if not ann:
+            continue
+        if not (row.get("uniprot_canonical_acc") or "").strip() and ann.get("canonical_acc"):
+            row["uniprot_canonical_acc"] = ann["canonical_acc"].strip()
+        if not (row.get("uniprot_canonical_length") or "").strip() and ann.get(
+            "canonical_length_aa"
+        ):
+            row["uniprot_canonical_length"] = ann["canonical_length_aa"].strip()
+
+
 def prepare_public_data_dir(
     data_dir: Path,
     r3_review_tsv: Path = R3_REVIEW_PUBLIC_TSV,
@@ -1160,13 +1219,15 @@ def prepare_public_data_dir(
 ) -> tuple[str, dict[str, int]]:
     """Redact internal provenance, sanitize scientific rationales, and inject r3 dossier reviews."""
     r3_by_arm, r3_by_design = _load_r3_reviews(r3_review_tsv)
+    giant_ann = _load_giant_truncation_annotations()
     pub_abs_oof = _load_published_abs_scores()
     v8_pub_sites, v8_pub_regs = _load_v8_oof_calibration()
     v8_by_sha_res, v8_by_sha_reg_max = _load_v8_per_residue_scores()
     conf_metrics = _load_refold_confident_metrics()
     per_arm_v5, per_res_v5 = _load_per_arm_v5_scores(analysis_repo=analysis_repo)
 
-    # 1. Members: keep sanitized scientific proteoform_json (dropping decided_by/implemented_by).
+    # 1. Members: keep sanitized scientific proteoform_json (dropping decided_by/implemented_by)
+    #    and inject curated truncation metadata for giant_truncation constructs.
     m_path = data_dir / "l1_design_members.tsv"
     m_cols, m_rows = _read_tsv(m_path)
     design_to_sha = {
@@ -1174,13 +1235,7 @@ def prepare_public_data_dir(
         for row in m_rows
         if row.get("design_id") and row.get("sequence_sha256")
     }
-    for row in m_rows:
-        raw_pf = row.get("proteoform_json") or ""
-        if raw_pf:
-            cleaned = _sanitize_json_obj(json.loads(raw_pf))
-            row["proteoform_json"] = (
-                json.dumps(cleaned, sort_keys=True, separators=(",", ":")) if cleaned else ""
-            )
+    _apply_giant_member_proteoform(m_rows, giant_ann)
     _write_tsv(m_path, m_cols, m_rows)
 
     # 2. Sites: keep only active built primaries and ranked alternatives (never superseded/excluded),
@@ -1275,7 +1330,8 @@ def prepare_public_data_dir(
     _write_tsv(st_path, st_cols, st_rows)
 
     # 3.5. Annotations: sanitize sp_evidence so internal freeze tags, job hashes, and script
-    #      bookkeeping never leak into the public N-terminus panel.
+    #      bookkeeping never leak into the public N-terminus panel, and backfill canonical
+    #      UniProt accession/length for giant_truncation constructs.
     ann_path = data_dir / "l1_design_annotations.tsv"
     if ann_path.exists():
         a_cols, a_rows = _read_tsv(ann_path)
@@ -1284,6 +1340,7 @@ def prepare_public_data_dir(
                 ev = _sanitize_text(row["sp_evidence"])
                 ev = re.sub(r"^SP end:\s*", "", ev)
                 row["sp_evidence"] = ev
+        _backfill_giant_uniprot_annotations(a_rows, giant_ann)
         _write_tsv(ann_path, a_cols, a_rows)
 
     # 3.6. Fail closed if any internal freeze/script/job-hash jargon remains in public prose fields.
