@@ -1,5 +1,7 @@
 {
   "main": "c24d94ce0d7d269f25efe4195545c7cb31ee8448",
   "tag": "2026-12-20-mouse-chimera-panel",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel/l1_order_inserts_recoded.fasta"
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel/l1_order_inserts_recoded.fasta",
+  "fasta_sha256": "7854fe49eefb330e5f2df035bbfc6904a2aa71af2ff70d1aa56e53177747520a",
+  "published_from": "1fc114268b7e170a94e8f284dae8399de5b15ab0"
 }
