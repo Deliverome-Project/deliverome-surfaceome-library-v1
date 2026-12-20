@@ -1,7 +1,5 @@
 {
-  "main": "caff7e4b871157db11f8e8830929b2b5fb1137d4",
-  "tag": "2026-12-15-isoform-cleanup-38",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-isoform-cleanup-38/l1_order_inserts_recoded.fasta",
-  "fasta_sha256": "8e110bd06c9de25fba1b131978abb60a5c14a89557ceecc8e37be874545a0c26",
-  "published_from": "016bb64539bdf459b7d66b9ae75adbc320b63291"
+  "main": "c24d94ce0d7d269f25efe4195545c7cb31ee8448",
+  "tag": "2026-12-20-mouse-chimera-panel",
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel/l1_order_inserts_recoded.fasta"
 }

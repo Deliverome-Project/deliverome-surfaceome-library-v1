@@ -35,6 +35,7 @@ BUNDLE_PREFIX = "sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/"
 RUNGS = ("nterm", "multipass", "type3", "internal", "cterm")
 #: commit -> what was made from it
 COMMITS = {
+    "c24d94ce0d7d269f25efe4195545c7cb31ee8448": "order of record 2026-12-20-mouse-chimera-panel (cut in its PR)",
     "baf002f5bc4f651b5829f52fd7b76d3d9784d72a": "order of record 2026-12-15-isoform-cleanup-38 (cut in its PR)",
     "7c65a9857b99bc4b29cf6d529c0a0611d654e6b3": "order of record 2026-12-13-oversized-lyso-tx (cut in its PR)",
     "8479a0bc0cb683ebf551f154f11c61750031b17f": "order of record 2026-12-14-ortholog-refseq-fixes (cut in its PR)",
