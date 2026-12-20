@@ -40,7 +40,7 @@ PLACEMENTS = [
     "C-terminal",
     "internal",
 ]
-SETS = ["library_reference", "giant_truncation", "isoform", "ortholog"]
+SETS = ["library_reference", "giant_truncation", "isoform", "ortholog", "chimera"]
 
 
 def _tsv(path: Path) -> list[dict]:
@@ -614,6 +614,7 @@ def figures(n: dict) -> None:
         "giant_truncation": get_color("neutral"),
         "isoform": get_color("accent"),
         "ortholog": get_color("quaternary"),
+        "chimera": get_color("primary"),
     }
     pbs = n["tag_paths"]["placement_by_set"]
     fig, ax = create_figure(figsize=(12, 6))
@@ -668,7 +669,7 @@ def _draw_candidate_sets_figure(out_dir: Path) -> None:
         ("giant_truncation", "human", "Giant truncations", get_color("neutral")),
         ("isoform", "human", "Human isoforms", get_color("accent")),
         ("ortholog", "mouse", "Mouse orthologs", get_color("quaternary")),
-        ("ortholog", "cyno", "Cynomolgus orthologs", get_color("primary")),
+        ("chimera", "chimera", "Human–mouse chimeras", get_color("primary")),
     ]
     lengths_kb = [
         np.array(

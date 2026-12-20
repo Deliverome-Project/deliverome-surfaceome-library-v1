@@ -92,6 +92,7 @@ def test_every_built_arm_that_fails_refold_carries_a_disposition():
                     "Becca Carlson, 2026-11-22",
                     "Becca Carlson, 2026-12-06",
                     "Becca Carlson, 2026-12-07",
+                    "Becca Carlson, 2026-12-20",
                 )
             ), r["candidate_id"]
             continue

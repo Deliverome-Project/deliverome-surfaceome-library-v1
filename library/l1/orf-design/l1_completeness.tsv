@@ -2378,190 +2378,38 @@ l1-p2496	l1-p2496	SCARA3	isoform	human	C-terminal	built	1	built:1	#284
 l1-p2510	l1-p2510	SLC5A9	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2514	l1-p2514	SLC8A1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p2524	l1-p2524	TMPRSS2	isoform	human	C-terminal	built	1	built:1	#284		
-l1-p2540	l1-p2540	CACNG5	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2542	l1-p2542	CD38	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2548	l1-p2548	CDH4	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2551	l1-p2551	CLDND1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2561	l1-p2561	DPP4	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2581	l1-p2581	LYPD6B	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2587	l1-p2587	MPIG6B	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2591	l1-p2591	NRG1	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p2592	l1-p2592	OMG	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2597	l1-p2597	PROCR	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2617	l1-p2617	TFRC	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2627	l1-p2627	UNC5D	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2628	l1-p2628	VTCN1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2637	l1-p2637	ATP1B1	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p2641	l1-p2641	C11orf87	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
 l1-p2644	l1-p2644	CD14	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p2723	l1-p2723	TSPAN4	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p2739	l1-p2739	SLC67A1	library_reference	human	internal	built	3	built:1;decided:2	#299 (loops) / #284 (snorkel)		
 l1-p2740	l1-p2740	KIR2DS4	library_reference	human	N after SP	built	1	built:1	#254		
 l1-p2741	l1-p2741	OR12D1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p2742	l1-p2742	OR5AL1	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2933	l1-p2933	ADGRL3	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2934	l1-p2934	CD109	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2935	l1-p2935	CD160	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2936	l1-p2936	CD207	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2937	l1-p2937	CD72	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2938	l1-p2938	CHRM3	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2939	l1-p2939	CNGA3	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2940	l1-p2940	FFAR1	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2942	l1-p2942	FOLR2	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2943	l1-p2943	GGT7	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2944	l1-p2944	GLIPR1L1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2945	l1-p2945	GPNMB	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2946	l1-p2946	GPRC5A	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2947	l1-p2947	IL12RB1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2948	l1-p2948	IL22RA1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2949	l1-p2949	CD84	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2950	l1-p2950	AMIGO3	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2951	l1-p2951	IL9R	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2952	l1-p2952	TNFRSF10B	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2953	l1-p2953	KCNK17	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2954	l1-p2954	KLRG1	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2955	l1-p2955	LY6L	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2957	l1-p2957	MARCO	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2958	l1-p2958	MRAP	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p2960	l1-p2960	NCR3	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2961	l1-p2961	NCR1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2962	l1-p2962	NIPAL4	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2963	l1-p2963	OR3A2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2964	l1-p2964	OR51C1	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2965	l1-p2965	OR7E24	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2966	l1-p2966	PCDHB16	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2967	l1-p2967	PLAUR	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2968	l1-p2968	PVR	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2969	l1-p2969	SLC47A1	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2971	l1-p2971	SLC9B1	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2972	l1-p2972	TEX29	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p2974	l1-p2974	TNFRSF13B	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p2975	l1-p2975	TRPM2	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2976	l1-p2976	ZACN	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2977	l1-p2977	ADCY3	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2978	l1-p2978	ADGRG6	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2980	l1-p2980	CACNA2D1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2981	l1-p2981	CLDN14	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2983	l1-p2983	COL25A1	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2984	l1-p2984	CORIN	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2985	l1-p2985	CPM	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2986	l1-p2986	EDA	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p2987	l1-p2987	ENTPD2	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p2988	l1-p2988	EPGN	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2989	l1-p2989	EPHB2	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2990	l1-p2990	ERBB4	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2991	l1-p2991	FZD3	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2992	l1-p2992	GPR19	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2994	l1-p2994	GRPR	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2995	l1-p2995	HCRTR1	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2996	l1-p2996	HEPACAM2	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2997	l1-p2997	HTR2A	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p2998	l1-p2998	ITGB5	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p2999	l1-p2999	KIAA2013	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3000	l1-p3000	KLB	ortholog	cyno	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p3001	l1-p3001	MC4R	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3002	l1-p3002	MEGF10	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3003	l1-p3003	MME	ortholog	cyno	C-terminal	built	1	built:1	#284		
-l1-p3004	l1-p3004	MRC2	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3005	l1-p3005	NCAM1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3006	l1-p3006	NRN1	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3007	l1-p3007	NT5E	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3008	l1-p3008	OPRL1	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3009	l1-p3009	OR4K2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3010	l1-p3010	OR51E2	ortholog	cyno	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3011	l1-p3011	PCDH9	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3012	l1-p3012	SLC16A9	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3013	l1-p3013	SLC22A8	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3014	l1-p3014	SLC2A1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3015	l1-p3015	SLC4A11	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3016	l1-p3016	TGFBR3	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3017	l1-p3017	TNFSF11	ortholog	cyno	C-terminal	built	1	built:1	#284		
 l1-p3019	l1-p3019	ANPEP	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3020	l1-p3020	ANTXR2	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3021	l1-p3021	ASGR1	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3023	l1-p3023	CDH15	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3024	l1-p3024	CHRNA6	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3025	l1-p3025	CLEC1B	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3026	l1-p3026	CLEC4E	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3027	l1-p3027	CORIN	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3028	l1-p3028	CPM	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3029	l1-p3029	CRB3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3030	l1-p3030	DPEP2	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3031	l1-p3031	DRD4	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3032	l1-p3032	ENG	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3033	l1-p3033	GABRR3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3034	l1-p3034	GAS1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3035	l1-p3035	GFRA3	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3036	l1-p3036	ICAM1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3037	l1-p3037	IL17RA	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3038	l1-p3038	IL17RC	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3039	l1-p3039	IZUMO2	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3040	l1-p3040	MS4A7	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3041	l1-p3041	NPY5R	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3042	l1-p3042	NRN1L	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3043	l1-p3043	OR10G6	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3044	l1-p3044	PCDHB15	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3045	l1-p3045	PLPP1	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3046	l1-p3046	PLVAP	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3047	l1-p3047	PROCR	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3048	l1-p3048	SIGIRR	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p3049	l1-p3049	SLC13A1	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3050	l1-p3050	SLC14A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3051	l1-p3051	SLC34A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3052	l1-p3052	SLC3A2	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3053	l1-p3053	SLC43A1	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3054	l1-p3054	SLC44A4	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3055	l1-p3055	SLC46A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3056	l1-p3056	SLC5A4	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3057	l1-p3057	SPINT1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3058	l1-p3058	TFPI	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3059	l1-p3059	TM7SF3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3063	l1-p3063	TMIGD1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3064	l1-p3064	TMPRSS2	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3065	l1-p3065	VSIG2	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3067	l1-p3067	CACHD1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3068	l1-p3068	CACNA2D3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3069	l1-p3069	CLEC2L	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3070	l1-p3070	CNNM3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3072	l1-p3072	CNTN4	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3073	l1-p3073	CNTNAP4	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3074	l1-p3074	COL23A1	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3075	l1-p3075	CPD	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3076	l1-p3076	EFNB2	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3077	l1-p3077	EPHA2	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3078	l1-p3078	FIBCD1	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3079	l1-p3079	GPC6	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3081	l1-p3081	GPR6	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3082	l1-p3082	HTR5A	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3083	l1-p3083	IGLON5	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3084	l1-p3084	IGSF1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3085	l1-p3085	ITFG1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3086	l1-p3086	ITGA3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3087	l1-p3087	KCNE3	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p3088	l1-p3088	LHFPL6	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)	snorkel refold fail (#301); built, pending the ranker's redecision	
 l1-p3089	l1-p3089	LMBR1L	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3090	l1-p3090	NCAM1	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3091	l1-p3091	NGFR	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3092	l1-p3092	NLGN3	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3093	l1-p3093	NRG3	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3094	l1-p3094	NRXN1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3095	l1-p3095	NTNG1	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3096	l1-p3096	OR51E2	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3097	l1-p3097	PCDH7	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3098	l1-p3098	POPDC3	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3099	l1-p3099	PRTG	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3100	l1-p3100	PTCH1	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3101	l1-p3101	RHO	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3102	l1-p3102	RTN4R	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3103	l1-p3103	SLC26A9	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3104	l1-p3104	SLC39A10	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3106	l1-p3106	SLC6A11	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3107	l1-p3107	SLC6A13	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3109	l1-p3109	TACR1	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3110	l1-p3110	TMEM132E	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3111	l1-p3111	TMEM229B	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3112	l1-p3112	TMPRSS11F	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3113	l1-p3113	TMPRSS7	ortholog	mouse	C-terminal	built	1	built:1	#284		
 l1-p3115	l1-p3115	CNTN1	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3120	l1-p3120	ADGRL2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3138	l1-p3138	OPCML	isoform	human	N after SP	built	1	built:1	#254		
@@ -2650,10 +2498,6 @@ l1-p3288	l1-p3288	TMEM181	isoform	human	internal	built	1	decided:1	#299 (loops) 
 l1-p3290	l1-p3290	TMIGD2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3291	l1-p3291	TMPRSS13	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3295	l1-p3295	TTYH3	isoform	human	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3296	l1-p3296	FLT4	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3297	l1-p3297	TMEM67	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3298	l1-p3298	ADGRE5	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3299	l1-p3299	BTLA	ortholog	mouse	N after SP	built	1	built:1	#254		
 l1-p3306	l1-p3306	ANO9	library_reference	human	internal	built	2	decided:2	#299 (loops) / #284 (snorkel)		
 l1-p3307	l1-p3307	KLRG2	library_reference	human	C-terminal	built	1	built:1	#284		
 l1-p3308	l1-p3308	OR8J2	library_reference	human	N at residue 1, multipass	built	1	decided:1	#280		
@@ -2684,21 +2528,8 @@ l1-p3336	l1-p3336	ECE1	isoform	human	C-terminal	built	1	built:1	#284
 l1-p3337	l1-p3337	SLC39A14	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3338	l1-p3338	NRP2	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3341	l1-p3341	PCDH11X	library_reference	human	N after SP	built	1	built:1	#254		
-l1-p3343	l1-p3343	GPR119	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
 l1-p3345	l1-p3345	IL15RA	ortholog	mouse	N after SP	built	1	built:1	#254		
-l1-p3346	l1-p3346	CDH16	ortholog	cyno	N after SP	built	1	built:1	#254		
-l1-p3347	l1-p3347	ATP1A1	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3348	l1-p3348	GJA4	ortholog	mouse	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3349	l1-p3349	SLC38A12	ortholog	mouse	C-terminal	built	1	built:1	#284		
-l1-p3350	l1-p3350	CLDN14	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3351	l1-p3351	SLC17A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3352	l1-p3352	AVPR1B	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
-l1-p3353	l1-p3353	PAQR5	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3354	l1-p3354	ADCY8	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3355	l1-p3355	ABCC4	ortholog	cyno	internal	built	2	built:1;decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3356	l1-p3356	GDPD2	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3357	l1-p3357	DCST1	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
-l1-p3358	l1-p3358	BEST4	ortholog	cyno	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3359	l1-p3359	SERINC2	isoform	human	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
 l1-p3360	l1-p3360	GFRA4	isoform	human	N after SP	built	1	built:1	#254		
 l1-p3361	l1-p3361	CRB3	isoform	human	N after SP	built	1	built:1	#254		
@@ -2798,4 +2629,185 @@ l1-p3457	l1-p3457	TMPRSS4	isoform	human	C-terminal	built	1	built:1	#284
 l1-p3458	l1-p3458	ASGR2	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3459	l1-p3459	CLEC10A	isoform	human	C-terminal	built	1	built:1	#284		
 l1-p3460	l1-p3460	PMEPA1	isoform	human	N at residue 1, single-pass (type III)	built	1	built:1	#282		
-l1-p3461	l1-p3461	LY6K	ortholog	cyno	N after SP	built	1	built:1	#254		
+l1-p3462	l1-p3462	MRC1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3463	l1-p3463	CD2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3464	l1-p3464	IL20RB	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3465	l1-p3465	CX3CL1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3466	l1-p3466	CD302	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3467	l1-p3467	CD320	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3468	l1-p3468	DSG3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3469	l1-p3469	LRRC19	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3470	l1-p3470	FAM174B	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3471	l1-p3471	IL2RA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3472	l1-p3472	MCAM	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3473	l1-p3473	CD34	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3474	l1-p3474	NETO2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3475	l1-p3475	BACE2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3476	l1-p3476	IL17RD	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3477	l1-p3477	MEGF10	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3478	l1-p3478	EPHA3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3479	l1-p3479	TGFA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3480	l1-p3480	LRP3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3481	l1-p3481	SEZ6L2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3482	l1-p3482	LRP12	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3483	l1-p3483	EFNB1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3484	l1-p3484	SCN1B	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3485	l1-p3485	SLC38A6	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3486	l1-p3486	SSTR5	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3487	l1-p3487	PTH2R	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3488	l1-p3488	ABCB11	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3489	l1-p3489	ADRA2B	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3490	l1-p3490	SLC10A2	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3491	l1-p3491	FFAR2	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3492	l1-p3492	TBXA2R	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3493	l1-p3493	GPBAR1	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3494	l1-p3494	SLC26A5	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3495	l1-p3495	NPY1R	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3496	l1-p3496	CNR1	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3497	l1-p3497	GRM1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3498	l1-p3498	GRIK3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3499	l1-p3499	SLC7A1	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3500	l1-p3500	LMBRD2	ortholog	mouse	N at residue 1, multipass	built	1	decided:1	#280		
+l1-p3501	l1-p3501	SLC71A2	ortholog	mouse	internal	built	1	decided:1	#299 (loops) / #284 (snorkel)		
+l1-p3502	l1-p3502	LGR4	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3503	l1-p3503	CD40LG	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3504	l1-p3504	TNF	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3505	l1-p3505	GGT7	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3506	l1-p3506	PSCA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3507	l1-p3507	PRND	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3508	l1-p3508	HJV	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3509	l1-p3509	LAX1	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3510	l1-p3510	PMEPA1	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3511	l1-p3511	CD33	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3512	l1-p3512	IL13RA2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3513	l1-p3513	PRLR	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3514	l1-p3514	TNFRSF10B	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3515	l1-p3515	IL20RA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3516	l1-p3516	TREML2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3517	l1-p3517	CD96	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3518	l1-p3518	ROR1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3519	l1-p3519	LSR	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3520	l1-p3520	FAS	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3521	l1-p3521	SIGLEC10	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3522	l1-p3522	CD70	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3523	l1-p3523	TIGIT	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3524	l1-p3524	CD300A	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3525	l1-p3525	CLEC14A	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3526	l1-p3526	CDH17	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3527	l1-p3527	CLEC7A	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3528	l1-p3528	CSF2RB	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3529	l1-p3529	TNFRSF9	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3530	l1-p3530	CD40	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3531	l1-p3531	PDCD1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3532	l1-p3532	HAVCR2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3533	l1-p3533	LAG3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3534	l1-p3534	CD163	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3535	l1-p3535	TNFRSF8	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3536	l1-p3536	CD274	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3537	l1-p3537	TIMD4	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3538	l1-p3538	PECAM1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3539	l1-p3539	TFRC	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3540	l1-p3540	ERBB2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3541	l1-p3541	ERBB3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3542	l1-p3542	EGFR	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3543	l1-p3543	MET	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3544	l1-p3544	CTLA4	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3545	l1-p3545	KIT	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3546	l1-p3546	FLT3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3547	l1-p3547	IGF1R	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3548	l1-p3548	CD19	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3549	l1-p3549	AXL	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3550	l1-p3550	CD38	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3551	l1-p3551	SIRPA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3552	l1-p3552	SEZ6	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3553	l1-p3553	LDLR	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3554	l1-p3554	INSR	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3555	l1-p3555	NECTIN4	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3556	l1-p3556	BSG	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3557	l1-p3557	PODXL	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3558	l1-p3558	CSF1R	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3559	l1-p3559	CD44	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3560	l1-p3560	FOLH1	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3561	l1-p3561	SLAMF7	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3562	l1-p3562	FCGR1A	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3563	l1-p3563	CLEC4A	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3564	l1-p3564	CLEC10A	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3565	l1-p3565	GP6	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3566	l1-p3566	CD7	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3567	l1-p3567	SORT1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3568	l1-p3568	MUC1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3569	l1-p3569	TACSTD2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3570	l1-p3570	FCGRT	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3571	l1-p3571	IFNAR1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3572	l1-p3572	PLA2R1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3573	l1-p3573	LY9	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3574	l1-p3574	IL3RA	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3575	l1-p3575	FCRL5	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3576	l1-p3576	IFNGR1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3577	l1-p3577	CD22	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3578	l1-p3578	FCER2	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3579	l1-p3579	TNFRSF18	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3580	l1-p3580	IL23R	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3581	l1-p3581	OSMR	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3582	l1-p3582	CD99	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3583	l1-p3583	CD300LF	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3584	l1-p3584	MARCO	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3585	l1-p3585	TNFRSF13C	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3586	l1-p3586	IL1R1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3587	l1-p3587	OLR1	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3588	l1-p3588	UNC5B	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3589	l1-p3589	UNC5C	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3590	l1-p3590	BOC	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3591	l1-p3591	CDON	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3592	l1-p3592	RET	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3593	l1-p3593	FLT4	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3594	l1-p3594	NPR1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3595	l1-p3595	F3	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3596	l1-p3596	LAIR1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3597	l1-p3597	IL4R	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3598	l1-p3598	IL6R	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3599	l1-p3599	SIGLEC15	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3600	l1-p3600	TNFRSF17	ortholog	mouse	N at residue 1, single-pass (type III)	built	1	built:1	#282		
+l1-p3601	l1-p3601	CDCP1	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3602	l1-p3602	PDCD1LG2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3603	l1-p3603	CD86	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3604	l1-p3604	CD46	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3605	l1-p3605	CLEC12A	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3606	l1-p3606	CRLF2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3607	l1-p3607	IFNAR2	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3608	l1-p3608	IL2RB	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3609	l1-p3609	CD300C	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3610	l1-p3610	PILRB	ortholog	mouse	N after SP	built	1	built:1	#254		
+l1-p3611	l1-p3611	TNFSF4	ortholog	mouse	C-terminal	built	1	built:1	#284		
+l1-p3612	l1-p3612	CD33	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3613	l1-p3613	IL13RA2	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3614	l1-p3614	PRLR	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3615	l1-p3615	TNFRSF10B	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3616	l1-p3616	ROR1	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3617	l1-p3617	IL20RA	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3618	l1-p3618	TREML2	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3619	l1-p3619	CD96	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3620	l1-p3620	LSR	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3621	l1-p3621	FAS	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3622	l1-p3622	SIGLEC10	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3623	l1-p3623	CD70	chimera	chimera	C-terminal	built	1	built:1	#284		
+l1-p3624	l1-p3624	TIGIT	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3625	l1-p3625	CD300A	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3626	l1-p3626	PLVAP	chimera	chimera	C-terminal	built	1	built:1	#284		
+l1-p3627	l1-p3627	CLEC14A	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3628	l1-p3628	CLEC7A	chimera	chimera	C-terminal	built	1	built:1	#284		
+l1-p3629	l1-p3629	CD22	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3630	l1-p3630	TFRC	chimera	chimera	C-terminal	built	1	built:1	#284		
+l1-p3631	l1-p3631	ERBB2	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3632	l1-p3632	EGFR	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3633	l1-p3633	MET	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3634	l1-p3634	PDCD1	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3635	l1-p3635	CTLA4	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3636	l1-p3636	CD19	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3637	l1-p3637	KIT	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3638	l1-p3638	PODXL	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3639	l1-p3639	CSF1R	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3640	l1-p3640	ERBB3	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3641	l1-p3641	TNFRSF9	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3642	l1-p3642	CSF2RB	chimera	chimera	N after SP	built	1	built:1	#254		
+l1-p3643	l1-p3643	CD40	chimera	chimera	N after SP	built	1	built:1	#254		

@@ -149,7 +149,7 @@ def design_ids() -> dict[str, str]:
     return {**{c: c for c in current}, **known}
 
 
-TAXON = {"human": 9606, "mouse": 10090, "cyno": 9541}
+TAXON = {"human": 9606, "mouse": 10090, "cyno": 9541, "chimera": 9606}
 
 # The thresholds below set flags only; none changes what is built. They were chosen by the
 # Claude Code session claude/l1-cterm-build-16eeeb (PR #284) on 2026-11-10 with no person's

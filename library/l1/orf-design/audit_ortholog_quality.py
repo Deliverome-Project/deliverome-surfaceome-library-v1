@@ -637,6 +637,8 @@ def classify_ortholog(
     cur_c: FeatureCollision,
     best_alt: dict[str, Any] | None,
     human_uniprot_len: int | None,
+    *,
+    matches_canonical_sp: bool = False,
 ) -> tuple[str, str]:
     """Assign an actionable verdict and human-readable rationale to one ortholog."""
     reasons: list[str] = []
@@ -685,10 +687,22 @@ def classify_ortholog(
         int_saved = cur_m.total_internal_gap - alt_m.total_internal_gap
         term_saved = cur_m.total_terminal_diff - alt_m.total_terminal_diff
         total_saved = int_saved + term_saved
+        # Never treat a lower-identity minor splice isoform or unreviewed XP_ prediction as a
+        # "repair" of an ortholog that already exact-matches the reviewed canonical Swiss-Prot
+        # protein with zero lost critical domains/disulfides/TMs (e.g., mouse OLR1 3-repeat neck,
+        # FCER2 stalk repeat, CD300LF, CD33 canonical Q63994).
+        canonical_sp_protected = matches_canonical_sp and cur_c.n_critical == 0
+        alt_drops_identity = alt_m.identity < cur_m.identity - 0.02
+        alt_is_unreviewed_xp = str(best_alt.get("accession", "")).startswith("XP_")
         strictly_better = (
-            (crit_fixed > 0 and total_saved >= 0)
-            or (crit_fixed >= 0 and int_saved >= 10 and total_saved >= 10)
-            or (crit_fixed >= 0 and int_saved >= 0 and term_saved >= 15)
+            not canonical_sp_protected
+            and not alt_drops_identity
+            and not (matches_canonical_sp and alt_is_unreviewed_xp)
+            and (
+                (crit_fixed > 0 and total_saved >= 0)
+                or (crit_fixed >= 0 and int_saved >= 10 and total_saved >= 10)
+                or (crit_fixed >= 0 and int_saved >= 0 and term_saved >= 15)
+            )
         )
         if strictly_better and severe_defect:
             return "FAIL_BROKEN_REFSEQ_FIX", "; ".join(
@@ -935,7 +949,12 @@ def audit_entries(
                 best_score = sc
                 best_alt = {**alt, "metrics": am, "collisions": ac}
 
-        verdict, rationale = classify_ortholog(cur_m, cur_c, best_alt, h_up_len)
+        matches_canonical_sp = sp == "mouse" and any(
+            alt.get("sequence", "") == o_seq for alt in mouse_sp.get(gene, [])
+        )
+        verdict, rationale = classify_ortholog(
+            cur_m, cur_c, best_alt, h_up_len, matches_canonical_sp=matches_canonical_sp
+        )
 
         h_exons, o_exons = "", ""
         if check_exons_on_flagged and verdict != "PASS":

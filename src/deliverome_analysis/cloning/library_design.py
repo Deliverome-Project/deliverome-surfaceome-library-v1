@@ -79,14 +79,14 @@ LIBRARIES: tuple[str, ...] = (LIBRARY_L1, LIBRARY_L2)
 #: build"; s4e9 ``apply_mane_gtf.py``); every other entry unchanged.
 CDS_KEY = (
     "sprint4/s4e9-orf-design-fg-panel/library-candidates/"
-    "2026-12-15-isoform-cleanup-38/candidate_cds.json"
+    "2026-12-20-mouse-chimera-panel/candidate_cds.json"
 )
 
 #: Domesticated ORF per candidate (``construct``, edit counts), keyed like :data:`CDS_KEY`
 #: and versioned with it.
 CONSTRUCTS_KEY = (
     "sprint4/s4e9-orf-design-fg-panel/library-candidates/"
-    "2026-12-15-isoform-cleanup-38/candidate_constructs.json"
+    "2026-12-20-mouse-chimera-panel/candidate_constructs.json"
 )
 
 #: The records :data:`CDS_KEY` and :data:`CONSTRUCTS_KEY` extend. They stay the published
