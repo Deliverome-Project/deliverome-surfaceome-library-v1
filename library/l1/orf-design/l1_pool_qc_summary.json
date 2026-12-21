@@ -1,7 +1,7 @@
 {
   "inserts": 3360,
   "inserts_source": "committed constructs_l1_*.fasta",
-  "inserts_sha256": "9eb613cc7797bf322014df91c0f94c644ecb1da8bb41307093f15d11239ac42e",
+  "inserts_sha256": "4ab0d2477d291ca979238e575f15ed71b85610801492ea71c36b3a1307af8eb5",
   "cassette_encodings": "l1_arm_cassette_encodings.tsv",
   "checks": {
     "backbone": {
@@ -71,8 +71,8 @@
       "pass": 3360
     },
     "cassette_region_tract": {
-      "pass": 2647,
-      "warn": 713
+      "pass": 2646,
+      "warn": 714
     }
   },
   "pool_checks": {
@@ -89,7 +89,7 @@
     "p90": 138.0,
     "max": 163,
     "max_insert": "l1-p1303-a1",
-    "over_swap_gate_other_gene": 713,
+    "over_swap_gate_other_gene": 714,
     "window": "cassette \u00b1 150 nt, cut at the barcode slot"
   },
   "backbone": "p0076_EF1a_IRES_puro_backbone.gb",
@@ -110,8 +110,8 @@
     "ori"
   ],
   "runtime_s": {
-    "total": 21.9,
-    "tract": 12.6
+    "total": 21.8,
+    "tract": 12.7
   },
   "decided_by": "Becca, 2026-11-21 (\"we want the plasmid qc to run on the pool\")",
   "implemented_by": "Claude Code session l1-review-export-scope (pool QC fork)"

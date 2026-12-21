@@ -1658,7 +1658,7 @@ N after SP	l1-p3451	l1-p3451-a1	l1-p3451	UNC5B	3116	2	True	AarI;BtgZI;PaqCI;SapI
 N after SP	l1-p3452	l1-p3452-a1	l1-p3452	SEZ6L2	3044	2	True	AarI;PaqCI;SapI	True	True	True	1	0		64	l1-p3481	1	0	64
 N after SP	l1-p3453	l1-p3453-a1	l1-p3453	PAM	2912	2	True	SapI	True	True	True	1	0		49	l1-p0232-a2	1	0	49
 N after SP	l1-p3462	l1-p3462-a1	l1-p3462	MRC1	4691	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		50	l1-p2166	1	0	50
-N after SP	l1-p3463	l1-p3463-a1	l1-p3463	CD2	1346	2	True	BtgZI;SapI	True	True	True	1	1		49	l1-p0269	1	0	49
+N after SP	l1-p3463	l1-p3463-a1	l1-p3463	CD2	1337	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p0269	1	0	49
 N after SP	l1-p3464	l1-p3464-a1	l1-p3464	IL20RB	1223	2	True	SapI	True	True	True	1	0		49	l1-p3536	1	0	49
 N after SP	l1-p3465	l1-p3465-a1	l1-p3465	CX3CL1	1493	2	True	SapI	True	True	True	1	0		50	l1-p3478	1	0	50
 N after SP	l1-p3466	l1-p3466-a1	l1-p3466	CD302	998	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		49	l1-p0721	1	0	49
@@ -1666,7 +1666,7 @@ N after SP	l1-p3467	l1-p3467-a1	l1-p3467	CD320	1124	2	True	AarI;PaqCI;SapI	True	
 N after SP	l1-p3468	l1-p3468-a1	l1-p3468	DSG3	3293	2	True	SapI	True	True	True	1	0		48	l1-p2456	1	0	48
 N after SP	l1-p3469	l1-p3469-a1	l1-p3469	LRRC19	1409	2	True	BtgZI;SapI	True	True	True	1	0		49	l1-p0465	1	0	49
 N after SP	l1-p3470	l1-p3470-a1	l1-p3470	FAM174B	773	2	True	BtgZI;SapI	True	True	True	1	0		48	l1-p2233	1	0	48
-N after SP	l1-p3471	l1-p3471-a1	l1-p3471	IL2RA	1118	2	True	SapI	True	True	True	1	0		49	l1-p3481	1	0	49
+N after SP	l1-p3471	l1-p3471-a1	l1-p3471	IL2RA	1118	2	True	SapI	True	True	True	1	0		49	l1-p3481	1	1	49
 N after SP	l1-p3472	l1-p3472-a1	l1-p3472	MCAM	2258	2	True	SapI	True	True	True	1	0		50	l1-p3406	1	0	50
 N after SP	l1-p3473	l1-p3473-a1	l1-p3473	CD34	1421	2	True	SapI	True	True	True	1	0		52	l1-p1746	1	0	52
 N after SP	l1-p3474	l1-p3474-a1	l1-p3474	NETO2	1874	2	True	SapI	True	True	True	1	0		49	l1-p1009-a6	1	0	49
@@ -1759,7 +1759,7 @@ N after SP	l1-p3590	l1-p3590-a1	l1-p3590	BOC	3644	2	True	AarI;PaqCI;SapI	True	Tr
 N after SP	l1-p3591	l1-p3591-a1	l1-p3591	CDON	4064	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		51	l1-p1917-a2	1	0	51
 N after SP	l1-p3592	l1-p3592-a1	l1-p3592	RET	3638	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p0522	1	0	48
 N after SP	l1-p3593	l1-p3593-a1	l1-p3593	FLT4	4403	2	True	AarI;BtgZI;PaqCI;SapI	True	True	True	1	0		51	l1-p0648	1	0	51
-N after SP	l1-p3594	l1-p3594-a1	l1-p3594	NPR1	3464	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p3445	1	0	48
+N after SP	l1-p3594	l1-p3594-a1	l1-p3594	NPR1	3464	2	True	AarI;PaqCI;SapI	True	True	True	1	0		48	l1-p3445	1	1	48
 N after SP	l1-p3595	l1-p3595-a1	l1-p3595	F3	1196	2	True	SapI	True	True	True	1	0		51	l1-p3393	1	0	51
 N after SP	l1-p3596	l1-p3596-a1	l1-p3596	LAIR1	1103	2	True	SapI	True	True	True	1	0		48	l1-p1503:igk_tag	1	0	48
 N after SP	l1-p3597	l1-p3597-a1	l1-p3597	IL4R	2744	2	True	AarI;PaqCI;SapI	True	True	True	1	0		50	l1-p0744	1	0	50

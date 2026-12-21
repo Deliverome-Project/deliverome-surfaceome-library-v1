@@ -200,7 +200,7 @@ def test_all_3360_order_inserts_wrappers_kozak_readout_real_barcodes_and_transla
 def test_all_3360_order_inserts_igk_cassette_and_snorkel_elements() -> None:
     rows = _catalog()
     igk_ids = _igk_design_ids()
-    assert len(igk_ids) == 885
+    assert len(igk_ids) == 904
     with TAG_PALETTE_TSV.open() as fh:
         pal_rows = list(csv.DictReader(fh, delimiter="\t"))
     valid_spy = {r["tag_nt"] for r in pal_rows if r["tag"] == "SpyTag003"}
@@ -261,7 +261,7 @@ def test_all_3360_order_inserts_igk_cassette_and_snorkel_elements() -> None:
     assert not igk_bad, f"Igκ leader mismatches ({len(igk_bad)}): {igk_bad[:5]}"
     assert not cassette_bad, f"Cassette element failures ({len(cassette_bad)}): {cassette_bad[:5]}"
     assert len(seen_cassettes) == len(rows) == 3360, "Duplicate cassette DNA across pool"
-    assert snorkel_count == 176
+    assert snorkel_count == 164
 
 
 def test_all_3360_assembled_p0076_plasmids_golden_gate_lengths_and_features() -> None:

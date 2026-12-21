@@ -1,5 +1,5 @@
 {
-  "integration_ref": "c24d94ce0d7d269f25efe4195545c7cb31ee8448",
+  "integration_ref": "d5d883e8527eed58eb10c78188ffecc943a32ea6",
   "inserts": 3360,
   "by_rung": {
     "C-terminal/snorkel": 379,
@@ -22,9 +22,8 @@
   },
   "barcode_slots_not_one": [],
   "native_nt_not_verbatim": {
-    "inserts_with_any": 10,
+    "inserts_with_any": 9,
     "by_rung": {
-      "N after SP": 1,
       "N at residue 1, type III": 7,
       "internal": 2
     }
@@ -36,8 +35,7 @@
     "nonsynonymous": 0,
     "edits_new_atg": 503,
     "edits_new_splice_donor": 52,
-    "edits_new_polya": 3,
-    "edit_count_mismatch": 170
+    "edits_new_polya": 3
   },
   "swap_tract_final_dna": {
     "inserts_measured": 3360,
@@ -85,13 +83,13 @@
     "draw_replay_note": "replayed against the registry rows that precede the block, with today's local barcode tables"
   },
   "recoded": {
-    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel/l1_order_inserts_recoded.fasta",
+    "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel-r2/l1_order_inserts_recoded.fasta",
     "recoded_inserts": 3360,
     "retired_members_still_in_order": 0,
     "rebuilt_since_order_not_compared": [],
     "not_in_original_set": 0,
-    "inserts_recoded": 239,
-    "codons_recoded": 842,
+    "inserts_recoded": 241,
+    "codons_recoded": 844,
     "problems": {
       "new unscreened Type IIS site (AarI/PaqCI/BtgZI/SapI)": 35
     },
@@ -103,6 +101,6 @@
       "inserts_whose_tract_grew": 0,
       "largest_growth_nt": 0
     },
-    "recoded_fasta_sha256": "7854fe49eefb330e5f2df035bbfc6904a2aa71af2ff70d1aa56e53177747520a"
+    "recoded_fasta_sha256": "574d135ab3a24df03bdcab91a8f7ec7ecfe277cfc57661691cf098e2e4be2ae8"
   }
 }

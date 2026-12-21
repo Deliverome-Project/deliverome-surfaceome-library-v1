@@ -45,7 +45,7 @@ REPO = EXP.parents[2]
 EXP_REL = "library/l1/orf-design"
 
 #: The order of record (synthesis_compliance.FASTA_KEY), pinned by SHA-256.
-FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel/l1_order_inserts_recoded.fasta"
+FASTA_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel-r2/l1_order_inserts_recoded.fasta"
 FASTA_SHA256 = "574d135a"  # prefix; superseded: 2026-12-13-oversized-lyso-tx/ (af5152a4)
 #: l1-tag-refold's structure table (PR #301) at the commit checked.
 REFOLD_COMMIT = "d5d883e8"  # 2026-12-20-mouse-chimera-panel

@@ -86,7 +86,7 @@ CDS_KEY = (
 #: and versioned with it.
 CONSTRUCTS_KEY = (
     "sprint4/s4e9-orf-design-fg-panel/library-candidates/"
-    "2026-12-20-mouse-chimera-panel/candidate_constructs.json"
+    "2026-12-20-mouse-chimera-panel-r2/candidate_constructs.json"
 )
 
 #: The records :data:`CDS_KEY` and :data:`CONSTRUCTS_KEY` extend. They stay the published

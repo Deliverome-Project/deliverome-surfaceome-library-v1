@@ -3119,7 +3119,7 @@ l1-p3564	l1-p3564	CLEC10A	C-terminal	C-terminus	304	out	none	no_evidence	segment
 l1-p3565	l1-p3565	GP6	N after SP	N after SP	22	out	out	concordant	segment 22-267; items out:1		topdb:GPVI_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:16014566
 l1-p3566	l1-p3566	CD7	N after SP	N after SP	25	out	none	no_evidence	segment 24-150			
 l1-p3567	l1-p3567	SORT1	N after SP	N after SP	76	out	out	concordant	segment 32-754; items out:7		topdb:SORT_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:16263699; PubMed:19122660; PubMed:19349973; PubMed:24985322; PubMed:28462834; PubMed:29107483; PubMed:29741879
-l1-p3568	l1-p3568	MUC1	N after SP	N after SP	304	out	none	no_evidence	segment 24-535			
+l1-p3568	l1-p3568	MUC1	N after SP	N after SP	26	out	none	no_evidence	segment 24-535			
 l1-p3569	l1-p3569	TACSTD2	N after SP	N after SP	26	out	out	concordant	segment 25-267; items out:1		topdb:TACD2_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:29741879
 l1-p3570	l1-p3570	FCGRT	N after SP	N after SP	30	out	out	concordant	segment 22-297; items out:1		topdb:FCGRN_HUMAN(mapped;topdb:PostTransMod/NGlyc)	PubMed:29782488
 l1-p3571	l1-p3571	IFNAR1	N after SP	N after SP	25	out	none	no_evidence	segment 25-428			
