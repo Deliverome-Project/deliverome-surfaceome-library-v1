@@ -67,6 +67,6 @@
   "barcode_n_bases_in_order": 0,
   "provisional_barcodes_inside_an_insert": 0,
   "recode_log_sha256": "693cb8aa5150137f7593bb8303a53de9113b455859be30e00c0d1abbd7787fc3",
-  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel/l1_order_inserts_recoded.fasta",
+  "recoded_fasta": "processed://sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel-r2/l1_order_inserts_recoded.fasta",
   "recoded_fasta_sha256": "574d135ab3a24df03bdcab91a8f7ec7ecfe277cfc57661691cf098e2e4be2ae8"
 }

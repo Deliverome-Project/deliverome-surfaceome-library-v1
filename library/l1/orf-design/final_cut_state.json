@@ -1,6 +1,6 @@
 {
   "main": "d5d883e8527eed58eb10c78188ffecc943a32ea6",
-  "tag": "2026-12-20-mouse-chimera-panel",
+  "tag": "2026-12-20-mouse-chimera-panel-r2",
   "status": "prepared",
   "reason": "replace all 100 cyno orthologs and rebalance mouse orthologs with 180 mouse + 32 paired Biocytogen human-mouse chimeras (3,360 exact constructs = 35 full plates)"
 }
