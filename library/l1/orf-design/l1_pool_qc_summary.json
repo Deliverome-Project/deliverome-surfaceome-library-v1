@@ -1,7 +1,7 @@
 {
   "inserts": 3360,
   "inserts_source": "committed constructs_l1_*.fasta",
-  "inserts_sha256": "941c776aa6b78b5475af648a7b89285d4aa05117a0b518645fa2dc040ca3c3ad",
+  "inserts_sha256": "9eb613cc7797bf322014df91c0f94c644ecb1da8bb41307093f15d11239ac42e",
   "cassette_encodings": "l1_arm_cassette_encodings.tsv",
   "checks": {
     "backbone": {
@@ -38,8 +38,8 @@
       "pass": 3360
     },
     "linkers_not_shared": {
-      "pass": 3333,
-      "warn": 27
+      "pass": 3335,
+      "warn": 25
     },
     "type_iis_junctions": {
       "pass": 3360
@@ -51,8 +51,8 @@
       "pass": 3360
     },
     "extra_type_iis": {
-      "warn": 2529,
-      "pass": 831
+      "warn": 2528,
+      "pass": 832
     },
     "protein_matches_table": {
       "pass": 3360
@@ -64,21 +64,21 @@
       "pass": 3360
     },
     "synthesis_windows": {
-      "pass": 1964,
-      "warn": 1396
+      "pass": 1973,
+      "warn": 1387
     },
     "cassette_not_shared": {
       "pass": 3360
     },
     "cassette_region_tract": {
-      "pass": 2675,
-      "warn": 685
+      "pass": 2647,
+      "warn": 713
     }
   },
   "pool_checks": {
     "completeness": {
       "ok": true,
-      "detail": "2800 built members, 3360 inserts; missing [] (0), not a built member [] (0), arm count off [] (0), order vs tables [] (0)"
+      "detail": "2812 built members, 3360 inserts; missing [] (0), not a built member [] (0), arm count off [] (0), order vs tables [] (0)"
     }
   },
   "failing_checks": [],
@@ -86,10 +86,10 @@
   "largest_shared_cassette_group": 1,
   "cassette_region_tract_nt": {
     "median": 74.0,
-    "p90": 109.0,
-    "max": 169,
-    "max_insert": "l1-p1360-a1",
-    "over_swap_gate_other_gene": 685,
+    "p90": 138.0,
+    "max": 163,
+    "max_insert": "l1-p1303-a1",
+    "over_swap_gate_other_gene": 713,
     "window": "cassette \u00b1 150 nt, cut at the barcode slot"
   },
   "backbone": "p0076_EF1a_IRES_puro_backbone.gb",
@@ -110,8 +110,8 @@
     "ori"
   ],
   "runtime_s": {
-    "total": 46.0,
-    "tract": 31.7
+    "total": 21.9,
+    "tract": 12.6
   },
   "decided_by": "Becca, 2026-11-21 (\"we want the plasmid qc to run on the pool\")",
   "implemented_by": "Claude Code session l1-review-export-scope (pool QC fork)"

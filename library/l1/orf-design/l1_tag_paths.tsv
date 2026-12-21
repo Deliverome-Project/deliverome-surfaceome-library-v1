@@ -2629,185 +2629,185 @@ l1-p3457	l1	isoform	human	TMPRSS4	C-terminal	C-terminal	0		1	0	432	0	379	54	c_te
 l1-p3458	l1	isoform	human	ASGR2	C-terminal	C-terminal	0		1	0	311	0	237	75	c_terminal			human_canonical	topo_2026_05_16	e7b83c0ccdf4c50fc9ed530f0a10dfb73008f4449404da92e41a8045235b6426
 l1-p3459	l1	isoform	human	CLEC10A	C-terminal	C-terminal	0		1	0	292	0	235	58	c_terminal			human_isoforms	topo_2026_05_25	26e2848cfc6040fc957f50f0daa93bc9969b11b81370b788c971cd841de57d17
 l1-p3460	l1	isoform	human	PMEPA1	N at residue 1, single-pass (type III)	N at residue 1, single-pass (type III)	0		1	0	237	0	1	1	n_terminal			human_isoforms	topo_2026_05_16	7f1c47a46721675271abff7398a598a80d18f09e6578ac7e0a2e779ff44590b1
-l1-p3462		ortholog	mouse	MRC1	N after SP				1	18	1456	0	1369	19	n_terminal			mouse_ortholog	topo_2026_05_16	9a1fa1d2e5a5d370341ad37a588db250885f0ba9f82dc202bee4b8de8d2e4385
-l1-p3463		ortholog	mouse	CD2	N after SP				1	22	344	0	183	23	n_terminal			mouse_ortholog	topo_2026_05_16	7a3be41471d295dea748dc99b5186a23ae56123f4dc81be6c29ecc893629dbe0
-l1-p3464		ortholog	mouse	IL20RB	N after SP				1	26	308	0	202	27	n_terminal			mouse_ortholog	topo_2026_05_16	ca8419623b4c17dece9f72bb5182704375e5575952126716d3602492f6f4b820
-l1-p3465		ortholog	mouse	CX3CL1	N after SP				1	23	395	0	316	24	n_terminal			mouse_ortholog	topo_2026_05_16	48a97c592936a37d44e7455c7409756eb0d8e9e550b221616baa7df10f9d2df3
-l1-p3466		ortholog	mouse	CD302	N after SP				1	20	228	0	147	21	n_terminal			mouse_ortholog	topo_2026_05_16	7a8013f2ee8ae7f0bb99d81309d5693bec6b895af1f297e3569d2125652a8b8b
-l1-p3467		ortholog	mouse	CD320	N after SP				1	28	270	0	189	29	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	59f6f1f1222c27dd59ac7afbb0f43881b05e99eb580ddd8f689340fbfa316b2d
-l1-p3468		ortholog	mouse	DSG3	N after SP				1	23	993	0	594	24	n_terminal			mouse_ortholog	topo_2026_05_16	e7ac4f3fd14ae5f1180de601524ecbf240cee9e6a585bdb8812293ca6d82f3ef
-l1-p3469		ortholog	mouse	LRRC19	N after SP				1	20	364	0	243	21	n_terminal			mouse_ortholog	topo_2026_05_16	a28172062b2f3905ef5939c30366831637a1600b71c234fc21ca3450c7c92b9e
-l1-p3470		ortholog	mouse	FAM174B	N after SP				1	27	153	0	61	28	n_terminal			mouse_ortholog	topo_2026_05_16	2e4574d35960d5794f773cdc169ca89a4a42a234610ebadd1b70934e51ebc710
-l1-p3471		ortholog	mouse	IL2RA	N after SP				1	21	268	0	213	22	n_terminal			mouse_ortholog	topo_2026_05_16	436087cce7b4a69fee088de5e1d2d1f54e4fcc8233707ae41226dc827a10dd70
-l1-p3472		ortholog	mouse	MCAM	N after SP				1	23	648	0	541	24	n_terminal			mouse_ortholog	topo_2026_05_16	b1a9d226936b3d1dca428a6ae6afa5470883bc8df44595c67a0dd79830479ef7
-l1-p3473		ortholog	mouse	CD34	N after SP				1	34	382	0	253	35	n_terminal			mouse_ortholog	topo_2026_05_16	47279d498be48956de05b7c88b6fe22d7f12081734e393bf2b828d59bc1ab7d4
-l1-p3474		ortholog	mouse	NETO2	N after SP				1	26	525	0	321	27	n_terminal			mouse_ortholog	topo_2026_05_16	80c0a88350ae3d3fb1927ecb6346f265aaabc4151aec611ff5293fb6576792df
-l1-p3475		ortholog	mouse	BACE2	N after SP				1	25	514	0	441	26	n_terminal			mouse_ortholog	topo_2026_05_16	68510d988f54e9094d4a0647d75507203f18a7f3255c3222c70a3dab97dfb868
-l1-p3476		ortholog	mouse	IL17RD	N after SP				1	26	738	0	270	27	n_terminal			mouse_ortholog	topo_2026_05_16	ed5b1242f6141b20f6b7192053184d13dbf899e6e19472d0aab58aa73ddaf244
-l1-p3477		ortholog	mouse	MEGF10	N after SP				1	25	1147	0	832	26	n_terminal			mouse_ortholog	topo_2026_05_16	61c20f8e1a3b1e0b2d5b08f8547518d3e7e0bf789538d87a967896dd57883a0c
-l1-p3478		ortholog	mouse	EPHA3	N after SP				1	20	984	0	522	21	n_terminal			mouse_ortholog	topo_2026_05_16	38c428e06af643aa0d3fc47f664b00e11fceb6c1b106712befe273047f1bcd8c
-l1-p3479		ortholog	mouse	TGFA	N after SP				1	22	160	0	76	23	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	e36f4662d214adb02438854d4e230b345d09a7d0efb7cdddeeadb91500ad721c
-l1-p3480		ortholog	mouse	LRP3	N after SP				1	36	769	0	463	37	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	8ea601caf48d36a0d7127269f1ee7e5c86a3be150fdeafd1ac1041200cef1fc2
-l1-p3481		ortholog	mouse	SEZ6L2	N after SP				1	27	923	0	830	28	n_terminal			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	ae321613f87d6624b3ef8539de914204e4b1943063d3694d98ab56882a5551f8
-l1-p3482		ortholog	mouse	LRP12	N after SP				1	32	858	0	463	33	n_terminal			mouse_ortholog	topo_2026_05_16	e9efed001eed07f0b0d98c23e712345eec3b0f588b87adb01cca73a0a237d3ac
-l1-p3483		ortholog	mouse	EFNB1	N after SP				1	27	345	0	211	28	n_terminal			mouse_ortholog	topo_2026_05_16	9ebb51d595909eda33920619435b8931e7e5df12787803c075cdda22e97fe102
-l1-p3484		ortholog	mouse	SCN1B	N after SP				1	19	218	0	138	20	n_terminal			mouse_ortholog	topo_2026_05_16	709f828fc4687b2fec399eaf02e0c9ace634842d12cc298324b536ab952828f5
-l1-p3485		ortholog	mouse	SLC38A6	C-terminal				11	0	457	38	38	213	internal			mouse_ortholog	topo_2026_05_16	b1b463e10d9a7b0cb89a0679c7283968881615e762ce4668fa761dcf62a7443d
-l1-p3486		ortholog	mouse	SSTR5	N at residue 1, multipass				7	0	362	22	37	1	n_terminal			mouse_ortholog	topo_2026_05_16	5275ab15c5e00b7127a353aca128568321f7114031cea43a22f15a6e10147905
-l1-p3487		ortholog	mouse	PTH2R	N after SP				8	24	546	34	117	25	n_terminal			mouse_ortholog	topo_2026_05_16	d5b41da1c7eb8c527c8f3dfb67e5806aeb1246c54eee8c8a931768e03af3b32b
-l1-p3488		ortholog	mouse	ABCB11	internal				14	0	1321	59	59	84	internal			mouse_ortholog	topo_2026_05_16	3597df02fe8dc7d924c56b0aa61fa816ac00e61fa8ab89641f413f575d40d16f
-l1-p3489		ortholog	mouse	ADRA2B	N at residue 1, multipass				7	0	448	20	20	150	internal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	96da42aa2b2d549fdd2ad29c0a792ea044e4b8b7505bce12b8925bc990ea77e5
-l1-p3490		ortholog	mouse	SLC10A2	N at residue 1, multipass				9	0	348	13	32	1	n_terminal			mouse_ortholog	topo_2026_05_16	fb0ad5d3fac5813fb4b66d8737d2dd704e31d51e121f2a6f867fd15ae58712bd
-l1-p3491		ortholog	mouse	FFAR2	N at residue 1, multipass				7	0	330	28	28	148	internal			mouse_ortholog	topo_2026_05_16	79c895c4870e08868860975aa2221e00911bcb0ee2c268133121e0d1042a107d
-l1-p3492		ortholog	mouse	TBXA2R	N at residue 1, multipass				7	0	341	21	29	1	n_terminal			mouse_ortholog	topo_2026_05_16	154e31448ba30d1fa44ef9c4976a4317aec634b51bbca4f049ba6b7edc94294b
-l1-p3493		ortholog	mouse	GPBAR1	N at residue 1, multipass				8	0	329	18	18	144	internal			mouse_ortholog	topo_2026_05_16	a0aef23e186912299b925c0d392d7fe692a0bb8dea89133c2ceacdc8d64d7a89
-l1-p3494		ortholog	mouse	SLC26A5	internal				16	0	744	35	35	147	internal			mouse_ortholog	topo_2026_05_16	e495d5afd57646fb9abb72dd5cc65982912e9b181cbec5ed7fe686fda14482d8
-l1-p3495		ortholog	mouse	NPY1R	N at residue 1, multipass				7	0	382	36	43	1	n_terminal			mouse_ortholog	topo_2026_05_16	9e29c77f4e71a849b380c2f3793a84eb8ade99205c3c24234e3818c161813181
-l1-p3496		ortholog	mouse	CNR1	N at residue 1, multipass				8	0	473	17	118	1	n_terminal			mouse_ortholog	topo_2026_05_16	1fc281bc0377a44d573c730a9c58649a3f9c3d9af338c2e7ba3f6cc82975de42
-l1-p3497		ortholog	mouse	GRM1	N after SP				7	31	1199	23	561	32	n_terminal			mouse_ortholog	topo_2026_05_16	340861e699cb9db3ed74dabde72b401da58d1fce7df94ae49c37023dd5e3c345
-l1-p3498		ortholog	mouse	GRIK3	N after SP				4	31	919	160	534	32	n_terminal			mouse_ortholog	topo_2026_05_16	5647282ea1eacaf0759887b1f1ad01c465d397a86742e520df20d267b24eab9a
-l1-p3499		ortholog	mouse	SLC7A1	internal				14	0	622	37	37	211	internal			mouse_ortholog	topo_2026_05_16	cb4aba0855508707dc5dfeb6c1df269d1e312f3abb4b72a7b0c9db4a36063d3d
-l1-p3500		ortholog	mouse	LMBRD2	N at residue 1, multipass				10	0	694	53	53	57	internal			mouse_ortholog	topo_2026_05_16	ea52eec441b9c641ea2cf5cf813ea2786a8e54fa72e414a0e642445086336166
-l1-p3501		ortholog	mouse	SLC71A2	internal				13	0	507	31	31	402	internal			mouse_ortholog	topo_2026_05_16	efd83b0082c28a8526f5f49afa7c3f7add3905beb1ccf975cc04f387438b921b
-l1-p3502		ortholog	mouse	LGR4	N after SP				8	24	951	21	516	25	n_terminal			mouse_ortholog	topo_2026_05_16	c6d6b471847fb9812fa5fa74e16eea27bffeed14ba1223996f5765431a9305de
-l1-p3503		ortholog	mouse	CD40LG	C-terminal				1	0	260	0	216	45	c_terminal			mouse_ortholog	topo_2026_05_16	b37f865722bd339b31e32b83cb7db7b7b0e3185539903d04a96c0fc531b3c800
-l1-p3504		ortholog	mouse	TNF	C-terminal				1	0	235	0	185	51	c_terminal			mouse_ortholog	topo_2026_05_16	6e89d1445faba666529c8f892e0a888025b4001b008f1f7fa3974f8d75da2fd2
-l1-p3505		ortholog	mouse	GGT7	C-terminal				1	0	662	0	537	126	c_terminal			mouse_ortholog	topo_2026_05_16	282cc3d0023a99d9b7a2edc67576bfd49b906a7431bab8a18eae41d33e7daa17
-l1-p3506		ortholog	mouse	PSCA	N after SP				0	20	123	0	103	21	n_terminal			mouse_ortholog	topo_2026_05_16	282c698759a6c92fbec43a18af6f7801e54003bb78fa815d69834e36f7348544
-l1-p3507		ortholog	mouse	PRND	N after SP				0	26	179	0	153	27	n_terminal			mouse_ortholog	topo_2026_05_16	a879ce54595a6a3f887e919a6696d1af307bbc640e23a664fcb7ed4ba0ebcb1b
-l1-p3508		ortholog	mouse	HJV	N after SP				0	32	420	0	388	33	n_terminal			mouse_ortholog	topo_2026_05_16	32f940025f147b2ef0c22a80444d6f2ce12c0f6aeef4db9f939324a7f6363a72
-l1-p3509		ortholog	mouse	LAX1	N at residue 1, single-pass (type III)				1	0	407	0	34	1	n_terminal			mouse_ortholog	topo_2026_05_16	384fdce36b61a56c99732b2a5c89577fdfe2cea1bdb73155d1cb6724197e3c0d
-l1-p3510		ortholog	mouse	PMEPA1	N at residue 1, single-pass (type III)				1	0	274	0	36	1	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	ebdb493076dcc9619a970a58fe8438eb090f86fdf392bc38e4a384c38245e3e5
-l1-p3511		ortholog	mouse	CD33	N after SP				1	16	403	0	225	17	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	c53a7af520f33f62825f3bd5351eb544f923fc5146e1f058f27d305aaeccbd9e
-l1-p3512		ortholog	mouse	IL13RA2	N after SP				1	21	383	0	313	22	n_terminal			mouse_ortholog	topo_2026_05_16	c0a6766e096269b1f28b4f0d320b28110251fb2b1bd45bef641517d248765171
-l1-p3513		ortholog	mouse	PRLR	N after SP				1	19	608	0	214	20	n_terminal			mouse_ortholog	topo_2026_05_16	4f6e62cd3b1f80b6e54570f78463a557545899b89d8c715ea9d133e4ef6291e5
-l1-p3514		ortholog	mouse	TNFRSF10B	N after SP				1	52	381	0	128	53	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	4d2b97a56681a513b4ac03529a7c73c1863246e680750f24d5f1f7490b75ddfe
-l1-p3515		ortholog	mouse	IL20RA	N after SP				1	32	546	0	220	33	n_terminal			mouse_ortholog	topo_2026_05_16	dddbdf077c0c8b85069f999d05c1f3cfb440275d54f96b90c1352fc6ecf7dae6
-l1-p3516		ortholog	mouse	TREML2	N after SP				1	24	329	0	244	25	n_terminal			mouse_ortholog	topo_2026_05_16	1d799f92e1367819da142c3876032860b2cc54c42dd9cc635198460fcf636772
-l1-p3517		ortholog	mouse	CD96	N after SP				1	24	602	0	516	25	n_terminal			mouse_ortholog	topo_2026_05_16	089c07675a256c73e0d83597734dfe04ac3b91d9339a8d983301dea86bae2e72
-l1-p3518		ortholog	mouse	ROR1	N after SP				1	29	937	0	374	30	n_terminal			mouse_ortholog	topo_2026_05_16	a83594c05afb051791046b20a881d4f00566209b9b0fd77eb68d1810bf564885
-l1-p3519		ortholog	mouse	LSR	N after SP				1	36	594	0	171	37	n_terminal			mouse_ortholog	topo_2026_05_16	9527a7db9d1373c2443606f165d85130b7c8d421a6a1a148d7c887f4f501a86e
-l1-p3520		ortholog	mouse	FAS	N after SP				1	21	327	0	149	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	48f5d516dab79433e603ad9034dbd55010b9d451b08ba58f97abf26aa7247ad6
-l1-p3521		ortholog	mouse	SIGLEC10	N after SP				1	17	688	0	526	18	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	dae42e5c05f3624c57aeb3ed88f7f4373f22efc696e1f3c94550ea9fc8a3fb28
-l1-p3522		ortholog	mouse	CD70	C-terminal				1	0	195	0	157	39	c_terminal			mouse_ortholog	topo_2026_05_16	11d50ffd3e9157a3d68c859f46ad2a8ee447c77a985ce3a74811ea4985f07c1c
-l1-p3523		ortholog	mouse	TIGIT	N after SP				1	25	241	0	113	26	n_terminal			mouse_ortholog	topo_2026_05_16	6427300ad3f3370b77ac705ab1498ba1afb591898269787e8b3063be988d4a45
-l1-p3524		ortholog	mouse	CD300A	N after SP				1	24	318	0	161	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2b60ed45d2f6996717e1376a5fc06478a1300325a54a730fc937f8e3172191d4
-l1-p3525		ortholog	mouse	CLEC14A	N after SP				1	21	459	0	367	22	n_terminal			mouse_ortholog	topo_2026_05_16	aa4ed9b2df47d7d0715a28105fe10b6587e7a614325ef6103b586311ebe8f478
-l1-p3526		ortholog	mouse	CDH17	N after SP				1	21	827	0	763	22	n_terminal			mouse_ortholog	topo_2026_05_16	380750e46cb38436fba267cc5f2f32d6bf3e407480a795cfdc49d3623de13291
-l1-p3527		ortholog	mouse	CLEC7A	C-terminal				1	0	244	0	178	67	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	9488f913ff356c42fe46d8e00bce9dccbd29dbe3c409fb78743a047fcf949942
-l1-p3528		ortholog	mouse	CSF2RB	N after SP				1	22	896	0	425	23	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	5b5ac7262002487bb702340618246477bd885757d7588a08b73f6a6c033a47b6
-l1-p3529		ortholog	mouse	TNFRSF9	N after SP				1	23	256	0	167	24	n_terminal			mouse_ortholog	topo_2026_05_16	7d3247e9c5e2713468093876f68b107f2747954131ebd3aace59899f2ac5105c
-l1-p3530		ortholog	mouse	CD40	N after SP				1	23	289	0	171	24	n_terminal			mouse_ortholog	topo_2026_05_16	1025520a435be58c1f7e8d609277dd156997520ca551980ae776351404969cd1
-l1-p3531		ortholog	mouse	PDCD1	N after SP				1	24	288	0	148	25	n_terminal			mouse_ortholog	topo_2026_05_16	d99ed16ecfd81ee9a6e53d9a878566c5b51fb1490b4b7d4ed0adde497abe1e9f
-l1-p3532		ortholog	mouse	HAVCR2	N after SP				1	21	281	0	172	22	n_terminal			mouse_ortholog	topo_2026_05_16	5d64b95f114ed9586b9541b5cc86a57ee5af6f053b422244d682691668e8615a
-l1-p3533		ortholog	mouse	LAG3	N after SP				1	22	521	0	423	23	n_terminal			mouse_ortholog	topo_2026_05_16	c347460455bf5e3a068bcb728d329b5553bd6b52e82d84fdc424475ebbfd4b59
-l1-p3534		ortholog	mouse	CD163	N after SP				1	38	1121	0	1007	39	n_terminal			mouse_ortholog	topo_2026_05_16	67f4ecb8f24714454ce2e6e5c12e2c69dc165708e16322ef701e0ddc9691d30e
-l1-p3535		ortholog	mouse	TNFRSF8	N after SP				1	18	498	0	269	19	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	9f85214ba14a4fafa4a0bcc8268895fb245998bfbea41cfdf2688b5ca3717f98
-l1-p3536		ortholog	mouse	CD274	N after SP				1	18	290	0	220	19	n_terminal			mouse_ortholog	topo_2026_05_16	678d7b3f7557c6b0a761f45cc3319a80ea88d6c4860a8d040f55f282752ac541
-l1-p3537		ortholog	mouse	TIMD4	N after SP				1	24	343	0	256	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	929c1e9847e95765b8d2b77bd79591661700c65199f14d6d9710bda50c2f8ddd
-l1-p3538		ortholog	mouse	PECAM1	N after SP				1	17	727	0	573	18	n_terminal			mouse_ortholog	topo_2026_05_16	92d9f5efd4b98f87b747a06b330413c180cde3b66ef67ec9b81020c8a57b0452
-l1-p3539		ortholog	mouse	TFRC	C-terminal				1	0	763	0	676	88	c_terminal			mouse_ortholog	topo_2026_05_16	3063f08a25ad71591c688e911360a0021ae504d596bfaf829e5dd5081efeca38
-l1-p3540		ortholog	mouse	ERBB2	N after SP				1	22	1256	0	631	23	n_terminal			mouse_ortholog	topo_2026_05_16	9b67ca82b857f2d6918c9eab44b18627fda9c272f0e7461bb6780c96c6b41363
-l1-p3541		ortholog	mouse	ERBB3	N after SP				1	19	1339	0	622	20	n_terminal			mouse_ortholog	topo_2026_05_16	9a0d4a4aad92ee231ac441985c8019dae68965a8f4f16ea88ba27c676a04ed49
-l1-p3542		ortholog	mouse	EGFR	N after SP				1	24	1210	0	623	25	n_terminal			mouse_ortholog	topo_2026_05_16	c16a6f28adbeb0309523e4ef7910d9a33d8c16e44393c4e0acc3ca42aa27a68d
-l1-p3543		ortholog	mouse	MET	N after SP				1	24	1379	0	908	25	n_terminal			mouse_ortholog	topo_2026_05_16	6d91a0044311d7e468d79a8aa6c4be65e26d3b7e8ebc93f39dc8643b4b44c9d2
-l1-p3544		ortholog	mouse	CTLA4	N after SP				1	36	223	0	127	37	n_terminal			mouse_ortholog	topo_2026_05_16	7ff00c2e88f83248dcd3ee9cf1fb39e37abd3b284deb514381f105cddbb7dec9
-l1-p3545		ortholog	mouse	KIT	N after SP				1	25	977	0	500	26	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	c580e1b4f1e4ab16d1cbaf54f7ac8c7e75d123885b59f983b875a6f10c8ee294
-l1-p3546		ortholog	mouse	FLT3	N after SP				1	28	1000	0	514	29	n_terminal			mouse_ortholog	topo_2026_05_16	49acddbe86b47a2a4e1a5e6dba80537b3ed681343ede3201661cbb9656339883
-l1-p3547		ortholog	mouse	IGF1R	N after SP				1	30	1369	0	906	31	n_terminal			mouse_ortholog	topo_2026_05_16	23a615b2e01b5110279f07cad07506402bfe84e77625cf1467230add5535d24e
-l1-p3548		ortholog	mouse	CD19	N after SP				1	20	547	0	271	21	n_terminal			mouse_ortholog	topo_2026_05_16	5a233e98c16441525c27e86b77bf29b7cf31b48dda3852466c25afbd2c2ddd61
-l1-p3549		ortholog	mouse	AXL	N after SP				1	19	888	0	426	20	n_terminal			mouse_ortholog	topo_2026_05_16	6b89ca1393620c17f9fcb00aa7b6e8f9507be10fd5ad129404f73b70a9cf910e
-l1-p3550		ortholog	mouse	CD38	C-terminal				1	0	304	0	259	46	c_terminal			mouse_ortholog	topo_2026_05_16	ce28528fa980ce87552d4ad258df78ad866b8e2936783944460cacafe0a090c7
-l1-p3551		ortholog	mouse	SIRPA	N after SP				1	31	513	0	342	32	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2ddb4ff56f4787370daee846ad88566ec60980aa1e7743ee087352b77d5643b7
-l1-p3552		ortholog	mouse	SEZ6	N after SP				1	21	991	0	900	22	n_terminal			mouse_ortholog	topo_2026_05_16	0853ecbef81d50725724151e85041ceaa6c2416be50bdf68ca5a0781adbb106d
-l1-p3553		ortholog	mouse	LDLR	N after SP				1	23	862	0	767	24	n_terminal			mouse_ortholog	topo_2026_05_16	7abe10e4e621ffa6b407c5186c6f85c975b8022b6d560fe2f2334965d37cfd4f
-l1-p3554		ortholog	mouse	INSR	N after SP				1	27	1384	0	931	28	n_terminal			mouse_ortholog	topo_2026_05_16	77320d73631ed417cf281bbc8ba4aa38473b298ab6b4cb0e6727a9fda4509fd2
-l1-p3555		ortholog	mouse	NECTIN4	N after SP				1	30	508	0	321	31	n_terminal			mouse_ortholog	topo_2026_05_16	1236393dffa3d9276380fdbaeaeb2e13e24f206318b5e94df5ca43d28148eae8
-l1-p3556		ortholog	mouse	BSG	N after SP				1	21	389	0	313	22	n_terminal			mouse_ortholog	topo_2026_05_16	43e6830bbc64470a6f0aeabaeb2a6cea19731462497c13fe43063d1817e73f09
-l1-p3557		ortholog	mouse	PODXL	N after SP				1	21	503	0	386	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	5fcdb8de5e3d116b0d0c35f49d897b2f4a420d5d2ec0ffbd04cc7f8c8e66c7cd
-l1-p3558		ortholog	mouse	CSF1R	N after SP				1	19	977	0	496	20	n_terminal			mouse_ortholog	topo_2026_05_16	b6fe3db3ba4fce4935e3ad5f3c7a9a0cab4f823bfaeec93798e76ff3c5902d27
-l1-p3559		ortholog	mouse	CD44	N after SP				1	20	780	0	667	21	n_terminal			mouse_ortholog_cds_policy	topo_2026_11_05_ortholog_cds_policy	954c0e997dbd80a40c914c3bafc91fd392f744e66384a6eacb9e83e4f6db7482
-l1-p3560		ortholog	mouse	FOLH1	C-terminal				1	0	752	0	709	44	c_terminal			mouse_ortholog	topo_2026_05_16	b5f58fe4c309b5d27f01fb6b26a4fdadc35b4dd65ff9985598d32f8af9a295bd
-l1-p3561		ortholog	mouse	SLAMF7	N after SP				1	21	333	0	203	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	4c1ea0f2af4e57b90b6b4d00fe893403cc0e2465ce268f48745d2d139ca790be
-l1-p3562		ortholog	mouse	FCGR1A	N after SP				1	24	404	0	278	25	n_terminal			mouse_ortholog	topo_2026_05_16	510c269aea4f23142aebb2779eadebd5cace371dc1b1fb27ddb2b558743df67b
-l1-p3563		ortholog	mouse	CLEC4A	C-terminal				1	0	245	0	171	75	c_terminal			mouse_ortholog	topo_2026_05_16	75667be7e16006334318a59619e5d970eec3058ffdc17f2951e8ba99b39ab8d4
-l1-p3564		ortholog	mouse	CLEC10A	C-terminal				1	0	304	0	248	57	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	d777d5ac16d181b06d36fd0911e07fa71a36c45aad1f0ee147f7552ff618bee5
-l1-p3565		ortholog	mouse	GP6	N after SP				1	21	313	0	247	22	n_terminal			mouse_ortholog	topo_2026_05_16	c2198e8b8838b85cc7d617587a7dd87e282004a6d9c2e3fba01b0f4a73b3aaa3
-l1-p3566		ortholog	mouse	CD7	N after SP				1	23	210	0	127	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	8eff2f2483e71b99def562519f7a3c39a34ad834641feab5c9c6e96774195a65
-l1-p3567		ortholog	mouse	SORT1	N after SP				1	31	825	0	726	32	n_terminal			mouse_ortholog	topo_2026_05_16	4a40634982601b037c3cf2c1e796418fe10f0d3224e9b99275870caf2812d2f1
-l1-p3568		ortholog	mouse	MUC1	N after SP				1	23	631	0	512	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	be78a28e45ef657c21275c6473ae836a65434ac0c7f09013c73b41d26b819138
-l1-p3569		ortholog	mouse	TACSTD2	N after SP				1	24	317	0	246	25	n_terminal			mouse_ortholog	topo_2026_05_16	ca0a6aa4550258f600dc8229cf3487d6894259728e3c60aeeda9db57d216d624
-l1-p3570		ortholog	mouse	FCGRT	N after SP				1	21	365	0	278	22	n_terminal			mouse_ortholog	topo_2026_05_16	aa98b81ae433668056b7771a08d484fc96e3703c2c4c53cbd85f05b44b7a0c99
-l1-p3571		ortholog	mouse	IFNAR1	N after SP				1	24	590	0	404	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	4602bd8f2f4234ba23f4562e0cb1abb19a3066e01a6f8d3b9a7bcd0752de9da9
-l1-p3572		ortholog	mouse	PLA2R1	N after SP				1	26	1487	0	1372	27	n_terminal			mouse_ortholog	topo_2026_05_16	f109836edf5d3a8b9b42af2c134333d5491b65c40c52ef9edf8e852abe1435d5
-l1-p3573		ortholog	mouse	LY9	N after SP				1	47	654	0	406	48	n_terminal			mouse_ortholog	topo_2026_05_16	9fa3efc0f7012c5b0f819374effe04f2f49781ee30041c105c57566dc66eda43
-l1-p3574		ortholog	mouse	IL3RA	N after SP				1	21	396	0	311	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	84e4b8e0360abffc31917d4b06a75f606b251145ab18249431514786639f0066
-l1-p3575		ortholog	mouse	FCRL5	N after SP				1	26	596	0	468	27	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ade9bcc6d7a000c54c457665920ed9ec179734dfbf7c83d0066871f9e9a32953
-l1-p3576		ortholog	mouse	IFNGR1	N after SP				1	25	477	0	229	26	n_terminal			mouse_ortholog	topo_2026_05_16	e778d1514761945c74b2a08bb7d2cda2c03d555a2a609481fe846a40c976d7c5
-l1-p3577		ortholog	mouse	CD22	N after SP				1	18	868	0	690	19	n_terminal			mouse_ortholog	topo_2026_05_16	54be3499a58317703d8bea62e66408d154cf34e3f185e803805b0c1b0fb3796a
-l1-p3578		ortholog	mouse	FCER2	C-terminal				1	0	331	0	287	45	c_terminal			mouse_ortholog	topo_2026_05_16	3032fd1f211f4fab0ab12efd8a3ab29bad872c34fc82873e8796df7632e80cf4
-l1-p3579		ortholog	mouse	TNFRSF18	N after SP				1	21	228	0	134	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	0af60bcd2aa903128fc8d33d9a9d0eea0b828339cdb42f2cbaf6cc361e34781c
-l1-p3580		ortholog	mouse	IL23R	N after SP				1	23	644	0	351	24	n_terminal			mouse_ortholog	topo_2026_05_16	cb16be495b9f0bb77c264b59c1d17ce713c526fda9fd52eaa8b63da7f9ac4987
-l1-p3581		ortholog	mouse	OSMR	N after SP				1	23	970	0	712	24	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	d1b04ea3fd411c00cf71c1029adeab5dc57d705d75ed64aca936fa13862e6123
-l1-p3582		ortholog	mouse	CD99	N after SP				1	25	175	0	113	26	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	8c4ec57042eae97c6c441dc2a9e3b5466f77b05f0e0c55fa1f188b19e78f85ff
-l1-p3583		ortholog	mouse	CD300LF	N after SP				1	18	337	0	175	19	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6e60d9b8e2cb0a846c6bef9e0509bfdc70894fd98208a825ff41d74722ab51d1
-l1-p3584		ortholog	mouse	MARCO	C-terminal				1	0	518	0	450	69	c_terminal			mouse_ortholog	topo_2026_05_16	7a3cb511dff7a4c01cfb74c488943bd9f51732529b0ec892306b4c58057ab6c4
-l1-p3585		ortholog	mouse	TNFRSF13C	N at residue 1, single-pass (type III)				1	0	175	0	73	1	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	bb672d3254a80ae6afb5a74bc837c3a3482db66791fee42bd5d455224dbd8cb8
-l1-p3586		ortholog	mouse	IL1R1	N after SP				1	16	573	0	321	17	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	318a93e08b4fc142e3a355304e9faa274a02c216c04573eab26285f57423e9f1
-l1-p3587		ortholog	mouse	OLR1	C-terminal				1	0	363	0	309	55	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6eda04996ac3939074509d785e2e83f0e329c285e731a965be0eec06349cf402
-l1-p3588		ortholog	mouse	UNC5B	N after SP				1	26	945	0	349	27	n_terminal			mouse_ortholog	topo_2026_05_16	0067655223a410a23d2bce013abf4473c3f5dcbdc957ef2fc76dd41229855bb3
-l1-p3589		ortholog	mouse	UNC5C	N after SP				1	33	931	0	345	34	n_terminal			mouse_ortholog	topo_2026_05_16	42d5980dc9d0799fa18b404e49d7c595df2cdd128688fa89836626af6d99cd66
-l1-p3590		ortholog	mouse	BOC	N after SP				1	25	1110	0	827	26	n_terminal			mouse_ortholog	topo_2026_05_16	f063ba8aacd11840290ba25fb39e9ff67e4094781d5b560b27bfcb2577165ae0
-l1-p3591		ortholog	mouse	CDON	N after SP				1	24	1250	0	940	25	n_terminal			mouse_ortholog	topo_2026_05_16	6cf698651872c04e93e427f7afe8d9ad925feb02454bcbd7c12989034660c901
-l1-p3592		ortholog	mouse	RET	N after SP				1	28	1115	0	610	29	n_terminal			mouse_ortholog	topo_2026_05_16	3334c6adc76826b41fcaf2b50db4c0221a22e27b5e89e75e4a0bd56a48a58475
-l1-p3593		ortholog	mouse	FLT4	N after SP				1	24	1363	0	751	25	n_terminal			mouse_ortholog	topo_2026_05_16	10f416eb8a4e9ad3de99ed36ca82cdc480c35f60060459e08f4768d8b7a607ce
-l1-p3594		ortholog	mouse	NPR1	N after SP				1	28	1057	0	441	29	n_terminal			mouse_ortholog	topo_2026_05_16	94c8d4e17a312d2238277811a99ab18e446ddd91f4f88b16d37253d5fb1866e4
-l1-p3595		ortholog	mouse	F3	N after SP				1	28	294	0	225	29	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	96f7b9299537c156aa02ed639e12c106991d582091185ba29b435a0ee3ac53b6
-l1-p3596		ortholog	mouse	LAIR1	N after SP				1	21	263	0	123	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	cf12c7f51233921fce42bcf29f55aa6242e7f881d5e61f16e73e48cefcdad433
-l1-p3597		ortholog	mouse	IL4R	N after SP				1	25	810	0	210	26	n_terminal			mouse_ortholog	topo_2026_05_16	02990854ebfd6af3baf1c866bca6ebbc9b6e13be549604c12149d79007630f94
-l1-p3598		ortholog	mouse	IL6R	N after SP				1	19	460	0	346	20	n_terminal			mouse_ortholog	topo_2026_05_16	8b3919ec3549f8f244c6fb03b8d6200c9e1714a49d07195082574b730b4aaa7a
-l1-p3599		ortholog	mouse	SIGLEC15	N after SP				1	20	342	0	245	21	n_terminal			mouse_ortholog	topo_2026_05_16	22a35ed3dd63b6ac2878afba9185e3cf81a015f7b9d5d6f5c6f487ae54a2395d
-l1-p3600		ortholog	mouse	TNFRSF17	N at residue 1, single-pass (type III)				1	0	185	0	48	1	n_terminal			mouse_ortholog	topo_2026_05_16	d654f772ee35043f2c6521505580cc17ac42ad792611f64a2ca8d7c80f4b15f1
-l1-p3601		ortholog	mouse	CDCP1	N after SP				1	29	833	0	637	30	n_terminal			mouse_ortholog	topo_2026_05_16	560369dc36e72167786962174310625f2e67123770ed13e739fb78e43113b581
-l1-p3602		ortholog	mouse	PDCD1LG2	N after SP				1	19	247	0	202	20	n_terminal			mouse_ortholog	topo_2026_05_16	7cfadd6c491a39c52f6b8704da0e1766021807ba3b50d7413a8918b4a5ea5a23
-l1-p3603		ortholog	mouse	CD86	N after SP				1	23	309	0	222	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	971643a7a6b3dc89f0c944f9560776ab9311cea51c0d0191e4ad271d724de080
-l1-p3604		ortholog	mouse	CD46	N after SP				1	44	365	0	285	45	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	76154385b9cc2cd22d2f6bc4fa085d9a4d96acfb9503a12e24f8817eb951b71e
-l1-p3605		ortholog	mouse	CLEC12A	C-terminal				1	0	267	0	204	64	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	41360cec878b05e0e632e6e6c0b5e0db3b34c5dbebf3e6e3a3597f26d8f2c3a3
-l1-p3606		ortholog	mouse	CRLF2	N after SP				1	19	359	0	219	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	1b41ab33921f0169e6102a4945ff189bdff7557d4b652a8d09cae53c1f9b8028
-l1-p3607		ortholog	mouse	IFNAR2	N after SP				1	21	513	0	221	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	e8320a3b51721cfd9d79290a79199132f31775da94d10a74af6b3987060cc4dd
-l1-p3608		ortholog	mouse	IL2RB	N after SP				1	26	539	0	220	27	n_terminal			mouse_ortholog	topo_2026_05_16	623f4f4a275db9fb0b486a646d98f73885941538d4462a321ffa7883e06eb2a3
-l1-p3609		ortholog	mouse	CD300C	N after SP				1	24	229	0	164	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	c04d645d1b13b125b68d0e6e15b5dbc511fbe611730aab7e6da06e4df9c1ca7f
-l1-p3610		ortholog	mouse	PILRB	N after SP				1	28	224	0	166	29	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	136d98c25a32f672ae08f2f76d152d679eec3e71661e3c776984ce8d3f7f1f2e
-l1-p3611		ortholog	mouse	TNFSF4	C-terminal				1	0	198	0	150	49	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	8785a35b2956909409e1faa310bc9472f128689d499d0b17daa34c9126740979
-l1-p3612		chimera	chimera	CD33	N after SP				1	16	419	0	243	17	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ae77f964e549f40dabdb92534311f78a7de3f790796ae92bd210bf4676383c23
-l1-p3613		chimera	chimera	IL13RA2	N after SP				1	21	388	0	318	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	141ea45cbfb3e90f9cb1f11e0bc03447f4d49e4159aa14064ccd146462bd7a67
-l1-p3614		chimera	chimera	PRLR	N after SP				1	24	611	0	211	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	a6f15786c8b12facd1ce0e7f80216886911afb61330b0a92599516cc15c9b276
-l1-p3615		chimera	chimera	TNFRSF10B	N after SP				1	53	412	0	160	54	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	511a7f00107bda4f4a51a8bfb2dd732cf593028243c7a9679b45f8f4638344ef
-l1-p3616		chimera	chimera	ROR1	N after SP				1	29	937	0	374	30	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	447a0a5f639395c42f4fa4ed7708d1fb1a5a4b04768f22a51fa18ef4cce5558e
-l1-p3617		chimera	chimera	IL20RA	N after SP				1	29	541	0	224	30	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	983496f4823bc0e5c6d74ecc6fee557959a546e99ed68221a6c71c8902291295
-l1-p3618		chimera	chimera	TREML2	N after SP				1	18	327	0	247	19	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2d2e75fab08587f7a966561d4a01cd74354b81ddff3a1e6b309d670c35f3dad2
-l1-p3619		chimera	chimera	CD96	N after SP				1	21	568	0	485	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	0d4d17388e54e6fbafcccee5ea82ef73d1ac6575567b95e167c13714327bfc44
-l1-p3620		chimera	chimera	LSR	N after SP				1	41	599	0	171	42	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ab147b5ded1c473fd64aac37d2c390fb5a181704abd3da45d8358c1a491442aa
-l1-p3621		chimera	chimera	FAS	N after SP				1	25	332	0	148	26	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ea0d3d2d8f8fbac7d82ce47e2a900656cd385928b7b72ab7eb6bf980a7446a46
-l1-p3622		chimera	chimera	SIGLEC10	N after SP				1	16	695	0	534	17	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	afd4b06a1b8fa390a79ef2b0f40aa3345f5b87e14752a810224f3f31592f2c6d
-l1-p3623		chimera	chimera	CD70	C-terminal				1	0	194	0	155	40	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	7acf8e57913f4ecc15e271a988103e609b05542e46baacc1a55445794f60c26e
-l1-p3624		chimera	chimera	TIGIT	N after SP				1	21	243	0	120	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	12098ad55cc87b60f5fbab2b72726d24b586d47e66d3cafbe0b39248aeaee627
-l1-p3625		chimera	chimera	CD300A	N after SP				1	17	313	0	163	18	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	1eaaaccd0969c8cb8b7c8af4bbea0853210f5c2a9f330dd6342dcc693ef19444
-l1-p3626		chimera	chimera	PLVAP	C-terminal				1	0	443	0	396	48	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	fc498a2a41bcb4782c6358a3e2d6e0a8ff6f53b6bedbe4788be82be35daedb55
-l1-p3627		chimera	chimera	CLEC14A	N after SP				1	21	470	0	378	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	fd6ca9aaba7797874eb0262405058e21775afd31c652a2f8c87b453ae3baae3a
-l1-p3628		chimera	chimera	CLEC7A	C-terminal				1	0	247	0	182	66	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	e8040c8c3480148507daf16d2acf72af4da3b449f5352631392294307fc97c2e
-l1-p3629		chimera	chimera	CD22	N after SP				1	19	845	0	664	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	cf2a3bfe2cbdc24f36aa61cb5c83b663f91117db9d15c019ea7f383d932f5bb2
-l1-p3630		chimera	chimera	TFRC	C-terminal				1	0	760	0	674	87	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	5f3c9186465bb5acc29f3d71fc35dd8e31cf0a3b7f3c0570b67b7cd50dc78c9b
-l1-p3631		chimera	chimera	ERBB2	N after SP				1	21	1256	0	632	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	d0a70a384a6759ff7ebc814919e091c785f15d8203e7444773c4dd1f3c00846e
-l1-p3632		chimera	chimera	EGFR	N after SP				1	24	1208	0	621	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	9b651f17c7242c32eb8cd812e70cd1f553b7a71bcf54648744449dbba2e633e4
-l1-p3633		chimera	chimera	MET	N after SP				1	24	1380	0	909	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	54451595c93d779bbc8703c371f8d67f080071f5202735ac42164b98f3f30c17
-l1-p3634		chimera	chimera	PDCD1	N after SP				1	24	285	0	144	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6d0c595c38baec97127f3fe4e985c9fd6d611f72d39af9651b9bb8f292588ae7
-l1-p3635		chimera	chimera	CTLA4	N after SP				1	37	223	0	128	38	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	af25c081cd27a4ba98a80846baa366c0e7eea2adb24cb00a437fbad3e7a4d776
-l1-p3636		chimera	chimera	CD19	N after SP				1	19	551	0	274	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	911243a811a6fa9980af75135ecf746b8393d2be0258ae4104ae638576e66e07
-l1-p3637		chimera	chimera	KIT	N after SP				1	25	976	0	499	26	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	95d12dd81320fc63dc9ca5c524ea773c1e230137cabc8cd0b93e4c4f31189735
-l1-p3638		chimera	chimera	PODXL	N after SP				1	21	558	0	439	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	b1867b4358044e42c667a2bd7c33bed88a60bc1846c3f493ebf06b59373586eb
-l1-p3639		chimera	chimera	CSF1R	N after SP				1	17	979	0	501	18	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2cb6464819b6882d22dcf5db0aa3a2a89ea77a961904989f1fc17195abd18e25
-l1-p3640		chimera	chimera	ERBB3	N after SP				1	19	1341	0	624	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	f603a842a1920557a74514b029a939050940190daf4cf1ea9429918c85176f68
-l1-p3641		chimera	chimera	TNFRSF9	N after SP				1	23	253	0	163	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6dadfe9440b37e6b35e3b3ceeef8bcdb9466b8b66728c41e74d49e8aae1cf654
-l1-p3642		chimera	chimera	CSF2RB	N after SP				1	22	886	0	418	23	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ff60932971fd60d77cf25e20ec8c36c9ec5c64d2232cc9fd3c6c8489d5d4ba20
-l1-p3643		chimera	chimera	CD40	N after SP				1	20	289	0	174	21	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	d22af996992eebe3eebb57a02c8552481082bf0ae029f91839f26b3be5e4e041
+l1-p3462	l1	ortholog	mouse	MRC1	N after SP		False		1	18	1456	0	1369	19	n_terminal			mouse_ortholog	topo_2026_05_16	9a1fa1d2e5a5d370341ad37a588db250885f0ba9f82dc202bee4b8de8d2e4385
+l1-p3463	l1	ortholog	mouse	CD2	N after SP		False		1	22	344	0	183	23	n_terminal			mouse_ortholog	topo_2026_05_16	7a3be41471d295dea748dc99b5186a23ae56123f4dc81be6c29ecc893629dbe0
+l1-p3464	l1	ortholog	mouse	IL20RB	N after SP		False		1	26	308	0	202	27	n_terminal			mouse_ortholog	topo_2026_05_16	ca8419623b4c17dece9f72bb5182704375e5575952126716d3602492f6f4b820
+l1-p3465	l1	ortholog	mouse	CX3CL1	N after SP		False		1	23	395	0	316	24	n_terminal			mouse_ortholog	topo_2026_05_16	48a97c592936a37d44e7455c7409756eb0d8e9e550b221616baa7df10f9d2df3
+l1-p3466	l1	ortholog	mouse	CD302	N after SP		False		1	20	228	0	147	21	n_terminal			mouse_ortholog	topo_2026_05_16	7a8013f2ee8ae7f0bb99d81309d5693bec6b895af1f297e3569d2125652a8b8b
+l1-p3467	l1	ortholog	mouse	CD320	N after SP		False		1	28	270	0	189	29	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	59f6f1f1222c27dd59ac7afbb0f43881b05e99eb580ddd8f689340fbfa316b2d
+l1-p3468	l1	ortholog	mouse	DSG3	N after SP		False		1	23	993	0	594	24	n_terminal			mouse_ortholog	topo_2026_05_16	e7ac4f3fd14ae5f1180de601524ecbf240cee9e6a585bdb8812293ca6d82f3ef
+l1-p3469	l1	ortholog	mouse	LRRC19	N after SP		False		1	20	364	0	243	21	n_terminal			mouse_ortholog	topo_2026_05_16	a28172062b2f3905ef5939c30366831637a1600b71c234fc21ca3450c7c92b9e
+l1-p3470	l1	ortholog	mouse	FAM174B	N after SP		False		1	27	153	0	61	28	n_terminal			mouse_ortholog	topo_2026_05_16	2e4574d35960d5794f773cdc169ca89a4a42a234610ebadd1b70934e51ebc710
+l1-p3471	l1	ortholog	mouse	IL2RA	N after SP		False		1	21	268	0	213	22	n_terminal			mouse_ortholog	topo_2026_05_16	436087cce7b4a69fee088de5e1d2d1f54e4fcc8233707ae41226dc827a10dd70
+l1-p3472	l1	ortholog	mouse	MCAM	N after SP		False		1	23	648	0	541	24	n_terminal			mouse_ortholog	topo_2026_05_16	b1a9d226936b3d1dca428a6ae6afa5470883bc8df44595c67a0dd79830479ef7
+l1-p3473	l1	ortholog	mouse	CD34	N after SP		False		1	34	382	0	253	35	n_terminal			mouse_ortholog	topo_2026_05_16	47279d498be48956de05b7c88b6fe22d7f12081734e393bf2b828d59bc1ab7d4
+l1-p3474	l1	ortholog	mouse	NETO2	N after SP		False		1	26	525	0	321	27	n_terminal			mouse_ortholog	topo_2026_05_16	80c0a88350ae3d3fb1927ecb6346f265aaabc4151aec611ff5293fb6576792df
+l1-p3475	l1	ortholog	mouse	BACE2	N after SP		False		1	25	514	0	441	26	n_terminal			mouse_ortholog	topo_2026_05_16	68510d988f54e9094d4a0647d75507203f18a7f3255c3222c70a3dab97dfb868
+l1-p3476	l1	ortholog	mouse	IL17RD	N after SP		False		1	26	738	0	270	27	n_terminal			mouse_ortholog	topo_2026_05_16	ed5b1242f6141b20f6b7192053184d13dbf899e6e19472d0aab58aa73ddaf244
+l1-p3477	l1	ortholog	mouse	MEGF10	N after SP		False		1	25	1147	0	832	26	n_terminal			mouse_ortholog	topo_2026_05_16	61c20f8e1a3b1e0b2d5b08f8547518d3e7e0bf789538d87a967896dd57883a0c
+l1-p3478	l1	ortholog	mouse	EPHA3	N after SP		False		1	20	984	0	522	21	n_terminal			mouse_ortholog	topo_2026_05_16	38c428e06af643aa0d3fc47f664b00e11fceb6c1b106712befe273047f1bcd8c
+l1-p3479	l1	ortholog	mouse	TGFA	N after SP		False		1	22	160	0	76	23	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	e36f4662d214adb02438854d4e230b345d09a7d0efb7cdddeeadb91500ad721c
+l1-p3480	l1	ortholog	mouse	LRP3	N after SP		False		1	36	769	0	463	37	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	8ea601caf48d36a0d7127269f1ee7e5c86a3be150fdeafd1ac1041200cef1fc2
+l1-p3481	l1	ortholog	mouse	SEZ6L2	N after SP		False		1	27	923	0	830	28	n_terminal			mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	ae321613f87d6624b3ef8539de914204e4b1943063d3694d98ab56882a5551f8
+l1-p3482	l1	ortholog	mouse	LRP12	N after SP		False		1	32	858	0	463	33	n_terminal			mouse_ortholog	topo_2026_05_16	e9efed001eed07f0b0d98c23e712345eec3b0f588b87adb01cca73a0a237d3ac
+l1-p3483	l1	ortholog	mouse	EFNB1	N after SP		False		1	27	345	0	211	28	n_terminal			mouse_ortholog	topo_2026_05_16	9ebb51d595909eda33920619435b8931e7e5df12787803c075cdda22e97fe102
+l1-p3484	l1	ortholog	mouse	SCN1B	N after SP		False		1	19	218	0	138	20	n_terminal			mouse_ortholog	topo_2026_05_16	709f828fc4687b2fec399eaf02e0c9ace634842d12cc298324b536ab952828f5
+l1-p3485	l1	ortholog	mouse	SLC38A6	C-terminal		False		11	0	457	38	38	213	internal			mouse_ortholog	topo_2026_05_16	b1b463e10d9a7b0cb89a0679c7283968881615e762ce4668fa761dcf62a7443d
+l1-p3486	l1	ortholog	mouse	SSTR5	N at residue 1, multipass		False		7	0	362	22	37	1	n_terminal			mouse_ortholog	topo_2026_05_16	5275ab15c5e00b7127a353aca128568321f7114031cea43a22f15a6e10147905
+l1-p3487	l1	ortholog	mouse	PTH2R	N after SP		False		8	24	546	34	117	25	n_terminal			mouse_ortholog	topo_2026_05_16	d5b41da1c7eb8c527c8f3dfb67e5806aeb1246c54eee8c8a931768e03af3b32b
+l1-p3488	l1	ortholog	mouse	ABCB11	internal		False		14	0	1321	59	59	84	internal			mouse_ortholog	topo_2026_05_16	3597df02fe8dc7d924c56b0aa61fa816ac00e61fa8ab89641f413f575d40d16f
+l1-p3489	l1	ortholog	mouse	ADRA2B	N at residue 1, multipass		False		7	0	448	20	20	150	internal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	96da42aa2b2d549fdd2ad29c0a792ea044e4b8b7505bce12b8925bc990ea77e5
+l1-p3490	l1	ortholog	mouse	SLC10A2	N at residue 1, multipass		False		9	0	348	13	32	1	n_terminal			mouse_ortholog	topo_2026_05_16	fb0ad5d3fac5813fb4b66d8737d2dd704e31d51e121f2a6f867fd15ae58712bd
+l1-p3491	l1	ortholog	mouse	FFAR2	N at residue 1, multipass		False		7	0	330	28	28	148	internal			mouse_ortholog	topo_2026_05_16	79c895c4870e08868860975aa2221e00911bcb0ee2c268133121e0d1042a107d
+l1-p3492	l1	ortholog	mouse	TBXA2R	N at residue 1, multipass		False		7	0	341	21	29	1	n_terminal			mouse_ortholog	topo_2026_05_16	154e31448ba30d1fa44ef9c4976a4317aec634b51bbca4f049ba6b7edc94294b
+l1-p3493	l1	ortholog	mouse	GPBAR1	N at residue 1, multipass		False		8	0	329	18	18	144	internal			mouse_ortholog	topo_2026_05_16	a0aef23e186912299b925c0d392d7fe692a0bb8dea89133c2ceacdc8d64d7a89
+l1-p3494	l1	ortholog	mouse	SLC26A5	internal		False		16	0	744	35	35	147	internal			mouse_ortholog	topo_2026_05_16	e495d5afd57646fb9abb72dd5cc65982912e9b181cbec5ed7fe686fda14482d8
+l1-p3495	l1	ortholog	mouse	NPY1R	N at residue 1, multipass		False		7	0	382	36	43	1	n_terminal			mouse_ortholog	topo_2026_05_16	9e29c77f4e71a849b380c2f3793a84eb8ade99205c3c24234e3818c161813181
+l1-p3496	l1	ortholog	mouse	CNR1	N at residue 1, multipass		False		8	0	473	17	118	1	n_terminal			mouse_ortholog	topo_2026_05_16	1fc281bc0377a44d573c730a9c58649a3f9c3d9af338c2e7ba3f6cc82975de42
+l1-p3497	l1	ortholog	mouse	GRM1	N after SP		False		7	31	1199	23	561	32	n_terminal			mouse_ortholog	topo_2026_05_16	340861e699cb9db3ed74dabde72b401da58d1fce7df94ae49c37023dd5e3c345
+l1-p3498	l1	ortholog	mouse	GRIK3	N after SP		False		4	31	919	160	534	32	n_terminal			mouse_ortholog	topo_2026_05_16	5647282ea1eacaf0759887b1f1ad01c465d397a86742e520df20d267b24eab9a
+l1-p3499	l1	ortholog	mouse	SLC7A1	internal		False		14	0	622	37	37	211	internal			mouse_ortholog	topo_2026_05_16	cb4aba0855508707dc5dfeb6c1df269d1e312f3abb4b72a7b0c9db4a36063d3d
+l1-p3500	l1	ortholog	mouse	LMBRD2	N at residue 1, multipass		False		10	0	694	53	53	57	internal			mouse_ortholog	topo_2026_05_16	ea52eec441b9c641ea2cf5cf813ea2786a8e54fa72e414a0e642445086336166
+l1-p3501	l1	ortholog	mouse	SLC71A2	internal		False		13	0	507	31	31	402	internal			mouse_ortholog	topo_2026_05_16	efd83b0082c28a8526f5f49afa7c3f7add3905beb1ccf975cc04f387438b921b
+l1-p3502	l1	ortholog	mouse	LGR4	N after SP		False		8	24	951	21	516	25	n_terminal			mouse_ortholog	topo_2026_05_16	c6d6b471847fb9812fa5fa74e16eea27bffeed14ba1223996f5765431a9305de
+l1-p3503	l1	ortholog	mouse	CD40LG	C-terminal		False		1	0	260	0	216	45	c_terminal			mouse_ortholog	topo_2026_05_16	b37f865722bd339b31e32b83cb7db7b7b0e3185539903d04a96c0fc531b3c800
+l1-p3504	l1	ortholog	mouse	TNF	C-terminal		False		1	0	235	0	185	51	c_terminal			mouse_ortholog	topo_2026_05_16	6e89d1445faba666529c8f892e0a888025b4001b008f1f7fa3974f8d75da2fd2
+l1-p3505	l1	ortholog	mouse	GGT7	C-terminal		False		1	0	662	0	537	126	c_terminal			mouse_ortholog	topo_2026_05_16	282cc3d0023a99d9b7a2edc67576bfd49b906a7431bab8a18eae41d33e7daa17
+l1-p3506	l1	ortholog	mouse	PSCA	N after SP		False		0	20	123	0	103	21	n_terminal			mouse_ortholog	topo_2026_05_16	282c698759a6c92fbec43a18af6f7801e54003bb78fa815d69834e36f7348544
+l1-p3507	l1	ortholog	mouse	PRND	N after SP		False		0	26	179	0	153	27	n_terminal			mouse_ortholog	topo_2026_05_16	a879ce54595a6a3f887e919a6696d1af307bbc640e23a664fcb7ed4ba0ebcb1b
+l1-p3508	l1	ortholog	mouse	HJV	N after SP		False		0	32	420	0	388	33	n_terminal			mouse_ortholog	topo_2026_05_16	32f940025f147b2ef0c22a80444d6f2ce12c0f6aeef4db9f939324a7f6363a72
+l1-p3509	l1	ortholog	mouse	LAX1	N at residue 1, single-pass (type III)		False		1	0	407	0	34	1	n_terminal			mouse_ortholog	topo_2026_05_16	384fdce36b61a56c99732b2a5c89577fdfe2cea1bdb73155d1cb6724197e3c0d
+l1-p3510	l1	ortholog	mouse	PMEPA1	N at residue 1, single-pass (type III)		False		1	0	274	0	36	1	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	ebdb493076dcc9619a970a58fe8438eb090f86fdf392bc38e4a384c38245e3e5
+l1-p3511	l1	ortholog	mouse	CD33	N after SP		False		1	16	403	0	225	17	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	c53a7af520f33f62825f3bd5351eb544f923fc5146e1f058f27d305aaeccbd9e
+l1-p3512	l1	ortholog	mouse	IL13RA2	N after SP		False		1	21	383	0	313	22	n_terminal			mouse_ortholog	topo_2026_05_16	c0a6766e096269b1f28b4f0d320b28110251fb2b1bd45bef641517d248765171
+l1-p3513	l1	ortholog	mouse	PRLR	N after SP		False		1	19	608	0	214	20	n_terminal			mouse_ortholog	topo_2026_05_16	4f6e62cd3b1f80b6e54570f78463a557545899b89d8c715ea9d133e4ef6291e5
+l1-p3514	l1	ortholog	mouse	TNFRSF10B	N after SP		False		1	52	381	0	128	53	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	4d2b97a56681a513b4ac03529a7c73c1863246e680750f24d5f1f7490b75ddfe
+l1-p3515	l1	ortholog	mouse	IL20RA	N after SP		False		1	32	546	0	220	33	n_terminal			mouse_ortholog	topo_2026_05_16	dddbdf077c0c8b85069f999d05c1f3cfb440275d54f96b90c1352fc6ecf7dae6
+l1-p3516	l1	ortholog	mouse	TREML2	N after SP		False		1	24	329	0	244	25	n_terminal			mouse_ortholog	topo_2026_05_16	1d799f92e1367819da142c3876032860b2cc54c42dd9cc635198460fcf636772
+l1-p3517	l1	ortholog	mouse	CD96	N after SP		False		1	24	602	0	516	25	n_terminal			mouse_ortholog	topo_2026_05_16	089c07675a256c73e0d83597734dfe04ac3b91d9339a8d983301dea86bae2e72
+l1-p3518	l1	ortholog	mouse	ROR1	N after SP		False		1	29	937	0	374	30	n_terminal			mouse_ortholog	topo_2026_05_16	a83594c05afb051791046b20a881d4f00566209b9b0fd77eb68d1810bf564885
+l1-p3519	l1	ortholog	mouse	LSR	N after SP		False		1	36	594	0	171	37	n_terminal			mouse_ortholog	topo_2026_05_16	9527a7db9d1373c2443606f165d85130b7c8d421a6a1a148d7c887f4f501a86e
+l1-p3520	l1	ortholog	mouse	FAS	N after SP		False		1	21	327	0	149	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	48f5d516dab79433e603ad9034dbd55010b9d451b08ba58f97abf26aa7247ad6
+l1-p3521	l1	ortholog	mouse	SIGLEC10	N after SP		False		1	17	688	0	526	18	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	dae42e5c05f3624c57aeb3ed88f7f4373f22efc696e1f3c94550ea9fc8a3fb28
+l1-p3522	l1	ortholog	mouse	CD70	C-terminal		False		1	0	195	0	157	39	c_terminal			mouse_ortholog	topo_2026_05_16	11d50ffd3e9157a3d68c859f46ad2a8ee447c77a985ce3a74811ea4985f07c1c
+l1-p3523	l1	ortholog	mouse	TIGIT	N after SP		False		1	25	241	0	113	26	n_terminal			mouse_ortholog	topo_2026_05_16	6427300ad3f3370b77ac705ab1498ba1afb591898269787e8b3063be988d4a45
+l1-p3524	l1	ortholog	mouse	CD300A	N after SP		False		1	24	318	0	161	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2b60ed45d2f6996717e1376a5fc06478a1300325a54a730fc937f8e3172191d4
+l1-p3525	l1	ortholog	mouse	CLEC14A	N after SP		False		1	21	459	0	367	22	n_terminal			mouse_ortholog	topo_2026_05_16	aa4ed9b2df47d7d0715a28105fe10b6587e7a614325ef6103b586311ebe8f478
+l1-p3526	l1	ortholog	mouse	CDH17	N after SP		False		1	21	827	0	763	22	n_terminal			mouse_ortholog	topo_2026_05_16	380750e46cb38436fba267cc5f2f32d6bf3e407480a795cfdc49d3623de13291
+l1-p3527	l1	ortholog	mouse	CLEC7A	C-terminal		False		1	0	244	0	178	67	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	9488f913ff356c42fe46d8e00bce9dccbd29dbe3c409fb78743a047fcf949942
+l1-p3528	l1	ortholog	mouse	CSF2RB	N after SP		False		1	22	896	0	425	23	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	5b5ac7262002487bb702340618246477bd885757d7588a08b73f6a6c033a47b6
+l1-p3529	l1	ortholog	mouse	TNFRSF9	N after SP		False		1	23	256	0	167	24	n_terminal			mouse_ortholog	topo_2026_05_16	7d3247e9c5e2713468093876f68b107f2747954131ebd3aace59899f2ac5105c
+l1-p3530	l1	ortholog	mouse	CD40	N after SP		False		1	23	289	0	171	24	n_terminal			mouse_ortholog	topo_2026_05_16	1025520a435be58c1f7e8d609277dd156997520ca551980ae776351404969cd1
+l1-p3531	l1	ortholog	mouse	PDCD1	N after SP		False		1	24	288	0	148	25	n_terminal			mouse_ortholog	topo_2026_05_16	d99ed16ecfd81ee9a6e53d9a878566c5b51fb1490b4b7d4ed0adde497abe1e9f
+l1-p3532	l1	ortholog	mouse	HAVCR2	N after SP		False		1	21	281	0	172	22	n_terminal			mouse_ortholog	topo_2026_05_16	5d64b95f114ed9586b9541b5cc86a57ee5af6f053b422244d682691668e8615a
+l1-p3533	l1	ortholog	mouse	LAG3	N after SP		False		1	22	521	0	423	23	n_terminal			mouse_ortholog	topo_2026_05_16	c347460455bf5e3a068bcb728d329b5553bd6b52e82d84fdc424475ebbfd4b59
+l1-p3534	l1	ortholog	mouse	CD163	N after SP		False		1	38	1121	0	1007	39	n_terminal			mouse_ortholog	topo_2026_05_16	67f4ecb8f24714454ce2e6e5c12e2c69dc165708e16322ef701e0ddc9691d30e
+l1-p3535	l1	ortholog	mouse	TNFRSF8	N after SP		False		1	18	498	0	269	19	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	9f85214ba14a4fafa4a0bcc8268895fb245998bfbea41cfdf2688b5ca3717f98
+l1-p3536	l1	ortholog	mouse	CD274	N after SP		False		1	18	290	0	220	19	n_terminal			mouse_ortholog	topo_2026_05_16	678d7b3f7557c6b0a761f45cc3319a80ea88d6c4860a8d040f55f282752ac541
+l1-p3537	l1	ortholog	mouse	TIMD4	N after SP		False		1	24	343	0	256	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	929c1e9847e95765b8d2b77bd79591661700c65199f14d6d9710bda50c2f8ddd
+l1-p3538	l1	ortholog	mouse	PECAM1	N after SP		False		1	17	727	0	573	18	n_terminal			mouse_ortholog	topo_2026_05_16	92d9f5efd4b98f87b747a06b330413c180cde3b66ef67ec9b81020c8a57b0452
+l1-p3539	l1	ortholog	mouse	TFRC	C-terminal		False		1	0	763	0	676	88	c_terminal			mouse_ortholog	topo_2026_05_16	3063f08a25ad71591c688e911360a0021ae504d596bfaf829e5dd5081efeca38
+l1-p3540	l1	ortholog	mouse	ERBB2	N after SP		False		1	22	1256	0	631	23	n_terminal			mouse_ortholog	topo_2026_05_16	9b67ca82b857f2d6918c9eab44b18627fda9c272f0e7461bb6780c96c6b41363
+l1-p3541	l1	ortholog	mouse	ERBB3	N after SP		False		1	19	1339	0	622	20	n_terminal			mouse_ortholog	topo_2026_05_16	9a0d4a4aad92ee231ac441985c8019dae68965a8f4f16ea88ba27c676a04ed49
+l1-p3542	l1	ortholog	mouse	EGFR	N after SP		False		1	24	1210	0	623	25	n_terminal			mouse_ortholog	topo_2026_05_16	c16a6f28adbeb0309523e4ef7910d9a33d8c16e44393c4e0acc3ca42aa27a68d
+l1-p3543	l1	ortholog	mouse	MET	N after SP		False		1	24	1379	0	908	25	n_terminal			mouse_ortholog	topo_2026_05_16	6d91a0044311d7e468d79a8aa6c4be65e26d3b7e8ebc93f39dc8643b4b44c9d2
+l1-p3544	l1	ortholog	mouse	CTLA4	N after SP		False		1	36	223	0	127	37	n_terminal			mouse_ortholog	topo_2026_05_16	7ff00c2e88f83248dcd3ee9cf1fb39e37abd3b284deb514381f105cddbb7dec9
+l1-p3545	l1	ortholog	mouse	KIT	N after SP		False		1	25	977	0	500	26	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	c580e1b4f1e4ab16d1cbaf54f7ac8c7e75d123885b59f983b875a6f10c8ee294
+l1-p3546	l1	ortholog	mouse	FLT3	N after SP		False		1	28	1000	0	514	29	n_terminal			mouse_ortholog	topo_2026_05_16	49acddbe86b47a2a4e1a5e6dba80537b3ed681343ede3201661cbb9656339883
+l1-p3547	l1	ortholog	mouse	IGF1R	N after SP		False		1	30	1369	0	906	31	n_terminal			mouse_ortholog	topo_2026_05_16	23a615b2e01b5110279f07cad07506402bfe84e77625cf1467230add5535d24e
+l1-p3548	l1	ortholog	mouse	CD19	N after SP		False		1	20	547	0	271	21	n_terminal			mouse_ortholog	topo_2026_05_16	5a233e98c16441525c27e86b77bf29b7cf31b48dda3852466c25afbd2c2ddd61
+l1-p3549	l1	ortholog	mouse	AXL	N after SP		False		1	19	888	0	426	20	n_terminal			mouse_ortholog	topo_2026_05_16	6b89ca1393620c17f9fcb00aa7b6e8f9507be10fd5ad129404f73b70a9cf910e
+l1-p3550	l1	ortholog	mouse	CD38	C-terminal		False		1	0	304	0	259	46	c_terminal			mouse_ortholog	topo_2026_05_16	ce28528fa980ce87552d4ad258df78ad866b8e2936783944460cacafe0a090c7
+l1-p3551	l1	ortholog	mouse	SIRPA	N after SP		False		1	31	513	0	342	32	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2ddb4ff56f4787370daee846ad88566ec60980aa1e7743ee087352b77d5643b7
+l1-p3552	l1	ortholog	mouse	SEZ6	N after SP		False		1	21	991	0	900	22	n_terminal			mouse_ortholog	topo_2026_05_16	0853ecbef81d50725724151e85041ceaa6c2416be50bdf68ca5a0781adbb106d
+l1-p3553	l1	ortholog	mouse	LDLR	N after SP		False		1	23	862	0	767	24	n_terminal			mouse_ortholog	topo_2026_05_16	7abe10e4e621ffa6b407c5186c6f85c975b8022b6d560fe2f2334965d37cfd4f
+l1-p3554	l1	ortholog	mouse	INSR	N after SP		False		1	27	1384	0	931	28	n_terminal			mouse_ortholog	topo_2026_05_16	77320d73631ed417cf281bbc8ba4aa38473b298ab6b4cb0e6727a9fda4509fd2
+l1-p3555	l1	ortholog	mouse	NECTIN4	N after SP		False		1	30	508	0	321	31	n_terminal			mouse_ortholog	topo_2026_05_16	1236393dffa3d9276380fdbaeaeb2e13e24f206318b5e94df5ca43d28148eae8
+l1-p3556	l1	ortholog	mouse	BSG	N after SP		False		1	21	389	0	313	22	n_terminal			mouse_ortholog	topo_2026_05_16	43e6830bbc64470a6f0aeabaeb2a6cea19731462497c13fe43063d1817e73f09
+l1-p3557	l1	ortholog	mouse	PODXL	N after SP		False		1	21	503	0	386	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	5fcdb8de5e3d116b0d0c35f49d897b2f4a420d5d2ec0ffbd04cc7f8c8e66c7cd
+l1-p3558	l1	ortholog	mouse	CSF1R	N after SP		False		1	19	977	0	496	20	n_terminal			mouse_ortholog	topo_2026_05_16	b6fe3db3ba4fce4935e3ad5f3c7a9a0cab4f823bfaeec93798e76ff3c5902d27
+l1-p3559	l1	ortholog	mouse	CD44	N after SP		False		1	20	780	0	667	21	n_terminal			mouse_ortholog_cds_policy	topo_2026_11_05_ortholog_cds_policy	954c0e997dbd80a40c914c3bafc91fd392f744e66384a6eacb9e83e4f6db7482
+l1-p3560	l1	ortholog	mouse	FOLH1	C-terminal		False		1	0	752	0	709	44	c_terminal			mouse_ortholog	topo_2026_05_16	b5f58fe4c309b5d27f01fb6b26a4fdadc35b4dd65ff9985598d32f8af9a295bd
+l1-p3561	l1	ortholog	mouse	SLAMF7	N after SP		False		1	21	333	0	203	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	4c1ea0f2af4e57b90b6b4d00fe893403cc0e2465ce268f48745d2d139ca790be
+l1-p3562	l1	ortholog	mouse	FCGR1A	N after SP		False		1	24	404	0	278	25	n_terminal			mouse_ortholog	topo_2026_05_16	510c269aea4f23142aebb2779eadebd5cace371dc1b1fb27ddb2b558743df67b
+l1-p3563	l1	ortholog	mouse	CLEC4A	C-terminal		False		1	0	245	0	171	75	c_terminal			mouse_ortholog	topo_2026_05_16	75667be7e16006334318a59619e5d970eec3058ffdc17f2951e8ba99b39ab8d4
+l1-p3564	l1	ortholog	mouse	CLEC10A	C-terminal		False		1	0	304	0	248	57	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	d777d5ac16d181b06d36fd0911e07fa71a36c45aad1f0ee147f7552ff618bee5
+l1-p3565	l1	ortholog	mouse	GP6	N after SP		False		1	21	313	0	247	22	n_terminal			mouse_ortholog	topo_2026_05_16	c2198e8b8838b85cc7d617587a7dd87e282004a6d9c2e3fba01b0f4a73b3aaa3
+l1-p3566	l1	ortholog	mouse	CD7	N after SP		False		1	23	210	0	127	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	8eff2f2483e71b99def562519f7a3c39a34ad834641feab5c9c6e96774195a65
+l1-p3567	l1	ortholog	mouse	SORT1	N after SP		False		1	31	825	0	726	32	n_terminal			mouse_ortholog	topo_2026_05_16	4a40634982601b037c3cf2c1e796418fe10f0d3224e9b99275870caf2812d2f1
+l1-p3568	l1	ortholog	mouse	MUC1	N after SP		False		1	23	631	0	512	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	be78a28e45ef657c21275c6473ae836a65434ac0c7f09013c73b41d26b819138
+l1-p3569	l1	ortholog	mouse	TACSTD2	N after SP		False		1	24	317	0	246	25	n_terminal			mouse_ortholog	topo_2026_05_16	ca0a6aa4550258f600dc8229cf3487d6894259728e3c60aeeda9db57d216d624
+l1-p3570	l1	ortholog	mouse	FCGRT	N after SP		False		1	21	365	0	278	22	n_terminal			mouse_ortholog	topo_2026_05_16	aa98b81ae433668056b7771a08d484fc96e3703c2c4c53cbd85f05b44b7a0c99
+l1-p3571	l1	ortholog	mouse	IFNAR1	N after SP		False		1	24	590	0	404	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	4602bd8f2f4234ba23f4562e0cb1abb19a3066e01a6f8d3b9a7bcd0752de9da9
+l1-p3572	l1	ortholog	mouse	PLA2R1	N after SP		False		1	26	1487	0	1372	27	n_terminal			mouse_ortholog	topo_2026_05_16	f109836edf5d3a8b9b42af2c134333d5491b65c40c52ef9edf8e852abe1435d5
+l1-p3573	l1	ortholog	mouse	LY9	N after SP		False		1	47	654	0	406	48	n_terminal			mouse_ortholog	topo_2026_05_16	9fa3efc0f7012c5b0f819374effe04f2f49781ee30041c105c57566dc66eda43
+l1-p3574	l1	ortholog	mouse	IL3RA	N after SP		False		1	21	396	0	311	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	84e4b8e0360abffc31917d4b06a75f606b251145ab18249431514786639f0066
+l1-p3575	l1	ortholog	mouse	FCRL5	N after SP		False		1	26	596	0	468	27	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ade9bcc6d7a000c54c457665920ed9ec179734dfbf7c83d0066871f9e9a32953
+l1-p3576	l1	ortholog	mouse	IFNGR1	N after SP		False		1	25	477	0	229	26	n_terminal			mouse_ortholog	topo_2026_05_16	e778d1514761945c74b2a08bb7d2cda2c03d555a2a609481fe846a40c976d7c5
+l1-p3577	l1	ortholog	mouse	CD22	N after SP		False		1	18	868	0	690	19	n_terminal			mouse_ortholog	topo_2026_05_16	54be3499a58317703d8bea62e66408d154cf34e3f185e803805b0c1b0fb3796a
+l1-p3578	l1	ortholog	mouse	FCER2	C-terminal		False		1	0	331	0	287	45	c_terminal			mouse_ortholog	topo_2026_05_16	3032fd1f211f4fab0ab12efd8a3ab29bad872c34fc82873e8796df7632e80cf4
+l1-p3579	l1	ortholog	mouse	TNFRSF18	N after SP		False		1	21	228	0	134	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	0af60bcd2aa903128fc8d33d9a9d0eea0b828339cdb42f2cbaf6cc361e34781c
+l1-p3580	l1	ortholog	mouse	IL23R	N after SP		False		1	23	644	0	351	24	n_terminal			mouse_ortholog	topo_2026_05_16	cb16be495b9f0bb77c264b59c1d17ce713c526fda9fd52eaa8b63da7f9ac4987
+l1-p3581	l1	ortholog	mouse	OSMR	N after SP		False		1	23	970	0	712	24	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	d1b04ea3fd411c00cf71c1029adeab5dc57d705d75ed64aca936fa13862e6123
+l1-p3582	l1	ortholog	mouse	CD99	N after SP		False		1	25	175	0	113	26	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	8c4ec57042eae97c6c441dc2a9e3b5466f77b05f0e0c55fa1f188b19e78f85ff
+l1-p3583	l1	ortholog	mouse	CD300LF	N after SP		False		1	18	337	0	175	19	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6e60d9b8e2cb0a846c6bef9e0509bfdc70894fd98208a825ff41d74722ab51d1
+l1-p3584	l1	ortholog	mouse	MARCO	C-terminal		False		1	0	518	0	450	69	c_terminal			mouse_ortholog	topo_2026_05_16	7a3cb511dff7a4c01cfb74c488943bd9f51732529b0ec892306b4c58057ab6c4
+l1-p3585	l1	ortholog	mouse	TNFRSF13C	N at residue 1, single-pass (type III)		False		1	0	175	0	73	1	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	bb672d3254a80ae6afb5a74bc837c3a3482db66791fee42bd5d455224dbd8cb8
+l1-p3586	l1	ortholog	mouse	IL1R1	N after SP		False		1	16	573	0	321	17	n_terminal			mouse_ortholog_repick	topo_2026_11_05_l1_compara116	318a93e08b4fc142e3a355304e9faa274a02c216c04573eab26285f57423e9f1
+l1-p3587	l1	ortholog	mouse	OLR1	C-terminal		False		1	0	363	0	309	55	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6eda04996ac3939074509d785e2e83f0e329c285e731a965be0eec06349cf402
+l1-p3588	l1	ortholog	mouse	UNC5B	N after SP		False		1	26	945	0	349	27	n_terminal			mouse_ortholog	topo_2026_05_16	0067655223a410a23d2bce013abf4473c3f5dcbdc957ef2fc76dd41229855bb3
+l1-p3589	l1	ortholog	mouse	UNC5C	N after SP		False		1	33	931	0	345	34	n_terminal			mouse_ortholog	topo_2026_05_16	42d5980dc9d0799fa18b404e49d7c595df2cdd128688fa89836626af6d99cd66
+l1-p3590	l1	ortholog	mouse	BOC	N after SP		False		1	25	1110	0	827	26	n_terminal			mouse_ortholog	topo_2026_05_16	f063ba8aacd11840290ba25fb39e9ff67e4094781d5b560b27bfcb2577165ae0
+l1-p3591	l1	ortholog	mouse	CDON	N after SP		False		1	24	1250	0	940	25	n_terminal			mouse_ortholog	topo_2026_05_16	6cf698651872c04e93e427f7afe8d9ad925feb02454bcbd7c12989034660c901
+l1-p3592	l1	ortholog	mouse	RET	N after SP		False		1	28	1115	0	610	29	n_terminal			mouse_ortholog	topo_2026_05_16	3334c6adc76826b41fcaf2b50db4c0221a22e27b5e89e75e4a0bd56a48a58475
+l1-p3593	l1	ortholog	mouse	FLT4	N after SP		False		1	24	1363	0	751	25	n_terminal			mouse_ortholog	topo_2026_05_16	10f416eb8a4e9ad3de99ed36ca82cdc480c35f60060459e08f4768d8b7a607ce
+l1-p3594	l1	ortholog	mouse	NPR1	N after SP		False		1	28	1057	0	441	29	n_terminal			mouse_ortholog	topo_2026_05_16	94c8d4e17a312d2238277811a99ab18e446ddd91f4f88b16d37253d5fb1866e4
+l1-p3595	l1	ortholog	mouse	F3	N after SP		False		1	28	294	0	225	29	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	96f7b9299537c156aa02ed639e12c106991d582091185ba29b435a0ee3ac53b6
+l1-p3596	l1	ortholog	mouse	LAIR1	N after SP		False		1	21	263	0	123	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	cf12c7f51233921fce42bcf29f55aa6242e7f881d5e61f16e73e48cefcdad433
+l1-p3597	l1	ortholog	mouse	IL4R	N after SP		False		1	25	810	0	210	26	n_terminal			mouse_ortholog	topo_2026_05_16	02990854ebfd6af3baf1c866bca6ebbc9b6e13be549604c12149d79007630f94
+l1-p3598	l1	ortholog	mouse	IL6R	N after SP		False		1	19	460	0	346	20	n_terminal			mouse_ortholog	topo_2026_05_16	8b3919ec3549f8f244c6fb03b8d6200c9e1714a49d07195082574b730b4aaa7a
+l1-p3599	l1	ortholog	mouse	SIGLEC15	N after SP		False		1	20	342	0	245	21	n_terminal			mouse_ortholog	topo_2026_05_16	22a35ed3dd63b6ac2878afba9185e3cf81a015f7b9d5d6f5c6f487ae54a2395d
+l1-p3600	l1	ortholog	mouse	TNFRSF17	N at residue 1, single-pass (type III)		False		1	0	185	0	48	1	n_terminal			mouse_ortholog	topo_2026_05_16	d654f772ee35043f2c6521505580cc17ac42ad792611f64a2ca8d7c80f4b15f1
+l1-p3601	l1	ortholog	mouse	CDCP1	N after SP		False		1	29	833	0	637	30	n_terminal			mouse_ortholog	topo_2026_05_16	560369dc36e72167786962174310625f2e67123770ed13e739fb78e43113b581
+l1-p3602	l1	ortholog	mouse	PDCD1LG2	N after SP		False		1	19	247	0	202	20	n_terminal			mouse_ortholog	topo_2026_05_16	7cfadd6c491a39c52f6b8704da0e1766021807ba3b50d7413a8918b4a5ea5a23
+l1-p3603	l1	ortholog	mouse	CD86	N after SP		False		1	23	309	0	222	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	971643a7a6b3dc89f0c944f9560776ab9311cea51c0d0191e4ad271d724de080
+l1-p3604	l1	ortholog	mouse	CD46	N after SP		False		1	44	365	0	285	45	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	76154385b9cc2cd22d2f6bc4fa085d9a4d96acfb9503a12e24f8817eb951b71e
+l1-p3605	l1	ortholog	mouse	CLEC12A	C-terminal		False		1	0	267	0	204	64	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	41360cec878b05e0e632e6e6c0b5e0db3b34c5dbebf3e6e3a3597f26d8f2c3a3
+l1-p3606	l1	ortholog	mouse	CRLF2	N after SP		False		1	19	359	0	219	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	1b41ab33921f0169e6102a4945ff189bdff7557d4b652a8d09cae53c1f9b8028
+l1-p3607	l1	ortholog	mouse	IFNAR2	N after SP		False		1	21	513	0	221	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	e8320a3b51721cfd9d79290a79199132f31775da94d10a74af6b3987060cc4dd
+l1-p3608	l1	ortholog	mouse	IL2RB	N after SP		False		1	26	539	0	220	27	n_terminal			mouse_ortholog	topo_2026_05_16	623f4f4a275db9fb0b486a646d98f73885941538d4462a321ffa7883e06eb2a3
+l1-p3609	l1	ortholog	mouse	CD300C	N after SP		False		1	24	229	0	164	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	c04d645d1b13b125b68d0e6e15b5dbc511fbe611730aab7e6da06e4df9c1ca7f
+l1-p3610	l1	ortholog	mouse	PILRB	N after SP		False		1	28	224	0	166	29	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	136d98c25a32f672ae08f2f76d152d679eec3e71661e3c776984ce8d3f7f1f2e
+l1-p3611	l1	ortholog	mouse	TNFSF4	C-terminal		False		1	0	198	0	150	49	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	8785a35b2956909409e1faa310bc9472f128689d499d0b17daa34c9126740979
+l1-p3612	l1	chimera	chimera	CD33	N after SP		False		1	16	419	0	243	17	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ae77f964e549f40dabdb92534311f78a7de3f790796ae92bd210bf4676383c23
+l1-p3613	l1	chimera	chimera	IL13RA2	N after SP		False		1	21	388	0	318	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	141ea45cbfb3e90f9cb1f11e0bc03447f4d49e4159aa14064ccd146462bd7a67
+l1-p3614	l1	chimera	chimera	PRLR	N after SP		False		1	24	611	0	211	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	a6f15786c8b12facd1ce0e7f80216886911afb61330b0a92599516cc15c9b276
+l1-p3615	l1	chimera	chimera	TNFRSF10B	N after SP		False		1	53	412	0	160	54	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	511a7f00107bda4f4a51a8bfb2dd732cf593028243c7a9679b45f8f4638344ef
+l1-p3616	l1	chimera	chimera	ROR1	N after SP		False		1	29	937	0	374	30	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	447a0a5f639395c42f4fa4ed7708d1fb1a5a4b04768f22a51fa18ef4cce5558e
+l1-p3617	l1	chimera	chimera	IL20RA	N after SP		False		1	29	541	0	224	30	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	983496f4823bc0e5c6d74ecc6fee557959a546e99ed68221a6c71c8902291295
+l1-p3618	l1	chimera	chimera	TREML2	N after SP		False		1	18	327	0	247	19	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2d2e75fab08587f7a966561d4a01cd74354b81ddff3a1e6b309d670c35f3dad2
+l1-p3619	l1	chimera	chimera	CD96	N after SP		False		1	21	568	0	485	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	0d4d17388e54e6fbafcccee5ea82ef73d1ac6575567b95e167c13714327bfc44
+l1-p3620	l1	chimera	chimera	LSR	N after SP		False		1	41	599	0	171	42	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ab147b5ded1c473fd64aac37d2c390fb5a181704abd3da45d8358c1a491442aa
+l1-p3621	l1	chimera	chimera	FAS	N after SP		False		1	25	332	0	148	26	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ea0d3d2d8f8fbac7d82ce47e2a900656cd385928b7b72ab7eb6bf980a7446a46
+l1-p3622	l1	chimera	chimera	SIGLEC10	N after SP		False		1	16	695	0	534	17	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	afd4b06a1b8fa390a79ef2b0f40aa3345f5b87e14752a810224f3f31592f2c6d
+l1-p3623	l1	chimera	chimera	CD70	C-terminal		False		1	0	194	0	155	40	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	7acf8e57913f4ecc15e271a988103e609b05542e46baacc1a55445794f60c26e
+l1-p3624	l1	chimera	chimera	TIGIT	N after SP		False		1	21	243	0	120	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	12098ad55cc87b60f5fbab2b72726d24b586d47e66d3cafbe0b39248aeaee627
+l1-p3625	l1	chimera	chimera	CD300A	N after SP		False		1	17	313	0	163	18	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	1eaaaccd0969c8cb8b7c8af4bbea0853210f5c2a9f330dd6342dcc693ef19444
+l1-p3626	l1	chimera	chimera	PLVAP	C-terminal		False		1	0	443	0	396	48	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	fc498a2a41bcb4782c6358a3e2d6e0a8ff6f53b6bedbe4788be82be35daedb55
+l1-p3627	l1	chimera	chimera	CLEC14A	N after SP		False		1	21	470	0	378	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	fd6ca9aaba7797874eb0262405058e21775afd31c652a2f8c87b453ae3baae3a
+l1-p3628	l1	chimera	chimera	CLEC7A	C-terminal		False		1	0	247	0	182	66	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	e8040c8c3480148507daf16d2acf72af4da3b449f5352631392294307fc97c2e
+l1-p3629	l1	chimera	chimera	CD22	N after SP		False		1	19	845	0	664	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	cf2a3bfe2cbdc24f36aa61cb5c83b663f91117db9d15c019ea7f383d932f5bb2
+l1-p3630	l1	chimera	chimera	TFRC	C-terminal		False		1	0	760	0	674	87	c_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	5f3c9186465bb5acc29f3d71fc35dd8e31cf0a3b7f3c0570b67b7cd50dc78c9b
+l1-p3631	l1	chimera	chimera	ERBB2	N after SP		False		1	21	1256	0	632	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	d0a70a384a6759ff7ebc814919e091c785f15d8203e7444773c4dd1f3c00846e
+l1-p3632	l1	chimera	chimera	EGFR	N after SP		False		1	24	1208	0	621	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	9b651f17c7242c32eb8cd812e70cd1f553b7a71bcf54648744449dbba2e633e4
+l1-p3633	l1	chimera	chimera	MET	N after SP		False		1	24	1380	0	909	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	54451595c93d779bbc8703c371f8d67f080071f5202735ac42164b98f3f30c17
+l1-p3634	l1	chimera	chimera	PDCD1	N after SP		False		1	24	285	0	144	25	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6d0c595c38baec97127f3fe4e985c9fd6d611f72d39af9651b9bb8f292588ae7
+l1-p3635	l1	chimera	chimera	CTLA4	N after SP		False		1	37	223	0	128	38	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	af25c081cd27a4ba98a80846baa366c0e7eea2adb24cb00a437fbad3e7a4d776
+l1-p3636	l1	chimera	chimera	CD19	N after SP		False		1	19	551	0	274	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	911243a811a6fa9980af75135ecf746b8393d2be0258ae4104ae638576e66e07
+l1-p3637	l1	chimera	chimera	KIT	N after SP		False		1	25	976	0	499	26	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	95d12dd81320fc63dc9ca5c524ea773c1e230137cabc8cd0b93e4c4f31189735
+l1-p3638	l1	chimera	chimera	PODXL	N after SP		False		1	21	558	0	439	22	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	b1867b4358044e42c667a2bd7c33bed88a60bc1846c3f493ebf06b59373586eb
+l1-p3639	l1	chimera	chimera	CSF1R	N after SP		False		1	17	979	0	501	18	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	2cb6464819b6882d22dcf5db0aa3a2a89ea77a961904989f1fc17195abd18e25
+l1-p3640	l1	chimera	chimera	ERBB3	N after SP		False		1	19	1341	0	624	20	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	f603a842a1920557a74514b029a939050940190daf4cf1ea9429918c85176f68
+l1-p3641	l1	chimera	chimera	TNFRSF9	N after SP		False		1	23	253	0	163	24	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	6dadfe9440b37e6b35e3b3ceeef8bcdb9466b8b66728c41e74d49e8aae1cf654
+l1-p3642	l1	chimera	chimera	CSF2RB	N after SP		False		1	22	886	0	418	23	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	ff60932971fd60d77cf25e20ec8c36c9ec5c64d2232cc9fd3c6c8489d5d4ba20
+l1-p3643	l1	chimera	chimera	CD40	N after SP		False		1	20	289	0	174	21	n_terminal			library_designed_orf	topo_2026_12_20_mouse_chimera_panel	d22af996992eebe3eebb57a02c8552481082bf0ae029f91839f26b3be5e4e041

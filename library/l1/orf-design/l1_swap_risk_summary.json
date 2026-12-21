@@ -1,23 +1,23 @@
 {
-  "members": 2811,
+  "members": 2812,
   "unplaced_not_measured": [],
   "placement": {
     "internal": 591,
     "N at residue 1, multipass": 545,
     "N after SP": 1424,
-    "C-terminal": 214,
+    "C-terminal": 215,
     "N at residue 1, single-pass (type III)": 37
   },
   "gate_bp": 100,
   "preferred_bp": 80,
   "seed": 20261029,
   "cterm_junction_edits": {},
-  "whole_cassette_draw": "FAILED after 28 of 420 C-terminal members: l1-p0307: ran out of encoding space after 28 of 420 members were issued (spanning flank homology 194 nt with l1-p1900; 27 prefixes and 28 suffixes already taken by its own partners). Could not encode 'GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS' (51 aa) in 20000 attempts. Rejections: homopolymer=20000. Dominant cause is 'homopolymer': max_homopolymer=4 is too tight for this peptide.",
-  "whole_cassette_widened_draw": "issued 420 new, pinned 0, in 6 s",
-  "linkers_only_draw": "issued 0 new, pinned 565, in 1 s",
+  "whole_cassette_draw": "FAILED after 28 of 421 C-terminal members: l1-p0307: ran out of encoding space after 28 of 421 members were issued (spanning flank homology 194 nt with l1-p0502; 27 prefixes and 28 suffixes already taken by its own partners). Could not encode 'GGGGSRGVPHIVMVDAYKRYKGGGGSGGGGSPSRLEEELRRRLTEPGGGGS' (51 aa) in 20000 attempts. Rejections: homopolymer=20000. Dominant cause is 'homopolymer': max_homopolymer=4 is too tight for this peptide.",
+  "whole_cassette_widened_draw": "issued 421 new, pinned 0, in 7 s",
+  "linkers_only_draw": "issued 0 new, pinned 566, in 1 s",
   "linkers_only_audit": {
-    "members": 565,
-    "distinct_encodings": 565,
+    "members": 566,
+    "distinct_encodings": 566,
     "shared_core_kmers": 43,
     "longest_shared_substring": 77,
     "junction_runthrough_5": 65,
@@ -26,36 +26,36 @@
     "max_internal_repeat": 16
   },
   "shared": {
-    "members": 2811,
+    "members": 2812,
     "worst_partner_tract_median": 50.0,
-    "p90": 367.0,
-    "p99": 1925.7000000000012,
+    "p90": 367.9000000000001,
+    "p99": 2056.0499999999815,
     "max": 3717,
     "max_pair": [
       "l1-p1973",
       "l1-p3282"
     ],
     "members_at_floor_tail": 0,
-    "members_over_preferred_80": 714,
-    "members_over_gate_100": 706,
-    "pairs_over_gate_100": 88414,
+    "members_over_preferred_80": 715,
+    "members_over_gate_100": 707,
+    "pairs_over_gate_100": 88834,
     "members_over_gate_by_set": {
       "library_reference": 502,
-      "isoform": 115,
+      "isoform": 116,
       "ortholog": 53,
       "giant_truncation": 4,
       "chimera": 32
     },
-    "cterm_members": 420,
+    "cterm_members": 421,
     "cterm_worst_partner_median": 365.0,
-    "cterm_worst_partner_max": 2549,
+    "cterm_worst_partner_max": 3230,
     "swap_rate_at_median": 0.0258,
     "swap_rate_at_max": 0.4903
   },
   "whole_cassette_widened": {
-    "members": 2811,
+    "members": 2812,
     "worst_partner_tract_median": 50.0,
-    "p90": 130.0,
+    "p90": 128.30000000000155,
     "p99": 1792.0,
     "max": 3717,
     "max_pair": [
@@ -73,16 +73,16 @@
       "ortholog": 28,
       "chimera": 28
     },
-    "cterm_members": 420,
+    "cterm_members": 421,
     "cterm_worst_partner_median": 56.0,
     "cterm_worst_partner_max": 56,
     "swap_rate_at_median": 0.0258,
     "swap_rate_at_max": 0.4903
   },
   "linkers_only": {
-    "members": 2811,
+    "members": 2812,
     "worst_partner_tract_median": 50.0,
-    "p90": 130.0,
+    "p90": 128.30000000000155,
     "p99": 1792.0,
     "max": 3717,
     "max_pair": [
@@ -100,7 +100,7 @@
       "ortholog": 28,
       "chimera": 28
     },
-    "cterm_members": 420,
+    "cterm_members": 421,
     "cterm_worst_partner_median": 56.0,
     "cterm_worst_partner_max": 56,
     "swap_rate_at_median": 0.0258,
