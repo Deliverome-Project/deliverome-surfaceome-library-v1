@@ -1,18 +1,18 @@
 {
   "bundles": {
-    "c24d94ce0d7d269f25efe4195545c7cb31ee8448": {
+    "d5d883e8527eed58eb10c78188ffecc943a32ea6": {
       "made": "order of record 2026-12-20-mouse-chimera-panel (cut in its PR)",
-      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/c24d94ce/rung_builds.tar",
-      "sha256": "8be0e885c026c6654526952ae59478fd0c5bad1cab341e1343e6206163254dcf",
+      "key": "processed://sprint4/s4e9-orf-design-fg-panel/pinned-inputs/rung-builds/d5d883e8/rung_builds.tar",
+      "sha256": "bd7223558f3d28854de7b41c1b888e5bdf1433fffca94234ccd2a82ca098b621",
       "files": {
         "constructs_l1_cterm.fasta": "1cc8fe59cd9c19825a0574ffccddaabfce88761a4f349dc74f1affcba1519059",
-        "constructs_l1_cterm.tsv": "649a9bc7406be3b77d5053910ee318ee36132269217a10fdd089d28138aa4d2b",
+        "constructs_l1_cterm.tsv": "70a63d44489a2ed3710eda8292550790a62fac9ebea58430a42e30932f718e09",
         "constructs_l1_internal.fasta": "ea1cd6c77984fed68e908e6ec7f63f3a7878e2d5084bbb86bbf9347aedba27a7",
         "constructs_l1_internal.tsv": "80f03c7845534c776a976644ce2d3eb0f2cf95e8507fa2243097a7d6a4ecb96b",
         "constructs_l1_multipass.fasta": "7d9f5cf2c4a55144b0d2c94b160e793730a40d14ba7d79757b8284ad7e22bcaf",
         "constructs_l1_multipass.tsv": "3e5c15a4aaa590747075813c692a6fd02814f56d2cc22f8da824c5319a1b2873",
-        "constructs_l1_nterm.fasta": "975a45e44f970d6c18e5365d5f7bb4b732d1ffaea0ab6a43c8c6d95d076d6e0e",
-        "constructs_l1_nterm.tsv": "699d584580875b365eedd6ed4e724c723575f1f9d7a0750e93c113d52ce0b89f",
+        "constructs_l1_nterm.fasta": "a47d8a91fc5b55032a83dab0a1b279ae6e7494b83168a73219744cdf48b3ee51",
+        "constructs_l1_nterm.tsv": "4e295b1e93bab15b4bcb1c5ae1cead3192a02e8ebb1fa61ff6503ad173633b82",
         "constructs_l1_type3.fasta": "e76d0e9007b9f16d2726d36aaca39ea781d22e67cba37e76724082dfd7172a8c",
         "constructs_l1_type3.tsv": "1615704d26958411a15f4e915b16ba0fead2334af1d94462de39c413dfcad6e2"
       }
