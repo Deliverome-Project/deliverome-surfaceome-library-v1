@@ -1,6 +1,9 @@
 {
   "main": "d5d883e8527eed58eb10c78188ffecc943a32ea6",
   "tag": "2026-12-20-mouse-chimera-panel-r2",
-  "status": "prepared",
-  "reason": "replace all 100 cyno orthologs and rebalance mouse orthologs with 180 mouse + 32 paired Biocytogen human-mouse chimeras (3,360 exact constructs = 35 full plates)"
+  "status": "published",
+  "reason": "replace all 100 cyno orthologs and rebalance mouse orthologs with 180 mouse + 32 paired Biocytogen human-mouse chimeras (3,360 exact constructs = 35 full plates)",
+  "fasta_sha256": "574d135ab3a24df03bdcab91a8f7ec7ecfe277cfc57661691cf098e2e4be2ae8",
+  "published_from": "a4a6d301914a80ba1e502780bfbaf21153e7eebb",
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel-r2/l1_order_inserts_recoded.fasta"
 }
