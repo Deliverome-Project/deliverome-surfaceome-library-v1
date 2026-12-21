@@ -273,7 +273,7 @@ TYPE3_RULES = {
     ),
     "igk: non-dual-topology type III moved to Igκ (Becca 2026-11-30)": lambda r: (
         r["design"] == "igk_tag"
-        and r["reason"].startswith(("moved from tag_alone to igk_tag", "type III ("))
+        and r["reason"].startswith(("moved from tag_alone to igk_tag", "type III (", "Type III "))
     ),
     "igk: propeptide-trimmed igk_tag (Gla-domain propeptide; PRRG1/PRRG3, Becca 2026-12-06)": lambda r: (
         r["design"] == "igk_tag"
@@ -286,7 +286,7 @@ MULTIPASS_RULES = {
     "igk: GPCR default (Becca 2026-11-10)": lambda r: (
         r["design"] == "igk_tag"
         and r["gpcr"] == "1"
-        and r["reason"].startswith("GPCR on the multipass")
+        and r["reason"].startswith(("GPCR on the multipass", "Multipass N-res1 "))
     ),
     "igk: GPCR reference of a retired expression-rescue member": lambda r: (
         r["design"] == "igk_tag" and r["gpcr"] == "1" and r["reason"].startswith("one arm per gene")

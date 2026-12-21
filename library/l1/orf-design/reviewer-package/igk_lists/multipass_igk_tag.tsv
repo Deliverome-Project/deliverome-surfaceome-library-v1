@@ -20,6 +20,7 @@ l1-p0085	ADRA1B	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p0086	ADRA1D	library_reference	human	multipass_igk_tag	one arm per gene: the expression-rescue twin is the same Igk + tag protein, so it is retired and this reference carries the gene (rescue_one_arm.tsv)
 l1-p0087	ADRA2A	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0088	ADRA2B	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3489	ADRA2B	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p0089	ADRA2C	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0090	ADRB1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0091	ADRB2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -52,12 +53,12 @@ l1-p0253	CCRL2	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p0373	CHRM1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0374	CHRM2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0375	CHRM3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2938	CHRM3	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0376	CHRM4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0377	CHRM5	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0439	CMKLR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0440	CMKLR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0448	CNR1	library_reference	human	multipass_igk_tag	one arm per gene: the expression-rescue twin is the same Igk + tag protein, so it is retired and this reference carries the gene (rescue_one_arm.tsv)
+l1-p3496	CNR1	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p0449	CNR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0487	CX3CR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0490	CXCR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -74,11 +75,10 @@ l1-p0525	DRD1	library_reference	human	multipass_igk_tag	GPCR on the multipass re
 l1-p0526	DRD2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0527	DRD3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0528	DRD4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3031	DRD4	ortholog	mouse	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0529	DRD5	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0632	FFAR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2940	FFAR1	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0633	FFAR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3491	FFAR2	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p0634	FFAR3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0635	FFAR4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0656	FPR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -90,9 +90,9 @@ l1-p0684	GALR3	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p0701	GHSR	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0729	GNRHR	library_reference	human	multipass_igk_tag	one arm per gene: the expression-rescue twin is the same Igk + tag protein, so it is retired and this reference carries the gene (rescue_one_arm.tsv)
 l1-p0734	GPBAR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3493	GPBAR1	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p0745	GPR101	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0746	GPR119	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3343	GPR119	ortholog	mouse	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0747	GPR12	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0748	GPR132	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0749	GPR135	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -119,7 +119,6 @@ l1-p0770	GPR176	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p0771	GPR18	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0772	GPR183	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0773	GPR19	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2992	GPR19	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0774	GPR20	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0775	GPR21	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0776	GPR25	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -151,16 +150,13 @@ l1-p0802	GPR85	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p0803	GPR87	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0804	GPR88	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0805	GPRC5A	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2946	GPRC5A	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0808	GPRC5D	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p3322	GPRC5D	isoform	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0828	GRPR	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2994	GRPR	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0842	HCAR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0843	HCAR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0844	HCAR3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0849	HCRTR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2995	HCRTR1	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0850	HCRTR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0865	HRH1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0866	HRH2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -172,11 +168,9 @@ l1-p0872	HTR1D	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p0873	HTR1E	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0874	HTR1F	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0875	HTR2A	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2997	HTR2A	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0876	HTR2B	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0879	HTR4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0880	HTR5A	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3082	HTR5A	ortholog	mouse	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0881	HTR6	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p0882	HTR7	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1033	KCNMA1	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: S0 gives BK alpha an exoplasmic N-terminus (Meera 1997); the 86-aa Gly/Ser-rich tail plus cassette (~137 aa) is beyond leader-free translocation range, so the leader is the right call.)
@@ -186,6 +180,7 @@ l1-p1064	KISS1R	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p1104	LMBR1L	library_reference	human	multipass_igk_tag	literature review verdict igk (low confidence: No experimental orientation data; prediction says N-out with a 22-aa tail and no SP, and nothing contradicts it. Leader is the safer of the two options if kept on the rung.)
 l1-p3089	LMBR1L	ortholog	mouse	multipass_igk_tag	entered with the #283 redraw, not separately reviewed; built as its family's reviewed members (all igk: N-out established, or the leader removes the leaderless translocation and TM1-flip risks at no identified cost)
 l1-p1105	LMBRD2	library_reference	human	multipass_igk_tag	literature review verdict igk (low confidence: Prediction-only N-out with a 2-aa tail; the cassette would sit on TM1's N-flank (tagged delta_charge drops from 4 to 1), so if N-out is right a leader is needed.)
+l1-p3500	LMBRD2	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p1107	LPAR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1108	LPAR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1109	LPAR3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -199,7 +194,6 @@ l1-p1194	MAS1L	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p1195	MC1R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1196	MC3R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1197	MC4R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3001	MC4R	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1198	MC5R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1201	MCHR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1202	MCHR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -216,7 +210,6 @@ l1-p1263	MTNR1B	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p1271	MYMK	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: N-out supported by an experimental 7-TM model with a cytoplasmic C-tail; 3-aa tail and tagged delta 0 mean a leader-free cassette risks flipping TM1, so lock N-out with Igk.)
 l1-p1291	NIPA2	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: Cryo-EM of human NIPA2: 9 TM with extracellular N-terminus; 9-aa tail means the cassette sits on TM1's N-flank, which the leader neutralises.)
 l1-p1292	NIPAL4	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: N-out by homology to the NIPA2 structure; 55-aa tail with three predicted sequons (N7, N12, N40) gives a 106-aa tagged tail, so the leader helps translocation.)
-l1-p2962	NIPAL4	ortholog	cyno	multipass_igk_tag	entered with the #283 redraw, not separately reviewed; built as its family's reviewed members (all igk: N-out established, or the leader removes the leaderless translocation and TM1-flip risks at no identified cost)
 l1-p1297	NMBR	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1298	NMUR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1299	NMUR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -226,6 +219,7 @@ l1-p1306	NPFFR1	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p1307	NPFFR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1312	NPSR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1314	NPY1R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3495	NPY1R	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p1315	NPY2R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1316	NPY4R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1317	NPY4R2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -242,14 +236,12 @@ l1-p1355	OPN5	library_reference	human	multipass_igk_tag	GPCR on the multipass re
 l1-p1356	OPRD1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1357	OPRK1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1358	OPRL1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3008	OPRL1	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1359	OPRM1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p3262	OPRM1	isoform	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p3212	OR10AC1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1360	OR10C1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1361	OR10G2	library_reference	human	multipass_igk_tag	one arm per gene: the expression-rescue twin is the same Igk + tag protein, so it is retired and this reference carries the gene (rescue_one_arm.tsv)
 l1-p1362	OR10G6	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3043	OR10G6	ortholog	mouse	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1363	OR10G7	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1364	OR10H1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1365	OR10H2	library_reference	human	multipass_igk_tag	one arm per gene: the expression-rescue twin is the same Igk + tag protein, so it is retired and this reference carries the gene (rescue_one_arm.tsv)
@@ -328,7 +320,6 @@ l1-p1437	OR2W3	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p1438	OR2Y1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1439	OR3A1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1440	OR3A2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2963	OR3A2	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1441	OR3A3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1442	OR4A16	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1443	OR4A47	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -348,7 +339,6 @@ l1-p1456	OR4F6	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p1457	OR4K15	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1458	OR4K17	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1459	OR4K2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3009	OR4K2	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1460	OR4M2B	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1461	OR4N2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1462	OR4N4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -361,11 +351,8 @@ l1-p1467	OR51B2	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p1468	OR51B4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1469	OR51B5	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1470	OR51C1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2964	OR51C1	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1471	OR51E1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1472	OR51E2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3010	OR51E2	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p3096	OR51E2	ortholog	mouse	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1473	OR51G2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1474	OR51I1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1475	OR51T1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -415,7 +402,6 @@ l1-p1516	OR7C1	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p1517	OR7C2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1518	OR7D4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1519	OR7E24	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
-l1-p2965	OR7E24	ortholog	cyno	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1520	OR7G1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1521	OR7G2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1522	OR7G3	library_reference	human	multipass_igk_tag	one arm per gene: the expression-rescue twin is the same Igk + tag protein, so it is retired and this reference carries the gene (rescue_one_arm.tsv)
@@ -450,7 +436,6 @@ l1-p1563	P2RY6	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p1564	P2RY8	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1670	POPDC1	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: Bves/Pop1A N-terminus is glycosylated and extracellular (Knight 2003, chick); delta_charge is -1 (disagrees with N-out), so a leader removes the charge-driven flip risk.)
 l1-p1671	POPDC3	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: N-out by homology to POPDC1/Bves (sequon N4 predicted); delta_charge -1 disagrees with N-out, so the leader is protective.)
-l1-p3098	POPDC3	ortholog	mouse	multipass_igk_tag	entered with the #283 redraw, not separately reviewed; built as its family's reviewed members (all igk: N-out established, or the leader removes the leaderless translocation and TM1-flip risks at no identified cost)
 l1-p1673	PRLHR	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1678	PROKR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1679	PROKR2	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -476,6 +461,7 @@ l1-p1760	S1PR4	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p1761	S1PR5	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p1828	SLC10A1	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: N-out is established by several NTCP structures; tail 26 aa with N5/N11 sequons; delta_charge_tagged +2. Leader is low-risk and removes the cassette-charge risk)
 l1-p1829	SLC10A2	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: N-out is supported by experimental glycosylation at N10 (UniProt cites Zhang 2004) and by homology to the NTCP structures; tail 29 aa)
+l1-p3490	SLC10A2	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p1831	SLC10A6	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: Experimental N-out/C-in orientation for SOAT (Geyer 2007); tail 32 aa, delta_charge_tagged +4)
 l1-p1874	SLC20A1	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: N-out by close homology to PiT-2, whose N-terminus was shown extracellular by epitope tagging; tail 24 aa but delta_charge_tagged 0, so the leader removes the risk that the cassette flips TM1)
 l1-p1875	SLC20A2	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: N-out shown experimentally (N-terminal epitope extracellular; N81 glycosylated). Only 8 aa before TM1 and delta_charge_tagged 0, so a leader-free cassette risks flipping TM1 (rule d))
@@ -492,7 +478,6 @@ l1-p1985	SLC5A12	library_reference	human	multipass_igk_tag	literature review ver
 l1-p1986	SLC5A2	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: N-out is established by SGLT2-MAP17 structures; tail 24 aa)
 l1-p1987	SLC5A3	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: N-out by SGLT-family homology; only 8 aa before TM1 (rule d), so a leader is preferred)
 l1-p1988	SLC5A4	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: Contradicts the input flag: the UniProt cytoplasmic call is an 11-TM sequence prediction, while SGLT3 is about 70% identical to SGLT1 with the same 28-aa N-tail and 14-TM fold, whose N-terminus is experimentally extracellular)
-l1-p3056	SLC5A4	ortholog	mouse	multipass_igk_tag	entered with the #283 redraw, not separately reviewed; built as its family's reviewed members (all igk: N-out established, or the leader removes the leaderless translocation and TM1-flip risks at no identified cost)
 l1-p1989	SLC5A5	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: 13-TM NIS/SMCT branch of SLC5, N-out by homology (SMCT1 structure in Han 2022) and v1; short to moderate tail (10-25 aa), so a leader removes the TM1-flip risk)
 l1-p1990	SLC5A6	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: 13-TM NIS/SMCT branch of SLC5, N-out by homology (SMCT1 structure in Han 2022) and v1; short to moderate tail (10-25 aa), so a leader removes the TM1-flip risk)
 l1-p1991	SLC5A8	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: 13-TM NIS/SMCT branch of SLC5, N-out by homology (SMCT1 structure in Han 2022) and v1; short to moderate tail (10-25 aa), so a leader removes the TM1-flip risk)
@@ -506,6 +491,7 @@ l1-p2073	SSTR2	library_reference	human	multipass_igk_tag	GPCR on the multipass r
 l1-p2074	SSTR3	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p2075	SSTR4	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p2076	SSTR5	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3486	SSTR5	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p2083	STRA6	library_reference	human	multipass_igk_tag	literature review verdict igk (high confidence: N-out is shown by the STRA6 cryo-EM structure; tail 50 aa (tagged ~100, near the rule-c range), net -8 native)
 l1-p2084	SUCNR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p2089	TAAR1	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
@@ -539,6 +525,7 @@ l1-p2120	TAS2R7	library_reference	human	multipass_igk_tag	GPCR on the multipass 
 l1-p2121	TAS2R8	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p2122	TAS2R9	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
 l1-p2123	TBXA2R	library_reference	human	multipass_igk_tag	GPCR on the multipass residue-1 rung
+l1-p3492	TBXA2R	ortholog	mouse	multipass_igk_tag	Multipass N-res1 ortholog mirroring human arm (igk_tag; 2026-12-20-mouse-chimera-panel)
 l1-p2144	TLCD1	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: Ortholog epitope mapping shows the N-terminus is extracellular and the predicted SP is not cleaved. Locking N-out is therefore safe, and the leader removes the charge erosion on a 7-aa tail. Leader-free is a defensible fallback given the precedent.)
 l1-p2145	TLCD2	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: Paralog of TLCD1 with the same N-terminal signal-anchor motif (FRGLHWGLRRL), so N-out by homology to the chicken TLCD1 epitope map. The 4-aa tail and tagged delta +1 favour a leader.)
 l1-p2179	TMEM170B	library_reference	human	multipass_igk_tag	literature review verdict igk (medium confidence: Paralog TMEM170A has a cytoplasmic C-terminus and a 3-TM fold, which puts the N-terminus lumenal. The 37-aa tail becomes 88 aa when tagged, so a leader aids translocation.)

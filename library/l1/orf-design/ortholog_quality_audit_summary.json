@@ -1,18 +1,16 @@
 {
-  "total_audited": 200,
+  "total_audited": 180,
   "verdict_counts": {
-    "WARN_UNRESOLVED_DEFECT": 9,
-    "WARN_MINOR_GAP": 12,
-    "PASS": 179
+    "WARN_UNRESOLVED_DEFECT": 36,
+    "WARN_MINOR_GAP": 25,
+    "PASS": 119
   },
   "by_species": {
-    "cyno": {
-      "PASS": 100
-    },
+    "cyno": {},
     "mouse": {
-      "WARN_UNRESOLVED_DEFECT": 9,
-      "WARN_MINOR_GAP": 12,
-      "PASS": 79
+      "WARN_UNRESOLVED_DEFECT": 36,
+      "WARN_MINOR_GAP": 25,
+      "PASS": 119
     }
   },
   "fail_broken_refseq_fix": []

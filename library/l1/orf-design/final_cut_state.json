@@ -1,7 +1,9 @@
 {
-  "main": "caff7e4b871157db11f8e8830929b2b5fb1137d4",
-  "tag": "2026-12-15-isoform-cleanup-38",
-  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-15-isoform-cleanup-38/l1_order_inserts_recoded.fasta",
-  "fasta_sha256": "8e110bd06c9de25fba1b131978abb60a5c14a89557ceecc8e37be874545a0c26",
-  "published_from": "016bb64539bdf459b7d66b9ae75adbc320b63291"
+  "main": "d5d883e8527eed58eb10c78188ffecc943a32ea6",
+  "tag": "2026-12-20-mouse-chimera-panel-r2",
+  "status": "published",
+  "reason": "replace all 100 cyno orthologs and rebalance mouse orthologs with 180 mouse + 32 paired Biocytogen human-mouse chimeras (3,360 exact constructs = 35 full plates)",
+  "fasta_sha256": "574d135ab3a24df03bdcab91a8f7ec7ecfe277cfc57661691cf098e2e4be2ae8",
+  "published_from": "a4a6d301914a80ba1e502780bfbaf21153e7eebb",
+  "fasta_key": "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chimera-panel-r2/l1_order_inserts_recoded.fasta"
 }

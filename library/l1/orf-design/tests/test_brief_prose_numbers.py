@@ -38,7 +38,7 @@ def _ordered_extra_ug(slope: str) -> Callable[[dict], str]:
 CLAIMS = [
     # section 7 placements
     (
-        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 184 of {} GPI CDSs; the other 6 route to internal loops) | Between SP cleavage and fold onset ([metapredict](https://pubmed.ncbi.nlm.nih.gov/34480923/), [NetSurfP-3.0](https://pubmed.ncbi.nlm.nih.gov/35648435/), [AlphaFold pLDDT](https://pubmed.ncbi.nlm.nih.gov/34293799/)), re-verified by SignalP 6 with tag in place: native SP ({}) or Igκ swap ({}) | **{}** |",
+        "| **1. N after SP** | Extracellular N-terminus with a cleavable signal peptide (includes 162 of {} GPI CDSs; the other 6 route to internal loops) | Between SP cleavage and fold onset ([metapredict](https://pubmed.ncbi.nlm.nih.gov/34480923/), [NetSurfP-3.0](https://pubmed.ncbi.nlm.nih.gov/35648435/), [AlphaFold pLDDT](https://pubmed.ncbi.nlm.nih.gov/34293799/)), re-verified by SignalP 6 with tag in place: native SP ({}) or Igκ swap ({}) | **{}** |",
         [
             "gpi.l1_gpi_members",
             "rungs.n_after_sp.arm.native_site",
@@ -47,7 +47,7 @@ CLAIMS = [
         ],
     ),
     (
-        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or relocated ({} total): moved to a passing stalk site after failing C-terminal structure refold ([HPN](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [KLRF1](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070); {}) or upstream of a constitutive C-terminal furin cleavage site ([ITM2B](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [COL23A1](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464) [ref/[mouse](https://surfaceome.deliverome.org/v1-review/?m=l1-p3074)], [COL25A1](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465) [ref/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2983)], [EDA](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)/[cyno](https://surfaceome.deliverome.org/v1-review/?m=l1-p2986)], [TNFSF12](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245); {}) | **{}** |",
+        "| **4. C-terminal** | Extracellular C-terminus, cytoplasmic N-terminus | Tag at native C-terminus ({}), or relocated ({} total): moved to a passing stalk site after failing C-terminal structure refold ([HPN](https://surfaceome.deliverome.org/v1-review/?m=l1-p0864), [KLRF1](https://surfaceome.deliverome.org/v1-review/?m=l1-p1070); {}) or upstream of a constitutive C-terminal furin cleavage site ([ITM2B](https://surfaceome.deliverome.org/v1-review/?m=l1-p0976), [COL23A1](https://surfaceome.deliverome.org/v1-review/?m=l1-p0464), [COL25A1](https://surfaceome.deliverome.org/v1-review/?m=l1-p0465), [EDA](https://surfaceome.deliverome.org/v1-review/?m=l1-p0539) [ref/[iso](https://surfaceome.deliverome.org/v1-review/?m=l1-p2435)], [TNFSF12](https://surfaceome.deliverome.org/v1-review/?m=l1-p2245); {}) | **{}** |",
         [
             "rungs.cterm.built_arms_by_placement.C-terminal",
             lambda n: (
@@ -240,7 +240,7 @@ CLAIMS = [
     ),
     # section 3 swap risk
     (
-        "to **{}%** (2.47% exact;",
+        "to **{}%** (2.43% exact;",
         ["swap_pool.total_pct"],
     ),
     (

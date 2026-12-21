@@ -142,11 +142,8 @@ l1-p2287	TSPAN13	l1-p2287-a9	122	18.00	75.0	pass	True	helix_axis	4
 l1-p2290	TSPAN16	l1-p2290-a6	200	18.00	75.0	pass	True	helix_axis	4
 l1-p2294	TSPAN31	l1-p2294-a7	163	18.00	75.0	pass	True	helix_axis	4
 l1-p2315	UNC93A	l1-p2315-a4	282	18.00	75.0	pass	True	helix_axis	12
-l1-p3012	SLC16A9	l1-p3012-a8	43	18.00	75.0	pass	True	helix_axis	12
-l1-p3014	SLC2A1	l1-p3014-a7	299	18.83	91.1	pass	True	helix_axis	12
 l1-p3225	ATP12A	l1-p3225-a7	1001	18.00	75.0	pass	True	helix_axis	10
 l1-p3251	KCNN1	l1-p3251-a8	337	18.00	75.0	pass	True	helix_axis	6
-l1-p3348	GJA4	l1-p3348-a4	49	18.00	75.0	pass	True	helix_axis	4
 l1-p3367	TSPAN3	l1-p3367-a1	43	34.39	46.4	pass	True	helix_axis	4
 l1-p3367	TSPAN3	l1-p3367-a2	164	45.33	88.7	pass	True	helix_axis	4
 l1-p3368	ATP7A	l1-p3368-a1	978	21.09	65.6	pass	True	helix_axis	8
@@ -165,8 +162,6 @@ l1-p3411	SCARB2	l1-p3411-a1	193	77.47	92.7	pass	True	helix_axis	2
 l1-p3411	SCARB2	l1-p3411-a2	420	29.83	89.1	pass	True	helix_axis	2
 l1-p3413	P2RX4	l1-p3413-a1	285	28.27	59.3	pass	True	helix_axis	2
 l1-p3413	P2RX4	l1-p3413-a2	135	51.54	88.2	pass	True	helix_axis	2
-l1-p3356	GDPD2	l1-p3356-a1	414	40.20	53.1	pass	True	helix_axis	6
-l1-p3358	BEST4	l1-p3358-a1	270	34.70	40.5	pass	True	helix_axis	4
 l1-p3424	SLC44A5	l1-p3424-a1	220	35.42	65.3	PASS	True	2026-12-15-isoform-cleanup-38 native ColabFold 3D	10
 l1-p3425	SLC44A2	l1-p3425-a1	179	43.03	50.9	PASS	True	2026-12-15-isoform-cleanup-38 native ColabFold 3D	10
 l1-p3426	KCNQ5	l1-p3426-a1	292	24.34	89.4	PASS	True	2026-12-15-isoform-cleanup-38 native ColabFold 3D	6
@@ -178,3 +173,7 @@ l1-p3436	KCNQ2	l1-p3436-a1	123	12.87	82.1	PASS	True	2026-12-15-isoform-cleanup-3
 l1-p3437	NRG3	l1-p3437-a1	250	24.25	32.8	PASS	True	2026-12-15-isoform-cleanup-38 native ColabFold 3D	2
 l1-p3438	AQP4	l1-p3438-a1	43	25.38	70.8	PASS	True	2026-12-15-isoform-cleanup-38 native ColabFold 3D	6
 l1-p3439	KCNC2	l1-p3439-a1	272	30.78	62.7	PASS	True	2026-12-15-isoform-cleanup-38 native ColabFold 3D	6
+l1-p3488	ABCB11	l1-p3488-a1	130	37.35	57.5	PASS	True	2026-12-20-mouse-chimera-panel native ColabFold 3D	14
+l1-p3494	SLC26A5	l1-p3494-a1	156	23.33	75.2	PASS	True	2026-12-20-mouse-chimera-panel native ColabFold 3D	16
+l1-p3499	SLC7A1	l1-p3499-a1	233	29.60	64.7	PASS	True	2026-12-20-mouse-chimera-panel native ColabFold 3D	14
+l1-p3501	SLC71A2	l1-p3501-a1	421	34.54	33.6	PASS	True	2026-12-20-mouse-chimera-panel native ColabFold 3D	13

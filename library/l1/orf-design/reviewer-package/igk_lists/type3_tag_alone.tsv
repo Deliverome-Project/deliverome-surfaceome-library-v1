@@ -1,4 +1,3 @@
 design_id	gene_symbol	candidate_set	species	group	basis
 l1-p1238	MRAP	library_reference	human	type3_tag_alone	dual_topology: obligate antiparallel dual-topology dimer (MRAP/MRAP2): kept leader-free so a cleavable leader does not lock one orientation
-l1-p2958	MRAP	ortholog	cyno	type3_tag_alone	dual_topology: obligate antiparallel dual-topology dimer (MRAP/MRAP2): kept leader-free so a cleavable leader does not lock one orientation
 l1-p1239	MRAP2	library_reference	human	type3_tag_alone	dual_topology: obligate antiparallel dual-topology dimer (MRAP/MRAP2): kept leader-free so a cleavable leader does not lock one orientation

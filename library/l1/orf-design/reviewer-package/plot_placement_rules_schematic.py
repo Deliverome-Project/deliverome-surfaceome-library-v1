@@ -60,9 +60,11 @@ def load_counts() -> dict[str, object]:
             did = r.get("design_id") or r.get("candidate_id") or ""
             seen[did] = r.get("candidate_set", "")
         return {
-            "library_reference": sum(1 for v in seen.values() if v == "library_reference"),
+            "library_reference": sum(
+                1 for v in seen.values() if v in ("library_reference", "giant_truncation")
+            ),
             "isoform": sum(1 for v in seen.values() if v == "isoform"),
-            "ortholog": sum(1 for v in seen.values() if v == "ortholog"),
+            "ortholog": sum(1 for v in seen.values() if v in ("ortholog", "chimera")),
             "total": len(seen),
         }
 
@@ -294,7 +296,7 @@ def _draw_breakdown_barplot(ax, c: dict[str, object]) -> None:
     total_built = int(totals.sum())
 
     bar_h = 0.56
-    ax.barh(y, refs, height=bar_h, color=PROTEIN, edgecolor="white", lw=0.6, label="Reference")
+    ax.barh(y, refs, height=bar_h, color=PROTEIN, edgecolor="white", lw=0.6, label="Human ref")
     ax.barh(
         y, isos, left=refs, height=bar_h, color=CASSETTE, edgecolor="white", lw=0.6, label="Isoform"
     )
@@ -306,7 +308,7 @@ def _draw_breakdown_barplot(ax, c: dict[str, object]) -> None:
         color=LEADER,
         edgecolor="white",
         lw=0.6,
-        label="Ortholog",
+        label="Mouse + chimera",
     )
     for yi, tot in zip(y, totals, strict=True):
         ax.text(
@@ -342,11 +344,11 @@ def _draw_breakdown_barplot(ax, c: dict[str, object]) -> None:
     ax.text(
         0.42,
         1.07,
-        f"n = {total_built:,} ({int(refs.sum()):,} ref · {int(isos.sum())} iso · {int(orts.sum())} ort)",
+        f"n = {total_built:,} ({int(refs.sum()):,} ref · {int(isos.sum())} iso · {int(orts.sum())} ort/chi)",
         transform=ax.transAxes,
         ha="center",
         va="bottom",
-        fontsize=10.6,
+        fontsize=10.2,
         fontweight="bold",
         color=CASSETTE,
     )

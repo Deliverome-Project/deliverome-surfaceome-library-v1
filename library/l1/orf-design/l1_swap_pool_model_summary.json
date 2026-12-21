@@ -2,119 +2,113 @@
   "source": "Walton, Qin & Blainey, bioRxiv 2024.03.17.585235 (PMID 38558968): k=5.3e-4/bp",
   "inserts": 3360,
   "pool_weighting": "x3.5",
-  "pool_share_median": 8.110597643076363e-05,
-  "pool_share_1_over": 12330,
+  "pool_share_median": 8.123661181577044e-05,
+  "pool_share_1_over": 12310,
   "min_block_nt": 20,
   "background_partners_sampled_per_barcode": 96,
-  "specific_pairs": 108459,
+  "specific_pairs": 108395,
   "same_cds_pairs": {
-    "pairs": 725,
-    "suffix_tract_median_nt": 275.0,
+    "pairs": 713,
+    "suffix_tract_median_nt": 278.0,
     "over_gate": 448,
-    "per_pair_rate_median": 0.1264,
+    "per_pair_rate_median": 0.1276,
     "per_pair_rate_max": 0.4847,
-    "co_packaging_probability_median": 1.5e-08,
-    "library_fraction_all_791_pairs": 0.00013766632000000002,
-    "suffix_tract_nt_in_native_cds_median_fraction": 0.84
+    "co_packaging_probability_median": 1.6e-08,
+    "library_fraction_all_791_pairs": 0.00013837609000000002,
+    "suffix_tract_nt_in_native_cds_median_fraction": 0.841726618705036
   },
   "different_cds_specific_pairs": {
-    "pairs_over_50_nt_written": 2019,
-    "over_gate": 439
+    "pairs_over_50_nt_written": 1708,
+    "over_gate": 416
   },
   "library_fraction_wrong_protein": {
-    "specific_mislabel": 0.0007488270848336084,
-    "specific_chimera": 0.0010013046171683836,
-    "background_mislabel": 0.021556904598987032,
-    "background_chimera": 0.0013779756719436308,
-    "total": 0.02468501197293265,
-    "not_counted_leader_swap": 0.0011162433140720243,
-    "total_including_leader_swap": 0.025801255287004683
+    "specific_mislabel": 0.0007096881767435609,
+    "specific_chimera": 0.0007034358024068633,
+    "background_mislabel": 0.021583962516650734,
+    "background_chimera": 0.0012591595869270754,
+    "total": 0.024256246082728233,
+    "not_counted_leader_swap": 0.0011701171469317498,
+    "total_including_leader_swap": 0.025426363229659982
   },
   "per_barcode_impurity": {
-    "median": 0.02368815929645801,
-    "max": 0.03454885625336054,
-    "specific_part_median": 0.0007081262498768443,
-    "specific_part_max": 0.012749549566216434,
+    "median": 0.023605342955167023,
+    "max": 0.031913076137163404,
+    "specific_part_median": 0.0007043471696078763,
+    "specific_part_max": 0.00987024815824497,
     "by_rung_median": {
       "nterm": {
-        "inserts": 1358,
-        "impurity": 0.023100551471629528,
-        "mislabel": 0.022140512169035738,
-        "chimera": 0.0010194484700317475,
-        "leader_swap": 0.0017027824275954232
+        "inserts": 1424,
+        "impurity": 0.023095819412185553,
+        "mislabel": 0.022159718456349453,
+        "chimera": 0.0009712108026095456,
+        "leader_swap": 0.0017391318765295914
       },
       "cterm": {
-        "inserts": 394,
-        "impurity": 0.024980665064052904,
-        "mislabel": 0.02226697621930971,
-        "chimera": 0.002651316147994201,
+        "inserts": 379,
+        "impurity": 0.025033777515584332,
+        "mislabel": 0.022320965473761525,
+        "chimera": 0.002643961999796526,
         "leader_swap": 0.0
       },
       "type3": {
-        "inserts": 41,
-        "impurity": 0.02320583364143437,
-        "mislabel": 0.022155751590841603,
-        "chimera": 0.0010905155582478761,
-        "leader_swap": 0.001410344759605931
+        "inserts": 37,
+        "impurity": 0.02290070918841553,
+        "mislabel": 0.022175631477348693,
+        "chimera": 0.0007115506926080278,
+        "leader_swap": 0.001620096893253845
       },
       "internal": {
-        "inserts": 1008,
-        "impurity": 0.02495038715165699,
-        "mislabel": 0.022173435684497485,
-        "chimera": 0.0028384343690931457,
+        "inserts": 975,
+        "impurity": 0.024935598495868926,
+        "mislabel": 0.022183940757889955,
+        "chimera": 0.0028264667022831736,
         "leader_swap": 0.0
       },
       "multipass": {
-        "inserts": 559,
-        "impurity": 0.022941150002418927,
-        "mislabel": 0.022130510284805657,
-        "chimera": 0.0008944711594605822,
-        "leader_swap": 0.0015039897613939447
+        "inserts": 545,
+        "impurity": 0.022917896724212176,
+        "mislabel": 0.02214382289681429,
+        "chimera": 0.00088035940443633,
+        "leader_swap": 0.0016004602108186665
       }
     }
   },
   "specific_impurity_by_insert_length": {
     "median_by_length_quartile": {
-      "1": 0.000662653965905331,
-      "2": 0.000551604160951529,
-      "3": 0.0008030580636075311,
-      "4": 0.0009174335334379452
+      "1": 0.000658315687130132,
+      "2": 0.0005773216594461283,
+      "3": 0.000779922308023919,
+      "4": 0.0008544966920395141
     },
     "quartile_upper_bounds_nt": [
       1319.0,
-      1776.5,
-      2591.75
+      1775.0,
+      2606.0
     ],
-    "spearman_vs_insert_length": 0.3052136907878928,
+    "spearman_vs_insert_length": 0.2717686767301583,
     "barcodes_over_cut": {
       "cut": 0.01,
-      "count": 2,
-      "max": 0.012749549566216434,
-      "insert_nt_range": [
-        4538,
-        4721
-      ],
-      "design_ids": [
-        "l1-p3220",
-        "l1-p3221"
-      ]
+      "count": 0,
+      "max": 0.00987024815824497,
+      "insert_nt_range": [],
+      "design_ids": []
     }
   },
   "wrong_protein_by_block_region": {
-    "background|chimera|native CDS": 2.9446040617126357e-05,
-    "background|chimera|tag cassette": 0.0013485296313265034,
-    "background|leader swap|native CDS": 5.379078695756075e-06,
-    "background|leader swap|tag cassette": 0.0009499244139204943,
-    "background|mislabel|3' tail": 0.021545850668599865,
-    "background|mislabel|native CDS": 2.527038063138146e-06,
-    "background|mislabel|tag cassette": 8.526892324031232e-06,
-    "specific|chimera|native CDS": 0.0007648433620000425,
-    "specific|chimera|tag cassette": 0.000236461255168341,
-    "specific|leader swap|native CDS": 4.185794766334381e-06,
-    "specific|leader swap|tag cassette": 0.00015675402668943828,
-    "specific|mislabel|3' tail": 0.00046155700172677386,
-    "specific|mislabel|native CDS": 0.0002853403274506588,
-    "specific|mislabel|tag cassette": 1.9297556561806927e-06
+    "background|chimera|native CDS": 2.225162067469528e-05,
+    "background|chimera|tag cassette": 0.0012369079662523817,
+    "background|leader swap|native CDS": 8.152509454881436e-06,
+    "background|leader swap|tag cassette": 0.0009956141651167255,
+    "background|mislabel|3' tail": 0.02157375377069468,
+    "background|mislabel|native CDS": 2.2544394904367195e-06,
+    "background|mislabel|tag cassette": 7.954306465613588e-06,
+    "specific|chimera|native CDS": 0.00047956782561104234,
+    "specific|chimera|tag cassette": 0.00022386797679582613,
+    "specific|leader swap|native CDS": 3.589950419651541e-06,
+    "specific|leader swap|tag cassette": 0.00016276052194049025,
+    "specific|mislabel|3' tail": 0.0004478609367969503,
+    "specific|mislabel|native CDS": 0.0002601010611949526,
+    "specific|mislabel|tag cassette": 1.7261787516483876e-06
   },
   "rate_at_gate": 0.05028767596203798,
   "rate_at_cassette_153": 0.07485593055013168

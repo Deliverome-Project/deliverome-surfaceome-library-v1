@@ -50,6 +50,7 @@ AGENT_PICKS_COMMIT = "0818d2a1c6c6b80f7efe0a2dd71417cb83f4536c"
 LIT_CONTACTS_S3 = "scratch/becca/lit-contact-agents/scaleup/member_lit_contacts.tsv"
 R3_REVIEW_PUBLIC_TSV = HERE / "reviewer-package" / "r3_agent_review_public.tsv"
 GIANT_TRUNCATION_ANNOTATIONS_TSV = HERE / "giant_truncation_annotations.tsv"
+CHIMERA_PANEL_TSV = HERE / "chimera_panel.tsv"
 TAG_REFOLD_METRICS_TSV = HERE / "tag_refold_metrics.tsv"
 TAG_SITE_BENCHMARKING_DIR = REPO / "library" / "l1" / "tag-site-benchmarking"
 TAG_SITE_MODEL_V5_JSON = TAG_SITE_BENCHMARKING_DIR / "tag_site_model_v5.json"
@@ -1165,15 +1166,51 @@ def _load_giant_truncation_annotations(
     }
 
 
+def _load_chimera_annotations(
+    path: Path = CHIMERA_PANEL_TSV,
+) -> dict[str, dict[str, str]]:
+    """Load curated junction and Biocytogen-model metadata for human-mouse chimera constructs."""
+    if not path.is_file():
+        return {}
+    _, rows = _read_tsv(path)
+    return {
+        (r.get("candidate_id") or "").strip(): r
+        for r in rows
+        if (r.get("candidate_id") or "").strip()
+    }
+
+
 def _apply_giant_member_proteoform(
     m_rows: list[dict[str, str]],
     giant_ann: dict[str, dict[str, str]],
+    chimera_ann: dict[str, dict[str, str]] | None = None,
 ) -> None:
-    """Populate clean scientific proteoform_json on giant_truncation members lacking audit rows."""
+    """Populate clean scientific proteoform_json on giant_truncation and chimera members."""
+    chimera_ann = chimera_ann or {}
     for row in m_rows:
         raw_pf = row.get("proteoform_json") or ""
         if raw_pf:
             cleaned = _sanitize_json_obj(json.loads(raw_pf))
+            row["proteoform_json"] = (
+                json.dumps(cleaned, sort_keys=True, separators=(",", ":")) if cleaned else ""
+            )
+            continue
+        if row.get("candidate_set") == "chimera":
+            ann = chimera_ann.get((row.get("design_id") or "").strip())
+            if not ann:
+                continue
+            model = (ann.get("biocytogen_model") or "").strip()
+            design = (ann.get("biocytogen_design") or "").strip()
+            junc = (ann.get("chimera_junction") or "").strip()
+            broken = (ann.get("broken_motif_details") or "").strip()
+            icd = (ann.get("icd_ident") or "").strip()
+            parts = [p for p in [junc, f"ICD identity={icd}" if icd else "", broken] if p]
+            payload = {
+                "decision": "human-mouse chimera (Biocytogen-style)",
+                "target": f"{model} ({design})" if model else design,
+                "reason": "; ".join(parts),
+            }
+            cleaned = _sanitize_json_obj(payload)
             row["proteoform_json"] = (
                 json.dumps(cleaned, sort_keys=True, separators=(",", ":")) if cleaned else ""
             )
@@ -1220,6 +1257,7 @@ def prepare_public_data_dir(
     """Redact internal provenance, sanitize scientific rationales, and inject r3 dossier reviews."""
     r3_by_arm, r3_by_design = _load_r3_reviews(r3_review_tsv)
     giant_ann = _load_giant_truncation_annotations()
+    chimera_ann = _load_chimera_annotations()
     pub_abs_oof = _load_published_abs_scores()
     v8_pub_sites, v8_pub_regs = _load_v8_oof_calibration()
     v8_by_sha_res, v8_by_sha_reg_max = _load_v8_per_residue_scores()
@@ -1235,7 +1273,7 @@ def prepare_public_data_dir(
         for row in m_rows
         if row.get("design_id") and row.get("sequence_sha256")
     }
-    _apply_giant_member_proteoform(m_rows, giant_ann)
+    _apply_giant_member_proteoform(m_rows, giant_ann, chimera_ann)
     _write_tsv(m_path, m_cols, m_rows)
 
     # 2. Sites: keep only active built primaries and ranked alternatives (never superseded/excluded),

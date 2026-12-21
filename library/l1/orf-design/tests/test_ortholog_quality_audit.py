@@ -148,6 +148,30 @@ def test_rejects_refseq_alt_that_trades_internal_gap_for_larger_terminal_overhan
     assert verdict == "WARN_UNRESOLVED_DEFECT"
 
 
+def test_canonical_mouse_swissprot_not_overwritten_by_shorter_lower_identity_alt():
+    """Genuine reviewed canonical Swiss-Prot mouse biology (e.g. OLR1 3-repeat neck, FCER2 stalk
+    repeat, CD33 canonical tail) with zero critical feature losses must not be marked BROKEN
+    in favor of a shorter minor splice isoform or unreviewed XP_ prediction."""
+    human = "M" + "QWERTYIPASDFGHKLCVNM" * 5  # 101 aa
+    canonical_mouse = human[:40] + "STALKREPEATSTALKREPEATSTALKREP" + human[40:]  # +30 aa neck
+    lower_id_xp = human[:40] + "XXXXXXXXXXXXXXXXXXXX" + human[60:]  # same len, worse identity
+
+    aligner = aoq.make_aligner()
+    cur_m = aoq.align_human_ortholog(human, canonical_mouse, aligner)
+    cur_c = aoq.evaluate_feature_collisions(cur_m, [], human, len(human))
+    alt_m = aoq.align_human_ortholog(human, lower_id_xp, aligner)
+    alt_c = aoq.evaluate_feature_collisions(alt_m, [], human, len(human))
+
+    verdict, _ = aoq.classify_ortholog(
+        cur_m,
+        cur_c,
+        {"accession": "XP_017176789.1", "metrics": alt_m, "collisions": alt_c},
+        human_uniprot_len=len(human),
+        matches_canonical_sp=True,
+    )
+    assert verdict == "WARN_UNRESOLVED_DEFECT"
+
+
 def test_all_active_orthologs_have_fresh_passing_refseq_audit():
     """Offline CI gate: every active ortholog in library_manifest_l1.tsv must have a
     SHA-verified, non-broken entry in ortholog_quality_audit.tsv and matching summary JSON.

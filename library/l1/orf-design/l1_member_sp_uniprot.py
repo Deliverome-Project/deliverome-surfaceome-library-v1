@@ -697,7 +697,7 @@ def build(manifest_text: str) -> tuple[list[dict[str, str]], dict]:
 
         # --- UniProt
         acc, how = canonical_for(r, seq, audit, uniprot, by_seq) if seq else ("", "no CDS")
-        ref = uniprot[topology.normalize_species(r["species"])].get(acc, "") if acc else ""
+        ref = uniprot.get(topology.normalize_species(r["species"]), {}).get(acc, "") if acc else ""
         stats[f"canonical_via:{how if acc else 'none'}"] += 1
         if acc:
             d = diff(seq, ref, al)

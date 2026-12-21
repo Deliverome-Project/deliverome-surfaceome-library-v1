@@ -537,38 +537,9 @@ l1-p2351	l1	library_reference	human	XKR8	Q9H6D3	human_canonical	topo_2026_05_16	
 l1-p2352	l1	library_reference	human	XKR9	Q5GH70	human_canonical	topo_2026_05_16	d746330e22d989ab78db965e532eef655a5999876a9b9b2ddaa6b83908ab10ab	373	10	12	12	249	inter_tm	internal	0	
 l1-p2354	l1	library_reference	human	XPR1	Q9UBH6	human_canonical	topo_2026_05_16	66165518a985c67e73c6441d55f2639d91bc2649615b5075f63cd7d8042378de	696	10	31	31	415	inter_tm	internal	0	
 l1-p2447	l1	isoform	human	HLA-C	l1-p2447	library_designed_orf	topo_2026_10_14_l1_designed	07954317c344261d5ad6913572cd6a451ef1168334e62bf74024ea9178bd2bc8	372	1	0	286	25	n_terminal	internal	0	moderate
-l1-p2540	l1	ortholog	cyno	CACNG5	A0A2K5TXN9	cyno_ortholog	topo_2026_05_16	97dcb63e3ff5796cd78829120e7d55b813845556b531eb5721c56dbf0db3dc60	275	4	71	71	30	inter_tm	internal	0	
-l1-p2551	l1	ortholog	cyno	CLDND1	Q4R4Z3	cyno_ortholog_repick	topo_2026_10_09_ortholog_repick	e228cf1ff8ea53858cf53cf2eafcad7f199dfdeacbb049221d8cb011b4f6fe1c	253	4	109	109	30	inter_tm	internal	0	
-l1-p2628	l1	ortholog	cyno	VTCN1	A0A2K5U6P5	cyno_ortholog	topo_2026_05_16	e82265adf2cd29326c4be4688136684a2c206728b9c36d3cb35fce7cb2930dce	282	1	0	255	28	c_terminal	internal	0	moderate
-l1-p2723	l1	ortholog	mouse	TSPAN4	Q9DCK3	mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	6249eb94b2479394f8fc876b3199e2cec0724ac573d66449a1ae9a209512bc8b	238	4	95	95	107	inter_tm	internal	0	
 l1-p2739	l1	library_reference	human	SLC67A1	Q96BI1	human_canonical	topo_2026_05_16	42e60206bc50fc6304e4f5d4cb2b1bbf21fd04ca8fa4e288b69f92df7d5215c1	424	12	16	16	262	inter_tm	internal	0	
-l1-p2939	l1	ortholog	cyno	CNGA3	A0A2K5W8Z7	cyno_ortholog	topo_2026_05_16	449c994632695c662f28b3fab57f572c925ff0c9477b91f6d72a4c41eb3467c8	694	4	54	54	325	inter_tm	internal	0	
-l1-p2953	l1	ortholog	cyno	KCNK17	A0A2K5WSC0	cyno_ortholog	topo_2026_05_16	c46a82bfb316176234dcd6286964b39996317a9b7e50ad05e884053c1c2d3a5f	332	4	87	87	44	inter_tm	internal	0	
-l1-p2966	l1	ortholog	cyno	PCDHB16	A0A2K5UKF0	cyno_ortholog	topo_2026_05_16	ca061ff872b74dae98e2da986122252a69612b43a061267c054f29e826da0916	776	1	0	659	29	n_terminal	internal	0	
-l1-p2971	l1	ortholog	cyno	SLC9B1	A0A7N9DA29	cyno_ortholog	topo_2026_05_16	e17f6ef68f5a1f21fd3b34ab0b4406105201a91e30b330ed8f20f2a69bfda34e	515	14	18	18	452	inter_tm	internal	0	
-l1-p2975	l1	ortholog	cyno	TRPM2	A0A2K5TWC8	cyno_ortholog	topo_2026_05_16	f7846460cfb36571b291bf5fd6ed32ec97fc1f9ed509cfe3ed363b9bd5fe890f	1500	8	72	72	949	inter_tm	internal	0	
-l1-p2977	l1	ortholog	cyno	ADCY3	A0A2K5WMG5	cyno_ortholog	topo_2026_05_16	dd6189e0fd8a8cf51ea26dda3a1f9a7f9922d27fad9afb1ff06937f84b6fec7f	1145	12	46	46	795	inter_tm	internal	0	
-l1-p2981	l1	ortholog	cyno	CLDN14	G7P110	cyno_ortholog	topo_2026_05_16	780078fbf374d3ebc5a1be25a1559374599c3971af10e33b2e80a6da7fb6c912	239	4	53	53	29	inter_tm	internal	0	
-l1-p2987	l1	ortholog	cyno	ENTPD2	A0A2K5VH27	cyno_ortholog	topo_2026_05_16	11e23fcae70a077290b1f79437c9fcf6cda4d58260aad86e1f0f827d233facf5	495	1	0	436	29	n_terminal	internal	0	moderate
-l1-p2999	l1	ortholog	cyno	KIAA2013	A0A2K5TSV0	cyno_ortholog	topo_2026_05_16	4cca910dcc8f73d0fec008653f9aa13a2c7e3d6f51b5099e0d1c908af2801e31	632	2	553	553	37	inter_tm	internal	0	
-l1-p3012	l1	ortholog	cyno	SLC16A9	G7PDF0	cyno_ortholog	topo_2026_05_16	a52d9852828a4b41e819b09dbae20ebdadec5e4b18919188d09d98154b199aa9	509	12	18	18	35	inter_tm	internal	0	
-l1-p3013	l1	ortholog	cyno	SLC22A8	A0A2K5UQ18	cyno_ortholog	topo_2026_05_16	47bc581d9472570bbf6b6f017252f88f8799780dabf1a3f93a33512f7b0cf2ff	542	12	83	83	41	inter_tm	internal	0	
-l1-p3014	l1	ortholog	cyno	SLC2A1	A0A2K5UYW9	cyno_ortholog	topo_2026_05_16	3a34faf8a3f5c4b06edfd1f619fa5021f557a03b455391e024558247ec734109	492	12	30	30	36	inter_tm	internal	0	
-l1-p3015	l1	ortholog	cyno	SLC4A11	A0A2K5VKP6	cyno_ortholog	topo_2026_05_16	5b8a3749558b75b9e851680dbfb1ec6b7b169b448775ba0a9c64999622defe02	883	14	69	69	497	inter_tm	internal	0	
-l1-p3040	l1	ortholog	mouse	MS4A7	ENSMUSP00000064534	mouse_ortholog_repick	topo_2026_11_05_l1_compara116	8d6b12aab2b1cd618ee771af8a734f5d63053aa563e0674a5ceb3298298af9f9	234	4	39	39	138	inter_tm	internal	0	
-l1-p3045	l1	ortholog	mouse	PLPP1	Q61469	mouse_ortholog	topo_2026_05_16	e596c0269c70577003ca33a314072d8e42f1628e090b0a53506ab07bd29c622e	283	6	52	52	122	inter_tm	internal	0	
 l1-p3050	l1	ortholog	mouse	SLC14A2	ENSMUSP00000025434	mouse_ortholog_cds_policy	topo_2026_11_05_ortholog_cds_policy	6fa7ff1ee8f17f0fb1b1ceed41a8970a34a9b1efb973597e8815e58cb5eaa72e	930	20	49	49	260	inter_tm	internal	0	
-l1-p3051	l1	ortholog	mouse	SLC34A2	Q9DBP0	mouse_ortholog	topo_2026_05_16	2bc7243b6ce3297515d3793f5e4718bd460089ac0844ed1dbb1929ce241f9877	697	10	131	131	232	inter_tm	internal	0	
-l1-p3053	l1	ortholog	mouse	SLC43A1	Q8BSM7	mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	cb7dd2983c9dc7cd1cf6cf3392ea13137b44c4ce10cdb29ced6efa09f1c87860	564	12	44	44	34	inter_tm	internal	0	
-l1-p3054	l1	ortholog	mouse	SLC44A4	Q91VA1	mouse_ortholog	topo_2026_05_16	408430a844022c41846ae7b0bc24fdfd0c6eee73d0bb57256ea8a44c61d1e63e	707	10	172	172	56	inter_tm	internal	0	
-l1-p3055	l1	ortholog	mouse	SLC46A2	Q8CA03	mouse_ortholog	topo_2026_05_16	229093b855a8b88c0a93d0bec8ade8e988eb333cf115f0ebc9fbb11abd5e0dc2	479	12	39	39	42	inter_tm	internal	0	
-l1-p3088	l1	ortholog	mouse	LHFPL6	Q8BM86	mouse_ortholog	topo_2026_05_16	cf0d3b9dc190284a16993961851ef23ccfb3b021aad137d31d76de0760bd9e5d	200	4	55	55	29	inter_tm	internal	0	
-l1-p3093	l1	ortholog	mouse	NRG3	ENSMUSP00000129783	mouse_ortholog_repick	topo_2026_11_05_l1_compara116	2f3468cfc89813f14bd8b900dc4a128df1886801c411c7169d378fdc2bb16a8b	697	2	276	276	87	inter_tm	internal	0	moderate
 l1-p3100	l1	ortholog	mouse	PTCH1	Q61115	mouse_ortholog	topo_2026_05_16	8a782d3db08c855444bc0152b529fc9d7c78ba4d09c6c3cfc9c6f8d45f217ee2	1434	12	315	315	108	inter_tm	internal	0	moderate
-l1-p3103	l1	ortholog	mouse	SLC26A9	A0A0R4J0F7	mouse_ortholog	topo_2026_05_16	22f2aad74a699fe815dd708c44a554026f4892c8755df8fe6062ef096210f802	790	14	35	35	137	inter_tm	internal	0	
-l1-p3106	l1	ortholog	mouse	SLC6A11	P31650	mouse_ortholog	topo_2026_05_16	a50617064cd400623e2154f4fd646a9a0374d4cc077d404837024840e3224489	627	12	65	65	154	inter_tm	internal	0	
-l1-p3107	l1	ortholog	mouse	SLC6A13	P31649	mouse_ortholog_repick	topo_2026_10_09_ortholog_repick	8d2a72b7e046b521e2fc716c0e501deca3f61e9b53615ae7a0d60e64e6a8c0f3	602	12	62	62	142	inter_tm	internal	0	
-l1-p3111	l1	ortholog	mouse	TMEM229B	Q8BFQ2	mouse_ortholog	topo_2026_05_16	969cd57ee0882504935a31126d3178b858a799614de31518c2b6f1efad3579c9	167	4	19	19	96	inter_tm	internal	0	
 l1-p3190	l1	library_reference	human	KCND2	Q9NZV8	human_canonical	topo_2026_05_16	7443b756c7b70f6c0c3a32d1af93451b9e956f57df61f131a4008e932c20f812	630	6	35	35	346	inter_tm	internal	0	
 l1-p3205	l1	library_reference	human	SLC45A4	l1-p3205	library_designed_orf	topo_2026_11_22_mane_gtf	1ec98ad9c40a2087cec6ce8e4aabf5ce7e2e6e2c6820ef25d69c91c357631e0a	808	12	32	32	528	inter_tm	internal	0	
 l1-p3207	l1	library_reference	human	SV2A	Q7L0J3	human_canonical	topo_2026_05_16	c5d9213c34bf5df524998185d5e67ff22d9413864b0dbf5f6b446919ba2204e9	742	12	127	127	469	inter_tm	internal	0	
@@ -594,16 +565,6 @@ l1-p3311	l1	library_reference	human	TMEM117	Q9H0C3	human_canonical	topo_2026_05_
 l1-p3314	l1	isoform	human	CLDN18	P56856-2	human_isoforms	topo_2026_05_25	5e9039f3250c579032b6c89bd690bf0d8349fc6a8591730515dcca25422981be	261	4	53	53	28	inter_tm	internal	0	
 l1-p3315	l1	isoform	human	KCNK2	O95069-3	human_isoforms	topo_2026_05_25	361f48edd5ccf166b7477021e5e424c1efd55fc2847b0b5df9c4e14919f47700	422	4	91	91	77	inter_tm	internal	0	
 l1-p3316	l1	isoform	human	SCNN1A	P37088-2	human_isoforms	topo_2026_05_25	4de4e8e131d45601891be8c54d17e0f1da7263c6f7accda67b20c2641e52fe2b	728	2	448	448	166	inter_tm	internal	0	low
-l1-p3347	l1	ortholog	mouse	ATP1A1	Q8VDN2	mouse_ortholog	topo_2026_05_16	d690411c958fb092dca10038420c09d5b6c02447259bb77fa32bc177baf5d8f9	1023	10	46	46	874	inter_tm	internal	0	
-l1-p3348	l1	ortholog	mouse	GJA4	P28235	mouse_ortholog	topo_2026_05_16	b9eed57a329a1811dc9c216943bab7a180d0da686ee95552e6421a81feee6e51	333	4	31	31	177	inter_tm	internal	0	
-l1-p3350	l1	ortholog	mouse	CLDN14	Q9Z0S3	mouse_ortholog	topo_2026_05_16	b29626fc12f4f14509639af68e7c345b0cf2fa4440b74ba6180a8f1c59341218	239	4	54	54	28	inter_tm	internal	0	
-l1-p3351	l1	ortholog	mouse	SLC17A2	Q5SZA1	mouse_ortholog	topo_2026_05_16	63be413ababac330b1ca19e2b6426edf0a1ac94a82e058fbc159b63861003a47	478	12	52	52	41	inter_tm	internal	0	
-l1-p3353	l1	ortholog	cyno	PAQR5	G7P902	cyno_ortholog	topo_2026_05_16	de4eab2b848b6cfe7930c0a32e58e6368d7bee172b0366521ece1d0c6cb7ba0a	330	8	21	21	274	inter_tm	internal	0	
-l1-p3354	l1	ortholog	cyno	ADCY8	A0A2K5TSZ5	cyno_ortholog	topo_2026_05_16	6977c3cd6990fc67e4d99287c3fb92e182b5a696722fb5e41e2a9140448ea8fb	1250	12	26	26	806	inter_tm	internal	0	
-l1-p3355	l1	ortholog	cyno	ABCC4	A0A2K5W0Z4	cyno_ortholog	topo_2026_05_16	fcd9fbcc7cfcc1a4bd1743086fa073d0be97b9adb49ee75af852403357a7c958	1325	12	41	41	732	inter_tm	internal	0	
-l1-p3356	l1	ortholog	cyno	GDPD2	l1-p3356	library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	758f3f6eaf7e76c29dedb30a016a492a561be89ccfb4bdac50ee2660e828994e	539	6	281	281	210	inter_tm	internal	0	
-l1-p3357	l1	ortholog	cyno	DCST1	A0A2K5V0Q0	cyno_ortholog	topo_2026_05_16	b6f6915e252b1a7cd3625d31df30a68f97b7c993ebfa33119a9be8a2df90f236	706	6	243	243	137	inter_tm	internal	0	
-l1-p3358	l1	ortholog	cyno	BEST4	l1-p3358	library_designed_orf	topo_2026_12_14_ortholog_refseq_fixes	5ce90e6cbd265d557ac74d469680bfcca493537b9ca8fac690bd17480021e095	473	4	30	30	254	inter_tm	internal	0	
 l1-p3359	l1	isoform	human	SERINC2	Q96SA4-2	human_isoforms	topo_2026_05_25	58af545004426c8e5a9238256e2baa1be143be04f617b88063e0e22012212815	459	10	34	34	66	inter_tm	internal	0	
 l1-p3362	l1	isoform	human	SLC12A6	Q9UHW9-2	human_isoforms	topo_2026_05_25	eda615ee8d6be4e8af96d9fb128ef12763f10571f776e7c59e1a11ba14b71910	1099	12	109	109	320	inter_tm	internal	0	
 l1-p3424	l1	isoform	human	SLC44A5	Q8NCS7	human_canonical	topo_2026_05_16	b5162c9f025ad0f6dff5bf534b6348849f47b58c91fc63ee91dfab471980c1d8	719	10	182	182	61	internal	internal	False	
@@ -617,3 +578,7 @@ l1-p3436	l1	isoform	human	KCNQ2	O43526	human_isoforms	topo_2026_05_25	4c3d71436e
 l1-p3437	l1	isoform	human	NRG3	P56975	human_canonical	topo_2026_05_16	e6687d130b19d7c4e81e9b3550e4a710411d081b25e32370dcff88b37219aae3	720	2	274	274	87	internal	internal	False	
 l1-p3438	l1	isoform	human	AQP4	P55087	human_isoforms	topo_2026_05_16	47113b2925ebe1adc58f1dba7e1c328cd489aaa43488ad4cd2e431106465d71a	301	6	26	26	184	internal	internal	False	
 l1-p3439	l1	isoform	human	KCNC2	Q96PR1	human_isoforms	topo_2026_05_25	59824a3b82214b794467df3c335b6e5783de44e940b699f916ee55fb81d444ea	613	6	49	49	403	internal	internal	False	
+l1-p3488	l1	ortholog	mouse	ABCB11	Q9QY30	mouse_ortholog	topo_2026_05_16	3597df02fe8dc7d924c56b0aa61fa816ac00e61fa8ab89641f413f575d40d16f	1321	14	59	59	84	internal	internal	False	
+l1-p3494	l1	ortholog	mouse	SLC26A5	Q99NH7	mouse_ortholog	topo_2026_05_16	e495d5afd57646fb9abb72dd5cc65982912e9b181cbec5ed7fe686fda14482d8	744	16	35	35	147	internal	internal	False	
+l1-p3499	l1	ortholog	mouse	SLC7A1	Q09143	mouse_ortholog	topo_2026_05_16	cb4aba0855508707dc5dfeb6c1df269d1e312f3abb4b72a7b0c9db4a36063d3d	622	14	37	37	211	internal	internal	False	
+l1-p3501	l1	ortholog	mouse	SLC71A2	Q8CIA9	mouse_ortholog	topo_2026_05_16	efd83b0082c28a8526f5f49afa7c3f7add3905beb1ccf975cc04f387438b921b	507	13	31	31	402	internal	internal	False	
