@@ -796,7 +796,7 @@ RECODED_KEY = "sprint4/s4e9-orf-design-fg-panel/synthesis/2026-12-20-mouse-chime
 #: human tag palette + per-arm diversified GGGGS linkers, and TMDET + SYGQ-clean i11 cleanup.
 RECODED_SHA256 = "7854fe49eefb330e5f2df035bbfc6904a2aa71af2ff70d1aa56e53177747520a"
 #: The synthesis_recodes.tsv this order was made with.
-RECODES_REF = "1fc114268b7e170a94e8f284dae8399de5b15ab0"
+RECODES_REF = "f032af9cf2cd0639e658aad92f07fc20546f8468"
 RUNG_OF_TAG = {
     "cterm": "C-terminal/snorkel",
     "nterm": "N after SP",
